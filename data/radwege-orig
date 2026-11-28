@@ -1044,7 +1044,7 @@ teilweise mit Leitboys geschützt	RW4; 14523,12183 14582,12174 14621,12168 14709,
 #: source_id: viz2021:13.468303,52.514356,27.02.2023,10:00 (bis 21.04.2023) (bis 5.5.2023) (bis 8.5.2023) (bis 9.6.2023) (inaktiv)
 #: source_id: viz2021:13.472849,52.513853,13.06.2023,06:00 (Leitungsbaustelle, bis 28.07.2023) (bis 31.08.2023) (bis 15.09.2023) (inaktiv)
 #: XXX wird hier auch eine Radspur entstehen?
-#: last_checked: 2026-11-15
+#: last_checked: 2026-11-28
 #: check_frequency: 90d
 # REMOVED --- #: next_check: 2023-02-24
 	RW2; 14994,12121 15110,12107 15361,12071
@@ -1127,11 +1127,11 @@ Radspur, niedrige Protektion	RW4; 10953,15787 10941,15697 10925,15581
 # REMOVED --- #: XXX wegen Hochbaustelle noch nicht fertiggestellt; abschnittsweise wird es hier eine Bushaltestelle geben
 #: source_id: LMS-BR:402968/72 viz2021:13.4126,52.54523,26.03.2026,07:00 (bis 10.09.2026) (bis 22.09.2026) (bis 13.11.2026) (inaktiv) (bis 27.11.2026)
 #: source_id: planb2026:13.41257309,52.54443858,28.07.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 30.11.2026) (vorfristig inaktiv) (bis 27.09.2026) (vorfristig inaktiv)
-#: source_id: planb2026:13.41257309,52.54443858,02.10.2026, ("Fahrstreifen-Reduzierung", bis 13.11.2026) (vorfristig inaktiv) (bis 27.11.2026)
+#: source_id: planb2026:13.41257309,52.54443858,02.10.2026, ("Fahrstreifen-Reduzierung", bis 13.11.2026) (vorfristig inaktiv) (bis 27.11.2026) (bis 06.12.2026)
 #: historical_note: früher (bis 2024) Hochbordradweg, neu asphaltiert
 #: last_checked: 2026-11-22 (mapillary) vvv
 #: check_frequency: 14d vvv
-#: next_check: 2026-12-04 (VIZ-Verkehrsmeldung) vvv
+#: next_check: 2026-12-06 (planb) vvv
 # # ACTIVATE_LATER --- Radspur, niedrige Protektion	RW4; 10925,15581 10917,15525 10902,15422
 provisorische Radwegführung über Hochbord	RW2; 10925,15581 10917,15525
 provisorische Radwegführung über Hochbord	RW2; 10917,15525 10902,15422
@@ -1876,7 +1876,7 @@ Verbundsteinpflaster, Bord	RW2; 5255,14757 5043,14671
 #: historical_note: war als Popup-Radweg abschnittsweise mit Baken abgesichert
 #: osm_watch: way id="1133993735" version="9"
 #: osm_watch: way id="203884042" version="28"
-#: last_checked: 2026-11-21 vvv
+#: last_checked: 2026-11-28 vvv
 #: check_frequency: 30d vvv
 # REMOVED --- #: check_frequency: 120d
 #: next_check: 2027-12-23 (VIZ-Verkehrsmeldung) vvv
@@ -1897,14 +1897,15 @@ alter Asphalt, schmal	RW1; 13434,13234 13481,13128 13530,13014 13579,12904 13622
 #: osm_watch: way id="4615746" version="61"
 #: osm_watch: way id="1082929723" version="18"
 #: source_id: 2147346157 (bis 19.10.2020) (inaktiv)
-#: last_checked: 2026-11-21 vvv
+#: last_checked: 2026-11-28 vvv
 #: check_frequency: 30d vvv
 # REMOVED --- #: check_frequency: 120d
 #: next_check: 2027-12-23 (VIZ-Verkehrsmeldung) vvv
 provisorische Radwegführung	RW2; 13695,12643 13685,12664
 provisorische Radspur	RW4; 13685,12664 13622,12806 13579,12904 13530,13014 13481,13128
 #: historical_note: bis etwa Oktober 2026 wurde der Radverkehr über eine provisorische Radspur auf der westlichen Fahrbahn geführt
-provisorische Radwegführung über den Hochbord	RW2;  13481,13128 13434,13234
+#: historical_note: bis etwa Ende November 2026 wurde der Radverkehr über eine provisorische Radwegführung über den Hochbord geführt
+provisorische Radspur	RW4;  13481,13128 13434,13234
 #: historical_note: bis etwa Anfang 2026 wurde der Radverkehr über die alte Fahrbahn geführt (als RW4; getaggt), mittlerweile über den Hochbord
 provisorische Radwegführung über den Hochbord	RW2; 13434,13234 13383,13349 13375,13367 13330,13468
 #: next_check ^^^
@@ -2814,7 +2815,7 @@ asphaltiert	RW1; 7497,8168 7582,8123 7639,8091 7710,8051
 #: by: https://www.berlin.de/ba-tempelhof-schoeneberg/_assets/politik-und-verwaltung/gremien-und-ansprechpersonen/fahrrat/2018-05-17-protokoll-fahrrat-sitzung.pdf (oder meint diese Maßnahme eine Führung durch den Bahnhof?)
 # REMOVED (Nov 2025: wieder der alte Stand) --- #: XXX Anfang 2025: der benutzungspflichtige Radweg Richtung Süden fängt wegen Hochbauarbeiten etwa 50m später an
 #: by: https://www.berlin.de/ba-tempelhof-schoeneberg/politik-und-verwaltung/gremien-und-ansprechpersonen/fahrrat/2018-09-20-prot-fahrratsitzung4.pdf (dito)
-#: osm_watch: way id="142161214" version="25"
+#: osm_watch: way id="142161214" version="26"
 #: XXX Wilhelm-Kabus-Str.: eventuell wird der Gehweg Richtung Süden für Radfahrer freigegeben
 #: XXX zurzeit ist ein Abschnitt des Gehwegs wegen Bauarbeiten für das BSR-Hochhaus komplett gesperrt: check_frequency von 120d -> 180d erhöht
 #: last_checked: 2026-11-20
@@ -3468,13 +3469,13 @@ provisorische geschützte Radspur	RW4; 14608,10409 14641,10552
 #: source_id: viz2021:13.465013,52.498062,11.03.2024,07:00 (bis 11.02.2026) (inaktiv)
 #: source_id: LMS-BR:327915/72 viz2021:13.46554,52.49875, (bis 11.02.2026) (bis 31.07.2026) (bis 31.10.2026) (bis 19.01.2027)
 #: source_id: planb2026:13.46528593,52.49831993,01.02.2024,06:00 ("Fahrbahneinengung", bis 30.09.2026) (bis 30.11.2026) (bis 04.12.2026)
-#: source_id: planb2026:13.46512046,52.49807953,11.03.2024,06:00 ("Fahrstreifen-Reduzierung", bis 29.01.2027) (vorfristig inaktiv)
+#: source_id: planb2026:13.46512046,52.49807953,11.03.2024,06:00 ("Fahrstreifen-Reduzierung", bis 29.01.2027) (vorfristig inaktiv) (bis 29.01.2027)
 #: note: bei rbb nur bis 23.01.2024, mittlerweile vorfristig (wie bei VIZ) entfernt
 #: note: mittlerweile gibt es etwa 50m hinter der Corinthstr. wieder eine provisorische Radspur (für eine anderen Baustelle)
 #: last_checked: 2026-11-27
 #: check_frequency: 14d
 # REMOVED --- #: next_check: 2026-10-31 (Halteverbotsschilder)
-#: next_check: 2026-12-04 (planb)
+#: next_check: 2027-01-29 (planb)
 Radspur aufgehoben, teilweise Tempo 20 und Radfahrüberholverbot	RW0; 14641,10552 14608,10409 14558,10264
 #	RW3; 14641,10552 14608,10409
 #die letzten 20 Meter werden auf dem Gehweg geführt	RW3; 14608,10409 14558,10264
@@ -3800,7 +3801,7 @@ Bushaltestelle	RW0; 11785,13625 11823,13635 11868,13646 11907,13655
 #: osm_watch: way id="420112505" version="14"
 #: osm_watch: way id="420112509" version="17"
 #: osm_watch: way id="966685279" version="10"
-#: last_checked: 2026-11-08 vvv
+#: last_checked: 2026-11-28 vvv
 #: check_frequency: 180d vvv
 #: next_check: 2028-12-31 (infravelo) vvv
 #: note: Storkower Str., Richtung Südosten
@@ -6321,11 +6322,11 @@ Gehweg für Radfahrer frei, alter Asphalt mit einigen Unebenheiten	RW1; 15610,185
 Gehweg für Radfahrer frei, alter Asphalt mit vielen Unebenheiten	RW1; 15642,19179 15640,19060 15611,18627 15610,18596
 #: historical_note: bis etwa 2022/2023 Radwege, dann Bauarbeiten mit Verengung und "Nivellierung" der Radwege, seit ca. 2025 sieht es so aus, als ob es hier nicht-ausgeschilderte und ohne Piktogramme versehene Radspuren gibt
 #: XXX Wird sich die Radverkehrsanlage noch ändern?
-#: source_id: planb2026:13.48334398,52.57730345,28.07.2025,07:00 ("Fahrstreifen-Reduzierung", bis 08.12.2026)
+#: source_id: planb2026:13.48334398,52.57730345,28.07.2025,07:00 ("Fahrstreifen-Reduzierung", bis 08.12.2026) (vorfristig inaktiv)
 #: source_id: LMS-BR:414867/72 viz2021:13.48328,52.58301,06.07.2026,07:00 vizapi2026:669/2026 (bis 07.09.2026) (bis 30.09.2026) (bis 08.12.2026)
 #: osm_watch: note 3817921 6
 #: last_checked: 2026-09-13 (osm note)
-#: next_check: 2026-12-08 (planb + VIZ-Verkehrsmeldung)
+#: next_check: 2026-12-08 (ex-planb + VIZ-Verkehrsmeldung)
 	RW3;RW3 15642,19179 15604,19349 15597,19573 15617,19775 15620,19809
 #: historical_note: Wurzelschäden wurden bis Ende 2021 weitgehend ausgebessert, danach bessere Qualität, Ende 2023 wieder Unebenheiten
 asphaltierter Rad- und Gehweg, leichte Unebenheiten durch Wurzelhebungen	RW2; 14832,17867 15152,18115 15181,18137 15569,18492
@@ -9638,7 +9639,7 @@ Poller	RW4; 9247,4915 9239,4980 9206,5193
 #: source_id: LMS-BR:406426/72 viz2021:13.37196,52.46981, vizapi2026:390/2026 (Umbau Knotenpunkt und Modernisierung der LZA an der Alboinstr./A100, bis 27.10.2026) (bis 15.01.2027)
 #: source_id: LMS-BR:426671/72 viz2021:13.37412,52.46869, vizapi2026:1153/2026 (Schöneberger Str./Ringbahnstr., Fahrbahnverengung, bis 30.11.2026) (bei vizapi2026 entfernt) (bis 23.12.2026)
 #: source_id: planb2026:13.37313754,52.46918969,07.04.2026, ("Sicherung gemäß Vz.-plan", an der Alboinstr./A100, bis 27.10.2026) (vorfristig inaktiv) (bis 15.01.2027)
-#: source_id: planb2026:13.37804884,52.46634064,13.07.2026, ("Sicherung gemäß Vz.-plan", Schöneberger/Borussiastr., bis 27.11.2026)
+#: source_id: planb2026:13.37804884,52.46634064,13.07.2026, ("Sicherung gemäß Vz.-plan", Schöneberger/Borussiastr., bis 27.11.2026) (inaktiv)
 #: source_id: planb2026:13.37429521,52.46852017,27.10.2026,06:00 ("Fahrstreifen-Reduzierung", Schöneberger Str./Ringbahnstr., bis 30.11.2026) (vorfristig inaktiv)
 #: osm_watch: way id="4357826" version="25"
 #: osm_watch: way id="354645907" version="21"

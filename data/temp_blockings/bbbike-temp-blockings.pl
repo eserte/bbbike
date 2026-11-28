@@ -1561,6 +1561,7 @@ EOF
 #: by: https://www.weihnachtsmarkt-sophienstrasse.de/
 #: by: https://www.berlin.de/weihnachtsmarkt/3659027-3496862-umwelt-und-weihnachtsmarkt-in-der-sophie.html
 #: by: https://www.weihnachteninberlin.de/weihnachtsmaerkte/1001302-955635-weihnachts-und-umweltmarkt-in-der-sophie.html
+#: source_id: LMS-BR:429752/72 viz2021:13.40333,52.525,28.11.2026,07:00 (bis 20.12.2026)
 #: tempex: before(1st_advent,1d) - +1d
 	2::xmas 9986,13412 10321,13259
 EOF
@@ -4216,7 +4217,7 @@ EOF
        type  => 'handicap',
        data  => <<'EOF',
 #: source_id: LMS-BR:421713/72 viz2021:13.29846,52.47229,08.09.2026,07:00 (bis 27.11.2026) (bis 29.01.2027)
-#: source_id: planb2026:13.29845364,52.4716767,08.09.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 27.11.2026) (vorfristig inaktiv)
+#: source_id: planb2026:13.29845364,52.4716767,08.09.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 27.11.2026) (vorfristig inaktiv) (bis 29.01.2027)
 #: also_indoor: traffic (G,T,H,W)
 	q4::inwork 3314,7269 3308,7193
 # REMOVED --- #: source_id: IM_002552 (inaktiv)
@@ -19642,12 +19643,15 @@ EOF
        text  => 'Teltower Damm (Zehlendorf) in beiden Richtungen zwischen Anhaltinerstr. und Machnower Str. Geplant ab: 12.11.2010 18 Uhr, Baustelle, Straße vollständig gesperrt (Einbau einer Hilfsbrücke) (bis vorauss. 15.11.2010 04:00)',
 # niemals aktiv: text  => 'Teltower Damm: geplante Sperrung zwischen Anhaltinerstr. und Machnower Str., auch der Fuß- und Radverkehr soll betroffen sein, vom 28.11.2026 00:00 Uhr bis 29.11.2026 23:00 Uhr',
        type  => 'gesperrt',
-       data  => <<EOF,
+       data  => <<'EOF',
 #: next_check_id: BHFZEHLENDORF-2026
 # REMOVED --- source_id: INKO_104132
 #: source_id: vizapi2026:1290/2026 (auch Rad- und Fußverkehr, 28.11.2026 bis 29.11.2026)
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261126 (Widerspruch: Rad- und Fußverkehr kann passieren)
 #: by: https://viz.berlin.de/aktuelle-meldungen/verkehrsvorschau-fur-das-wochenende/?date=20261127 ("Rad- und Fußverkehr kann die Unterführung passieren")
+#: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n3ct4l5nxs26
+#: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreigky7wsusxedirffzktrdq53ylmyz2g2ngq4n6cdogfhsbqtm3gpe
+#: source_id: LMS-BR:429743/72 viz2021:13.25894,52.43184,28.11.2026,00:00 (bis 29.11.2026)
 	2::inwork 749,2616 720,2718
 EOF
      },
@@ -36138,14 +36142,14 @@ EOF
 #      text  => 'Waitzstr.: Baustelle, Einbahnstraßenregelung, Ende der Bauarbeiten unbekannt',
 #      text  => 'Waitzstr.: Baustelle, Einbahnstraßenregelung, voraussichtlich bis Juni 2026',
 #      text  => 'Waitzstr.: Baustelle, Einbahnstraßenregelung, voraussichtlich bis Ende 2026',
-       text  => 'Waitzstr.: Baustelle, Fahrbahn gesperrt, voraussichtlich bis Ende 2026',
+       text  => 'Waitzstr.: Baustelle, Fahrbahn gesperrt, voraussichtlich bis Mitte 2027',
        type  => 'gesperrt',
        data  => <<EOF,
 #: source_id: viz2021:13.306069,52.502061,01.01.2022,06:00 (mittlerweile inaktiv) (bis 31.12.2023) (inaktiv)
 #: source_id: viz2021:13.305716,52.502767,22.12.2023,15:12 (bis 31.08.2024) (inaktiv)
 #: source_id: viz2021:13.30605,52.50146,15.07.2025,07:00 (bis 11.10.2025) (inaktiv)
 #: source_id: adac:1917057020 (bis 11.10.2025) (neue ID -> inaktiv)
-#: source_id: LMS-BR:394765/72 viz2021:13.305676,52.501251,01.01.2026,07:00 (bis 30.06.2026) (bis 30.12.2026)
+#: source_id: LMS-BR:394765/72 viz2021:13.305676,52.501251,01.01.2026,07:00 (bis 30.06.2026) (bis 30.12.2026) (bis 01.06.2027)
 #: source_id: LMS-BR:394766/72 viz2021:13.30605,52.50146,01.01.2026,07:00 (benachbarte Lewishamstr., bis 30.06.2026) (bis 30.12.2026)
 #: source_id: planb2026:13.3055892,52.50045055,01.01.2026,07:00 (hier: "keine Fahrbahn-Einschränkung", bis 30.12.2026) (vorfristig inaktiv)
 #: by: https://www.deutsches-architekturforum.de/thread/8117-wilmersdorfer-stra%C3%9Fe-neubauprojekte/?postID=760723#post760723 (Abriss Hotel Panorama)
@@ -36166,7 +36170,7 @@ EOF
 #: note: laut rbb Sperrungen in beiden Richtungen
 #: also_indoor: traffic (none)
 #: last_checked: 2026-09-02
-#: next_check: 2026-12-30 (VIZ-Verkehrsmeldung + ex-planb)
+#: next_check: 2027-06-01 (VIZ-Verkehrsmeldung)
 # REMOVED --- Waitzstr., südlicher Abschnitt	q4::inwork; 3739,10495 3737,10322
 Waitzstr.	q4::inwork 3770,10508 3739,10495
 EOF
@@ -38708,7 +38712,7 @@ EOF
 #: note: "... ersten Flowmarkt am 23. März 2025 ..."
 #: note: "... für den ersten Flowmarkt am 22. März 2026 ..."
 #: XXX Wann ist Saisonbeginn und -ende?
-#: next_check: 2026-11-29
+#: next_check: 2027-04-18
 	q4::temp:clock 12412,9610 12250,9691
 EOF
      },
@@ -38723,7 +38727,7 @@ EOF
 #: by: https://www.architektur-urbanistik.berlin/index.php?threads/txl-%E2%80%93-the-urban-tech-republic-kurt-schumacher-quartier.145/page-3#post-27032
 #: XXX Wie lange bleibt das Gelände gesperrt? Bei osm ist der Tunnel als "abandoned" gekennzeichnet. vvv
 #: note: Wachschutz an der Einfahrt "Zum Flughafen Tegel", theoretisch kan man über die Straße zur Luftfracht auf das Gelände gelangen
-#: last_checked: 2026-09-28 (osm) vvv
+#: last_checked: 2026-11-27 (daf) vvv
 #: check_frequency: 360d vvv
 # REMOVED --- #: next_check: 2026-12-31 vvv
 #: osm_watch: way id="272993611" version="8"
@@ -49810,7 +49814,7 @@ EOF
 #: XXX: Bis zum Tor kommt man erstmal auf einem engen Gehweg, dann über Gras, aber das Haupttor ist verschlossen. Etwas weiter östlich gibt es ein kleines Tor, welches ggfs. geöffnet werden kann (mittlerweile aber wohl nicht mehr)
 #: XXX: Mittlerweile beginnen die Bauarbeiten ab Höhe DHL-Zustellbasis (inkl. Sperrung der Gehwege)
 #: also_indoor: traffic (G,no-T[unklar],ex-W,no-H)
-#: source_id: planb2026:13.37131034,52.43657223,13.08.2025, (Lankwitzer Str. "Sicherung gemäß Vz.-plan", bis 27.11.2026)
+#: source_id: planb2026:13.37131034,52.43657223,13.08.2025, (Lankwitzer Str. "Sicherung gemäß Vz.-plan", bis 27.11.2026) (inaktiv)
 #: osm_watch: way id="1376570531" version="7"
 #: osm_watch: way id="48848041" version="31"
 #: add_fragezeichen: Ist die Straße weiterhin wegen Bauarbeiten gesperrt?
@@ -50677,7 +50681,8 @@ EOF
 #: source_id: LMS-BR:375632/72 viz2021:13.38017,52.51979,09.07.2025,07:00 (bis 12.05.2026) (bis 28.10.2026) (vorfristig inaktiv) (bis 28.10.2026) (vorfristig inaktiv)
 #: source_id: LMS-BR:406326/72 viz2021:13.38017,52.51979,28.04.2026,10:00 (bis 28.10.2026) (bis 31.08.2028)
 #: source_id: vizapi2026:17/2025 (bis 28.10.2026)
-#: source_id: planb2026:13.38013957,52.51948663,03.07.2025, ("Gegenverkehrsanlage (LZA)", Ampel in der Luisenstr., aber auch der Schiffbauerdamm, bis 28.10.2026) (inaktiv) (bis 27.11.2026)
+#: source_id: planb2026:13.38013957,52.51948663,03.07.2025, ("Gegenverkehrsanlage (LZA)", Ampel in der Luisenstr., aber auch der Schiffbauerdamm, bis 28.10.2026) (inaktiv) (bis 27.11.2026) (inaktiv)
+#: source_id: planb2026:13.38013596,52.51971929,28.11.2026, ("Sicherung gemäß Vz.-plan", bis 10.01.2027)
 #: note: laut Halteverbotsschilder bis 01.07.2026, laut Verkehrsportalen (z.B. rbb) bis 12.05.2026
 #: osm_watch: note 4846255 2
 #: osm_watch: way id="1429845843" version="7"
@@ -52353,7 +52358,7 @@ EOF
 #: source_id: LMS-BR:417792/72 viz2021:13.41863,52.53319, (bis 31.12.2026)
 #: source_id: planb2026:13.41968921,52.53405441,01.11.2025,07:00 ("Vollsperrung beider Fahrbahnen", bis 31.12.2026) (ersetzt und inaktiv)
 #: source_id: planb2026:13.41968921,52.53405441,11.08.2025,07:00 ("Vollsperrung beider Fahrbahnen", bis 31.12.2026)
-#: source_id: planb2026:13.42090569,52.53360083,25.08.2026, ("Sicherung gemäß Vz.-plan", Knaackstr. und Umgebung, bis 30.10.2026) (inaktiv) (bis 27.11.2026) (inaktiv)
+#: source_id: planb2026:13.42090569,52.53360083,25.08.2026, ("Sicherung gemäß Vz.-plan", Knaackstr. und Umgebung, bis 30.10.2026) (inaktiv) (bis 27.11.2026) (inaktiv) (bis 18.12.2026)
 # REMOVED (Radverkehrsführung auf der Fahrbahn entlang der Baustelle) --- #: also_indoor: traffic (ex-G[falsch],H[falsch],W[falsch],A[falsch],T) --- #: note: Halteverbotsschilder von 17.11.2025 bis März 2026 --- #: last_checked: 2025-11-19 (traffic) --- #: next_check: 2025-11-19 (do one outdoor check) --- Knaackstr.	q4::inwork 11498,14234 11418,14290 11380,14316
 #: also_indoor: traffic (G,T)
 #: last_checked: 2026-09-11
@@ -52922,7 +52927,7 @@ EOF
 #: osm_watch[closed]: note 4953642 2
 #: osm_watch: note 5246727 5
 #: source_id: LMS-BR:407366/72 viz2021:13.45315,52.52627,06.05.2026,20:00 (Kraneinsatz, bis 08.05.2026) (inaktiv)
-#: last_checked: 2026-10-13 vvv
+#: last_checked: 2026-11-28 vvv
 #: check_frequency: 120d vvv
 #: next_check: 2026-12-31 (planb) vvv
 #: osm_watch: way id="1528007580" version="1"
@@ -53131,7 +53136,7 @@ EOF
        type  => 'handicap',
        data  => <<'EOF',
 #: source_id: LMS-BR:399141/72 viz2021:13.284481,52.470838, (bis 31.12.2026) (bis 31.12.2027)
-#: source_id: planb2026:13.28603151,52.47122021,19.01.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 31.12.2026)
+#: source_id: planb2026:13.28603151,52.47122021,19.01.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 31.12.2026) (bis 31.12.2027)
 	q4::inwork 2465,6984 2360,7107
 EOF
      },
@@ -56963,7 +56968,8 @@ EOF
 #: source_id: planb2026:13.44268945,52.48997582,28.09.2026, ("Vollsperrung beider Fahrbahnen", bis 30.10.2026) (inaktiv) (bis 30.11.2026) (vorfristig inaktiv)
 #: also_indoor: traffic (T)
 #: note: Länge der Sperrung etwa 40m, deshalb q4 -> q3
-#: last_checked: 2026-11-07
+#: last_checked: 2026-11-28 (traffic)
+#: check_frequency: 7d (traffic)
 #: next_check: 2026-11-30 (planb)
 Lexisstr.	q3::inwork 13063,9422 12987,9481
 EOF
@@ -57271,7 +57277,7 @@ EOF
        data  => <<'EOF',
 #: source_id: planb2026:13.46858665,52.51662049,01.09.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 10.11.2026) (vorfristig inaktiv) (bis 18.12.2026)
 #: also_indoor: traffic (none)
-#: last_checked: 2026-11-12
+#: last_checked: 2026-11-28
 #: next_check: 2026-12-18
 	q4::inwork 14776,12418 14748,12314
 EOF
@@ -57760,7 +57766,7 @@ EOF
 #: next_check_id: BORNITZ-2026
 #: source_id: planb2026:13.48581988,52.52085312,06.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", zwischen Ruschestr. und Am Gutspark, bis 11.12.2026)
 #: also_indoor: traffic (G[later],T,no-H,no-W)
-#: last_checked: 2026-11-08
+#: last_checked: 2026-11-28
 #: next_check: 2026-12-11 (planb)
 	q4::inwork 15950,12886 15747,12880
 EOF
@@ -57881,7 +57887,7 @@ EOF
 #: source_id: planb2026:13.46255915,52.51080594,02.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 02.04.2027)
 #: also_indoor: traffic (no-G,T,no-H,no-W)
 #: XXX Kranaufbau, evtl. kann man danach wieder passieren? -> sieht nicht so aus; evtl. zu q3- oder q4+ ändern
-#: last_checked: 2026-11-22
+#: last_checked: 2026-11-28
 #: check_frequency: 30d
 #: next_check: 2027-04-02
 	q4::inwork 14395,11753 14358,11656
@@ -58095,6 +58101,7 @@ EOF
        type  => 'handicap',
        data  => <<'EOF',
 #: source_id: planb2026:13.39093285,52.51567335,30.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 04.12.2026)
+#: source_id: vizapi2026:1297/2026 (30.11.2026 bis 04.12.2026)
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261127
 	q4::inwork 9496,12215 9509,12117
 EOF
