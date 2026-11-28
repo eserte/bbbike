@@ -26,6 +26,7 @@ my $auto_update_off_seconds = 3600;
 my $auto_update_from_file = 0; # XXX currently cannot be enabled by option
 my $current_url_filename;
 my $stay_on_top = 1;
+my $min_sel_length = 1;
 my $debug;
 
 my @add_bbbike_grep;
@@ -306,6 +307,9 @@ sub toggle_update_from_file {
 	};
 	if ($@) {
 	    $selection_content = "";
+	    return;
+	}
+	if (length($selection_content) <= $min_sel_length) {
 	    return;
 	}
 	if ($selection_content =~ /^(?:CHANGED|NEW|REMOVED|UNCHANGED|UNCHANGED, EXPIRED)\t.*\t([^\t]+)\t/) {
