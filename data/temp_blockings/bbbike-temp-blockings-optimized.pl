@@ -5387,7 +5387,7 @@ Passauer Str.: Fahrbahn gesperrt	q4::inwork 6021,10405 6116,10688
 #: source_id: adac:1917057020 (bis 11.10.2025) (neue ID -> inaktiv)
 #: source_id: LMS-BR:394765/72 viz2021:13.305676,52.501251,01.01.2026,07:00 (bis 30.06.2026) (bis 30.12.2026) (bis 01.06.2027)
 #: source_id: LMS-BR:394766/72 viz2021:13.30605,52.50146,01.01.2026,07:00 (benachbarte Lewishamstr., bis 30.06.2026) (bis 30.12.2026)
-#: source_id: planb2026:13.3055892,52.50045055,01.01.2026,07:00 (hier: "keine Fahrbahn-Einschr‰nkung", bis 30.12.2026) (vorfristig inaktiv)
+#: source_id: planb2026:13.3055892,52.50045055,01.01.2026,07:00 (hier: "keine Fahrbahn-Einschr‰nkung", bis 30.12.2026) (vorfristig inaktiv) (bis 30.06.2027)
 #: by: https://www.deutsches-architekturforum.de/thread/8117-wilmersdorfer-stra%C3%9Fe-neubauprojekte/?postID=760723#post760723 (Abriss Hotel Panorama)
 #: by: https://www.architektur-urbanistik.berlin/index.php?threads/waitzstra%C3%9Fe-ecke-sybelstra%C3%9Fe-14-abriss-und-hotelneubau.1157/page-4#post-24084 (altes Bauvorhaben von ~2021)
 #: by: https://www.architektur-urbanistik.berlin/index.php?threads/neubau-lewishamstra%C3%9Fe-4-ehem-hotel-panorama-adenauer-platz.1193/page-3#post-26359
@@ -5406,7 +5406,7 @@ Passauer Str.: Fahrbahn gesperrt	q4::inwork 6021,10405 6116,10688
 #: note: laut rbb Sperrungen in beiden Richtungen
 #: also_indoor: traffic (none)
 #: last_checked: 2026-09-02
-#: next_check: 2027-06-01 (VIZ-Verkehrsmeldung)
+#: next_check: 2027-06-30 (planb)
 # REMOVED --- Waitzstr., s¸dlicher Abschnitt	q4::inwork; 3739,10495 3737,10322
 Waitzstr.	q4::inwork 3770,10508 3739,10495
 ',
@@ -5525,7 +5525,7 @@ Jahnstr.	q3::inwork; 13027,6168 13227,6209
 #: osm_watch: way id="1047544510" version="3"
 #: osm_watch: note 3065138 17
 #: note: Ende Mitte 2026 oder Mitte 2027?
-#: last_checked: 2026-11-14 vvv
+#: last_checked: 2026-11-29 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2027-07-30 (VIZ-Verkehrsmeldung, planb) vvv
 #: historical_note: bis 2024-05-13 nur q4
@@ -7645,7 +7645,7 @@ Flakenflieﬂbr¸cke	q4::inwork 34250,2546 34175,2637 34152,2749
 #: source_id: LMS-BR:392050/72 viz2021:13.323692,52.504398,03.12.2025,06:00 (Sperrung; bis 17.06.2026) (bis 31.12.2026)
 #: source_id: LMS-BR:366524/72 viz2021:13.32531,52.50287, (Gegenverkehrsregelung; bis 29.03.2026) (bis 17.04.2026) (inaktiv)
 #: source_id: planb2026:13.32420431,52.50369342,01.10.2025,06:00 ("Sicherung gem‰ﬂ Vz.-plan", bis 30.09.2026) (vorfristig inaktiv) (bis 31.03.2027)
-#: source_id: planb2026:13.3244096,52.50345716,13.01.2026,06:00 ("Sicherung gem‰ﬂ Vz.-plan", bis 01.06.2027) (vorfristig inaktiv)
+#: source_id: planb2026:13.3244096,52.50345716,13.01.2026,06:00 ("Sicherung gem‰ﬂ Vz.-plan", bis 01.06.2027) (vorfristig inaktiv) (bis 30.06.2027)
 #: by: https://www.deutsches-architekturforum.de/thread/3951-rund-um-den-kudamm-westl-der-fasanenstra%C3%9Fe/?postID=803509#post803509
 #: by: https://bleck-soehne.de/grolmanstrasse-32-33/
 #: by: https://www.sedeno-bauplanung.de/project/mischnutzung-in-der-grolmanstrasse
@@ -7656,7 +7656,7 @@ Grolmanstr. (s¸dˆstlicher Abschnitt): Einbahnstraﬂe	q3::inwork; 5040,10707 4930,
 ',
          'from' => 1764651600,
          'id' => 4200,
-         'text' => 'Grolmanstr.: Bauarbeiten zwischen Savignyplatz und Uhlandstr., Einbahnstraﬂenregelung, voraussichtlich bis 2027',
+         'text' => 'Grolmanstr.: Bauarbeiten zwischen Savignyplatz und Uhlandstr., Einbahnstraﬂenregelung, voraussichtlich bis Mitte 2027',
          'type' => 'handicap',
          'until' => 1811887199
        },
@@ -8247,7 +8247,7 @@ Flemmingstr.: Fahrbahn gesperrt	q4::inwork 21848,4882 21856,4910
 #: source_id: planb2026:13.55412862,52.43801228,19.01.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 30.11.2026)
 #: note: Vollsperrung aufgrund Kabelgrube bis Ende Juni 2026; Vollsperrung aufgrund Kabelgrube bis voraussichtlich August 2026
 #: also_indoor: traffic (ex-T,G[constr-work])
-#: last_checked: 2026-10-31 (traffic)
+#: last_checked: 2026-11-29 (traffic)
 # REMOVED --- #: check_frequency: 14d (traffic)
 # REMOVED --- #: next_check: 2026-08-31 (stromnetz website)
 #: next_check: 2026-11-30 (planb)
@@ -8255,8 +8255,8 @@ Wassermannstr.: Sperrung im Abschnitt Radickestr. - Dˆrpfeldstr.	q4::inwork 2077
 # REMOVED --- Wassermannstr.: kurze Sperrung im Abschnitt Radickestr. - Dˆrpfeldstr.	q3::inwork 20776,3753 20637,3919
 # 
 #: source_id: planb2026:13.55539477,52.43852385,19.11.2026,09:00 ("Vollsperrung beider Fahrbahnen", bis 15.01.2027)
-#: also_indoor: traffic (no-G[but constr-work sign later],T,no-W,no-H)
-#: last_checked: 2026-11-24 (traffic)
+#: also_indoor: traffic (G[later],T,no-W,no-H)
+#: last_checked: 2026-11-29 (traffic)
 #: check_frequency: 10d
 #: next_check: 2027-01-15
 Zinsgutstr.: mˆgliche Bauarbeiten	q4::inwork 20679,3944 20845,3825
@@ -8272,7 +8272,7 @@ Freystadter Weg: Fahrbahn gesperrt	q4::inwork 20994,4761 20981,4696 20981,4628
 # 
 # REMOVED --- #: note: Vollsperrung aufgrund Kabelgrube bis 1. Juni 2026; mittlerweile bis voraussichtlich August 2026 --- #: also_indoor: traffic (T,G,no-W) --- #: source_id: planb2026:13.5460219,52.43485761,26.01.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 01.09.2026)
 #: note: Vollsperrung ab 7. September bis Ende November 2026 aufgrund Kabelmontagen
-#: also_indoor: traffic (no-G,T,no-H,no-W)
+#: also_indoor: traffic (no-G,ex-T,no-H,no-W)
 #: source_id: planb2026:13.54602329,52.43490402,16.09.2026, ("Vollsperrung beider Fahrbahnen", nur ein Abschnitt vor der Radickestr., bis 30.09.2026) (inaktiv) (bis 30.10.2026) (inaktiv)
 #: source_id: planb2026:13.54602329,52.43490402,08.10.2026, ("Vollsperrung beider Fahrbahnen", bis 30.11.2026)
 #: last_checked: 2026-10-31 (traffic)
@@ -8323,7 +8323,7 @@ Gellertstr.: Sperrung	q4::inwork 20148,3490 20237,3392
 # REMOVED (Abgeschlossen) --- #: note: Beginn voraussichtlich ab dem 28.04.2025 (aber wo genau?); mittlerweile: Absperrung bereits erfolgt. Termin f¸r Start Baumaﬂnahme folgt; mittlerweile: Maﬂnahmen ab dem 10.06.2025 fortgesetzt; mittlerweile: Bauende voraussichtlich am 04.08.2025 --- 
 # 
 #: source_id: planb2026:13.55624291,52.44238182,14.01.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 30.11.2026)
-#: next_check: 2026-11-30
+#: next_check: 2026-11-30 (planb)
 W¸nschelburger Gang	q4::inwork 20917,4261 20850,4225 20829,4211
 # 
 # # REMOVED (abgeschlossen) --- #: note: Beginn voraussichtlich ab dem 07.05.2025 (aber wo genau?); verl‰ngert bis 08.08.2025; verl‰ngert bis 19.09.2025 --- # REMOVED (hier nicht) --- Freystadter Weg	q4::inwork 21046,4173 21017,4220 21008,4275 --- Freystadter Weg	q4::inwork 21008,4275 20981,4628 20981,4696 20994,4761
@@ -10216,11 +10216,11 @@ B‰umerplan: Sperrung der Fahrbahn	q4::inwork 8527,8293 8482,8227 8461,8097
 #: source_id: planb2026:13.30315166,52.51114636,07.07.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 31.08.2026) (inaktiv)
 #: source_id: planb2026:13.30347086,52.50997129,01.09.2026,07:00 ("Fahrstreifen-Reduzierung", nur R¸ckertstr., bis 30.10.2026) (vorfristig inaktiv)
 #: source_id: planb2026:13.30315747,52.51112295,30.09.2026,07:00 ("Fahrstreifen-Reduzierung", nur R¸ckertstr., bis 30.11.2026) (vorfristig inaktiv)
-#: last_checked: 2026-08-30 (traffic) vvv
+#: last_checked: 2026-11-29 (traffic) vvv
 #: next_check: 2026-11-30 (VIZ-Verkehrsmeldung) vvv
-#: also_indoor: traffic (G,T,H,W)
+#: also_indoor: traffic (ex-G,ex-T,H,W)
 R¸ckertstr.	q4::inwork 3554,11617 3569,11473
-#: also_indoor: traffic (no-G,no-T,H,W)
+#: also_indoor: traffic (G[later],no-T,H,ex-W)
 Schillerstr.	q4::inwork 3460,11441 3522,11447 3571,11451
 #: next_check ^^^
 #: last_checked ^^^
@@ -10232,7 +10232,7 @@ Schillerstr.	q4::inwork 3460,11441 3522,11447 3571,11451
          'id' => 4653,
          'text' => 'Schillerstr./R¸ckertstr.: Bauarbeiten, evtl. ist auch der Radverkehr betroffen, voraussichtlich bis Ende November 2026',
          'type' => 'handicap',
-         'until' => 1796079599
+         'until' => undef
        },
        undef,
        undef,
@@ -11411,7 +11411,7 @@ Adolf-Scheidt-Platz: Sperrung der Fahrbahn	q4::inwork 8731,7990 8769,7994 8783,8
          'data' => '#: source_id: planb2026:13.44268945,52.48997582,28.09.2026, ("Vollsperrung beider Fahrbahnen", bis 30.10.2026) (inaktiv) (bis 30.11.2026) (vorfristig inaktiv)
 #: also_indoor: traffic (T)
 #: note: L‰nge der Sperrung etwa 40m, deshalb q4 -> q3
-#: last_checked: 2026-11-28 (traffic)
+#: last_checked: 2026-11-29 (traffic)
 #: check_frequency: 7d (traffic)
 #: next_check: 2026-11-30 (planb)
 Lexisstr.	q3::inwork 13063,9422 12987,9481
@@ -11693,7 +11693,7 @@ Kronenstr.: Sperrung einer Fahrtrichtung	q4::inwork; 9896,11760 9692,11732
          'data' => '#: source_id: planb2026:13.44862116,52.47313244,31.08.2026, ("Vollsperrung beider Fahrbahnen", bis 13.11.2026) (inaktiv)
 #: source_id: planb2026:13.44862116,52.47313244,31.10.2026, ("Vollsperrung beider Fahrbahnen", bis 18.12.2026)
 #: also_indoor: traffic (no-G,T,no-W,no-H)
-#: last_checked: 2026-11-16 (traffic)
+#: last_checked: 2026-11-29 (traffic)
 #: check_frequency: 14d (traffic)
 #: next_check: 2026-12-18 (planb)
 Zwiest‰dter Str.: Sperrung der Fahrbahn (ungef‰hr 100m)	q4::inwork 13392,7648 13513,7532
@@ -11935,7 +11935,7 @@ Trautenaustr.: Bauarbeiten, Sperrung, auch f¸r den Radverkehr?	q4::inwork 5176,9
 #: source_id: LMS-BR:425168/72 viz2021:13.448076,52.512543,12.10.2026,00:00 (bis 16.10.2026) (bis 20.10.2026) (bis 30.10.2026) (bis 20.11.2026) (bis 04.12.2026)
 #: also_indoor: traffic (ex-G,ex-T,H,ex-W)
 #: note: manchmal (auﬂerhalb der Arbeitszeiten und am Wochenende?) mit weggeschobenen Barrieren im Zuge der Gubener Str. (seen 2026-10-18 Sun 09:45, 2026-10-27 Tue 17:25, 2026-10-31 Sat 13:00) oder auch Am Comeniusplatz (seen 2026-10-28 Wed 17:44, 2026-11-01 Sun 09:43)
-#: last_checked: 2026-11-26 vvv
+#: last_checked: 2026-11-29 vvv
 #: check_frequency: 10d vvv
 #: next_check: 2026-12-04 (VIZ-Verkehrsmeldung + planb) vvv
 Gubener Str./Am Comeniusplatz: Bauarbeiten, Sperrung im Einm¸ndungsbereich	q3::inwork 13467,11778 13406,11896 13352,12003
@@ -12191,7 +12191,7 @@ Joachim-Karnatz-Allee	q4::inwork 7077,12575 7139,12589
 #: by: https://fahrinfo.vbb.de/him-uploads/1794573933925_1.jpg
 #: note: der ˆstliche B¸rgersteig grenzt an eine Gr¸nfl‰che und ist nicht besonders frequentiert
 #: traffic_note: Mittlerweile Ausweichverkehr ¸ber Kadiner Str. und Hildegard-Jadamowitz-Str.
-#: last_checked: 2026-11-23
+#: last_checked: 2026-11-29
 #: check_frequency: 14d
 #: next_check: 2026-12-30
 	q4::inwork 13086,12186 13019,12316
@@ -12251,9 +12251,9 @@ Admiralbr¸cke	q4::inwork 11177,9935 11199,9993
        undef,
        {
          'data' => '#: source_id: planb2026:13.32825901,52.56549465,12.11.2026,06:00 ("Sperrung einer Fahrtrichtung", bis 11.12.2026)
-#: also_indoor: traffic (no-G,re-T,no-H,no-W)
+#: also_indoor: traffic (no-G,ex-T,no-H,no-W)
 #: add_fragezeichen: Gibt es hier tats‰chlich bereits eine Einbahnstraﬂenregelung?
-#: last_checked: 2026-11-26 (traffic)
+#: last_checked: 2026-11-29 (traffic)
 #: check_frequency: 4d (traffic)
 #: next_check: 2026-12-11 (planb)
 	q4::inwork; 4946,17701 5144,17659

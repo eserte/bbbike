@@ -3279,8 +3279,8 @@ Thomasstr.: wird die Straße zur Fahrradstraße?	? 12185,7381 12216,7388 12368,742
 # REMOVED --- #: XXX außerdem: geplante Vorfahrtsregelung + Diagonalsperre an der Kreuzung Weichselstr. --- #: last_checked: 2022-12-04 --- #: next_check: 2022-12-10 --- Weserstr./Weichselstr.: Modalfilter geplant	?::projected 12590,8977 12740,8862
 # REMOVED (hier fertig) --- #: osm_watch: way id="36738527" version="47"
 # REMOVED (wurde realisiert) --- Weserstr.: Planung einer Fahrradstraße; Asphaltierung	?::projected 12740,8862 12881,8750 13033,8628 13124,8562 13217,8493
-#: osm_watch: way id="36738531" version="37"
-#: osm_watch: way id="881155244" version="16"
+#: osm_watch: way id="36738531" version="38"
+#: osm_watch: way id="881155244" version="17"
 #: last_checked: 2026-11-14
 #: check_frequency: 90d
 #: next_check: 2027-05-02 (planb: Ende der Bauarbeiten)
@@ -3288,7 +3288,7 @@ Thomasstr.: wird die Straße zur Fahrradstraße?	? 12185,7381 12216,7388 12368,742
 Weserstr. (Neukölln): Planung einer Fahrradstraße; Asphaltierung	?::inwork 13217,8493 13384,8354 13566,8212 13724,8090 13891,7961 13946,7918
 #: by: https://www.kms-sonne.de/projekte/weserstrasse/ (3. Bauabschnitt (Innstr. - Ederstr.): bis Ende 2025) (mittlerweile voraussichtlich bis 2027)
 #: by: https://www.berlin.de/ba-neukoelln/_assets/dokumente/abteilung-bauen/praesentation-5-mobilitaetsrat.pdf
-#: osm_watch: way id="839040274" version="9"
+#: osm_watch: way id="839040274" version="10"
 #: osm_watch: way id="1136034132" version="6"
 #: last_checked: 2026-11-03
 #: check_frequency: 120d
@@ -3571,7 +3571,7 @@ Buschwindröschenweg: wird diese Straße verkehrsberuhigt sein? wird es wie im ben
 #: osm_watch: node id="7951264620" version="3"
 #: source_id: planb2026:13.51374766,52.42791628,01.06.2026, (zur A113 (?): "Sicherung gemäß Vz.-plan", bis 16.10.2026) (inaktiv)
 #: XXX außerdem wird es auch einen Betriebsweg auf der östlichen Seite geben, aber das wird wohl eine Sackgasse sein
-#: last_checked: 2026-11-22
+#: last_checked: 2026-11-29
 #: check_frequency: 21d
 # REMOVED --- #: check_frequency: 30d
 # REMOVED --- #: next_check: 2026-10-16 (planb)
@@ -4490,10 +4490,11 @@ Altentreptower Str.: werden hier Radwege gebaut?	? 21199,12258 21271,12235 21288
 # REMOVED --- #: next_check: 2023-09-30
 Allee der Kosmonauten: Radweg wird neu gemacht	? 19178,13485 19360,13499 19415,13503 19503,13509 19628,13517
 #: XXX ist tatsächlich diese Straße gemeint? oder der bestehende Radweg in der parallelen Gülzower Str.?
+#: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-12908.pdf
 #: source_id: planb2026:13.58674274,52.51699179,27.11.2026,07:00 ("Sicherung gemäß Vz.-plan", zwischen Heringsdorfer Str. und Bansiner Str., bis 16.12.2026) (bis 23.12.2026)
 #: last_checked: 2026-10-07
 #: check_frequency: 180d
-#: next_check: 2026-11-27 (planb: Beginn)
+#: next_check: 2026-12-23 (planb: Ende einer Maßnahme)
 # REMOVED --- #: next_check: 2021-12-31
 Ludwigsluster Str.: Radweg wird neu gemacht (?)	? 22896,12827 22906,12766 22906,12707 22891,12673 22780,12567 22688,12489 22607,12422 22568,12408
 #: note: geplant für nach 2021
@@ -4666,7 +4667,7 @@ Fritz-Elsas-Str.: hier soll eine Fahrradstraße entstehen	? 6458,8472 6368,8472 6
 #: by: https://www.berlin.de/ba-tempelhof-schoeneberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=9112 (Antrag)
 #: by: https://bvv-tempelhof-schoeneberg.berlin.de/pi-r/vo020_r.asp?VOLFDNR=10397 (Antrag: Verkehrskonzept Gartenstadt)
 #: XXX in welcher Form soll die Radwegverbindung entstehen? Wie sieht die Anbindung zum Tempelhofer Feld aus?
-#: last_checked: 2026-11-18
+#: last_checked: 2026-11-29
 #: check_frequency: 120d
 # REMOVED --- #: next_check: 2021-12-31
 Gartenstadt Tempelhof: Radwegverbindung geplant	?::projected 7949,7607 8188,7610 8263,7611 8378,7623 8465,7699 8512,7757 8553,7795 8642,7876 8731,7956 8731,7990 8769,7994 8783,8020 8834,8023 8921,8028 8952,8030 9033,8029 9130,8029 9240,8028
@@ -5467,7 +5468,7 @@ Hermann-Hesse-Str.: geschützte Radfahrstreifen geplant	?::projected 9870,19360 9
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2018_34_4647_4786_online.pdf
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2018_39_5323_5498_online.pdf (Berichtigung: Nachholung Rechtsmittelbelehrung)
 #: XXX hat das irgendwelche Konsequenzen?
-#: last_checked: 2026-11-05
+#: last_checked: 2026-11-29
 #: check_frequency: 180d
 Südkreuz: Einziehung von Straßenland	? 7951,7801 7932,7795 7919,7679
 # 
@@ -6453,7 +6454,7 @@ Herzbergstr.: Fahrradstreifen	?::projected 15896,13547 16629,13532 16866,13532
 Hönower Str.: was passiert hier bezüglich einer Radweginfrastruktur? Vielleicht Asphaltierung?	?::projected 18871,9565 18846,9532 18765,9426 18735,9421
 #: osm_watch: way id="261883742" version="14"
 #: last_checked: 2026-07-28 (mapillary)
-#: check_frequency: 120d
+#: check_frequency: 180d
 Lindenberger Str.: Was passiert hier bezüglich einer Radweginfrastruktur? Vielleicht werden Radspuren gemalt?	?::projected 18106,19353 18118,19394 18202,19663 18294,19935 18328,20043 18515,20587 18593,20823 18591,20898
 #: osm_watch: way id="25760211" version="18"
 #: last_checked: 2026-08-01
@@ -7404,7 +7405,7 @@ Französische Str.: werden im restlichen Abschnitt auch Radspuren realisiert?	? 9
 #: XXX laut Plänen wird es Richtung Norden eine Fahrradschleuse und Richtung Süden eine Radspur geben; vermutlich wird die Straße während der Bauarbeiten komplett gesperrt
 #: XXX laut Ausschilderung an der Sonnenallee Sperrung ab 21.2.2022 4:30 Uhr
 #: XXX laut infravelo sollen hier Radspuren (PBL) erstellt werden; außerdem Einbahnstraße für Kfz
-#: last_checked: 2026-11-14
+#: last_checked: 2026-11-29
 #: check_frequency: 90d
 #: next_check: 2028-06-30 (infravelo)
 Niemetzstr.: EÜ wird erneuert, Fahrbahn wird abgesenkt, danach Maßnahmen für den Radverkehr	?::inwork 13797,7267 13762,7321
@@ -7720,7 +7721,7 @@ Karl-Marx-Allee: Radweg vor Andreasstr. wird verbreitert	?::projected; 12134,125
 #: osm_watch: note 4669630 2
 #: XXX nach Fertigstellung Eintrag in handicap_directed anpassen/entfernen
 #: note: Furten sind da, zusätzliche Ampeln noch nicht; mittlerweile (Jan 2025) neue Absperrungen auf der Südseite, Halteverbotsschilder bis 30.06.2025
-#: last_checked: 2026-11-23
+#: last_checked: 2026-11-29
 #: check_frequency: 60d
 #: next_check: 2026-12-31 (planb)
 Koppenstr.: Übergangsmöglichkeit für Radfahrer entsteht	?::inwork 12568,12512 12592,12472 12560,12444
@@ -7858,7 +7859,7 @@ Balzerplatz: wird hier ein verkehrsberuhigter Bereich entstehen	? 20937,9229 210
 #: by[removed]: https://www.infravelo.de/projekt/gruenberger-strasse-west/ (URL hat sich geändert) (mittlerweile entfernt; möglicherweise mit dem Wedekindstr.-Eintrag kombiniert, aber dieser existiert auch nicht mehr, Redirect auf Projektkarte?!)
 #: by[removed]: https://www.infravelo.de/projekt/wedekindstrasse-gruenberger-strasse/ (zwischenzeitlich gab's einen kombinierten Eintrag, mittlerweile gelöscht)
 #: osm_watch: way id="1146013214" version="4"
-#: last_checked: 2026-11-28
+#: last_checked: 2026-11-29
 #: check_frequency: 180d
 # REMOVED --- #: check_frequency: 90d
 # REMOVED --- #: next_check: 2023-09-30
@@ -7866,7 +7867,7 @@ Balzerplatz: wird hier ein verkehrsberuhigter Bereich entstehen	? 20937,9229 210
 Grünberger Str.: geschützte Radfahrstreifen geplant	?::projected 13696,11920 13515,11969 13352,12003
 # 
 #: by[removed]: https://www.infravelo.de/projekt/wedekindstrasse/ (4. Quartal 2022 - 3. Quartal 2023) (mittlerweile 3. Quartal 2023 - 4. Quartal 2023) (2. Quartal 2024 - 4. Quartal 2024) (entfernt)
-#: last_checked: 2026-11-26
+#: last_checked: 2026-11-29
 #: check_frequency: 180d
 # REMOVED --- #: next_check: 2024-12-31
 Wedekindstr.: geschützte Radfahrstreifen geplant	?::projected 13352,12003 13217,11936 13066,11854
@@ -8075,7 +8076,7 @@ Wegedornstr.: Markierung eines Schutzstreifens geplant	?::projected 18881,2062 1
 #: by: https://www.entwicklungsstadt.de/entlang-der-a100-wann-wird-der-neue-radweg-freigegeben/ (Zweirichtungsradweg auf der südwestlichen Seite?)
 #: by: https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/aemter/stadtentwicklungsamt/stadtplanung/2025-12-08-protokoll-ag-mobilitaet.pdf (Neubau erst 2028?)
 #: XXX mittlerweile wurde bereits im Zuge der Umgestaltung der Kreuzung Elsenstr./Am Treptower Park eine Radwegauffahrt gebaut; außerdem siehe provisorische Führung des Radverkehr Richtung Nordwesten; laut infravelo verzögert sich die Umsetzung wegen einer Baumaßnahme der BWB, Realisierung erst 2027
-#: last_checked: 2026-11-14
+#: last_checked: 2026-11-29
 #: check_frequency: 120d
 #: next_check: 2027-12-31 (infravelo)
 # REMOVED (hier wurde ein Stummel bereits realisiert) --- Am Treptower Park: Planung eines Radwegs auf der Nordseite	?::projected; 14089,9610 14031,9673
@@ -8592,7 +8593,7 @@ Ortsumgehung Frankfurt (Oder) (B112): wird neu gebaut, vermutlich als Kfz-Straße
 #: osm_watch: way id="1089815858" version="11"
 #: osm_watch: way id="825415843" version="14"
 #: source_id: LS/223-P/25/129 (Umleitung nur für Lkw-Verkehr (?), bis 30.04.2027)
-#: last_checked: 2026-10-31 (indoor research)
+#: last_checked: 2026-11-29 (indoor research)
 #: check_frequency: 30d (indoor research)
 # REMOVED --- #: check_frequency: 270d
 # REMOVED --- #: next_check: 2027-06-30 (Pressemitteilung)
@@ -9476,7 +9477,7 @@ Tesla-Radweg - Bhf. Fangschleuse: neuer Radweg entsteht, laut osm asphaltiert, g
 # 
 #: next_check_id: FANGSCHLEUSE-2026
 #: by: https://www.gruenheide-im-blick.de/neuer-bahnhof-fangschleuse-inbetriebnahme-am-14-15-august-anbindung-ist-bereit/ (Frühjahr 2027)
-#: last_checked: 2026-11-14 (youtube)
+#: last_checked: 2026-11-29 (youtube)
 #: next_check: 2027-05-01
 Fangschleuse, parallel zu den Gleisen: wird es hier einen weiteren Radweg geben?	?::inwork 37140,749 39236,671 39238,779 39281,799
 # 
@@ -9574,6 +9575,7 @@ Hegemeisterbrücke: Neubau geplant	?::projected 30081,5231 30081,5220
 #: by: https://www.morgenpost.de/bezirke/reinickendorf/article409298044/reinickendorf-diese-baufaelligen-holzbruecken-werden-saniert.html (Arbeiten 2026?)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26384.pdf (Instandsetzungsmaßnahmen ab 2028)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/20/SchrAnfr/S20-10033.pdf (weiterhin ab 2028)
+#: by: https://www.entwicklungsstadt.de/flughafensee-in-tegel-sanierung-der-aussichtsbruecke-erneut-verschoben/
 #: osm_watch[closed]: note 3359195 7
 #: osm_watch: way id="311338440" version="6"
 #: next_check: 2028-03-15 (pardok: möglicher Beginn der Instandsetzung)
@@ -10311,7 +10313,7 @@ Am Eichgarten: Fahrradstraße?	? 5787,4400 5865,4353 5981,4342 6007,4340
 # 
 #: source_id: planb2026:13.32129636,52.42974215,01.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 05.04.2027)
 #: also_indoor: traffic (no-G[constr-work ohne Sperrung],no-T,no-H,no-W)
-#: last_checked: 2026-11-26 (traffic)
+#: last_checked: 2026-11-29 (traffic)
 #: check_frequency: 4d (traffic)
 # REMOVED ---  #: next_check: 2026-11-01 (planb)
 Marienstr. (Lichterfelde): Bauarbeiten geplant, wird der Radverkehr betroffen sein?	? 4972,2541 4968,2543 5065,2715 5115,2803 5117,2804
@@ -10415,7 +10417,7 @@ Württembergische Str.: mögliche Einschränkungen durch den Thaimarkt?	? 4374,9409
 # 
 #: source_id: planb2026:13.34632036,52.4825757,23.11.2026, ("Vollsperrung beider Fahrbahnen", bis 30.03.2027)
 #: also_indoor: traffic (none)
-#: last_checked: 2026-11-26 (traffic)
+#: last_checked: 2026-11-29 (traffic)
 #: check_frequency: 4d (traffic)
 # REMOVED --- #: next_check: 2026-11-23 (planb)
 Fritz-Elsas-Str.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 6575,8469 6458,8472
@@ -10423,7 +10425,7 @@ Fritz-Elsas-Str.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 65
 #: source_id: planb2026:13.50060426,52.51812331,16.11.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 22.12.2026)
 #: also_indoor: traffic (none)
 #: note: Keine Halteverbotsschilder am 15.11.2026 vorbereitet
-#: last_checked: 2026-11-26 (traffic)
+#: last_checked: 2026-11-29 (traffic)
 #: check_frequency: 4d (traffic)
 # REMOVED --- #: next_check: 2026-11-16 (planb)
 Gotlindestr.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 16859,12613 16957,12599
@@ -10438,17 +10440,20 @@ Waldsteg: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 8364,19166
 #: source_id: planb2026:13.37358011,52.48770226,23.11.2026, ("Vollsperrung beider Fahrbahnen", bis 15.01.2027)
 #: also_indoor: traffic (none)
 #: XXX Sackgassenschilder bereits vorbereitet
-#: last_checked: 2026-11-26 (traffic)
+#: last_checked: 2026-11-29 (traffic)
 #: check_frequency: 4d (traffic)
 # REMOVED --- #: next_check: 2026-11-23 (planb)
 Monumentenstr./Kreuzbergstr.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 8480,9080 8389,9087 8180,9099
 # 
 #: source_id: planb2026:13.58021032,52.43890134,30.11.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 26.02.2027)
+#: also_indoor: traffic (none)
+#: last_checked: 2026-11-29 (traffic)
 #: next_check: 2026-11-30 (planb)
 Charlottenstr. (Köpenick): geplante Einbahnstraßenregelung, wird der Radverkehr betroffen sein?	? 22456,3889 22538,3889
 # 
 #: source_id: planb2026:13.3166597,52.46440901,30.11.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 16.01.2027)
-#: last_checked: 2026-11-20
+#: also_indoor: traffic (none)
+#: last_checked: 2026-11-29 (traffic)
 #: next_check: 2026-11-30 (planb)
 Gritznerstr. (mittlerer Abschnitt): geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 4555,6403 4630,6534
 # 
@@ -10473,7 +10478,7 @@ Paplitzer Str.: Kopfsteinpflaster wird abgeschliffen	? 10735,-3142 10769,-3064 1
 # 
 #: source_id: planb2026:13.43088816,52.54053279,23.11.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 02.01.2027)
 #: also_indoor: traffic (none)
-#: last_checked: 2026-11-26 (traffic)
+#: last_checked: 2026-11-29 (traffic)
 #: check_frequency: 4d (traffic)
 # REMOVED --- #: next_check: 2026-11-23 (planb)
 Ella-Kay-Str.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 12173,15040 12095,14888
@@ -10483,6 +10488,8 @@ Ella-Kay-Str.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 12173
 Gärtnerstr. (Licherfelde): geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 5332,3696 5364,3605
 # 
 #: source_id: planb2026:13.35392166,52.48851858,30.11.2026, ("Vollsperrung beider Fahrbahnen", bis 23.12.2026)
+#: also_indoor: traffic (none)
+#: last_checked: 2026-11-29 (traffic)
 #: next_check: 2026-11-30 (planb)
 Akazienstr.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 7101,9027 7029,9156 7007,9220 7001,9253
 # 
@@ -11169,8 +11176,10 @@ Daumstr.: abzweigende Wohngebietsstraße wird entstehen, Sackgasse	?::projected -
 #: source_id: viz2021:13.225913,52.551143,16.09.2024,09:00 (Leitungsbau, bis 28.02.2025) (inaktiv)
 #: source_id: viz2021:13.225913,52.551143,24.09.2024,09:00 (Fernwärmeleitungsbau, bis 18.11.2024) (bis 31.12.2024) (vorfristig inaktiv)
 #: source_id: viz2021:13.22743,52.54953,24.09.2024,09:00 (bis 18.11.2024) (inaktiv)
-#: osm_watch: way id="830632211" version="7"
+# REMOVED --- #: osm_watch: way id="830632211" version="7"
 #: osm_watch: note 4346490 2
+#: osm_watch: way id="723364728" version="3"
+#: osm_watch: way id="1430799086" version="5"
 #: XXX eine baldige Anbindung an die Rhenaniastr. erscheint unrealistisch, siehe Orthofotos Frühjahr+August 2025
 #: XXX bei DTAG 12/2025 wird eine neue Straße "Am Salzhof" (PLZ 13599) erwähnt, ist das hier? Wird auch bei LOR 7/2026 gelistet.
 #: last_checked: 2026-07-08
@@ -14011,9 +14020,12 @@ Niederneuendorfer Allee - Aalemannufer: hier scheint eine Diagonalverbindung zu 
 # 
 #: next_check_id: SCHLEUSEFRIEDENTHAL-2025
 #: by: https://www.entwicklungsstadt.de/brandenburg-oranienburg-beginnt-arbeiten-an-der-neuen-schleuse-friedenthal/ (Inbetriebnahme im November 2026)
+#: by: https://bauportal.bgbau.de/bauportal-32026/sanierung-und-bauwerksunterhalt/wiederaufbau-schleuse-friedenthal (zur Saison (Frühjahr?) 2027 fertig?)
+#: by[nocache]: https://www.maz-online.de/lokales/oberhavel/oranienburg/34-millionen-euro-kosten-schleuse-friedenthal-geht-im-fruehjahr-2027-in-betrieb-RDXAZVHE3VEMTMQKTGJ5A5DXVU.html
 #: osm_watch: way id="1049837278" version="2"
 #: priority: #D
-#: next_check: 2026-11-30 (entwicklungsstadt)
+# REMOVED --- #: next_check: 2026-11-30 (entwicklungsstadt)
+#: next_check: 2027-04-15 (maz)
 Schleuse Friedenthal: Neubau	? -1737,40228 -1648,40148
 # 
 #: by: https://www.potsdam.de/system/files/document/2025-09-18-Amtsblatt%2018_0.pdf

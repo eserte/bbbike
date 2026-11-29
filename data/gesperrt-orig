@@ -4590,7 +4590,7 @@ Hedwig-Porschütz-Str.: Einbahnstraßenregelung	1s:q4:inwork 7757,14318 7735,14305
 #: by: https://www.entwicklungsstadt.de/vom-rathausforum-ins-marx-engels-forum-neuer-weg-fuer-regenwasser/
 #: by: https://www.entwicklungsstadt.de/rathausforum-in-berlin-mitte-erste-fundamente-fuer-das-neue-spreeufer-entstehen/
 #: XXX Bleiben nach den Umbauarbeiten die Wege die gleichen?
-#: osm_watch: note 4795958 5
+#: osm_watch[closed]: note 4795958 5
 #: osm_watch: way id="169067264" version="16"
 #: osm_watch: way id="202157026" version="11"
 #: osm_watch: way id="202157023" version="9"
@@ -4861,7 +4861,7 @@ Magnus-Hirschfeld-Ufer: Sperrung in Höhe Kanzlergarten	2::inwork 7856,12746 7772
 #: note: Bauzaun wieder geschlossen: 2024-10-23 (Mi) 18:12 (nordöstliche Seite), 2024-10-28 (Mo) abends (Sonnenallee), 2024-11-02 (Sa) abends (alles an der Kiefholzstr.), 2024-12-27 (Fr) mittags (nordöstliche Seite), 2025-01-16 (Do) mittags (alles an der Kiefholzstr.), 2025-02-21 (Fr) mittags (alles an der Kiefholzstr.)
 #: note: an der Dieselstraße alle vier Bauzäune offen, gesehen: 2024-12-05 (Do) mittags, 2025-03-19 (Mi) mittags
 #: note: an der Kiefholzstr. alle zwei Bauzäune offen, gesehen: 2025-03-19 (Mi) mittags, 2025-04-09 (Mi) mittags, 2025-05-13 (Di) mittags
-#: last_checked: 2026-11-22 vvv
+#: last_checked: 2026-11-29 vvv
 #: check_frequency: 21d vvv
 # REMOVED --- #: next_check: 2026-06-20 (Tsp, Fahrrat (Frühjahr 2026)) vvv
 #: osm_watch: way id="852517037" version="6"
@@ -5049,19 +5049,19 @@ Kurstr.: Bauarbeiten, Fahrbahn und Gehwege gesperrt	2::inwork 10230,11839 10122,
 # 
 # REMOVED (offen) --- #: by: https://berliner-abendblatt.de/2023/01/02/adlershof-neues-quartier-fuer-rund-1-000-menschen/ (keine Erwähnung) --- #: by: https://www.berliner-woche.de/adlershof/c-bauen/autofreies-quartier-wohnen-am-campus-nach-drei-jahren-bauzeit-fertiggestellt_a367172 (keine Erwähnung) --- #: XXX Laut Schilder Eröffnung Ende Mai 2023 --- am 04.06.2023 standen aber immer noch Bauzäune --- #: note: laut osm ist der nördliche Abschnitt mittlerweile offen --- #: last_checked: 2023-06-19 vvv --- #: check_frequency: 14d vvv --- # REMOVED --- #: next_check: 2023-05-31 vvv --- #: osm_watch: way id="1155774800" version="1" --- Weg entlang der Straßenbahnstrecke: fertig, aber noch mit Bauzäunen abgesperrt	2::inwork 18836,3203 18834,3315 --- #: osm_watch: way id="1155774804" version="3" --- Weg entlang der Straßenbahnstrecke: fertig, aber noch mit Bauzäunen abgesperrt	2::inwork 18835,3562 18851,3598 --- #: osm_watch: way id="1155774792" version="2" --- (Straßenbahnstrecke - Konrad-Zuse-Str.): noch nicht fertiggestellt	2::inwork 18833,3388 18857,3418 --- # REMOVED --- #: next_check ^^^ --- #: check_frequency ^^^ --- #: last_checked ^^^
 # 
-#: next_check_id: TELTOWKANALUFERWEG-2023
-#: note: siehe auch Eintrag in temp_blockings (URLs und osm watches dort)
-#: last_checked: 2026-05-09 vvv
-# REMOVED --- #: check_frequency: 180d vvv
-#: next_check: 2026-11-30 vvv
-#: valid: -20261130 vvv
-Uferweg am Teltowkanal	2::inwork 4064,2293 4209,2641
-# REMOVED (offen) --- Uferweg am Teltowkanal	2::inwork 3980,2102 4209,2641 4220,2664
-# REMOVED (offen, allerdings stehen hier Bauzäune rum) --- Uferweg am Teltowkanal	2::inwork 4209,2641 4247,2652 4272,2704 4274,2717
-#: valid ^^^
-#: next_check ^^^
-# REMOVED --- #: check_frequency ^^^
-#: last_checked ^^^
+# REMOVED (mittlerweile nur temp blockings aktiv) --- #: next_check_id: TELTOWKANALUFERWEG-2023
+# REMOVED --- #: note: siehe auch Eintrag in temp_blockings (URLs und osm watches dort)
+# REMOVED --- #: last_checked: 2026-05-09 vvv
+# REMOVED --- # REMOVED --- #: check_frequency: 180d vvv
+# REMOVED --- #: next_check: 2026-11-30 vvv
+# REMOVED --- #: valid: -20261130 vvv
+# REMOVED --- Uferweg am Teltowkanal	2::inwork 4064,2293 4209,2641
+# REMOVED --- # REMOVED (offen) --- Uferweg am Teltowkanal	2::inwork 3980,2102 4209,2641 4220,2664
+# REMOVED --- # REMOVED (offen, allerdings stehen hier Bauzäune rum) --- Uferweg am Teltowkanal	2::inwork 4209,2641 4247,2652 4272,2704 4274,2717
+# REMOVED --- #: valid ^^^
+# REMOVED --- #: next_check ^^^
+# REMOVED --- # REMOVED --- #: check_frequency ^^^
+# REMOVED --- #: last_checked ^^^
 # 
 # REMOVED (offiziell nun offen) --- #: by: https://www.architektur-urbanistik.berlin/index.php?threads/am-generalshof-1-k%C3%B6penick.874/#post-22500 --- # REMOVED (landuse=construction wurde entfernt) --- #: osm_watch: way id="770592585" version="5" --- #: XXX Hochbauarbeiten sind fertig, allerdings wird noch an der Straße und der neuen Anbindung was gemacht; mittlerweile kann man (manchmal?) gut passieren (gesehen 2024-09-01 (Sun) mittags) --- #: last_checked: 2024-12-04 --- #: check_frequency: 21d --- Am Generalshof: Hochbauarbeiten, Fahrbahn offiziell noch gesperrt	2::inwork 22057,5305 22095,5344
 # REMOVED (hier schon passierbar --- Am Generalshof: Hochbauarbeiten, Fahrbahn gesperrt	2::inwork 22095,5344 22140,5392
@@ -5070,7 +5070,7 @@ Uferweg am Teltowkanal	2::inwork 4064,2293 4209,2641
 #: osm_watch: node id="12731777446" version="1"
 #: osm_watch: node id="9448539551" version="1"
 #: historical_note: früher: je nach Lage der Bauzäune "Durchfahrt nicht erlaubt" oder "Durchfahrt durch Bauzäune versperrt", am 2023-10-18 waren die Bauzäune weggeschoben, aber Schilder haben die Durchfahrt weiterhin verboten; mittlerweile (Februar 2024) wohl wieder dauerhaft versperrt; am 2024-06-18 mittags offen; am 2024-07-19 abends geschlossen; am 2024-10-14 mittags offen; am 2024-12-05 mittags offen und es sind keine Schilder erkennbar, die die Durchfahrt verbieten; am 2025-01-27 ebenso
-#: last_checked: 2026-11-14 (mapillary)
+#: last_checked: 2026-11-29
 # REMOVED --- #: check_frequency: 30d
 #: check_frequency: 90d
 Dieselstr. - westlicher Mergenthalerring: Durchfahrt auf der südlichen Seite durch Bauzaun versperrt, auf nördlicher Seite ein permanentes Tor	2 14249,8075 14250,8098 14238,8100 14247,8254 14229,8278 14256,8501
@@ -5929,12 +5929,12 @@ Pariser Platz: Sperrung vor der amerikanischen Botschaft	2 8641,12227 8643,12208
 #: by: https://www.entwicklungsstadt.de/bahnhof-fangschleuse-eroeffnet-mehr-kapazitaet-fuer-den-re1/
 #: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~18-11-2026-verkehrsfreigabe-strassenueberfuehrung-am-ehemaligen-bahnhof-fangschleuse (Freigabe am 30. November 2026, möglicherweise erst einmal ohne Radweg)
 #: url: https://www.youtube.com/@vinziger1974/videos
-# REMOVED --- #: XXX Wurde der Bahnübergang bereits für den Fußgänger- und Radverkehr gesperrt?
+#: XXX Rad/Gehweg wird auf der westlichen Seite entstehen
 # REMOVED --- #: osm_watch: way id="860486098" version="7"
 #: osm_watch: way id="1367158749" version="12" brb
 #: osm_watch[closed]: note 5026614 2
 #: osm_watch[closed]: note 4699893 3
-#: last_checked: 2026-11-14 (youtube)
+#: last_checked: 2026-11-29 (youtube)
 #: check_frequency: 30d
 #: next_check: 2026-11-30 (ls.brandenburg: Freigabe)
 Bahnhof Fangschleuse: Bahnübergang wird durch eine Überführung ersetzt	2::inwork 39265,180 39244,292 39213,374 39284,437 39339,627 39281,799 39265,846
@@ -5987,14 +5987,15 @@ Carolabrücke (Dresden): Brücke teilweise eingestürzt, der Rest ist gesperrt	2::i
 #: by: https://www.grossenhain.de/newsleser/wie-geht-es-mit-der-bruecke-an-der-b101-weiter.html (Baubeginn Anfang September 2025, Bauzeit 12-18 Monate)
 #: by: https://www.grossenhain.de/baustelleninformationssystem.html (bis 31.12.2026)
 #: by: https://cardomap.idu.de/lramei/lramei.aspx?bm=TOPI&th=BESCHRIFTUNG_ORTSLAGEN%7CBESCHRIFTUNG_GEMEINDEN%7CLANDKREISGRENZE%7CGEMEINDEN%7CMASKIERUNG_GROSSENHAIN%7CSPERRUNGEN_AKTUELL%7CUMLEITUNGEN_AKTUELL&pos-box=392084.59584|5680529.40598|402584.33336|5688279.21225;25833&pos-mark=false
+#: by: https://www.lasuv.sachsen.de/b-101-bruecke-grossenhain-9835.html (Verkehrsfreigabe erst in 2027 (Frühjahr))
 #: osm_watch: way id="779202212" version="6"
-#: last_checked: 2026-06-03 (indoor research)
+#: last_checked: 2026-11-29 (indoor research)
 #: check_frequency: 180d
-#: next_check: 2027-01-01 (mdr: mögliche Brückenfreigabe, Baustelleninformationssystem)
+#: next_check: 2027-04-15 (sachsen.de: mögliche Brückenfreigabe)
 B101 südlich von Großenhain: Brücke gesperrt	2::inwork 21254,-125506 21046,-125633
 # 
 #: next_check_id: SCHLEUSEFRIEDENTHAL-2025
-#: next_check: 2026-11-30 (entwicklungsstadt) vvv
+#: next_check: 2027-04-15 (maz) vvv
 #: osm_watch: way id="1217551824" version="2"
 Friedenthaler Schleuse: Weg möglicherweise gesperrt	2::inwork -1732,40250 -1693,40207 -1707,40192
 #: osm_watch: way id="1217551823" version="4"
