@@ -19,7 +19,7 @@ push @ISA, 'BBBikePlugin';
 
 use strict;
 use vars qw($VERSION);
-$VERSION = 2.62;
+$VERSION = 2.63;
 
 use BBBikeUtil qw(bbbike_aux_dir module_exists deg2rad);
 
@@ -1383,6 +1383,22 @@ sub showmap_openaerialmap {
     start_browser($url);
 }
 
+sub showmap_url_osrm_debug {
+    my(%args) = @_;
+    my $type = $args{type} || 'bike';
+    my $px = $args{px};
+    my $py = $args{py};
+    my $scale = 17 - log(($args{mapscale_scale})/3000)/log(2);
+    $scale = 17 if $scale > 17;
+    "https://map.project-osrm.org/debug/$type.html#$scale/$py/$px";
+}
+
+sub showmap_osrm_debug {
+    my(%args) = @_;
+    my $url = showmap_url_osrm_debug(%args);
+    start_browser($url);
+}
+
 sub show_openstreetmap_menu {
     my(%args) = @_;
     my $lang = $Msg::lang || 'de';
@@ -1453,6 +1469,15 @@ sub show_openstreetmap_menu {
 	     my $url = sprintf "https://tyrasd.github.io/latest-changes/#%d/%s/%s", $scale, $py, $px;
 	     start_browser($url);
 	 });
+    $link_menu->separator;
+    $link_menu->command
+	(-label =>  'OSRM Debug (Bike)',
+	 -command => sub { showmap_osrm_debug(type => 'bike', %args)},
+	);
+    $link_menu->command
+	(-label =>  'OSRM Debug (Car)',
+	 -command => sub { showmap_osrm_debug(type => 'car', %args)},
+	);
     $link_menu->separator;
     $link_menu->command
 	(-label => ".de-Link kopieren", # XXX lang!
