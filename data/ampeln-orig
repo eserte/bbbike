@@ -53,7 +53,7 @@ provisorische Fußgängerampel	F::inwork 17720,8854
 #: source_id: LMS-BR:422789/72 viz2021:13.469268,52.472618,18.09.2026,07:00 vizapi2026:962/2026 (Baustellenampel, 18.09.2026 bis 06.12.2026)
 #: source_id: planb2026:13.46990981,52.47294148,18.09.2026, ("Gegenverkehrsanlage (LZA)", bis 15.10.2026) (vorfristig inaktiv) (bis 01.12.2026)
 #: note: Gegenverkehrsregelung auf der Fahrbahn, betrifft den Hochbordradweg Richtung Osten nicht, Richtung Westen muss man entweder die Fahrbahn benutzen oder auf die gegenüberliegende Seite wechseln; Sperrung des Übergangs am Heidekampgraben, kann etwa 40m nordöstlich (hier mit Ampel) umfahren werden
-#: last_checked: 2026-11-14
+#: last_checked: 2026-11-27 (mapillary)
 #: next_check: 2026-12-06 (VIZ-Verkehrsmeldung)
 #: valid: -20261206
 Dammweg/Heidekampgraben	X::inwork 14989,7574
@@ -104,7 +104,7 @@ Hansastr./Feldtmannstr.: provisorische Ampel	X::inwork 16460,17214
 #: note: Richtung Norden möglicherweise provisorische Radspur an der Baustelle vorbei, Richtung Süden wird der Radverkehr über den Hochbord geleitet
 #: source_id: planb2026:13.43879761,52.51259219,03.08.2026, ("Sperrung einer Fahrtrichtung", 03.08.2026 bis 14.10.2026) (vorfristig inaktiv) (bis 21.12.2026)
 #: source_id: LMS-BR:419361/72 viz2021:13.43972,52.51393,13.08.2026,07:00 vizapi2026:830/2026 (bis 15.10.2026) (bis 20.10.2026) (bis 21.12.2026)
-#: last_checked: 2026-11-29
+#: last_checked: 2026-11-30
 #: check_frequency: 21d
 #: next_check: 2026-12-21 (VIZ-Verkehrsmeldung + planb)
 #: valid: -20261221
@@ -174,7 +174,7 @@ Gärtnerstr./Feldstr.: Gegenverkehrsregelung	X::inwork::alternating 8953,14528
 # 
 #: source_id[inactive]: bvg2024:240#HIM_FREETEXT_347631
 #: source_id[inactive]: bvg2024:194#HIM_FREETEXT_347630
-#: source_id: bvg2024:194#HIM_FREETEXT_348289 (zwischenzeitlich 2x entfernt)
+#: source_id: bvg2024:194#HIM_FREETEXT_348289 (zwischenzeitlich 3x entfernt)
 #: source_id: LMS-BR:415149/72 viz2021:13.4754,52.50199, vizapi2026:687/2026 (bis 16.12.2026)
 #: source_id: planb2026:13.47841638,52.50180555,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 16.12.2026) (vorfristig inaktiv)
 #: source_id: planb2026:13.47959962,52.50191162,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 16.12.2026)
