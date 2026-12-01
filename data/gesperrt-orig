@@ -4138,11 +4138,28 @@ Schranke	BNP:3::trailer=10 23382,11760
 #: osm_watch: node id="10202117536" version="10"
 Tor, geschlossen	BNP:10::trailer=15 -761,16641
 # 
+Schwingtor	BNP:5::trailer=10 9321,13882
+Schwingtor	BNP:5::trailer=10 9291,13952
+# 
 #: section ^^^
 ############################################################################
 #: section temporäre Sperrungen (Baustellen etc.) vvvvvvvvvvvvvvvvvvvvvvvvvv
 #: temporary: vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
 #: section in Berlin vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+# 
+#: next_check_id: UDL-2026
+#: traffic_note: Ausweichverkehr nun in der Oberwallstr. zwischen Französische Str. und Unter den Linden
+#: last_checked: 2026-12-01 vvv
+#: check_frequency: 60d vvv
+#: next_check: 2027-08-13 vvv
+#: valid: 20261126-20270813 vvv
+Bebelplatz: Sperrung vor Unter den Linden	2::inwork 9796,12284 9780,12401
+Bebelplatz: Sperrung vor Unter den Linden	2::inwork 9730,12238 9713,12392
+Bebelplatz: Sperrung vor Unter den Linden	2::inwork 9702,12307 9713,12392
+#: valid ^^^
+#: next_check ^^^
+#: check_frequency ^^^
+#: last_checked ^^^
 # 
 #: next_check_id: WAISENTUNNEL-2026
 #: last_checked: 2026-11-30
@@ -4308,7 +4325,7 @@ Fennstr.: im Baustellenbereich Überqueren nicht möglich	3nocross::inwork 7480,14
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-27256.pdf
 #: by: https://www.entwicklungsstadt.de/goerlitzer-bruecken-neue-details-zur-sanierung-und-moeglichen-wiedereroeffnung/
 #: osm_watch: note 5278957 5
-#: osm_watch: way id="24042478" version="20"
+#: osm_watch: way id="24042478" version="22"
 #: alias: Görlitzer Bahnbrücken
 #: add_fragezeichen: Sind die Görlitzer Brücken noch immer gesperrt?
 #: note: Mittlerweile wurden zumindest an der Landwehrkanalbrücke und an der Elsenstraßenbrücke feste Zäune aufgebaut.
@@ -4625,7 +4642,7 @@ Glockenblumenweg: Einbahnstraße	1s:q2:inwork 16461,2569 16260,2717
 #: by: https://bvv-treptow-koepenick.berlin.de/pi-r/vo020_r.asp?VOLFDNR=7894 (zum geplanten Skaterpark)
 #: by: https://www.tagesspiegel.de/berlin/jugendliche-haben-die-ideen-geliefert-neuer-skatepark-in-berlins-sudosten-geplant-15312633.html (Projektstart 2028)
 #: priority: #C vvv
-#: last_checked: 2026-09-05 vvv
+#: last_checked: 2026-11-27 (mapillary) vvv
 #: check_frequency: 180d vvv
 #: next_check: 2027-04-30 (nd) vvv
 unter der Minna-Todenhagen-Brücke: Sperrung	2::inwork 16930,7151 16997,7057
@@ -4638,7 +4655,7 @@ neben der Minna-Todenhagen-Brücke: Sperrung der Rampe und Treppe	2::inwork 16997
 # 
 #: next_check_id: BITTERFELDERBRUECKE-2025
 #: source_id: viz2021:13.549389,52.553147,18.11.2024,13:37 (bis 31.12.2026) (inaktiv)
-#: osm_watch: way id="1087144824" version="9"
+#: osm_watch: way id="1087144824" version="10"
 #: last_checked: 2026-10-07
 #: check_frequency: 150d
 #: next_check: 2026-12-31 (VIZ-Verkehrsmeldung)
@@ -5858,14 +5875,14 @@ Valeska-Gert-Str. - Am Postbahnhof: wegen Bauarbeiten gesperrt	2::inwork 12825,1
 #: source_id: LMS-BR:290429/72 viz2021:13.3707,52.52584,03.01.2023,13:38 viz2021:13.3707,52.52584, (bis 31.12.2026)
 #: also_indoor: traffic
 #: XXX tatsächlich schon wieder offen?
-#: last_checked: 2026-11-15 (osm) vvv
+#: last_checked: 2026-12-01 (osm) vvv
 #: check_frequency: 180d vvv
 #: next_check: 2026-12-31 vvv
-#: osm_watch: way id="154807176" version="71"
-#: osm_watch: way id="186329816" version="54"
+#: osm_watch: way id="154807176" version="72"
+#: osm_watch: way id="186329816" version="55"
 Friedrich-List-Ufer: Baustelle, Fahrbahn wegen S-Bahn-Tunnelbau gesperrt	2:inwork 8106,13130 8102,13304 8099,13391
-#: osm_watch: way id="692480577" version="44"
-#: osm_watch: way id="692480576" version="43"
+#: osm_watch: way id="692480577" version="45"
+#: osm_watch: way id="692480576" version="44"
 Europaplatz: Baustelle, Fahrbahn wegen S-Bahn-Tunnelbau gesperrt	2::inwork 8102,13304 7989,13302
 # REMOVED --- Friedrich-List-Str.: Baustelle, Fahrbahn wegen S-Bahn-Tunnelbau gesperrt, voraussichtlich bis Ende 2022	2:inwork 8099,13391 8098,13419
 #: next_check ^^^

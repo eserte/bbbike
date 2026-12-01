@@ -161,7 +161,7 @@ Pannierstr.: Asphalt	Q0 12240,8964 12198,8887
 # REMOVED --- #: next_check ^^^ --- #: check_frequency ^^^ --- #: last_checked ^^^
 #: by: http://www.berlin.de/ba-neukoelln/aktuelles/pressemitteilungen/2018/pressemitteilung.710754.php (Bauarbeiten 2019)
 #: osm_watch: way id="65707583" version="23"
-#: last_checked: 2026-10-20
+#: last_checked: 2026-11-27 (mapillary)
 #: check_frequency: 60d
 Donaustr.: Kopfsteinpflaster	Q2 12884,8305 12911,8232
 #: by: ^^^
@@ -542,7 +542,7 @@ Revaler Str.: Kopfsteinpflaster	Q2 14442,11101 14357,11148 14286,11186 14211,112
 #: next_check_id: REVALER-2024
 #: note: asphaltierter Radweg
 # XXX wegen Bauarbeiten ist der Radweg größtenteils nicht nutzbar, früher: Revaler Str.: Asphalt	Q0; 13588,11490 13565,11492 13473,11456
-#: last_checked: 2026-11-24
+#: last_checked: 2026-12-01
 #: check_frequency: 90d
 #: next_check: 2028-04-30 (planb)
 # REMOVED --- #: next_check: 2027-12-31 (entwicklungsstadt)
@@ -635,7 +635,7 @@ Oderstr.: Asphalt, leicht wellig	Q0- 11472,7899 11504,7738 11521,7638 11540,7534
 #: osm_watch: note 5203545 3
 #: note: Kopfsteinpflaster auf der Fahrbahn nur Q2-, im nördlichen Abschnitt sogar Q3+
 #: XXX laut SGA Neukölln Baustart Mitte 2028, nach Arbeiten der BWB
-#: last_checked: 2026-11-04
+#: last_checked: 2026-11-27 (mapillary)
 #: check_frequency: 180d
 #: next_check: 2029-12-31 (infravelo)
 Oderstr.: Fahrbahn Kopfsteinpflaster, Radwege nur mäßiges Verbundsteinpflaster	Q2+ 11593,7237 11607,7145 11617,7083 11652,6879
@@ -3602,7 +3602,7 @@ Hiroshimasteg: unebene Holzbohlen	Q1 7252,11188 7248,11143
 #: XXX bleibt der Asphalt?
 #: historical_note: früher (bis Ende August 2026): Gehwegplatten, Q0-
 #: note: Richtung Nordwesten eigentlich nur für den Linienverkehr frei (Verbotsschild überdeckt das Fußgängerschild), aber in der Gegenrichtung ist Gehweg, Radfahrer frei weiterhin sichtbar
-#: last_checked: 2026-11-17
+#: last_checked: 2026-12-01
 #: next_check: 2026-12-31
 Melchiorstr. - Mariannenplatz: Asphalt	Q0 11917,11186 11944,11152
 (Weg am Humboldthain): Betonpflaster mit breiten Fugen	Q2 9255,15816 9092,15789
@@ -11222,7 +11222,7 @@ Gäßnerweg: Asphalt	Q0- 8551,6552 8553,6665
 (Lankwitzer Str. - Am Bahndamm): Verbundsteinpflaster	Q1 8207,3339 8147,3383
 (Lankwitzer Str. - Am Bahndamm): Asphalt	Q0 8147,3383 8110,3409
 #: XXX Baumaßnahme GL6.22 (Realisierung nach 2011)
-#: osm_watch: way id="25514283" version="17"
+#: osm_watch: way id="25514283" version="18"
 #: last_checked: 2026-08-02
 #: check_frequency: 300d
 Waltershauser Str.: Mosaikpflaster, teilweise Wurzelhebungen	Q2+ 6534,1702 6673,1748 6844,1813
@@ -12030,7 +12030,7 @@ Sewanstr. [Wohngebiet]: Asphalt	Q0 18066,9770 17997,9929
 Hardenbergplatz: Asphalt und Beton mit Rissen	Q1+ 5542,11075 5600,11114 5698,11333
 Hardenbergplatz - Schleuseninsel: Kleinsteinpflaster	Q1 5666,11362 5720,11573 5756,11618 5790,11643
 Schleuseninsel - Str. des 17. Juni: Kleinsteinpflaster	Q1 5835,11768 5858,11863 5900,11913
-(Invalidenstr. - Borsigstr.): Verbundsteinpflaster	Q1 9285,13965 9321,13882 9316,13870
+(Invalidenstr. - Borsigstr.): Verbundsteinpflaster	Q1 9285,13965 9291,13952 9321,13882 9316,13870
 (Bucher Str. - Am Brendegraben): Asphalt	Q0 13231,22880 13203,22892 13149,23024 13194,23100 13043,23212 13121,23311 13012,23424
 Am Brendegraben: Schotterstraße	Q2+ 13283,22668 13303,22732 13312,22765 13292,22838 13273,22857 13231,22880
 Jubiläumsapfelweg: unbefestigter Weg	Q2 13303,22732 13244,22753

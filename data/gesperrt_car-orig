@@ -3,7 +3,7 @@
 #:
 #: temporary vvv
 # 
-#: source_id: planb2026:13.37986877,52.5209144,26.08.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 30.11.2026)
+#: source_id: planb2026:13.37986877,52.5209144,26.08.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 30.11.2026) (inaktiv)
 #: source_id: vizapi2026:873/2026 (Vollsperrung für den Kfz-Verkehr, bis 30.11.2026)
 #: source_id: LMS-BR:420746/72 viz2021:13.3798,52.5217,31.08.2026,07:00 vizapi2026:873/2026 (bis 30.11.2026) (bis 31.08.2028)
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mue4755mhn2q (nur Kfz-Verkehr)
@@ -2031,7 +2031,7 @@ Radieschenpfad	1 20582,18475 20635,18381
 #: source_id: planb2026:13.48734388,52.48202581,26.08.2024, ("Fahrbahneinengung", bis 30.06.2028)
 #: XXX Wird der Asphalt ersetzt werden? Mittlerweile ist der südöstliche Fahrbahnrand abgesperrt --- Anzeichen für erste Bauarbeiten? Mittlerweile (2024-09-30) wurden die Absperrungen wieder zum Waldrand geschoben; die Markierung zur Trennung von Rad/Fuß- und Pkw/Lkw-Verkehr existiert noch, samt einiger entsprechender Verkehrszeichen. Zwischendurch standen die Absperrungen auf der Fahrbahn, seit März 2026 nur noch eine Trennlinie, seit April 2026 wieder Absperrungen zwecks Trennung, September und November 2026 keine Absperrungen auf der Fahrbahn mehr
 #: note: Durch die neue Schrankenanlage scheint es für Radfahrer keine Einschränkungen zu geben.
-#: last_checked: 2026-11-06
+#: last_checked: 2026-11-27 (mapillary)
 #: check_frequency: 30d
 #: next_check: 2027-04-15 (entwicklungsstadt: geplante Eröffnung)
 # REMOVED --- #: next_check: 2028-06-30 (planb)
@@ -2672,4 +2672,19 @@ Bouchéstr - Kiefholzstr.	1 13642,9624 13602,9581 13450,9714
 Bouchéstr - Kiefholzstr.	1 13251,9829 13450,9714
 # 
 Hochspannungsweg (Buckow): Poller	3 * 14880,3799 *
+# 
+#: note: Modalfilter Adolfstr./Plantagenstr.
+#: historical_note: seit etwa Ende November 2026
+Plantagenstr. (Ost) -> Adolfstr.	3 7875,15589 7796,15600 7781,15804
+Plantagenstr. (Ost) -> Prinz-Eugen-Str.	3 7875,15589 7796,15600 7646,15749
+Adolfstr. -> Plantagenstr. (Ost)	3 7781,15804 7796,15600 7875,15589
+Adolfstr.	3 7781,15804 7796,15600 7808,15417
+Adolfstr. -> Plantagenstr. (West)	3 7781,15804 7796,15600 7595,15596
+Prinz-Eugen-Str. -> Plantagenstr. (West)	3 7646,15749 7796,15600 7595,15596
+Prinz-Eugen-Str. -> Adolfstr.	3 7646,15749 7796,15600 7808,15417
+Prinz-Eugen-Str. -> Plantagenstr (Ost)	3 7646,15749 7796,15600 7875,15589
+Plantagenstr. (West) -> Prinz-Eugen-Str.	3 7595,15596 7796,15600 7646,15749
+Plantagenstr. (West) -> Adolfstr.	3 7595,15596 7796,15600 7781,15804
+Adolfstr. -> Prinz-Eugen-Str.	3 7808,15417 7796,15600 7646,15749
+Adolfstr.	3 7808,15417 7796,15600 7781,15804
 # 
