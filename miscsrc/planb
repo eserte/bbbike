@@ -378,10 +378,10 @@ sub cmd_fetch {
 		if (my($d1,$m1,$y1, $d2,$m2,$y2) = $r->[Strassen::NAME] =~ /(\d{2})\.(\d{2})\.(\d{4})\s+(\d{2})\.(\d{2})\.(\d{4})$/) {
 		    my $from  = timelocal(0,0,0,$d1,$m1-1,$y1);
 		    my $until = timelocal(0,0,0,$d2,$m2-1,$y2);
-		    if ($from > time) {
+		    if (($until - $from)/86400 <= 7) { # rough calculation, inaccuracies on DST switches are accepted
+			$tense = q{s}; # short (future or present)
+		    } elsif ($from > time) {
 			$tense = q{f}; # future
-		    } elsif (($until - $from)/86400 <= 7) { # rough calculation, inaccuracies on DST switches are accepted
-			$tense = q{s}; # short
 		    } else {
 			$tense = q{p}; # present
 		    }
