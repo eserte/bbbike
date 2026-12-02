@@ -13,11 +13,12 @@
 Luisenstr.: Bauarbeiten, Sperrung für den Kfz-Verkehr, Fahrgasse für den Radverkehr	2::inwork 8732,12804 8735,12780
 # 
 #: by: https://www.berlin.de/ba-mitte/aktuelles/pressemitteilungen/2026/pressemitteilung.1737379.php (Fertigstellung 2028)
+#: by: https://www.architektur-urbanistik.berlin/index.php?threads/wilhelmstra%C3%9Fe-56-59-the-wilhelm.19/page-9#post-28225
 #: osm_watch: way id="85255870" version="53"
 #: osm_watch: way id="4401967" version="73"
 #: osm_watch[closed]: note 5649504 3
 #: source_id: planb2026:13.38205084,52.51396559,05.12.2019, ("Fahrstreifen-Reduzierung", bis 31.12.2026)
-#: last_checked: 2026-11-26
+#: last_checked: 2026-12-01 (architektur-urbanistik)
 #: check_frequency: 180d
 #: next_check: 2028-12-31 (BA-Pressemitteilung)
 Wilhelmstr.: Bauarbeiten, Einbahnstraßenregelung	1::inwork 8901,12008 8861,12125
@@ -38,7 +39,7 @@ Wilhelmstr.: Bauarbeiten, Einbahnstraßenregelung	1::inwork 8901,12008 8861,12125
 #: osm_watch[closed]: note 5192593 1
 #: osm_watch[closed]: note 5634948 4
 #: traffic_note: Offizielle Umleitung via Ida-von-Arnim-Str. - Scharnhorststr., an der Ecke sogar provisorische abknickende Vorfahrtsregelung; erhöhter Autoverkehr hier.
-#: last_checked: 2026-11-24 vvv
+#: last_checked: 2026-12-01 (mapillary) vvv
 #: check_frequency: 120d vvv
 #: next_check: 2028-05-11 (VIZ-Verkehrsmeldung + planb) vvv
 # REMOVED (ursprüngliche Sperrung) --- Chausseestr.: Tunneldeckensanierung zwischen Zinnowitzer Str. und Habersaathstr., Sperrung der Fahrbahn Richtung Wedding	1s:q4::inwork 8870,13926 8831,13973 8732,14098
@@ -1273,6 +1274,7 @@ Königsweg: Poller	3 -745,2320 -790,2300 -844,2268 -878,2265
 #: by: https://www.berlin.de/ba-steglitz-zehlendorf/aktuelles/pressemitteilungen/2026/pressemitteilung.1709687.php (Umgestaltung ab 14. September 2026, 1. BA bis zur Adventszeit, Abschluss im Frühsommer 2027)
 #: by: https://www.entwicklungsstadt.de/lichterfelde-west-bahnhofsvorplatz-wird-ab-september-umgestaltet/
 #: by: https://www.berlin.de/ba-steglitz-zehlendorf/aktuelles/pressemitteilungen/2026/pressemitteilung.1740864.php (Pause ab 27.11.2026)
+#: by: https://stadtrand-nachrichten.de/bahnhofsvorplatz-umgestaltung-pausiert/
 #: XXX wird die Einbahnstraßenregelung umgedreht, dann offen von Bahnhof zur Drakestr.?
 #: osm_watch: way id="65369044" version="16"
 #: osm_watch: note 4846294 17
@@ -2470,6 +2472,7 @@ Melchiorstr.: Fahrradstraße ohne Freigabe für Anleiger	2 11507,11355 11542,11342
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26254.pdf (mindestens bis Herbst 2026)
 #: by: https://www.entwicklungsstadt.de/langenscheidtbruecke-in-schoeneberg-neuer-zeitplan-nennt-details/
 #: by: https://www.entwicklungsstadt.de/schoeneberg-plant-neue-nutzung-langenscheidtbruecke-soll-autofrei-bleiben/
+#: by: https://www.tagesspiegel.de/berlin/bezirke/tempelhof-schoeneberg/vom-verkehrsweg-zum-nachbarschaftstreff-warum-die-langenscheidtbrucke-in-berlin-schoneberg-dauerhaft-autofrei-bleiben-konnte-16348847.html
 #: note: normalerweise: Langenscheidtbrücke	1 7647,9196 7735,9121
 #: osm_watch: note 5097733 3
 #: XXX wegen Brandschaden für Kfz-Verkehr komplett gesperrt

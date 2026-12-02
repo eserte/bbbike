@@ -304,7 +304,7 @@ Paul-Junius-Str	1 15084,13276 15082,13369 15220,13377
 #: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=9665 (Beschlussempfehlung: Freigabe für Radfahrer)
 #: XXX wird die Einbahnstraße in der Marksburgstr. für Radfahrer freigegeben?
 #: osm_watch: way id="1047414962" version="7"
-#: last_checked: 2026-10-28
+#: last_checked: 2026-12-02
 #: check_frequency: 100d
 Marksburgstr.	1 18319,9218 18430,9199 18511,9185 18586,9172 18697,9153 18809,9133
 Griechische Allee	1 17962,6674 18025,6700 18076,6693 18119,6693 18158,6689 18254,6679 18339,6660 18494,6588
@@ -4147,6 +4147,18 @@ Schwingtor	BNP:5::trailer=10 9291,13952
 #: temporary: vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
 #: section in Berlin vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
 # 
+#: next_check_id: FUERSTBISMARCKSTEG-2026
+#: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/brueckenbau/fuerst-bismarck-steg/ (2026, Bauzeit halbes Jahr) (voraussichtliche Bauzeit: 2026 bis 2027)
+#: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24727.pdf (Beginn der Bauarbeiten im Betrachtungsraum 2026 bis 2028)
+#: by: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2026/pressemitteilung.1746839.php ("... Brücke umgehend vollgesperrt")
+#: also_indoor: url https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/brueckenbau/fuerst-bismarck-steg/
+#: XXX Neubau geplant
+#: osm_watch: way id="25722363" version="11"
+#: last_checked: 2026-12-02 (BA-Pressemitteilung)
+#: check_frequency: 120d
+# REMOVED --- #: next_check: 2026-03-15 (SenMVKU website)
+Fürst-Bismarck-Steg: gesperrt	2::inwork 3879,22574 3907,22560
+# 
 #: next_check_id: UDL-2026
 #: traffic_note: Ausweichverkehr nun in der Oberwallstr. zwischen Französische Str. und Unter den Linden
 #: last_checked: 2026-12-01 vvv
@@ -4232,17 +4244,12 @@ Mehlbeerenweg (Sackgasse): Bauarbeiten, Sperrung	2::inwork 11940,11982 11909,119
 #: check_frequency: 30d (traffic)
 Rue Racine: Sperrung (Fahrbahn und Bürgersteig)	2::inwork 4334,21540 4307,21506
 # 
-#: next_check_id: SCHWARZERWEG-2026
-#: note: siehe auch unbegrenzten Eintrag in bbbike-temp-blockings
-#: osm_watch: way id="1417905902" version="5"
-#: osm_watch: way id="1417905903" version="3"
-#: osm_watch: way id="1257637878" version="4"
-#: osm_watch[closed]: note 5142999 2
-#: also_indoor: traffic (G,no-T[aber Umfahrung sichtbar],no-H,no-W)
-#: last_checked: 2026-11-03 (traffic)
-#: check_frequency: 30d (traffic)
-#: next_check: 2027-12-31
-Schwarzer Weg: wegen Bauarbeiten gesperrt	2::inwork 20582,-2678 20778,-2614
+# REMOVED (nur noch der temp-blockings-Eintrag ist aktiv) --- #: next_check_id: SCHWARZERWEG-2026
+# REMOVED --- #: note: siehe auch unbegrenzten Eintrag in bbbike-temp-blockings
+# REMOVED --- #: last_checked: 2026-11-03 (traffic)
+# REMOVED --- #: check_frequency: 30d (traffic)
+# REMOVED --- #: next_check: 2027-12-31
+# REMOVED --- Schwarzer Weg: wegen Bauarbeiten gesperrt	2::inwork 20582,-2678 20778,-2614
 # 
 #: next_check_id: GRUENANLAGEBERGHAIN-2026
 #: note: mit festen Zäunen gesperrt
@@ -4355,7 +4362,7 @@ Rolandufer: unter der Mühlendammbrücke wegen Abrissarbeiten gesperrt	2::inwork 1
 #: by: https://www.deutsches-architekturforum.de/thread/13397-stadtquartier-friedenauer-h%C3%B6he-in-bau/?postID=770057#post770057
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_41_2873_2920_online.pdf (Eingeschränkte Widmung von Straßenland)
 #: osm_watch: way id="1323938020" version="15"
-#: last_checked: 2026-11-20
+#: last_checked: 2026-12-01 (mapillary)
 #: check_frequency: 14d
 # REMOVED --- #: next_check: 2027-06-30
 (Hannah-Höch-Weg - Straße am Güterbahnhof Wilmersdorf): noch nicht freigegeben, Bauzäune	2::inwork 5812,7826 5829,7827 6134,7839
@@ -4378,7 +4385,7 @@ Knoten am ehemaligen Flughafen Tegel: Sperrung	2::inwork 2880,15884 2828,15903
 #: next_check_id: PETERSBURGER-2024
 #: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/strassenbau/petersburger-strasse/ (Querungsmöglichkeit Straßmannstr. bis Mitte November 2026 gesperrt) (voraussichtlich bis Mitte Dezember 2026)
 #: osm_watch: way id="182614432" version="30"
-#: last_checked: 2026-11-28 vvv
+#: last_checked: 2026-12-02 vvv
 #: check_frequency: 30d vvv
 #: next_check: 2026-12-15 (SenUVK-Seite) vvv
 #: note: eine Überquerung etwa 80m weiter nördlich ist möglich
@@ -4390,7 +4397,7 @@ Petersburger Str.: Überquerung in Höhe Straßmannstr. nicht möglich	3nocross::inw
 #: last_checked ^^^
 # 
 #: next_check_id: DUNCKERBRUECKE-2026
-#: last_checked: 2026-11-22 (mapillary)
+#: last_checked: 2026-12-02
 #: check_frequency: 120d
 #: next_check: 2027-09-30 (mögliche Nutzung durch den Rad+Fußverkehr)
 Dunckerbrücke: Neubau	2::inwork 11689,15639 11654,15572
@@ -4612,7 +4619,7 @@ Hedwig-Porschütz-Str.: Einbahnstraßenregelung	1s:q4:inwork 7757,14318 7735,14305
 #: osm_watch: way id="202157026" version="11"
 #: osm_watch: way id="202157023" version="9"
 #: osm_watch: way id="1051153667" version="5"
-#: last_checked: 2026-11-23 vvv
+#: last_checked: 2026-12-02 (daf) vvv
 #: check_frequency: 60d vvv
 #: next_check: 2027-12-31 (Tsp, entwicklungsstadt, MoPo) vvv
 Marx-Engels-Forum: Umbauarbeiten, Sperrungen	2::inwork 10300,12587 10363,12535 10405,12462 10416,12394
@@ -5908,7 +5915,7 @@ Europaplatz: Baustelle, Fahrbahn wegen S-Bahn-Tunnelbau gesperrt	2::inwork 8102,
 # 
 #: XXX temporär oder dauerhaft gesperrt? vvv
 #: osm_watch: way id="4615233" version="9"
-#: last_checked: 2026-10-07 vvv
+#: last_checked: 2026-12-02 vvv
 #: check_frequency: 180d vvv
 (Güterbahnhof Greifswalder Str.): Brücke gesperrt	2 12602,15006 12649,14977
 (Güterbahnhof Greifswalder Str.): kann bei Veranstaltungen gesperrt sein	2:temp 12520,15057 12602,15006

@@ -7285,7 +7285,7 @@ Hauptstr. (Alt-Hohenschönhausen)	N 17418,16014 17474,15988 17495,15949 17516,158
 (Rhinstr./Marzahner Str. - Hauptstr.)	NN 17510,15789 17488,15766
 Köpenicker Chaussee	H 16374,9760 16432,9673 16791,9137 16831,9078 17067,8725 17105,8666
 Blockdammweg	H 17067,8725 17126,8750 17380,8858 17632,8856 17702,8855 17720,8854 17736,8850
-Blockdammweg	N 17754,8863 17762,8855 17904,8924 17972,8968
+Blockdammweg	N 17748,8844 17762,8855 17904,8924 17972,8968
 Blockdammweg	NN 17972,8968 17979,8967 17990,8963 18070,9022
 Hönower Wiesenweg	N 17856,8162 17793,8225 17753,8290 17707,8328 17652,8349 17617,8363 17588,8413 17581,8422 17554,8458 17533,8505 17521,8549 17515,8567 17497,8623 17468,8692 17449,8720 17443,8729 17416,8767 17380,8858 17335,8971 17308,9090 17282,9135
 (Hönower Wiesenweg - Betriebsbahnhof Rummelsburg)	N 17308,9090 17300,9135 17284,9198
@@ -7380,7 +7380,7 @@ Hegemeisterweg (Karlshorst)	NN 17803,8079 17987,7973 18287,7815 18325,7778 18382
 Hegemeisterweg (Karlshorst)	NN 18325,7778 18406,7760
 (Am Walde - Hegemeisterweg)	NN 17771,7880 17987,7973
 (Am Walde/Oskarstr. - Treskowallee)	NN 17771,7880 18038,7650 18056,7664 18267,7537
-Ehrlichstr.	H 18672,8238 18615,8269 18528,8331 18461,8377 18391,8425 18322,8470 18228,8537 18151,8589 18086,8634 18009,8687 17997,8695 17929,8742 17879,8773 17736,8850
+Ehrlichstr.	H 18672,8238 18615,8269 18528,8331 18461,8377 18391,8425 18322,8470 18228,8537 18151,8589 18086,8634 18009,8687 17997,8695 17929,8742 17879,8773 17748,8844 17736,8850
 Heiligenberger Str.	N 18266,8160 18328,8187 18351,8222 18461,8377 18557,8525
 Stühlinger Str.	N 18283,8273 18391,8425 18494,8569
 Wildensteiner Str.	N 18627,8475 18528,8331 18416,8163 18365,8094 18333,8059
@@ -11875,7 +11875,7 @@ Lauterplatz	NN 5810,7883 5707,7878
 # REMOVED (eingetragen) --- #: XXX Friedenauer Höhe (Privatstraße) -> im Amtsblatt, PLZ=12159, laut LOR PLZ=10827+12159
 # REMOVED (eingetragen) --- #: XXX Lauterplatz -> im Amtsblatt, PLZ=12159
 # REMOVED (eingetragen) --- #: XXX Hannah-Höch-Weg (evtl. ohne "h") -> laut Amtsblatt mit "h", bei DPAG ebenso, PLZ=12159
-#: last_checked: 2026-11-20 vvv
+#: last_checked: 2026-12-01 (mapillary) vvv
 #: check_frequency: 90d vvv
 #: next_check: 2027-06-30 (website the-friedenauer, entwicklungsstadt) vvv
 #: osm_watch: way id="1254710366" version="12"
@@ -16325,7 +16325,7 @@ Salzmannstr.	N 16847,10092 16855,10127 16887,10271 16941,10487
 #: XXX Benennung zu "Zum Betriebsbahnhof" geplant, evtl. auch mit entsprechender Ausschilderung (Berlin.coords.data-Eintrag!)
 #: by: http://www.berlin.de/b-intern.de/wb/landesverwaltungsamt/_assets/aufgabenbereiche/amtsblatt-archiv/abl-2017/abl_2017_43_4845_4908_online.pdf (Benennung von Wegen)
 #: osm_watch: way id="38776757" version="18"
-#: last_checked: 2026-11-11
+#: last_checked: 2026-12-02
 (Salzmannstr. - Betriebsbhf. Rummelsburg)	NN 16847,10092 16835,10052 16830,10030 16841,9997 16895,9922 16900,9861
 (Salzmannstr. - Zobtener Str.)	NN 16841,9997 16811,9937
 (Betriebsbhf. Rummelsburg - Am Kraatzgraben)	NN 16895,9922 16886,9982 16894,10003 16899,10020 16912,10054
@@ -16723,7 +16723,7 @@ Baikalstr.	N 17210,10350 17255,10510 17276,10617
 #: by: http://www.berlin.de/b-intern.de/wb/landesverwaltungsamt/_assets/aufgabenbereiche/amtsblatt-archiv/abl-2017/abl_2017_43_4845_4908_online.pdf (Benennung von Wegen)
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/pressemitteilungen/2019/pressemitteilung.861540.php (außerdem: Umgestaltung der Grünanlage, bis Ende 2021)
 #: osm_watch: way id="51230057" version="21"
-#: last_checked: 2026-11-11
+#: last_checked: 2026-12-02
 (entlang des Tränkegrabens)	NN 16900,9861 17005,9953 17041,9985 17078,10038 17138,10109 17156,10164
 # 
 #: by: http://www.berlin.de/ba-lichtenberg/presse/archiv/20110204.1135.329767.html
@@ -19857,6 +19857,7 @@ Ramlerstr. [entlang der Swinemünder Brücke]	N 9666,15739 9644,15780
 #: by: https://www.entwicklungsstadt.de/swinemuender-bruecke-in-gesundbrunnen-historisches-bauwerk-bekommt-einen-park/
 #: by: https://bvv-mitte.berlin.de/pi-r/vo020_r.asp?VOLFDNR=13932 (Bebauungsplan 1-125 "Swinemünder Brücke")
 #: by: https://www.entwicklungsstadt.de/hochhaus-plaene-am-bahnhof-gesundbrunnen-was-kommt-auf-die-nachbarschaft-zu/
+#: by: https://www.entwicklungsstadt.de/neues-quartier-fountain-am-gesundbrunnen-was-der-siegerentwurf-von-max-dudler-vorsieht/
 #: XXX Falls das Einkaufszentrum abgerissen wird: bleibt die Zufahrtsstraße? Bleibt die Zugangsmöglichkeit vom Bärbel-Bohley-Ring?
 #: last_checked: 2026-07-08
 #: check_frequency: 360d

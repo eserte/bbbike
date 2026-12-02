@@ -1035,6 +1035,7 @@ Kreuzbergstr. Richtung Westen vor Großbeerenstr.	CS; 9082,9338 8970,9323
 # 
 #: note: 2025-12-29 + 2026-03-15 noch nicht eingeschaltet gewesen vvv
 Stargarder Str. Richtung Osten vor Prenzlauer Allee	CS; 11682,15397 11852,15281
+#: note: am 2026-12-02 eingeschaltet, aber hat nur fehlerhaft funktioniert (Grünanzeige bei roter Ampel)
 Stargarder Str. Richtung Westen vor Pappelallee	CS; 11407,15595 11290,15669
 Stargarder Str. Richtung Westen vor Schönhauser Allee	CS; 11158,15739 11086,15772 10953,15787
 #: note: am 2026-08-11 eingeschaltet
@@ -2198,7 +2199,7 @@ bereits vor der Einmündung als "Neheimer Str." ausgeschildert	CP2; 1735,19045 1
 Lichtenberger Str. [Wohngebiet]: nicht ausgeschildert	CP2; 11947,12494 11867,12284
 # 
 #: next_check_id: FRIEDENAUERHOEHE-2024
-#: last_checked: 2026-11-20
+#: last_checked: 2026-12-01 (mapillary)
 #: check_frequency: 90d
 #: next_check: 2027-06-30
 Friedenauer Höhe: nicht ausgeschildert	CS 6293,7875 6260,7899 6132,7893 6131,7916 6011,7911 5810,7883

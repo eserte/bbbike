@@ -24,18 +24,6 @@ Dudenstr./Burgherrenstr.	F::inwork 9076,8783
 #: valid: 20261026-20261204
 Ruschestr.: Gegenverkehrsregelung	X::inwork::alternating 15886,12190
 # 
-#: next_check_id: BLOCKDAMMWEG-2026
-#: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=10210
-#: by: https://bvv-lichtenberg.berlin.de/pi-r/vo020_r.asp?VOLFDNR=10210 (neue URL)
-#: by: https://www.bahninfo-forum.de/read.php?9,767323,870470#msg-870470
-#: osm_watch: note 5033316 3
-#: XXX noch provisorisch, wird verstetigt --- in Zukunft wird der gesamte Knotenpunkt bis zur Blockdammweg-Rampe durch die Ampelanlage erfasst -> neue Ampelanlage prüfen, Koordinaten verschieben
-#: last_checked: 2026-10-15 (bahninfo-forum)
-#: check_frequency: 60d
-#: next_check: 2026-11-28 (bahninfo-forum + osm: fertig)
-provisorische Fußgängerampel	F::inwork 17720,8854
-# REMOVED --- #: next_check: 2026-10-05 (planb)
-# 
 #: next_check_id: STEGLITZERDAMM-2026
 #: last_checked: 2026-10-14 vvv
 #: check_frequency: 90d vvv
@@ -51,7 +39,7 @@ provisorische Fußgängerampel	F::inwork 17720,8854
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20260917 (Baustellenampel)
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mvreuhygbe2y (Bereich KGA)
 #: source_id: LMS-BR:422789/72 viz2021:13.469268,52.472618,18.09.2026,07:00 vizapi2026:962/2026 (Baustellenampel, 18.09.2026 bis 06.12.2026)
-#: source_id: planb2026:13.46990981,52.47294148,18.09.2026, ("Gegenverkehrsanlage (LZA)", bis 15.10.2026) (vorfristig inaktiv) (bis 01.12.2026)
+#: source_id: planb2026:13.46990981,52.47294148,18.09.2026, ("Gegenverkehrsanlage (LZA)", bis 15.10.2026) (vorfristig inaktiv) (bis 01.12.2026) (inaktiv)
 #: note: Gegenverkehrsregelung auf der Fahrbahn, betrifft den Hochbordradweg Richtung Osten nicht, Richtung Westen muss man entweder die Fahrbahn benutzen oder auf die gegenüberliegende Seite wechseln; Sperrung des Übergangs am Heidekampgraben, kann etwa 40m nordöstlich (hier mit Ampel) umfahren werden
 #: last_checked: 2026-11-27 (mapillary)
 #: next_check: 2026-12-06 (VIZ-Verkehrsmeldung)
@@ -159,7 +147,7 @@ Allee der Kosmonauten/Meeraner Str.	X::inwork 18382,13492
 #: source_id: LMS-BR:417487/72 viz2021:13.38351,52.53674,29.07.2026,07:00 vizapi2026:760/2026 (bis 16.10.2026) (bis 18.12.2026)
 #: source_id: planb2026:13.38382088,52.53641823,28.07.2026, ("Gegenverkehrsanlage (LZA)", bis 18.12.2026)
 #: note: Richtung Süden wird der Radverkehr mit Benutzungspflicht über den Bürgersteig (Charlottenburger Platten) geführt (etwa 120m)
-#: last_checked: 2026-11-13 (mapillary)
+#: last_checked: 2026-12-01 (mapillary)
 #: next_check: 2026-12-18 (planb + VIZ-Verkehrsmeldung)
 #: valid: -20261218
 Gärtnerstr./Feldstr.: Gegenverkehrsregelung	X::inwork::alternating 8953,14528
@@ -730,7 +718,7 @@ Schönhauser Allee/Kollwitzstr.: provisorische Ampel	F::inwork 10908,13978
 #: note: mittlerweile nur eine Ampel zwischen Weserstr. und Wiesenstr., etwa 45m nordöstlich der Weserstr.; Anforderungsampel
 #: note: Halteverbotsschilder bis 30.09.2025
 #: note: während der Sperrung Nov/Dez 2025 ausgeschaltet
-#: last_checked: 2026-11-15
+#: last_checked: 2026-12-02
 #: check_frequency: 120d
 #: next_check: 2027-12-31 (planb)
 Gürtelstr./Weserstr.	F::inwork 15016,11431
@@ -2121,6 +2109,7 @@ Etwa 40 Meter nördlich in der Straße der Pariser Kommune eine weitere Fußgängera
 #: XXX_prog für Radfahrer Richtung Norden nicht relevant
 #: XXX_prog: aus der Sewanstr. Rechtsabbiegeampel für alle
 	X 18631,10167
+#: note: die Radwegampel Richtung Norden zeigt früher Grün als die Autoampel
 	X 21124,11462
 	X 21199,12258
 	X 23993,14797
@@ -4044,8 +4033,10 @@ Parkhausausfahrt auf der westlichen Seite	X 11256,12647
 #: note: Anforderungsampel
 	F 18626,11742
 #: XXX_prog: auch relevant für Radfahrer auf der Straße Alt-Friedrichsfelde Richtung Westen
+#: note: Anforderungsampel beim Überqueren der Fahrbahn
 	F 20025,11747
 #: XXX_prog: auch relevant für Radfahrer auf der Straße Alt-Friedrichsfelde Richtung Westen
+#: note: Anforderungsampel beim Überqueren der Fahrbahn
 	F 19785,11760
 	X 21324,3691
 #: XXX_prog: nur relevant für Radfahrer Richtung Norden
@@ -4926,6 +4917,14 @@ Parkhausausfahrt auf der westlichen Seite	X 11256,12647
 #: historical_note: seit etwa Ende 2025/Anfang 2026
 #: note: Anforderung für Radfahrer aus der östlichen Eisenacher Str. sowie für die indirekt linksabbiegenden Radfahrer
 	X 22899,15073
+# 
+#: historical_note:  seit Nov 2026
+#: XXX_prog: zusammenhängende Ampelanlage vvv
+#: note: Anforderung für: Radfahrer vom Blockdammweg; für linksabbiegende Radfahrer (Blockdammweg -> Blockdammweg); für linksabbiegende Radfahrer (Ehrlichstr. -> Parkstadt Karlshorst)
+	X 17748,8844
+#: note: Anforderung für Radfahrer aus der Wandlitzstr.
+	X 17736,8850
+#: XXX_prog ^^^
 # 
 #: section ^^^
 ################################################################################
