@@ -13,16 +13,16 @@
 #: next_check: 2027-07-31
 Dudenstr./Burgherrenstr.	F::inwork 9076,8783
 # 
-#: by: https://bsky.app/profile/vizberlin.bsky.social/post/3myqy5lkrl72l
-#: by: https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreiewfriawkerrwesn2qusf33bocizcznykdeypfyrwqgidsslwbozm
-#: source_id: vizapi2026:1137/2026 (26.10.2026 bis 13.11.2026)
-#: source_id: LMS-BR:426544/72 viz2021:13.48513,52.51587,26.10.2026,08:00 vizapi2026:1137/2026 (bis 13.11.2026) (bis 27.11.2026) (bis 04.12.2026)
-#: source_id: planb2026:13.48461863,52.51375262,26.10.2026, ("Gegenverkehrsanlage (LZA)", bis 13.11.2026) (inaktiv) (bis 27.11.2026) (inaktiv)
-#: note: Laut Verkehrszeichenplan Richtung Norden Gehweg für Radfahrer frei; in beiden Richtungen Radfahrüberholverbot; Linksabbiegen vom Stasimuseum nicht erlaubt
-#: last_checked: 2026-11-15
-#: next_check: 2026-12-04 (VIZ-Verkehrsmeldung + ex-planb)
-#: valid: 20261026-20261204
-Ruschestr.: Gegenverkehrsregelung	X::inwork::alternating 15886,12190
+# REMOVED --- #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3myqy5lkrl72l
+# REMOVED --- #: by: https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreiewfriawkerrwesn2qusf33bocizcznykdeypfyrwqgidsslwbozm
+# REMOVED --- #: source_id: vizapi2026:1137/2026 (26.10.2026 bis 13.11.2026)
+# REMOVED --- #: source_id: LMS-BR:426544/72 viz2021:13.48513,52.51587,26.10.2026,08:00 vizapi2026:1137/2026 (bis 13.11.2026) (bis 27.11.2026) (bis 04.12.2026) (vorfristig inaktiv)
+# REMOVED --- #: source_id: planb2026:13.48461863,52.51375262,26.10.2026, ("Gegenverkehrsanlage (LZA)", bis 13.11.2026) (inaktiv) (bis 27.11.2026) (inaktiv)
+# REMOVED --- #: note: Laut Verkehrszeichenplan Richtung Norden Gehweg für Radfahrer frei; in beiden Richtungen Radfahrüberholverbot; Linksabbiegen vom Stasimuseum nicht erlaubt
+# REMOVED --- #: last_checked: 2026-11-15
+# REMOVED --- #: next_check: 2026-12-04 (ex-VIZ-Verkehrsmeldung + ex-planb)
+# REMOVED --- #: valid: 20261026-20261204
+# REMOVED --- Ruschestr.: Gegenverkehrsregelung	X::inwork::alternating 15886,12190
 # 
 #: next_check_id: STEGLITZERDAMM-2026
 #: last_checked: 2026-10-14 vvv
@@ -92,7 +92,7 @@ Hansastr./Feldtmannstr.: provisorische Ampel	X::inwork 16460,17214
 #: note: Richtung Norden möglicherweise provisorische Radspur an der Baustelle vorbei, Richtung Süden wird der Radverkehr über den Hochbord geleitet
 #: source_id: planb2026:13.43879761,52.51259219,03.08.2026, ("Sperrung einer Fahrtrichtung", 03.08.2026 bis 14.10.2026) (vorfristig inaktiv) (bis 21.12.2026)
 #: source_id: LMS-BR:419361/72 viz2021:13.43972,52.51393,13.08.2026,07:00 vizapi2026:830/2026 (bis 15.10.2026) (bis 20.10.2026) (bis 21.12.2026)
-#: last_checked: 2026-12-01
+#: last_checked: 2026-12-03
 #: check_frequency: 21d
 #: next_check: 2026-12-21 (VIZ-Verkehrsmeldung + planb)
 #: valid: -20261221
@@ -249,7 +249,7 @@ Sellerstr./Nordhafenbrücke: provisorische Fußgängerampel	F::inwork 7733,14570
 # REMOVED --- Luisenplatz/Charlottenburger Ufer: provisorische Fußgängerampel	F::inwork 3291,12721
 # 
 #: next_check_id: BEHREN-2026
-#: last_checked: 2026-11-23
+#: last_checked: 2026-12-03
 #: next_check: 2027-01-12
 #: valid: -20270112
 Friedrichstr./Behrenstr.	X::inwork  9373,12197
@@ -409,7 +409,7 @@ Müggelheimer Str./Straßenbahnhaltestelle	F::inwork 22216,4496
 #: also_indoor: traffic (ex-T,G)
 #: add_fragezeichen: Existiert die Gegenverkehrsregelung weiterhin?
 #: note: Zurzeit (April 2026) kann man als Radfahrer Richtung Südwesten weiterhin den Hochbordradweg oder optional die Fahrbahn mit Ampel benutzen
-#: last_checked: 2026-11-04 (traffic)
+#: last_checked: 2026-12-03 (traffic)
 #: check_frequency: 30d (traffic)
 #: next_check: 2026-12-18 (VIZ-Verkehrsmeldung)
 #: valid: -20261218

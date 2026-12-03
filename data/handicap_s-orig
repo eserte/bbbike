@@ -12,7 +12,7 @@
 # 
 #: next_check_id: STRDPARISERKOMMUNE-2026
 #: source_id[inactive]: bvg2024:240#HIM_FREETEXT_366164
-#: last_checked: 2026-12-01
+#: last_checked: 2026-12-03
 #: check_frequency: 21d
 #: next_check: 2026-12-21 (VIZ-Verkehrsmeldung)
 #: valid: -20261221
@@ -398,7 +398,7 @@ Güldenhofer Ufer: Bauarbeiten, Fahrbahn gesperrt	q4::inwork 16630,6800 16677,689
 #: source_id: planb2026:13.54992368,52.43804574,03.08.2026,06:00 ("Vollsperrung beider Fahrbahnen", Arndtstr. und Nipkowstr., bis 25.09.2026) (inaktiv)
 #: source_id: planb2026:13.54988628,52.43806477,07.09.2026,06:00 ("Vollsperrung beider Fahrbahnen", nur Arndtstr., bis 08.01.2027)
 #: add_fragezeichen: Bestehen die Sperrungen weiterhin? vvv
-#: last_checked: 2026-11-30 (traffic) vvv
+#: last_checked: 2026-12-03 (traffic) vvv
 #: check_frequency: 4d (traffic) vvv
 # REMOVED --- #: next_check: 2026-11-30 (Baustellenschild) vvv
 # REMOVED (see below) --- #: valid: -20261130 vvv
@@ -506,7 +506,7 @@ Kalkscheunenstr.: Bauarbeiten, Einbahnstraßenregelung	q4::inwork; 9385,13174 940
 # REMOVED --- An der Kommandantur: Gerüstbauarbeiten, Fahrbahn gesperrt	q4::inwork 9943,12364 9996,12372
 # 
 #: next_check_id: MAERKISCHESMUSEUM-2026
-#: last_checked: 2026-11-30
+#: last_checked: 2026-12-03
 #: check_frequency: 45d
 #: next_check: 2027-06-30 (entwicklungsstadt)
 Wallstr. (Mitte): Verschwenkung, Radverkehr wird abschnittsweise auf dem provisorisch asphaltierten Bürgersteig geführt	q2+::inwork 11160,12071 11111,12027 11054,11992
@@ -552,7 +552,7 @@ Wallstr. (Mitte): Verschwenkung, Radverkehr wird abschnittsweise auf dem proviso
 #: source_id: planb2026:13.41495893,52.51503983,09.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", westlich der Einmündung Rolandufer/Littenstr., bis 23.03.2027)
 #: osm_watch: way id="1545312631" version="1"
 #: XXX Waisentunnel: Neubau, geplante Einschränkungen (Rolandufer gesperrt (noch nicht gesperrt), Littenstr. Gehweg frei (bereits gesperrt)); am 2026-02-21 war die Littenstr. wieder frei; am 2026-03-28 die Fahrbahn der Littenstr. wieder gesperrt + Verengung am Rolandufer, mittlerweile kann man am Rolandufer gar nicht mehr passieren
-#: last_checked: 2026-11-26
+#: last_checked: 2026-12-03
 #: check_frequency: 30d
 #: next_check: 2030-12-31 (entwicklungsstadt)
 Littenstr.: Fahrbahn wegen Bauarbeiten gesperrt	q4::inwork 11139,12243 11155,12184
@@ -1113,16 +1113,16 @@ Friedrich-Krause-Ufer: Bauarbeiten, Engstelle, ggfs. Umwege	q2::inwork 7314,1459
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26857.pdf (Ende der Bauarbeiten für November 2026 geplant, auch an der Perleberger Brücke)
 #: by: https://www.entwicklungsstadt.de/perleberger-strasse-in-moabit-wann-die-dauerbaustelle-endlich-verschwinden-soll/ (bis Ende November 2026?)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-27314.pdf
-#: source_id: LMS-BR:325283/72 viz2021:13.34718,52.53079, vizapi2026:881/2026 (bis 05.11.2025) (inaktiv) (bis 25.09.2026) (bei vizapi2026 bis 30.09.2026) (bis 13.11.2026) (bis 04.12.2026)
+#: source_id: LMS-BR:325283/72 viz2021:13.34718,52.53079, vizapi2026:881/2026 (bis 05.11.2025) (inaktiv) (bis 25.09.2026) (bei vizapi2026 bis 30.09.2026) (bis 13.11.2026) (bis 04.12.2026) (bis 18.12.2026)
 #: source_id[inactive]: bvg2024:m27#HIM_FREETEXT_302033 (zwischenzeitlich mehrmals entfernt)
 #: source_id: bvg2024:m27#db4ac361-e96f-419c-ae3d-4b8cc4d7ba11
 #: source_id: bvg2024:m27#HIM_FREETEXT_348335
 #: osm_watch: way id="1392961223" version="7"
-#: osm_watch: note 5390781 1
+#: osm_watch: note 5390781 2
 #: also_indoor: traffic (T[basemap],re-G[later],re-W,re-H)
-#: last_checked: 2026-11-21 (traffic)
+#: last_checked: 2026-12-03 (traffic)
 #: check_frequency: 14d (traffic)
-#: next_check: 2026-12-04 (VIZ-Verkehrsmeldung)
+#: next_check: 2026-12-18 (VIZ-Verkehrsmeldung)
 # REMOVED --- #: next_check: 2026-11-30 (pardok)
 Perleberger Str.: provisorischer benutzungspflichtiger Radweg auf einem engen Bürgersteig	q1-::inwork; 6230,13596 6366,13716 6493,13822 6646,13951
 # REMOVED (hier nicht mehr) --- Perleberger Str.: provisorischer benutzungspflichtiger Radweg auf einem engen Bürgersteig	q1-::inwork; 6646,13951 6730,14021 6818,14102 6992,14251

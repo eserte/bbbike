@@ -13175,7 +13175,7 @@ Seelower Str.	N 10778,16485 10754,16305 10739,16146 10729,16042
 Gotlandstr.	N 10778,16485 10793,16636 10798,16769
 Tegnerstr.	N 10699,16492 10708,16579
 Wichertstr.	NH 10982,16121 11214,16043 11307,15995 11445,15920 11567,15842 11736,15727 11941,15586
-Grellstr.	NH 11941,15586 12245,15380 12325,15328 12417,15272 12704,15105
+Grellstr.	NH 11941,15586 12054,15509 12245,15380 12325,15328 12417,15272 12704,15105
 Preußstr.	N 12325,15328 12367,15396
 Oranienplatz	NN 11264,10804 11227,10821
 Oranienplatz	NN 11275,10723 11253,10778 11227,10821
@@ -19858,6 +19858,7 @@ Ramlerstr. [entlang der Swinemünder Brücke]	N 9666,15739 9644,15780
 #: by: https://bvv-mitte.berlin.de/pi-r/vo020_r.asp?VOLFDNR=13932 (Bebauungsplan 1-125 "Swinemünder Brücke")
 #: by: https://www.entwicklungsstadt.de/hochhaus-plaene-am-bahnhof-gesundbrunnen-was-kommt-auf-die-nachbarschaft-zu/
 #: by: https://www.entwicklungsstadt.de/neues-quartier-fountain-am-gesundbrunnen-was-der-siegerentwurf-von-max-dudler-vorsieht/
+#: by: https://www.berlin.de/ba-mitte/aktuelles/pressemitteilungen/2026/pressemitteilung.1746994.php (Bebauungsplan "Swinemünder Brücke" 1-125)
 #: XXX Falls das Einkaufszentrum abgerissen wird: bleibt die Zufahrtsstraße? Bleibt die Zugangsmöglichkeit vom Bärbel-Bohley-Ring?
 #: last_checked: 2026-07-08
 #: check_frequency: 360d
@@ -20222,7 +20223,7 @@ Kleine Markusstr.	N 12059,12172 11958,12195 11937,12127
 #: by: https://berliner-abendblatt.de/berlin-news/strasse-wird-nach-schauspielerin-inge-meysel-benannt-id226034
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2023_40_3909_3968_online.pdf (Benennung: Inge-Meysel-Straße)
 #: XXX Benennung nach Inge Meysel; laut DPAG 12/2023: Inge-Meysel-Str., PLZ=10243 vvv
-#: last_checked: 2026-12-01 vvv
+#: last_checked: 2026-12-03 vvv
 #: check_frequency: 90d vvv
 (Zufahrt Str. d. Pariser Kommune)	N 12577,11804 12617,11888 12648,11953
 (Zufahrt Franz-Mehring-Platz)	N 12648,11953 12691,12042 12735,12131

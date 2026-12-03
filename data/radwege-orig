@@ -1463,6 +1463,7 @@ Busspur ist nicht für Radfahrer freigegeben	RW2; 14196,9749 14181,9729 14089,961
 #: by: https://www.entwicklungsstadt.de/elsenbruecke-in-treptow-und-die-a100-gibt-es-bald-zwei-autobruecken-ueber-die-spree/
 #: by: https://www.entwicklungsstadt.de/abrisse-kosten-und-zeitplan-wie-steht-es-um-die-a100-verlaengerung/
 #: by: https://www.entwicklungsstadt.de/a100-nach-der-wahl-weiterbauen-oder-am-treptower-park-stoppen/
+#: by: https://www.entwicklungsstadt.de/20-000-schrauben-im-check-neue-einschraenkungen-auf-der-elsenbruecke/
 #: also_indoor: url https://www.berlin.de/sen/uvk/verkehr/infrastruktur/brueckenbau/elsenbruecke/
 #: source_id: 2147343116 (inaktiv)
 #: source_id: 2147345952 (Leitungsarbeiten, 2+1 Fahrspuren; Radfahrer Richtung Südwesten werden auf dem Gehweg geführt; bis 6.7.2020 --- mittlerweile beendet) (inaktiv)
@@ -2504,7 +2505,7 @@ Busspur ist immer gültig	RW5; 10376,11879 10391,11898 10423,11936 10460,11979 10
 #: source_id: viz2021:13.40582,52.51402,19.08.2024,07:42 (bis 25.11.2024) (bereits am nächsten Tag inaktiv)
 #: source_id: planb2026:13.40538641,52.51376419,05.11.2024, ("Sicherung gemäß Vz.-plan", bis 31.12.2029)
 #: XXX Mühlendammbrücke: geplanter Neubau --- wird es zu Einschränkungen für den Radverkehr kommen? Was ist mit dem Uferweg? Wie wird sich der geplante Umleitungsverkehr für Lkw in der Rathausstraße auswirken?
-#: last_checked: 2026-11-26 vvv
+#: last_checked: 2026-12-03 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2029-12-31 (planb + ex-VIZ-Verkehrsmeldung) vvv
 #: historical_note: früher: Busspur gilt Mo-Fr 7-19 Uhr, dann: Busspur ist immer gültig,	RW5;
@@ -2969,10 +2970,10 @@ Grünbeschichtung	RW4; 11941,15586 11736,15727
 Grünbeschichtung	RW3; 11736,15727 11567,15842 11445,15920 11307,15995 11214,16043 10982,16121
 # 
 #: note: Grellstr., Richtung Westen
-stellenweise Grünbeschichtung	RW4; 12704,15105 12417,15272 12325,15328 12245,15380 11941,15586
+stellenweise Grünbeschichtung	RW4; 12704,15105 12417,15272 12325,15328 12245,15380 12054,15509 11941,15586
 #: note: Grellstr., Richtung Osten
 #: note: der grün eingefärbte Asphalt ist kaum zu erkennen
-Grünbeschichtung bzw. grüner Asphalt, Radspur teilweise hinter den parkenden Autos	RW4; 11941,15586 12245,15380 12325,15328 12417,15272 12704,15105
+Grünbeschichtung bzw. grüner Asphalt, Radspur teilweise hinter den parkenden Autos	RW4; 11941,15586 12054,15509 12245,15380 12325,15328 12417,15272 12704,15105
 # 
 #: note: Storkower Str., Richtung Südosten
 Bushaltestelle, stellenweise Grünbeschichtung	RW3; 12704,15105 12807,15045
@@ -9543,14 +9544,14 @@ Leitboys	RW4; 9254,6542 9249,6642
 #: source_id: viz2021:13.385297,52.44832,17.06.2024,07:00 (bis 17.07.2024, Gesamtbaumaßnahme bis Ende Juli 2024) (inaktiv)
 #: source_id: viz2021:13.385351,52.448083,27.06.2024,10:00 (bis 17.07.2024, Gesamtbaumaßnahme bis Ende Juli 2024) (inaktiv)
 #: source_id: LMS-BR:347435/72 viz2021:13.38458,52.45267,23.09.2024,17:00 viz2021:13.38458,52.45267, (bis 01.11.2024) (bis 31.12.2025) (bis 26.06.2026) (inaktiv)
-#: source_id: LMS-BR:415838/72 viz2021:13.38457,52.45276, (bis 15.10.2026) (bis 11.12.2026)
+#: source_id: LMS-BR:415838/72 viz2021:13.38457,52.45276, vizapi2026:675/2026 (bis 15.10.2026) (bis 11.12.2026) (vorfristig inaktiv)
 #: source_id: planb2026:13.38429327,52.45349575,02.02.2022, ("Sicherung gemäß Vz.-plan", bis 11.12.2026)
 #: XXX Wird es hier auch eine permanente Radspur geben?
 #: priority: #B
 #: last_checked: 2026-11-04 vvv
 #: check_frequency: 120d vvv
-#: next_check: 2026-12-11 (VIZ-Verkehrsmeldung + planb) vvv
-#: osm_watch: way id="4526218" version="32"
+#: next_check: 2026-12-11 (ex-VIZ-Verkehrsmeldung + planb) vvv
+#: osm_watch: way id="4526218" version="33"
 #: historical_note: früher (bis 2026?) provisorischer Radweg (ohne Benutzungspflicht) auf dem Bürgersteig
 provisorische Radspur	RW4; 9206,5193 9196,5272 9188,5333 9176,5413
 provisorische Radwegführung auf dem Bürgersteig	RW2; 9176,5413 9161,5535

@@ -4153,14 +4153,14 @@ Schwingtor	BNP:5::trailer=10 9291,13952
 #: by: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2026/pressemitteilung.1746839.php ("... Brücke umgehend vollgesperrt")
 #: also_indoor: url https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/brueckenbau/fuerst-bismarck-steg/
 #: XXX Neubau geplant
-#: osm_watch: way id="25722363" version="11"
+#: osm_watch: way id="25722363" version="12"
 #: last_checked: 2026-12-02 (BA-Pressemitteilung)
 #: check_frequency: 120d
 # REMOVED --- #: next_check: 2026-03-15 (SenMVKU website)
 Fürst-Bismarck-Steg: gesperrt	2::inwork 3879,22574 3907,22560
 # 
 #: next_check_id: UDL-2026
-#: traffic_note: Ausweichverkehr nun in der Oberwallstr. zwischen Französische Str. und Unter den Linden
+#: traffic_note: Ausweichverkehr nun in der Oberwallstr. zwischen Französische Str. und Unter den Linden sowie Schinkelplatz
 #: last_checked: 2026-12-01 vvv
 #: check_frequency: 60d vvv
 #: next_check: 2027-08-13 vvv
@@ -4174,7 +4174,7 @@ Bebelplatz: Sperrung vor Unter den Linden	2::inwork 9702,12307 9713,12392
 #: last_checked ^^^
 # 
 #: next_check_id: WAISENTUNNEL-2026
-#: last_checked: 2026-11-30
+#: last_checked: 2026-12-03
 #: check_frequency: 30d
 #: next_check: 2030-12-31 (entwicklungsstadt)
 Rolandufer: Fahrbahn und Bürgersteige wegen Bauarbeiten gesperrt	2::inwork 11155,12184 11278,12185
@@ -4331,6 +4331,7 @@ Fennstr.: im Baustellenbereich Überqueren nicht möglich	3nocross::inwork 7480,14
 #: by: https://www.tagesspiegel.de/berlin/bezirke/friedrichshain-kreuzberg/nach-ultimatum-von-aktivisten-in-berlin-unbekannte-beschadigen-brucken-absperrung-am-gorlitzer-park-16201810.html
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-27256.pdf
 #: by: https://www.entwicklungsstadt.de/goerlitzer-bruecken-neue-details-zur-sanierung-und-moeglichen-wiedereroeffnung/
+#: by: https://www.entwicklungsstadt.de/goerlitzer-bruecken-bleiben-dicht-bringt-ein-runder-tisch-die-wende/
 #: osm_watch: note 5278957 5
 #: osm_watch: way id="24042478" version="22"
 #: alias: Görlitzer Bahnbrücken
@@ -4619,7 +4620,7 @@ Hedwig-Porschütz-Str.: Einbahnstraßenregelung	1s:q4:inwork 7757,14318 7735,14305
 #: osm_watch: way id="202157026" version="11"
 #: osm_watch: way id="202157023" version="9"
 #: osm_watch: way id="1051153667" version="5"
-#: last_checked: 2026-12-02 (daf) vvv
+#: last_checked: 2026-12-03 vvv
 #: check_frequency: 60d vvv
 #: next_check: 2027-12-31 (Tsp, entwicklungsstadt, MoPo) vvv
 Marx-Engels-Forum: Umbauarbeiten, Sperrungen	2::inwork 10300,12587 10363,12535 10405,12462 10416,12394
@@ -4818,7 +4819,7 @@ Frank-Schweitzer-Str.: unterhalb des Marzahner Knotens gesperrt	2::inwork 19414,
 #: osm_watch: way id="4612427" version="23"
 #: source_id: planb2026:13.41545231,52.51320684,25.03.2024, ("Sicherung gemäß Vz.-plan", bis 31.12.2027)
 #: also_indoor: traffic (G,W)
-#: last_checked: 2026-11-30
+#: last_checked: 2026-12-03
 #: check_frequency: 45d
 #: next_check: 2027-12-31 (planb)
 # ACTIVATE_LATER --- #: next_check: 2028-07-31 (entwicklungsstadt)
@@ -5212,7 +5213,7 @@ Mittelheide: umgefallene Baumstämme	2 24356,7644 24275,7550
 #: by: https://www.entwicklungsstadt.de/bernhard-lichtenberg-haus-am-bebelplatz-neubau-zeigt-seine-fassade/
 #: osm_watch: way id="28120501" version="15"
 #: source_id: planb2026:13.39547991,52.51516663,27.04.2020, ("Sicherung nach Regelplan", nur die Straße "Hinter der Katholischen Kirche", bis 28.02.2027)
-#: last_checked: 2026-11-10 (daf)
+#: last_checked: 2026-12-03
 #: check_frequency: 30d
 #: next_check: 2027-02-28 (planb)
 Hedwigskathedrale: Durchgang wegen Bauarbeiten gesperrt	2::inwork 9808,12182 9775,12178 9771,12190 9747,12205 9755,12144
@@ -5528,7 +5529,7 @@ Gleisdreieckpark: Querverbindung unter Hochbahnviadukt wegen Bauarbeiten gesperr
 #: by: https://www.entwicklungsstadt.de/molkenmarkt-in-berlin-bauplaene-millionenbudget-und-zeitplan-bis-2034/
 #: by: https://www.entwicklungsstadt.de/molkenmarkt-in-berlin-534-mio-euro-fuer-planung-und-noch-keine-einzige-wohnung/
 #: XXX evtl. wird hier wieder ein Gehweg entstehen, aber ohne Überquerungsmöglichkeit an der künftigen Straße "Molkenmarkt"; im B-Plan 1-14-1 weiterhin als "Fußgängerbereich" enthalten
-#: last_checked: 2026-11-26
+#: last_checked: 2026-12-03
 #: check_frequency: 180d
 # REMOVED --- #: check_frequency: 90d
 (Molkenmarkt - Parochialstr.): wegen Bauarbeiten komplett eingezäunt und gesperrt	2::inwork 10746,12364 10831,12371
@@ -5537,7 +5538,7 @@ Gleisdreieckpark: Querverbindung unter Hochbahnviadukt wegen Bauarbeiten gesperr
 # 
 #: next_check_id: MOLKENMARKT-2021
 # REMOVED (wird nicht mehr aktualisiert) --- #: also_indoor: webcam https://molkenmarkt02.hi-res-cam.com/
-#: last_checked: 2026-11-26
+#: last_checked: 2026-12-03
 #: check_frequency: 60d
 Jüdenstr.: zwischen Grunerstr. und Parochialstr. komplett gesperrt	2::inwork 10783,12502 10807,12451 10831,12371
 # 
