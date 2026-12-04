@@ -780,6 +780,7 @@
 				    "\\|https://az-lichtenrade.de/aktuelle-informationen-zum-umbau-der-bahnhofstrasse/"
 				    "\\|https://www.berlin.de/ba-neukoelln/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/strassen-und-verwaltung/strassenneubau/artikel.274070.php"
 				    "\\|https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/artikel.205944.php"
+				    "\\|https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/tiefbau/aktuelle-bauvorhaben-des-strassen-und-gruenflaechenamts-118918.php"
 				    "\\|https://www.ls.brandenburg.de/ls/de/service/oeffentliche-bekanntmachungen/"
 				    "\\)") url))
       (setq url (concat url "?date=" (format-time-string "%Y%m%d"))))
