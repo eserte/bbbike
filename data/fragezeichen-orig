@@ -1358,7 +1358,7 @@ Fürstenwalder Allee: Einrichten einer Radverkehrsanlage	?::projected; 31139,3497
 #: by: https://api.fixmyberlin.de/api/plannings/99
 #: by: https://www.berliner-woche.de/schmoeckwitz/c-bauen/ersatzneubau-der-fussgaengerbruecke-schmoeckwitzwerder-ist-ende-2022-fertig_a303018 (neue Brücke entsteht 7m östlich der bestehenden; Rampen)
 # REMOVED (404, siehe alternative URL) --- #: by: http://www.infravelo.de/projekt/schmoeckwitzwerder-2/ (bis 4. Quartal 2022) (mittlerweile: 2. Quartal 2023 - 4. Quartal 2023) (mittlerweile: Vorgesehen -> in Planung)
-#: by: http://www.infravelo.de/projekt/schmoeckwitzwerder/ (3. Quartal 2023 - 4. Quartal 2023) (3. Quartal 2024 - 4. Quartal 2024) (3. Quartal 2025 - 4. Quartal 2025) (3. Quartal 2026 - 4. Quartal 2026)
+#: by: http://www.infravelo.de/projekt/schmoeckwitzwerder/ (3. Quartal 2023 - 4. Quartal 2023) (3. Quartal 2024 - 4. Quartal 2024) (3. Quartal 2025 - 4. Quartal 2025) (3. Quartal 2026 - 4. Quartal 2026) (1. Quartal 2027 - 4. Quartal 2027)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/S18-27501.pdf (Erwähnung)
 #: by: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2022/pressemitteilung.1191047.php (neue Brücke wird am 30.03.2022 eingehoben; Ende der Gesamtbaumaßnahme: 4. Quartal 2022)
 #: by: https://www.berlin.de/sen/uvk/verkehr/infrastruktur/brueckenbau/schmoeckwitzwerder/
@@ -1375,8 +1375,8 @@ Fürstenwalder Allee: Einrichten einer Radverkehrsanlage	?::projected; 31139,3497
 #: osm_watch: way id="1453397896" version="1"
 #: last_checked: 2024-10-16 (mapillary) vvv
 # REMOVED --- #: check_frequency: 360d vvv
-#: check_frequency: 720d vvv
-#: next_check: 2026-12-31 (infravelo) vvv
+#: check_frequency: 900d vvv
+#: next_check: 2027-12-31 (infravelo) vvv
 Schmöckwitzwerder Nord - Brücke: Verbesserung der Befahrbarkeit	?::inwork 30390,-3443 30439,-3371 30473,-3290
 # REMOVED --- Fuß- und Radverkehrsbrücke Schmöckwitzwerder: genaue Lage, vermutlich asphaltiert	? 30526,-3168 30535,-3148 30558,-3053 30588,-3000
 # REMOVED (-> gesperrt-orig) --- #: osm_watch: way id="883242877" version="2" --- Schmöckwitzwerdersteg: wann wird die alte Brücke gesperrt und demontiert?	? 30534,-3105 30546,-3072
@@ -2063,12 +2063,12 @@ Heerstr.: Verbesserung des Radwegs geplant? ("neuer breiterer Gehweg")	?::projec
 #: osm_watch: way id="967256183" version="11"
 #: source_id: planb2026:13.14026194,52.52481768,20.07.2026, ("Sicherung gemäß Vz.-plan", bis 28.08.2026) (bis 16.10.2026) (inaktiv) (bis 09.11.2026) (bis 04.12.2026)
 #: source_id: planb2026:13.13703101,52.52566616,20.04.2026,07:00 ("Fahrbahneinengung", bis 30.09.2026) (inaktiv)
-#: source_id: LMS-BR:416792/72 viz2021:13.13957,52.52499,23.07.2026,07:00 vizapi2026:737/2026 (bis 28.08.2026) (inaktiv) (bis 16.10.2026) (bis 09.11.2026) (bis 04.12.2026)
+#: source_id: LMS-BR:416792/72 viz2021:13.13957,52.52499,23.07.2026,07:00 vizapi2026:737/2026 (bis 28.08.2026) (inaktiv) (bis 16.10.2026) (bis 09.11.2026) (bis 04.12.2026) (bis 18.12.2026)
 #: source_id: LMS-BR:428182/72 viz2021:13.13957,52.52499,12.11.2026,08:00 (bis 04.12.2026) (vorfristig inaktiv)
 #: last_checked: 2025-07-05
 # REMOVED --- #: check_frequency: 360d
 # REMOVED --- #: check_frequency: 180d
-#: next_check: 2026-12-04 (VIZ-Verkehrsmeldung + planb)
+#: next_check: 2026-12-18 (VIZ-Verkehrsmeldung)
 Heerstr.: evtl. Sanierung des Radwegs? Beidseitig	?::projected -7294,12833 -7344,12854 -7600,12934 -7716,12970 -8040,13077 -8050,13080 -8313,13167 -8384,13191 -8437,13208 -8784,13321 -8892,13351 -9005,13354
 # 
 # REMOVED (mit RW1 und Kommentar markiert) --- Heerstr.: Nebenfahrbahnen mit aufnehmen	? -3692,11681 -3708,11686 -3820,11721 -4033,11786 -4078,11800
@@ -2415,14 +2415,14 @@ Buckower Damm: ein Zweirichtungsradweg soll entstehen	?::projected 12939,1469 12
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mudzxmj74e26
 #: by: https://www.entwicklungsstadt.de/weniger-parkplaetze-bessere-radwege-koepenicker-strasse-veraendert-sich/
 #: osm_watch: note 5125171 4
-#: source_id: planb2026:13.44149207,52.50131282,17.08.2026, ("Sicherung gemäß Vz.-plan", bis 26.10.2026) (bis 21.12.2026)
+#: source_id: planb2026:13.44149207,52.50131282,17.08.2026, ("Sicherung gemäß Vz.-plan", bis 26.10.2026) (bis 21.12.2026) (vorfristig inaktiv)
 #: source_id: vizapi2026:853/2026 (bis 31.12.2026) (bis 26.10.2026)
-#: source_id[inactive]: bvg2024:165#HIM_FREETEXT_357977 (Umleitung via Wrangelstr. ab 31.08.2026, zwischenzeitlich 2x entfernt)
+#: source_id: bvg2024:165#HIM_FREETEXT_357977 (Umleitung via Wrangelstr. ab 31.08.2026, zwischenzeitlich 2x entfernt)
 #: source_id[inactive]: bvg2024:140#HIM_FREETEXT_357976 (ab 31.08.2026)
 #: XXX Umleitung des Busverkehrs über die Wrangelstr. -> wird es hier eine Einbahnstraßenregelung geben (-> vermutlich nicht; allerdings werden gerade noch provisorische Bushaltestellen (2x?) gebaut)? Außerdem: es sieht so aus, als ob es eine provisorische Überfahrt zwischen Engeldamm und Bethaniendamm geben könnte -> wurde am 2026-08-20 asphaltiert.
 #: last_checked: 2026-12-01
 #: check_frequency: 45d
-#: next_check: 2026-12-21 (planb, infravelo, VIZ-Verkehrsmeldung)
+#: next_check: 2026-12-21 (ex-planb, infravelo, VIZ-Verkehrsmeldung)
 Köpenicker Str.: Umbau der Radfahrstreifen (Protektion, Verbreiterung)	?::inwork 12060,11323 12124,11280 12314,11152 12416,11084 12509,11025 12521,11016 12532,11008 12683,10896 12879,10750 12985,10665
 # REMOVED (hier möglicherweise nicht?) --- Köpenicker Str.: Umbau der Radfahrstreifen (Protektion, Verbreiterung)	?::inwork 12985,10665 13028,10629
 # 
@@ -3564,6 +3564,7 @@ Buschwindröschenweg: wird diese Straße verkehrsberuhigt sein? wird es wie im ben
 #: by: https://bvv-treptow-koepenick.berlin.de/pi-r/vo020_r.asp?VOLFDNR=8112 (Antrag (Radspur Elsenstr. zur Busspur machen))
 #: by: https://www.tagesspiegel.de/berlin/kein-baustart-mehr-in-diesem-jahrzehnt-bund-stuft-prioritat-fur-a100-verlangerung-herunter-14352350.html
 #: by: https://entwicklungsstadt.de/a100-weiterbau-verschoben-neue-prioritaeten-im-bundesverkehrsplan-veraendern-die-debatte/
+#: by: https://www.tagesspiegel.de/berlin/drei-meter-breit-und-perfekt-asphaltiert-autobahn-gmbh-beschert-berlin-einen-premium-radweg-16358836.html
 #: by: https://entwicklungsstadt.de/kritik-zustimmung-zweifel-berliner-parteien-streiten-ueber-a100-entscheidung/
 #: source_id: viz2021:13.460605,52.471641,09.08.2024,07:00 (Bauarbeiten in der Sonnenallee, bis 27.09.2024) (bis 18.10.2024) (bis 29.11.2024) (bis 20.12.2024) (bis 28.02.2025) (inaktiv)
 #: source_id: viz2021:13.460292,52.47175,05.06.2025,07:00 (Installation einer Ampelanlage in der Sonnenallee, bis 13.06.2025) (inaktiv)
@@ -3576,9 +3577,7 @@ Buschwindröschenweg: wird diese Straße verkehrsberuhigt sein? wird es wie im ben
 #: XXX außerdem wird es auch einen Betriebsweg auf der östlichen Seite geben, aber das wird wohl eine Sackgasse sein
 #: last_checked: 2026-11-29
 #: check_frequency: 21d
-# REMOVED --- #: check_frequency: 30d
-# REMOVED --- #: next_check: 2026-10-16 (planb)
-# REMOVED (keine baldige Eröffnung zu erwarten) --- #: next_check: 2025-08-27 (rbb)
+#: next_check: 2026-12-09 (Entwurfsplanung)
 # REMOVED (übetragen nach strassen+gesperrt) --- Betriebsweg Kiefholzstr. - Beermannstr.: asphaltiert, noch nicht eröffnet	?::inwork 14139,8980 14173,9018 14136,9126 14130,9161 14120,9234 14103,9316 14131,9358 14124,9364
 Betriebsweg Beermannstr. - Am Treptower Park: noch nicht eröffnet, genaue Wegführung an der Beermannstr.?	?::inwork 14124,9364 14126,9375 14114,9384 14149,9546
 # 
@@ -8757,7 +8756,7 @@ Prenzlauer Promenade: Sanierung geplant, Richtung Norden wird es dann eine Radve
 # REMOVED (hier nicht) --- Zossener Str./Friesenstr.: werden diese Straßen verkehrsberuhigt?	? 9827,10051 9837,9856 9820,9718 9790,9528
 Zossener Str./Friesenstr.: Straßen werden verkehrsberuhigt (Herausnahme aus dem übergeordneten Straßennetz), Sperrung im Bereich der Bergmannstr.	? 9790,9528 9767,9386 9759,9307 9753,9252 9801,9241 9802,9163 9803,9062 9804,8963 9803,8890 9807,8682
 # 
-#: by: https://www.infravelo.de/projekt/stubenrauchstrasse/ (3. Quartal 2023 - 1. Quartal 2024) (2. Quartal 2024 - 4. Quartal 2024) (2. Quartal 2025 - 4. Quartal 2025) (kein Status mehr, Neuplanung erforderlich)
+#: by: https://www.infravelo.de/projekt/stubenrauchstrasse/ (3. Quartal 2023 - 1. Quartal 2024) (2. Quartal 2024 - 4. Quartal 2024) (2. Quartal 2025 - 4. Quartal 2025) (kein Status mehr, Neuplanung erforderlich) (Seite existiert nicht mehr, 404)
 #: note: früher das infravelo-Projekt "stubenrauchstrasse-1"
 #: by: https://www.infravelo.de/assets/PDFs/PE_RW_Verkehrszeichenplaene/Verkehrszeichenplan-Stubenrauchstrasse.pdf (überwiegend geschützte Radspuren, kurze Abschnitte zusammen mit Busspur) (Plan wurde nun von der infravelo-Seite entfernt)
 #: by: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2023/pressemitteilung.1342555.php (wird voerst nicht gebaut)
@@ -10123,10 +10122,16 @@ S-Bhf. Zehlendorf, Neubau der Eisenbahnüberführung: mögliche bauzeitliche Einsch
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2026/pressemitteilung.1702726.php
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/service-und-organisationseinheiten/klima-und-internationales/planungsstand-gartenstr-rudolfplatz-august-2026.pdf
 #: by: https://www.entwicklungsstadt.de/schwammstadt-am-rudolfplatz-wie-die-danneckerstrasse-gruener-werden-soll/
-#: last_checked: 2026-11-30
+#: last_checked: 2026-12-04
 #: check_frequency: 90d
 #: next_check: 2027-12-31 (BA-Seite)
 Rudolfstr.: beabsichtigte Teileinziehung	?::projected 13886,10939 14026,10869
+# 
+#: osm_watch: note 5663958 1
+#: osm_watch: way id="1487811953" version="1"
+#: last_checked: 2026-12-04
+#: check_frequency: 10d
+Corinthstr.: mögliche Radspuren?	? 14170,10675 14011,10812
 # 
 #: source_id: LS/223-K/26/114 (bis 21.08.2026) (bis 04.09.2026) (inaktiv)
 #: next_check: 2026-09-04
@@ -10359,14 +10364,14 @@ Stargarder Str./Lychener Str.: geplante Bauarbeiten, wird der Radverkehr betroff
 # 
 #: source_id: planb2026:13.42547527,52.55046499,13.11.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 18.12.2026)
 #: also_indoor: traffic (no-G[ex-constr-work ohne Sperrung],no-T,no-H,no-W)
-#: last_checked: 2026-12-01 (traffic)
+#: last_checked: 2026-12-04 (traffic)
 #: check_frequency: 4d (traffic)
 # REMOVED ---  #: next_check: 2026-11-13 (planb)
 Gudvanger Str./Krüger Str.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 11673,16003 11694,16034 11750,16116
 # 
 #: source_id: planb2026:13.44918849,52.47350022,16.11.2026, ("Vollsperrung beider Fahrbahnen", bis 14.04.2027)
 #: also_indoor: traffic (no-G,ex-T[toggles],no-W,no-H)
-#: last_checked: 2026-11-30 (traffic)
+#: last_checked: 2026-12-04 (traffic)
 #: check_frequency: 4d (traffic)
 # REMOVED --- #: next_check: 2026-11-16 (planb)
 Böhmische Str.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 13566,7649 13553,7594 13513,7532 13499,7505 13518,7477
@@ -10394,7 +10399,7 @@ Unter den Linden: Verfüllung des Straßenbahntunnels, Einschränkungen	? 9984,1242
 #: next_check_id: BORNITZ-2026
 #: by: https://www.radbezirk-lichtenberg.de/wp-content/uploads/2026/02/4.-Leuchtturmprojekte.pdf
 #: last_checked: 2026-11-28
-#: next_check: 2026-12-11 (planb: Ende der Bauarbeiten)
+#: next_check: 2027-01-08 (planb: Ende der Bauarbeiten)
 # REMOVED --- #: next_check: 2026-12-31
 Bornitzstr.: entsteht hier 2026 eine Fahrradstraße?	? 15563,12870 15643,12875 15747,12880 15950,12886
 # 
@@ -10435,10 +10440,11 @@ Gotlindestr.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 16859,
 # 
 #: source_id: planb2026:13.37358011,52.48770226,23.11.2026, ("Vollsperrung beider Fahrbahnen", bis 15.01.2027)
 #: also_indoor: traffic (none)
+#: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261204 (hier: nur für den Kfz-Verkehr gesperrt)
 #: XXX Sackgassenschilder bereits vorbereitet
 #: last_checked: 2026-12-02 (traffic)
-#: check_frequency: 4d (traffic)
-# REMOVED --- #: next_check: 2026-11-23 (planb)
+# REMOVED --- #: check_frequency: 4d (traffic)
+#: next_check: 2026-12-07 (VIZ)
 Monumentenstr./Kreuzbergstr.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 8480,9080 8389,9087 8180,9099
 # 
 #: source_id: planb2026:13.58021032,52.43890134,30.11.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 26.02.2027)
@@ -10917,6 +10923,7 @@ Hüfnerweg (Groß Glienicke): wurde die Straße bereits gebaut? genaue Lage, Qualit
 #: by: https://www.entwicklungsstadt.de/segelflieger-quartier-in-johannisthal-wohnungen-mieten-und-zeitplan/
 #: by: https://www.entwicklungsstadt.de/segelflieger-quartier-baustart-fuer-336-neue-wohnungen-in-johannisthal/
 #: by: https://www.berlin.de/sen/stadt/presse/pressemeldungen/pressemitteilung.1747437.php
+#: by: https://www.entwicklungsstadt.de/segelflieger-quartier-berlin-plant-vier-neue-freiraeume-ab-2029-wird-gebaut/
 #: osm_watch: way id="118127443" version="16"
 #: XXX Planstraßen A, B, C und D, ein Geh/Radweg in Verlängerung der Louis-Blériot-Str. sowie weitere Verbindungswege
 #: XXX nach früheren Plänen sollten hier Abramowitschallee und Gorissenstr. entstehen
@@ -11278,6 +11285,7 @@ II. Städtischer Friedhof Eythstraße: Teilfläche wird wegen eines Schulbaus aufge
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_21_1237_1304_online.pdf (Grundstücksnummerierungen)
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_35_2253_2272_online.pdf (Grundstücksnummerierungen)
 #: by: https://www.entwicklungsstadt.de/526-wohnungen-in-karlshorst-was-auf-der-grossbaustelle-bereits-fertig-ist/
+#: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_53_3801_3956_online.pdf (Grundstücksnummerierungen)
 #: XXX neue Straßen entstehen, Bebauungsplan XVII-50ab --- Gartenstadt Karlshorst II; fehlen alle in Berlin.coords.data; PLZ laut LOR: 10318
 #: last_checked: 2026-11-04 (architektur-urbanistik) vvv
 #: check_frequency: 60d vvv
@@ -14070,6 +14078,7 @@ Carola-Buhlmann-Str. (Neu Fahrland): neue Planstraße	? -13823,3324 -13602,3350
 # 
 #: by: https://www.uvp-verbund.de/trefferanzeige?docuuid=2e58121f-7ab5-4c58-a8ff-dbc76c9f2cf5 (Planfeststellungsverfahren)
 #: by: https://www.tagesspiegel.de/berlin/bezirke/spandau/berlins-60-millionen-euro-baustelle-freie-fahrt-fur-die-schiffe--bis-zur-nachsten-bauetappe-15260029.html
+#: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_53_3801_3956_online.pdf
 #: XXX außerdem wird es eine neue Straßenverbindung entlang des Ufers des Südhafens geben
 #: last_checked: 2026-03-05 (orthofotos)
 #: check_frequency: 1000d

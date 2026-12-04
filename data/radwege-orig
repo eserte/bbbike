@@ -386,7 +386,7 @@ asphaltiert	RW2; 13850,10612 13865,10606 13919,10583
 # REMOVED --- #: next_check_id: STRALAUER-2019 --- #: note: laut rbb bis 30.9.2022, allerdings ist hier von "ab Ehrenbergstr." die Rede --- #: note: mittlerweile ist die provisorische Radspur bis etwa 80m vor Bödikerstr. verlängert --- #: XXX hier wird ein asphaltierter Bürgersteigradweg entstehen --- #: last_checked: 2022-11-07 --- #: check_frequency: 7d --- #: next_check: 2022-12-16
 #: next_check_id: STRALAUER-2019
 #: XXX wird hier noch ein Radwegschild aufgestellt? vvv
-#: last_checked: 2026-11-30 vvv
+#: last_checked: 2026-12-04 vvv
 #: check_frequency: 30d vvv
 # REMOVED --- #: next_check: 2022-12-27
 #: historical_note: früher: Gehweg für Radfahrer frei, einige Schäden im Asphalt, RW1;
@@ -1492,7 +1492,7 @@ Busspur ist nicht für Radfahrer freigegeben	RW2; 14196,9749 14181,9729 14089,961
 #: XXX wann kommt die nächste Verkehrsumstellung? --- lese ich die SenMVKU-Seite richtig: erst ab dem 01.07.2026?
 #: note: während der Sperrung vom 9.-11.2.2024 war zumindest am Sa die östliche Radspur für Radfahrer in beiden Richtungen frei
 #: priority: #A
-#: last_checked: 2026-11-27 vvv
+#: last_checked: 2026-12-04 vvv
 #: check_frequency: 180d vvv
 # REMOVED (kein Endedatum mehr) --- #: next_check: 2028-12-31 (VIZ-Verkehrsmeldung) vvv
 geschützte Radspur	RW4; 14405,10027 14501,10169 14558,10264
@@ -3434,52 +3434,30 @@ grüne Längsstreifen	RW3; 12112,12861 12122,13029
 	RW3;RW3 13603,11538 13651,11731
 	RW4;RW4 14026,10869 14024,10861 14011,10812
 	RW1;RW1 14134,11272 14096,11134 14076,11057 14043,10928 14026,10869
+Verbundsteinpflaster	RW1; 14558,10264 14578,10321
 # 
 #: next_check_id: MARKGRAFENDAMM-2022
-#: next_check_id: BAB100-2022
-#: note: siehe auch das ehemalige Radfahrverbot in temp_blockings
-# XXX wiederherstellen: die ersten 20 Meter werden auf dem Gehweg geführt	RW3; 14558,10264 14608,10409
-# XXX wiederherstellen:	RW3; 14608,10409 14641,10552
-#: last_checked: 2026-11-27 vvv
-#: check_frequency: 14d vvv
+#: source_id: planb2026:13.46512046,52.49807953,11.03.2024,06:00 ("Fahrstreifen-Reduzierung", bis 29.01.2027)
+#: source_id: LMS-BR:327915/72 viz2021:13.46554,52.49875, (bis 11.02.2026) (bis 31.07.2026) (bis 31.10.2026) (bis 19.01.2027)
+#: historical_note: zwischenzeitlich während der Bauarbeiten 2022 - 2026: Radspur aufgehoben, teilweise Tempo 20 und Radfahrüberholverbot, RW0;
+#: historical_note: zwischenzeitlich (nach Eröffnung der A100) für einige Wochen Radfahrverbot, siehe auch temp_blockings
+#: last_checked: 2026-12-04 vvv
+#: check_frequency: 21d vvv
 #: next_check: 2027-01-29 (planb) vvv
-Radspur aufgehoben, teilweise Tempo 20 und Radfahrüberholverbot	RW0; 14558,10264 14608,10409
-provisorische geschützte Radspur	RW4; 14608,10409 14641,10552
+Radspur noch nicht wiederhergestellt	RW0; 14578,10321 14608,10409
+# ACTIVATE_LATER --- wiederherstellen:	RW3; 14578,10321 14608,10409
 #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
 # 
+#: historical_note: während der Bauarbeiten 2022 bis Anfang Dezember 2026: provisorische geschützte Radspur, RW4;
+	RW3; 14608,10409 14641,10552
 	RW3; 14641,10552 14675,10693 14671,10751
 	RW3; 14671,10751 14675,10693 14641,10552
-#: next_check_id: MARKGRAFENDAMM-2022
-#: by: https://www.deutsches-architekturforum.de/thread/11145-bauprojekte-im-rudolfkiez-friedrichshain/?postID=711261#post711261 (1. Bauvorhaben (nördl.); geplante Fertigstellung: Sommer 2025)
-#: by: https://www.deutsches-architekturforum.de/thread/11145-bauprojekte-im-rudolfkiez-friedrichshain/?postID=715160#post715160 (2. Bauvorhaben (südl.))
-#: by: https://www.dbs-invest.de/projekte/pool/markgrafendamm-berlin/ (2. Bauvorhaben: geplante Fertigstellung 03/2023)
-#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=10498 (FIZZ: Sperrung mindestens zwei Jahre, also 2024?)
-#: by: https://www.nd-aktuell.de/artikel/1173685.stadtentwicklung-the-fizz-in-berlin-zerstoert-ein-luxus-neubau-die-nachbarhaeuser.html (Baustopp)
-#: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2024_45_3355_3406_online.pdf (Grundstücksnummerierungen)
-#: by: https://www.entwicklungsstadt.de/friedrichshain-the-fizz-am-markgrafendamm-eroeffnet-im-fruehjahr-2026/
-#: by: https://www.entwicklungsstadt.de/the-fizz-in-friedrichshain-neubau-soll-noch-im-sommer-eroeffnen/
-#: by: https://www.entwicklungsstadt.de/bis-zu-1-675-euro-miete-was-steckt-hinter-dem-the-fizz-am-ostkreuz/
-#: by: https://www.entwicklungsstadt.de/the-fizz-in-friedrichshain-eroeffnet-350-studentenapartments-am-markgrafendamm/
-#: source_id: viz2021:13.46568,52.499,22.11.2021,12:01 (bis 28.02.2023) (inaktiv)
-#: source_id: viz2021:13.465194,52.498114,20.11.2021,11:55 (bis 31.03.2023) (bis 31.5.2023) (bis 31.7.2023) (bis 31.8.2023) (bis 30.09.2023) (inaktiv) (bis 15.12.2023) (bis 30.06.2024) (vorfristig inaktiv)
-#: source_id[inactive]: bvg2021:m43#BVG315176_0
-#: source_id[inactive]: bvg2024:m43#HIM_FREETEXT_222564
-#: source_id[inactive]: bvg2024:HIM_FREETEXT_247779
-#: source_id: viz2021:13.465013,52.498062,11.03.2024,07:00 (bis 11.02.2026) (inaktiv)
-#: source_id: LMS-BR:327915/72 viz2021:13.46554,52.49875, (bis 11.02.2026) (bis 31.07.2026) (bis 31.10.2026) (bis 19.01.2027)
-#: source_id: planb2026:13.46528593,52.49831993,01.02.2024,06:00 ("Fahrbahneinengung", bis 30.09.2026) (bis 30.11.2026) (bis 04.12.2026)
-#: source_id: planb2026:13.46512046,52.49807953,11.03.2024,06:00 ("Fahrstreifen-Reduzierung", bis 29.01.2027) (vorfristig inaktiv) (bis 29.01.2027)
-#: note: bei rbb nur bis 23.01.2024, mittlerweile vorfristig (wie bei VIZ) entfernt
-#: note: mittlerweile gibt es etwa 50m hinter der Corinthstr. wieder eine provisorische Radspur (für eine anderen Baustelle)
-#: last_checked: 2026-11-27
-#: check_frequency: 14d
-# REMOVED --- #: next_check: 2026-10-31 (Halteverbotsschilder)
-#: next_check: 2027-01-29 (planb)
-Radspur aufgehoben, teilweise Tempo 20 und Radfahrüberholverbot	RW0; 14641,10552 14608,10409 14558,10264
-#	RW3; 14641,10552 14608,10409
-#die letzten 20 Meter werden auf dem Gehweg geführt	RW3; 14608,10409 14558,10264
+#: historical_note: während der Bauarbeiten 2022 bis Anfang Dezember 2026: Radspur aufgehoben, teilweise Tempo 20 und Radfahrüberholverbot, RW0; 
+	RW3; 14641,10552 14608,10409
+	RW3; 14608,10409 14578,10321
+Verbundsteinpflaster	RW1; 14578,10321 14558,10264
 	RW3;RW2 14671,10751 14680,10837
 	RW3; 15261,10738 15163,10758 15081,10775 15004,10791 14927,10807 14904,10812
 	RW4; 14904,10812 14810,10832 14717,10855 14680,10837
@@ -4987,10 +4965,12 @@ Verbundsteinpflaster	RW2; -4647,12269 -4903,12055
 #: by: https://www.tagesspiegel.de/berlin/bezirke/spandau/mit-dem-fahrrad-durch-berlin-spandau-auf-diesen-sechs-strecken-werden-neue-radwege-geplant-15697183.html
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26599.pdf (Erwähnung, Länge 160m, Strecke ist aber 203m lang)
 #: by: https://www.tagesspiegel.de/berlin/bezirke/spandau/besserer-radverkehr-am-stadtrand-neue-angebote-neue-strecken-neue-ideen--das-fahrrad-update-fur-spandau-16105167.html
+#: by: https://www.infravelo.de/projekt/wilhelmstrasse/ (3. Quartal 2026 - 4. Quartal 2026)
 #: XXX Gehwegplatten sollen durch Asphalt ersetzt werden, Verbreiterung auf 2,5m
 #: last_checked: 2026-09-02
 #: check_frequency: 120d
-#: next_check: 2027-12-31 (pardok)
+#: next_check: 2026-12-31 (infravelo)
+# REMOVED --- #: next_check: 2027-12-31 (pardok)
 	RW1; -4351,12460 -4304,12562 -4239,12626
 	RW1; -4239,12626 -4180,12690 -4119,12763 -4063,12842 -4008,12916 -3967,12976 -3923,13060
 	RW1;RW1 2695,7082 2535,7257

@@ -36,15 +36,15 @@ Dudenstr./Burgherrenstr.	F::inwork 9076,8783
 #: check_frequency ^^^
 #: last_checked ^^^
 # 
-#: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20260917 (Baustellenampel)
-#: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mvreuhygbe2y (Bereich KGA)
-#: source_id: LMS-BR:422789/72 viz2021:13.469268,52.472618,18.09.2026,07:00 vizapi2026:962/2026 (Baustellenampel, 18.09.2026 bis 06.12.2026)
-#: source_id: planb2026:13.46990981,52.47294148,18.09.2026, ("Gegenverkehrsanlage (LZA)", bis 15.10.2026) (vorfristig inaktiv) (bis 01.12.2026) (inaktiv)
-#: note: Gegenverkehrsregelung auf der Fahrbahn, betrifft den Hochbordradweg Richtung Osten nicht, Richtung Westen muss man entweder die Fahrbahn benutzen oder auf die gegenüberliegende Seite wechseln; Sperrung des Übergangs am Heidekampgraben, kann etwa 40m nordöstlich (hier mit Ampel) umfahren werden
-#: last_checked: 2026-11-27 (mapillary)
-#: next_check: 2026-12-06 (VIZ-Verkehrsmeldung)
-#: valid: -20261206
-Dammweg/Heidekampgraben	X::inwork 14989,7574
+# REMOVED --- #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20260917 (Baustellenampel)
+# REMOVED --- #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mvreuhygbe2y (Bereich KGA)
+# REMOVED --- #: source_id: LMS-BR:422789/72 viz2021:13.469268,52.472618,18.09.2026,07:00 vizapi2026:962/2026 (Baustellenampel, 18.09.2026 bis 06.12.2026) (vorfristig inaktiv)
+# REMOVED --- #: source_id: planb2026:13.46990981,52.47294148,18.09.2026, ("Gegenverkehrsanlage (LZA)", bis 15.10.2026) (vorfristig inaktiv) (bis 01.12.2026) (inaktiv)
+# REMOVED --- #: note: Gegenverkehrsregelung auf der Fahrbahn, betrifft den Hochbordradweg Richtung Osten nicht, Richtung Westen muss man entweder die Fahrbahn benutzen oder auf die gegenüberliegende Seite wechseln; Sperrung des Übergangs am Heidekampgraben, kann etwa 40m nordöstlich (hier mit Ampel) umfahren werden
+# REMOVED --- #: last_checked: 2026-11-27 (mapillary)
+# REMOVED --- #: next_check: 2026-12-06 (VIZ-Verkehrsmeldung)
+# REMOVED --- #: valid: -20261206
+# REMOVED --- Dammweg/Heidekampgraben	X::inwork 14989,7574
 # 
 #: next_check_id: ERKNERFRIEDRICH-2026
 #: last_checked: 2026-09-17
@@ -162,7 +162,7 @@ Gärtnerstr./Feldstr.: Gegenverkehrsregelung	X::inwork::alternating 8953,14528
 # 
 #: source_id[inactive]: bvg2024:240#HIM_FREETEXT_347631
 #: source_id[inactive]: bvg2024:194#HIM_FREETEXT_347630
-#: source_id[inactive]: bvg2024:194#HIM_FREETEXT_348289 (zwischenzeitlich 4x entfernt)
+#: source_id: bvg2024:194#HIM_FREETEXT_348289 (zwischenzeitlich 4x entfernt)
 #: source_id: LMS-BR:415149/72 viz2021:13.4754,52.50199, vizapi2026:687/2026 (bis 16.12.2026)
 #: source_id: planb2026:13.47841638,52.50180555,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 16.12.2026) (vorfristig inaktiv)
 #: source_id: planb2026:13.47959962,52.50191162,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 16.12.2026)
