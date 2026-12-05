@@ -1972,7 +1972,7 @@ sub use_unique_matches_last_365d {
 	close $last_year_tempfile
 	    or main::status_message("Error while writing $last_year_tempfile: $!", 'die');
 
-	IPC::Run::run(['cat', "$last_year_tempfile", $this_year_matches], '|', [$^X, "$bbbike_rootdir/miscsrc/combine_streets.pl", "-"], '>', "$penalty_file~")
+	IPC::Run::run([$^X, "$bbbike_rootdir/miscsrc/dedup-bbd", "$last_year_tempfile", $this_year_matches], '|', [$^X, "$bbbike_rootdir/miscsrc/combine_streets.pl", "-"], '>', "$penalty_file~")
 		or main::status_message("Running combine_streets.pl failed", 'die');
 	rename "$penalty_file~", $penalty_file
 	    or main::status_message("Renaming to $penalty_file failed: $!", 'die');
