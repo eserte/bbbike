@@ -988,7 +988,13 @@ Poller	RW4; 7272,15582 7393,15476 7464,15409 7607,15282 7669,15227
 Poller	RW3; 7745,15160 7845,15066 7911,15008
 # REMOVED --- #: note: frühere Markierung auf dem Gehweg scheint verschwunden zu sein ---	RW0; 7845,15066 7911,15008
 # 
-für Radfahrer freigegebene Busspur gilt Mo-Sa 6-19 Uhr	RW1;RW1 7911,15008 7533,14702 7514,14687 7480,14660 7458,14643
+für Radfahrer freigegebene Busspur gilt Mo-Sa 6-19 Uhr	RW1;RW1 7911,15008 7573,14734
+#: next_check_id: FENN-2026
+#: last_checked: 2026-12-05
+#: check_frequency: 90d
+#: next_check: 2027-06-04 (planb + VIZ-Verkehrsmeldung)
+# ACTIVATE_LATER: für Radfahrer freigegebene Busspur gilt Mo-Sa 6-19 Uhr	RW1;RW1 7573,14734 7533,14702 7514,14687 7480,14660 7458,14643
+	RW8;RW2 7573,14734 7533,14702 7514,14687 7480,14660 7458,14643
 #: note: Busspur für Radfahrer nicht freigegeben, aber keine Radwegbenutzungspflicht
 	RW1; 7458,14643 7438,14627 7368,14573
 	RW1; 7368,14573 7180,14419
@@ -1094,17 +1100,9 @@ neu asphaltiert	RW2; 10883,15129 10884,15152
 Radspur, niedrige Protektion	RW4; 10884,15152 10886,15251
 asphaltiert	RW2; 10886,15251 10887,15287
 Radspur, niedrige Protektion	RW4; 10887,15287 10902,15422
-#: next_check_id: BUCHHOLZER-2026
-#: last_checked: 2026-11-14 (mapillary) vvv
-#: check_frequency: 60d vvv
-#: next_check: 2026-12-04 (VIZ-Verkehrsmeldung) vvv
-# ACTIVATE_LATER --- Radspur, niedrige Protektion	RW4; 10902,15422 10917,15525
-provisorische Radwegführung über Hochbord	RW2; 10902,15422 10917,15525
-# ACTIVATE_LATER --- Bushaltestelle	RW5; 10917,15525 10925,15581
-provisorische Radwegführung über Hochbord	RW2; 10917,15525 10925,15581
-#: next_check ^^^
-#: check_frequency ^^^
-#: last_checked ^^^
+#: historical_note: zwischenzeitlich wegen Baustelle (2026): provisorische Radwegführung über Hochbord, RW2;
+Radspur, niedrige Protektion	RW4; 10902,15422 10917,15525
+Bushaltestelle	RW5; 10917,15525 10925,15581
 Radspur, niedrige Protektion	RW4; 10925,15581 10941,15697
 #: historical_note: früher: Gehwegplatten, RW2;, zwischendurch bis etwa März 2026 wegen einer Hochbaustelle provisorische Führung über den Bürgersteig
 Radspur, niedrige Protektion	RW4; 10941,15697 10953,15787
@@ -1122,22 +1120,9 @@ neu asphaltiert	RW2; 10997,16280 10989,16197 10982,16121
 #: historical_note: früher (bis 2024) Hochbordradweg, neu asphaltiert, allerdings Mosaikpflaster an allen Auffahrten 
 #: note: an Kreuzungen grün-rot-grün beschichtet
 Radspur, niedrige Protektion	RW4; 10953,15787 10941,15697 10925,15581
-#: next_check_id: MILA-2026
-#: by: https://www.tagesspiegel.de/berlin/bezirke/pankow/dauersperrung-uber-hunderte-meter-millionen-radstreifen-in-der-schonhauser-allee-in-berlin-kaum-nutzbar-15484732.html
-# REMOVED --- #: XXX wegen Hochbaustelle noch nicht fertiggestellt; abschnittsweise wird es hier eine Bushaltestelle geben
-#: source_id: LMS-BR:402968/72 viz2021:13.4126,52.54523,26.03.2026,07:00 (bis 10.09.2026) (bis 22.09.2026) (bis 13.11.2026) (inaktiv) (bis 27.11.2026)
-#: source_id: planb2026:13.41257309,52.54443858,28.07.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 30.11.2026) (vorfristig inaktiv) (bis 27.09.2026) (vorfristig inaktiv)
-#: source_id: planb2026:13.41257309,52.54443858,02.10.2026, ("Fahrstreifen-Reduzierung", bis 13.11.2026) (vorfristig inaktiv) (bis 27.11.2026) (bis 06.12.2026)
 #: historical_note: früher (bis 2024) Hochbordradweg, neu asphaltiert
-#: last_checked: 2026-11-22 (mapillary) vvv
-#: check_frequency: 14d vvv
-#: next_check: 2026-12-06 (planb) vvv
-# # ACTIVATE_LATER --- Radspur, niedrige Protektion	RW4; 10925,15581 10917,15525 10902,15422
-provisorische Radwegführung über Hochbord	RW2; 10925,15581 10917,15525
-provisorische Radwegführung über Hochbord	RW2; 10917,15525 10902,15422
-#: next_check ^^^
-#: check_frequency ^^^
-#: last_checked ^^^
+#: historical_note: zwischenzeitlich (bis ca. Anfang Dez 2026): provisorische Radwegführung über Hochbord, RW2;
+Radspur, niedrige Protektion	RW4; 10925,15581 10917,15525 10902,15422
 #: historical_note: früher (bis 2024) Hochbordradweg, neu asphaltiert
 Radspur, niedrige Protektion	RW4; 10902,15422 10887,15287 10883,15251
 neu asphaltiert	RW1; 10883,15251 10883,15129
@@ -1523,7 +1508,7 @@ Fahrradschleuse	RW3; 7612,14325 7566,14404
 Radweg am Anfang nur aufgemalt, die letzten 110m etwas neueres Verbundsteinpflaster	RW1; 8057,14876 7960,14794 7829,14665
 #: next_check_id: NORDHAFENBRUECKE-2026
 #: source_id: LMS-BR:400640/72 viz2021:13.36314,52.53583,03.03.2026,05:00 (bis 03.03.2027)
-#: last_checked: 2026-10-21 vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2028-03-03 vvv
 #: XXX früher RW1;, nun Benutzungspflicht
@@ -4079,7 +4064,7 @@ neu asphaltiert	RW2;RW2 16720,6845 16747,6813 16805,6747
 holpriges und teilweise enges Verbundsteinpflaster, teilweise zugewachsen, Q2+	RW1;RW1 7368,14573 7314,14599 7167,14666 6940,14750 6847,14735 6572,14639 6288,14661
 # REMOVED (Rückbau des Radwegs im Oktober/November 2025) --- vorhandener Radweg ist abgesperrt	RW0; 6334,14756 6513,14725 6596,14740 6709,14782 6824,14821 6849,14831
 # REMOVED (hier ist kein Radweg mehr) ---	RW0; 6849,14831 6929,14845 7000,14832
-# REMOVED (Rückbau bis Frühjahr 2026) --- #: next_check_id: NORDUFER-2025 --- #: XXX wird auch dieser Abschnitt des alten Radwegs vollständig zurückgebaut? --- #: note: leider wurde die Absperrung an der Samoastr. vergessen --- in der Mitte des Radwegabschnitts fährt man in eine Sandgrube --- #: next_check: 2026-06-20 ---	RW0; 7000,14832 7129,14787
+# REMOVED (Rückbau bis Frühjahr 2026) --- #: next_check_id: NORDUFER-2025 --- #: XXX wird auch dieser Abschnitt des alten Radwegs vollständig zurückgebaut? --- #: note: leider wurde die Absperrung an der Samoastr. vergessen --- in der Mitte des Radwegabschnitts fährt man in eine Sandgrube --- #: next_check: 2026-06-20 ---	RW0; 7000,14832 7061,14811 7121,14784
 	RW1; 7156,14763 7236,14729
 Verbundsteinpflaster	RW1; 5736,15098 5848,14977 5984,14819
 Radweg nur aufgemalt	RW1; 5984,14819 5848,14977
@@ -5176,7 +5161,7 @@ Grünbeschichtung	RW3; 11706,13635 11820,13804 11946,13993 11952,14002 11991,1406
 #: source_id: viz2021:13.43331,52.53623,15.01.2024,15:40 (bis 01.07.2024) (inaktiv)
 #: source_id: viz2021:13.433008,52.535943,26.10.2022,07:00 (Kanalarbeiten, bis 31.12.2022) (bis 3.3.2023) (bis 28.5.2023) (inaktiv) (bis 29.9.2023) (bis 15.1.2024) (bis 1.7.2024) (bis 31.7.2024) (inaktiv)
 #: priority: #D vvv
-#: last_checked: 2026-12-02 vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 90d vvv
 # REMOVED --- #: next_check: 2024-07-01 vvv
 	RW3; 12077,14186 12172,14328 12177,14335 12188,14350 12228,14404 12266,14460
@@ -7413,7 +7398,7 @@ Verbundsteinpflaster	RW1;RW1 20625,275 20656,164 20668,121 20684,105
 #: by: https://www.entwicklungsstadt.de/von-der-us-botschaft-zum-bundestagsbuero-ein-haus-im-wandel-in-der-neustaedtischen-kirchstrasse/
 #: by: https://www.entwicklungsstadt.de/bundestagsbueros-in-mitte-historische-fassade-nach-sanierung-wieder-sichtbar/
 #: source_id: viz2021:13.385484,52.518162,12.08.2024,07:00 (Leitungsarbeiten, Sperrung für Kfz-Verkehr, bis 23.08.2024) (inaktiv)
-#: last_checked: 2026-11-26 vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2027-12-31 (entwicklungsstadt) vvv
 #: XXX früher RW3, zurzeit ein Abschnitt wegen Bauarbeiten aufgehoben (teilweise steht die Baustelleneinrichtung auf der ehem. Radspur)
@@ -8369,7 +8354,7 @@ Grünbeschichtung	RW3; 10643,14639 10723,14772 10816,14925 10838,14962 10884,1495
 #: by: https://www.infravelo.de/projekt/kastanienallee/ (1. Halbjahr 2019) ("abgeschlossen")
 #: XXX Grünbeschichtung geplant vvv
 #: priority: #D vvv
-#: last_checked: 2026-12-02 vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 60d vvv
 	RW3; 11673,16367 11698,16311 11666,16260 11618,16183 11548,16079 11542,16070 11531,16053
 asphaltiertes Straßenbahnkap	RW1; 11531,16053 11506,16015
@@ -9982,7 +9967,7 @@ Tempo 10	RW6;RW6 -7523,14969 -7387,14951
 # 
 	RW7;RW7 12564,7467 12585,7357 12601,7284 12613,7236 12634,7151 12648,7080
 # 
-	RW7;RW7 7259,14870 7409,14954 7461,14986 7624,15083 7694,15125 7745,15160
+	RW7;RW7 7260,14863 7409,14954 7461,14986 7624,15083 7694,15125 7745,15160
 # 
 	RW7;RW7 10372,14994 10379,14963 10367,14946 10377,14909 10402,14835 10440,14730 10448,14707 10468,14636 10506,14521 10530,14452 10567,14337 10629,14299
 # 
@@ -10126,7 +10111,7 @@ Tempo 10	RW6;RW6 15125,5869 14959,5850 14919,5834 14833,5829 14668,5838
 	RW1;RW1 -1517,10971 -1523,11012
 # 
 	RW7;RW7 6334,14756 6513,14725 6596,14740 6709,14782 6824,14821 6849,14831
-	RW7;RW7 7000,14832 7129,14787 7143,14794
+	RW7;RW7 7000,14832 7061,14811 7121,14784 7143,14794
 # 
 #: historical_note: seit etwa September/Oktober 2026
 	RW7;RW7 8864,7676 8900,7643 8956,7598 9021,7552 9073,7496 9097,7469 9148,7418

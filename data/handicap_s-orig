@@ -12,7 +12,7 @@
 # 
 #: next_check_id: STRDPARISERKOMMUNE-2026
 #: source_id[inactive]: bvg2024:240#HIM_FREETEXT_366164
-#: last_checked: 2026-12-03
+#: last_checked: 2026-12-05
 #: check_frequency: 21d
 #: next_check: 2026-12-21 (VIZ-Verkehrsmeldung)
 #: valid: -20261221
@@ -140,16 +140,7 @@ Gubener Str.: Engstelle an der Warschauer Str.	q3::inwork 13568,11560 13603,1153
 # REMOVED --- #: last_checked ^^^
 # 
 # REMOVED (Einschränkungen weitgehend aufgehoben) --- #: XXX Landsberger Allee (Friedrichshain) stadtauswärts in Höhe Matthiasstraße: Baustelle, Fahrbahn auf einen Fahrstreifen verengt, Matthiasstraße gesperrt, vom 07.11.2023 10:54 bis 01.12.2023 17:00 --- #: note: eigentlich Gehweg für Radfahrer frei, somit könnten Radfahrer theoretisch auf der Fahrbahn fahren, aber hier gibt's keinen guten Zugang und die Fahrbahn ist möglicherweise auch zugestaut --- #: source_id: viz2021:13.438586,52.523696,07.11.2023,10:54 (bis 01.12.2023) (bis 29.12.2023) (inaktiv) --- #: source_id: viz2021:13.439714,52.523759,27.11.2023,15:27 (bis 26.01.2024) (bis 09.02.2024) (bis 16.02.2024) (inaktiv) --- #: also_indoor: traffic (ex-G,ex-B,ex-W) --- #: last_checked: 2024-02-13 (mapillary) vvv --- #: check_frequency: 14d vvv --- #: next_check: 2024-02-16 vvv --- #: valid: -20231229 vvv --- Landsberger Allee: Engstelle in Höhe Matthiasstr.	q2::inwork; 12711,13150 12786,13185 12878,13229 --- Matthiasstr.: Sperrung im Einmündungsbereich Landsberger Allee	q2::inwork 12786,13185 12842,13070 --- #: valid ^^^ --- #: next_check ^^^ --- #: check_frequency ^^^ --- #: last_checked ^^^
-#: source_id: planb2026:13.44048783,52.52294197,10.08.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 09.09.2026) (bis 13.11.2026) (vorfristig inaktiv) (bis 14.12.2026)
-#: source_id: planb2026:13.44005683,52.52346346,15.08.2024,07:00 ("Sicherung gemäß Vz.-plan", bis 31.10.2026) (inaktiv)
-#: also_indoor: traffic (ex-G,ex-T,no-H,W[later])
-#: note: Einmündung nur halb gesperrt, eine Durchfahrt zwischen Pufendorfstr. und der südöstlichen Matthiasstr. ist möglich
-#: last_checked: 2026-11-21 (traffic)
-#: check_frequency: 14d (traffic)
-#: next_check: 2026-12-14 (planb)
-#: valid: -20261214
-Matthiasstr.: Sperrung im Einmündungsbereich Pufendorfstr.	q3::inwork 12786,13185 12842,13070
-# 
+# REMOVED (beendet) --- #: source_id: planb2026:13.44048783,52.52294197,10.08.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 09.09.2026) (bis 13.11.2026) (vorfristig inaktiv) (bis 14.12.2026) --- #: source_id: planb2026:13.44005683,52.52346346,15.08.2024,07:00 ("Sicherung gemäß Vz.-plan", bis 31.10.2026) (inaktiv) --- #: also_indoor: traffic (ex-G,ex-T,no-H,W[later]) --- #: note: Einmündung nur halb gesperrt, eine Durchfahrt zwischen Pufendorfstr. und der südöstlichen Matthiasstr. ist möglich --- #: last_checked: 2026-11-21 (traffic) --- #: check_frequency: 14d (traffic) --- #: next_check: 2026-12-14 (planb) --- #: valid: -20261214 --- Matthiasstr.: Sperrung im Einmündungsbereich Pufendorfstr.	q3::inwork 12786,13185 12842,13070
 # REMOVED (beendet) --- #: next_check_id: STRALAUERALLEE-2023 --- #: last_checked: 2024-04-09 --- # REMOVED --- #: check_frequency: 30d --- #: check_frequency: 3d --- # REMOVED --- #: next_check: 2024-04-09 --- # REMOVED --- #: valid: -20240409 --- #: valid: -20240412 --- Stralauer Allee: Radfahrer und Fußgänger teilen sich einen engen und holprigen Weg	q2::inwork; 13596,10722 13549,10741 13496,10763
 # 
 # REMOVED (so gut wie keine Einschränkungen) --- #: next_check_id: KARLMARXALLEE-2023
@@ -431,6 +422,12 @@ Arndtstr. (Adlershof): Bauarbeiten der Wasserbetriebe, Sperrung der Fahrbahn	q4:
 # 
 ### Wedding/Gesundbrunnen ###
 # 
+#: next_check_id: FENN-2026
+#: last_checked: 2026-12-05
+#: check_frequency: 90d
+#: next_check: 2027-06-04 (planb + VIZ-Verkehrsmeldung)
+Nordufer: Einfahrt verboten, ggfs. Bürgersteig benutzen	q4::inwork; 7458,14643 7429,14667
+# 
 # REMOVED (weitgehend offen) --- #: next_check_id: PEKINGERPLATZ-2025
 # REMOVED --- #: next_check_id: NORDUFER-2025
 # REMOVED --- #: note: laut Baustellenschild bis 01/2026
@@ -552,7 +549,7 @@ Wallstr. (Mitte): Verschwenkung, Radverkehr wird abschnittsweise auf dem proviso
 #: source_id: planb2026:13.41495893,52.51503983,09.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", westlich der Einmündung Rolandufer/Littenstr., bis 23.03.2027)
 #: osm_watch: way id="1545312631" version="1"
 #: XXX Waisentunnel: Neubau, geplante Einschränkungen (Rolandufer gesperrt (noch nicht gesperrt), Littenstr. Gehweg frei (bereits gesperrt)); am 2026-02-21 war die Littenstr. wieder frei; am 2026-03-28 die Fahrbahn der Littenstr. wieder gesperrt + Verengung am Rolandufer, mittlerweile kann man am Rolandufer gar nicht mehr passieren
-#: last_checked: 2026-12-03
+#: last_checked: 2026-12-05
 #: check_frequency: 30d
 #: next_check: 2030-12-31 (entwicklungsstadt)
 Littenstr.: Fahrbahn wegen Bauarbeiten gesperrt	q4::inwork 11139,12243 11155,12184
@@ -645,7 +642,7 @@ Adele-Schreiber-Krieger-Str.: Bauarbeiten, Sperrung der Fahrbahn	q4::inwork 8662
 #: add_fragezeichen: Wann sind die Bauarbeiten hier beendet? vvv
 #: also_indoor: traffic (G,W[teilweise],T[teilweise]) vvv
 #: source_id: planb2026:13.38375056,52.51772337,26.11.2017, ("Fahrstreifen-Reduzierung", bis 30.04.2028)
-#: last_checked: 2026-11-26 vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 30d (traffic) vvv
 # REMOVED --- #: check_frequency: 60d vvv
 #: osm_watch: way id="24242892" version="47"
@@ -1094,9 +1091,9 @@ Stienitzseestr.: Hochbauarbeiten, Sperrung der Fahrbahn	q4::inwork 26228,5041 26
 # 
 #: by: https://www.entwicklungsstadt.de/perleberger-strasse-in-moabit-wann-die-dauerbaustelle-endlich-verschwinden-soll/ (bis Ende Dezember 2026)
 #: source_id: planb2026:13.35334176,52.53143774,28.11.2022, ("Sicherung gemäß Vz.-plan", bis 30.09.2026) (bis 30.11.2026) (bis 18.12.2026)
-#: source_id: LMS-BR:325489/72 viz2021:13.358912,52.537703, (bis 25.09.2026) (bis 13.11.2026) (bei vizapi2026 bis 13.11.2026) (bis 04.12.2026)
+#: source_id: LMS-BR:325489/72 viz2021:13.358912,52.537703, (bis 25.09.2026) (bis 13.11.2026) (bei vizapi2026 bis 13.11.2026) (bis 04.12.2026) (inaktiv)
 #: osm_watch: note 5403292 5
-#: last_checked: 2026-10-10
+#: last_checked: 2026-12-05
 #: next_check: 2026-12-18 (planb)
 #: valid: -20261218
 Friedrich-Krause-Ufer: Bauarbeiten, Engstelle, ggfs. Umwege	q2::inwork 7314,14599 7368,14573
@@ -6386,8 +6383,17 @@ Friedrichstr. (Lichterfelde): Fußweg für Radfahrer frei	q1 2890,3561 2717,3600
 #: historical_note: während der Sperrung unter der Schloßbrücke mit "q3" bis Sommer 2026 getaggt (da offizielle Umleitungsstrecke), nun q4, da Radfahren nicht erlaubt ist
 (Luisenplatz - Schloßpark Charlottenburg): Fußgänger, teilweise schmal, kurvig	q4 3275,12667 3261,12670 3243,12681 3251,12701 3221,12742 3233,12757
 (Uferweg): teilweise relativ schmal, Fußgänger	q1 5166,13087 5144,13075 5076,13116 4940,13168 4742,13157 4751,13245
-#: note: Privatweg, an einer Stelle Nicht-StVO-konforme "Radfahren verboten"-Schilder
-Sparrstr. - Triftstr.: Gehweg	q3 7281,15175 7248,15296
+# 
+#: by: https://brst.de/die-stiftung/presse/ (Bauvorhaben Ernst-Reuter-Haus, Fertigstellung Herbst 2028)
+#: by: https://schrobsdorff.ag/aktuelle-projekte/
+#: osm_watch: note 5665192 1
+#: last_checked: 2026-12-05
+#: check_frequency: 180d
+#: next_check: 2028-10-31
+# ACTIVATE_LATER: #: note: Privatweg, an einer Stelle Nicht-StVO-konforme "Radfahren verboten"-Schilder
+# ACTIVATE_LATER: Sparrstr. - Triftstr.: Gehweg	q3 7281,15175 7248,15296
+Sparrstr. - Triftstr.: Bauarbeiten, Umwege, enger Gehweg	q4+ 7281,15175 7248,15296
+# 
 #: note: laut ADFC-Karte "mäßig"
 (Max-Lingner-Str. - Maximilianstr.): schmaler Fußweg und Parkplatz	q2 11094,17339 10899,17331
 #: corrected_by: srt (q0 -> q0-)

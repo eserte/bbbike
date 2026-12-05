@@ -2018,7 +2018,7 @@ Lydia-Rabinowitsch-Str.	N 7820,13994 7930,14060 7973,13991 7959,13982 7865,13924
 #: XXX wie wird diese Straße heißen? Der erste Vorschlag "Annemarie-Renger-Str." wird es wohl nicht werden...
 # REMOVED (mittlerweile: Spielstraße) --- #: XXX wird es Einschränkungen für den Autoverkehr geben? --- es sieht aus nach: Einfahrt verboten, Tiefgarage frei
 #: osm_watch: way id="74868383" version="28"
-#: last_checked: 2026-10-19 (mapillary)
+#: last_checked: 2026-12-05
 #: check_frequency: 90d
 (Uferweg - Heidestr.)	N 8057,13923 7997,13892 7910,13848
 Hedwig-Porschütz-Str.	N 7652,14257 7735,14305 7757,14318 7769,14300 7802,14250 7781,14238 7697,14187
@@ -2030,7 +2030,7 @@ Hedwig-Porschütz-Str.	N 7652,14257 7735,14305 7757,14318 7769,14300 7802,14250 7
 #: note: ggfs. qualitaet/handicap-Einträge anpassen
 # REMOVED (host does not exist anymore) --- #: also_indoor: webcam https://quartier-heidestrasse.contempo-webcam.de/kamera-4.php
 #: osm_watch: way id="645343614" version="8"
-#: last_checked: 2026-10-10
+#: last_checked: 2026-12-05
 #: check_frequency: 90d
 (Heidestr./Kieler Brücke - George-Stephenson-Str.)	NN 7612,14325 7529,14274
 Lisa-Fittko-Str.	N 7820,13994 7734,13944
@@ -2143,7 +2143,7 @@ Gartenstr. (Mitte, Gesundbrunnen)	NH 9383,13986 9224,14169 9118,14306 9081,14363
 #: historical_note: früher bei BBBike H
 Gartenstr. (Mitte, Gesundbrunnen)	NH 8663,14960 8656,14947 8660,14929 8671,14919 8692,14923 8701,14932 8700,14956 8685,14966 8663,14960
 #: historical_note: früher bei BBBike H, vor der Umgestaltung zur Fußgängerzone NH
-Gartenstr. (Mitte, Gesundbrunnen)	NN 8663,14960 8570,15107
+Gartenstr. (Mitte, Gesundbrunnen)	NN 8663,14960 8645,14998 8570,15107
 Eschersheimer Str.	N 11672,6737 11689,6634 11713,6380 11740,6338
 #: osm.highway: service
 (Holzmannstr. - Nackenheimer Weg)	N 11487,6276 11617,6300
@@ -2653,7 +2653,7 @@ Triftstr. (Wedding)	N 6675,15080 6743,15102 6886,15156 7085,15226 7248,15296 727
 Triftstr. (Wedding)	N 6743,15102 6715,15152
 Luxemburger Str.	H 7272,15582 7132,15445 6989,15323 6833,15215 6715,15152 6626,15104
 Sellerstr.	HH 8057,14876 7960,14794 7829,14665 7733,14570 7711,14548 7609,14447 7566,14404
-Fennstr. (Wedding)	HH 7998,15068 7911,15008 7533,14702 7514,14687 7480,14660 7458,14643 7438,14627
+Fennstr. (Wedding)	HH 7998,15068 7911,15008 7573,14734 7533,14702 7514,14687 7480,14660 7458,14643 7438,14627
 Fennbrücke	HH 7438,14627 7368,14573
 Schulzendorfer Str. (Gesundbrunnen)	N 8057,14876 8091,14895 8219,14908 8248,14909 8262,14910 8412,14923
 Grenzstr. (Gesundbrunnen)	N 8412,14923 8570,15107 8614,15156 8634,15178 8654,15201 8735,15295
@@ -11973,13 +11973,13 @@ Nordufer	N 4963,15259 5001,15211 4974,15182 5151,14981 5212,14970 5321,14978 551
 Nordufer	NH 5984,14819 6213,14777 6334,14756
 Nordufer	N 6334,14756 6513,14725 6596,14740 6709,14782 6824,14821 6849,14831
 Nordufer	NN 6849,14831 6929,14845 7000,14832
-Nordufer	N 7000,14832 7129,14787
+Nordufer	N 7000,14832 7061,14811 7121,14784
 Nordufer	N 7143,14794 7156,14763 7236,14729 7388,14664 7429,14667
 Samoastr.	N 7000,14832 7007,14911 6945,15045 6886,15156
 Samoastr.	NN 6886,15156 6833,15215
 Kiautschoustr.	NN 6837,14848 6880,14861
 Kiautschoustr.	N 6880,14861 7007,14911 7182,14986
-Lynarstr. (Wedding)	N 7129,14787 7143,14794 7259,14870 7409,14954
+Lynarstr. (Wedding)	N 7121,14784 7143,14794 7260,14863 7409,14954
 #: historical_note: früher (bis Ende Nov 2024) N, jetzt gibt es hier Poller
 Lynarstr. (Wedding)	NN 7409,14954 7461,14986
 Lynarstr. (Wedding)	N 7461,14986 7624,15083 7694,15125 7745,15160
@@ -11987,7 +11987,7 @@ Lindower Str.	N 7745,15160 7929,15355
 # REMOVED --- #: next_check_id: NORDUFER-2014 --- #: XXX dieser Straßenabschnitt wird für die S21 in der Mitte unterbrochen, nachdem das neue Nordufer fertiggestellt ist --- #: XXX Radroute auch verlegen! --- #: add_fragezeichen: Wurde die Straße in Höhe der künftigen S-Bahn-Überquerung schon gesperrt? Auch für Radfahrer? --- #: by: http://weddingweiser.wordpress.com/2012/10/16/die-s-21-wird-gebaut-weddinger-strasen-werden-neu-gefuhrt/ (Projektplan) --- #: by: https://www.deutsches-architektur-forum.de/forum/showpost.php?p=640403&postcount=2214 (November 2019) --- #: by: https://www.tagesspiegel.de/berlin/bezirke/s21-zum-hauptbahnhof-komplette-strasse-wird-fuer-neue-s-bahnstrecke-fuer-immer-geschlossen/25077440.html --- #: by: https://moabitonline.de/wp-content/uploads/2012/10/Mettmannplatz1200.jpg --- #: osm_watch: way id="701301673" version="3" --- #: priority: #A --- #: last_checked: 2019-11-21 --- #: next_check: 2019-12-02
 Tegeler Str. (Wedding)	N 7458,14643 7429,14667 7353,14767
 # REMOVED (wird demnächst entfernt) --- Tegeler Str. (Wedding)	N 7353,14767 7308,14814
-Tegeler Str. (Wedding)	N 7308,14814 7259,14870 7209,14927 7182,14986 7178,14996 7131,15109 7085,15226 6989,15323
+Tegeler Str. (Wedding)	N 7308,14814 7260,14863 7209,14927 7182,14986 7178,14996 7131,15109 7085,15226 6989,15323
 Birkenstr. (Moabit)	N 6935,13645 6810,13694 6760,13714 6686,13746 6493,13822 6365,13879 6227,13938 6212,13944 6165,13962 6093,13990 6006,14024 5943,14049
 Lübecker Str. (Moabit)	N 6365,13879 6366,13716 6377,13321
 Wilsnacker Str.	N 6757,13112 6814,13349 6783,13551 6760,13714 6746,13826 6646,13951
@@ -20223,7 +20223,7 @@ Kleine Markusstr.	N 12059,12172 11958,12195 11937,12127
 #: by: https://berliner-abendblatt.de/berlin-news/strasse-wird-nach-schauspielerin-inge-meysel-benannt-id226034
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2023_40_3909_3968_online.pdf (Benennung: Inge-Meysel-Straße)
 #: XXX Benennung nach Inge Meysel; laut DPAG 12/2023: Inge-Meysel-Str., PLZ=10243 vvv
-#: last_checked: 2026-12-03 vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 90d vvv
 (Zufahrt Str. d. Pariser Kommune)	N 12577,11804 12617,11888 12648,11953
 (Zufahrt Franz-Mehring-Platz)	N 12648,11953 12691,12042 12735,12131

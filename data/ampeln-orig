@@ -539,6 +539,7 @@ Wiesbadener Str./Sodener Str.: provisorische Ampel	X::inwork 3703,7324
 # 
 #: next_check_id: SCHLANGENBADERTUNNEL-2023
 #: note: Anforderungsampel; gilt zumindest nicht für Radfahrer auf dem Radweg Richtung Nordosten
+#: osm_watch: note 5229147 1
 #: last_checked: 2026-08-08
 #: check_frequency: 120d
 #: next_check: 2028-01-01
@@ -4369,7 +4370,7 @@ Parkhausausfahrt auf der westlichen Seite	X 11256,12647
 # 
 #: next_check_id: UDLU5-2014 vvv
 #: XXX möglicherweise temporäre Ampeln (wegen der Umleitung Unter den Linden) (nördlicher Bereich) vvv
-#: last_checked: 2026-12-01 vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 30d vvv
 #: osm_watch: node id="2959830776" version="5"
 #: osm_watch: note 5046015 4
@@ -4683,16 +4684,22 @@ Parkhausausfahrt auf der westlichen Seite	X 11256,12647
 #: note: Anforderungsampel
 #: XXX zurzeit ausgeschaltet, später wieder F0 -> F
 #: osm_watch: node id="9908000230" version="3"
+#: last_checked: 2026-12-05
 #: next_check: 2027-06-04 (planb + VIZ-Verkehrsmeldung)
 	F0 7533,14702
 #: note: Anforderungsampel
 #: XXX temporär
 #: osm_watch: node id="3779924761" version="12"
-#: osm_watch: note 5445919 3
-#: last_checked: 2026-10-10
-#: next_check: 2027-06-04 (planb + VIZ-Verkehrsmeldung)
-#: valid: -20270604
-	F::inwork 7480,14660
+#: osm_watch: note 5445919 4
+#: last_checked: 2026-12-05 vvv
+#: next_check: 2027-06-04 (planb + VIZ-Verkehrsmeldung) vvv
+#: valid: -20270604 vvv
+# anfangs hier:	F::inwork 7480,14660
+	F::inwork 7573,14734
+	F::inwork 7438,14627
+#: valid ^^^
+#: next_check ^^^
+#: last_checked ^^^
 # 
 	X 25312,11186
 # 

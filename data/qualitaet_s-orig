@@ -557,6 +557,7 @@ Ackerstr.: Kopfsteinpflaster	Q2 9375,14419 9279,14495 9197,14562 9048,14681 8945
 Ackerstr.: Kopfsteinpflaster	Q2- 9804,14071 9750,14132 9627,14229
 Gartenstr.: Asphalt	Q0 8692,14923 8870,14637 8953,14528 9081,14363 9118,14306 9224,14169 9383,13986 9514,13826 9535,13801 9670,13637
 Gartenstr.: Asphalt	Q0 8663,14960 8685,14966 8700,14956 8701,14932 8692,14923 8671,14919 8660,14929 8656,14947 8663,14960
+Gartenstr.: Asphalt	Q0 8663,14960 8645,14998
 #: next_check_id: GARTEN-2026
 #: by[removed]: http://www.infravelo.de/projekt/gartenstrasse-und-gerichtstrasse-2/ (2. Quartal 2022 - 4. Quartal 2022) (mittlerweile: 2. Quartal 2023 - 4. Quartal 2023) (4. Quartal 2023 - 4. Quartal 2023) (mittlerweile umbenannt)
 #: by: https://www.infravelo.de/projekt/gartenstrasse-und-gerichtstrasse/ (4. Quartal 2023) (2. Quartal 2024 - 4. Quartal 2024) (2. Quartal 2025 - 4. Quartal 2025) (kein Datum mehr, Planung abgeschlossen) (mittlerweile entfernt, auch von der Website)
@@ -575,11 +576,11 @@ Gartenstr.: Asphalt	Q0 8663,14960 8685,14966 8700,14956 8701,14932 8692,14923 86
 #: by: https://www.berlin.de/ba-mitte/politik-und-verwaltung/bezirksamt/beschluesse-des-bezirksamts/2025/bav_1040.pdf (keine Priorisierung)
 #: XXX Kopfsteinpflaster soll durch Asphalt ersetzt werden vvv
 #: osm_watch[closed]: note 3954718 5 (Fahrradstraße?)
-#: last_checked: 2026-11-05 (mapillary) vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 180d vvv
 # REMOVED --- #: next_check: 2026-09-14 (planb: Sperrung) vvv
 #: osm_watch: way id="169459736" version="23"
-Gartenstr.: Kopfsteinpflaster	Q2 8663,14960 8570,15107
+Gartenstr.: Kopfsteinpflaster	Q2 8645,14998 8570,15107
 #: osm_watch: way id="25278674" version="32"
 Gerichtstr.: Kopfsteinpflaster	Q2 8456,15235 8570,15107
 # REMOVED --- #: next_check ^^^
@@ -703,7 +704,7 @@ Swinemünder Str.: Kopfsteinpflaster	Q2 10226,14568 10311,14391
 #: by: https://mittemachen-berlin.de/die-vorhabenliste-des-bezirksamtes-mitte-von-berlin/ (Erwähnung einer Radverkehrsmaßnahme (vielleicht Fahrradstraße?) sogar bis Behmstr. + Ausbau in diesem Abschnitt, Projektzeitraum bis 2027)
 #: XXX Umgestaltungsmaßnahmen geplant: Kopfsteinpflaster kommt weg + es entsteht ein Radfahrstreifen
 #: XXX Stand Mitte Mai 2024: Bauarbeiten sind absehbar; provisorische Ampel an der Swinemünder Str./Gleimstr. vorbereitet; außerdem wird es wohl eine Einbahnstraßenregelung Richtung Norden geben
-#: last_checked: 2026-11-13 (mapillary)
+#: last_checked: 2026-12-05
 #: check_frequency: 120d
 #: next_check: 2027-03-31 (ex-infravelo; BA: Projektzeitraum)
 Swinemünder Str.: Kopfsteinpflaster auf der Fahrbahn, Radweg OK	Q1 9732,15581 9646,15737 9623,15777
@@ -1243,12 +1244,12 @@ Am Roten Stein: Kopfsteinpflaster	Q2 -7257,4581 -7172,4565 -7037,4540 -6990,4531
 (Gutspark Neukladow): unbefestigt, Schotter	Q2- -6339,5237 -6359,5220 -6366,5215
 Tegeler Weg: Asphalt	Q0 7458,14643 7429,14667
 Tegeler Weg: Kopfsteinpflaster	Q2 7429,14667 7353,14767
-Tegeler Weg: Kopfsteinpflaster	Q2 7308,14814 7259,14870
-Tegeler Weg: Asphalt	Q0 7259,14870 7209,14927 7182,14986 7178,14996 7131,15109 7085,15226 6989,15323
-Lynarstr.: Kopfsteinpflaster	Q2 7129,14787 7143,14794 7259,14870
+Tegeler Weg: Kopfsteinpflaster	Q2 7308,14814 7260,14863
+Tegeler Weg: Asphalt	Q0 7260,14863 7209,14927 7182,14986 7178,14996 7131,15109 7085,15226 6989,15323
+Lynarstr.: Kopfsteinpflaster	Q2 7121,14784 7143,14794 7260,14863
 #: historical_note: früher Kopfsteinpflaster, Q2
-Lynarstr.: Asphalt	Q0 7259,14870 7409,14954
-# REMOVED --- #: next_check_id: LYNAR-2022 --- # REMOVED (noch nicht) --- #: note: Parkstreifen (Senkrechtparken) auf der Nordseite noch immer gepflastert --- #: XXX Es wird noch immer längs geparkt, wann wird das Senkrechtparken angeordnet? --- #: osm_watch: way id="717490209" version="23" --- #: last_checked: 2024-11-21 --- #: check_frequency: 45d --- #: next_check: 2024-12-31 --- Lynarstr.: Kopfsteinpflaster	Q2+; 7409,14954 7259,14870
+Lynarstr.: Asphalt	Q0 7260,14863 7409,14954
+# REMOVED --- #: next_check_id: LYNAR-2022 --- # REMOVED (noch nicht) --- #: note: Parkstreifen (Senkrechtparken) auf der Nordseite noch immer gepflastert --- #: XXX Es wird noch immer längs geparkt, wann wird das Senkrechtparken angeordnet? --- #: osm_watch: way id="717490209" version="23" --- #: last_checked: 2024-11-21 --- #: check_frequency: 45d --- #: next_check: 2024-12-31 --- Lynarstr.: Kopfsteinpflaster	Q2+; 7409,14954 7260,14863
 #: by: https://brunnenmagazin.de/kopfsteinpflaster-lynarstrasse/ (Pflaster wurde geschliffen)
 #: historical_note: vor dem Abschleifen im Juni/Juli 2025 Kopfsteinpflaster, Q2
 Lynarstr.: abgefrästes Kopfsteinpflaster	Q1- 7409,14954 7461,14986
@@ -12630,7 +12631,7 @@ Am Cleantech Business Park: Asphalt	Q0 19428,16692 19459,16767 19449,16797 19408
 #: source_id[inactive]: bvg2024:240#HIM_FREETEXT_370275 (Umleitung ab 30.10.2026)
 #: source_id: vizapi2026:1158/2026 (Kraneinsatz 30.10.2026 bis 31.10.2026, hier: Sperrung für Kfz-Verkehr)
 #: XXX im Schatten der kleinen Baustelle an der Simon-Dach-Str. gab es Ausbesserungsarbeiten, so dass zwischen Warschauer Str. und Simon-Dach-Str. abschnittsweise neuer Asphalt aufgetragen wurden, im restlichen Abschnitt bis zur Gärtnerstr. sind die Schadstellen nur markiert
-#: last_checked: 2026-12-02
+#: last_checked: 2026-12-05
 #: check_frequency: 45d
 # REMOVED --- #: next_check: 2026-10-30 (planb + BVG: wird es auch für den Radverkehr eine Sperrung geben?)
 Grünberger Str.: etwas loser Asphalt	Q0-; 13352,12003 13515,11969 13696,11920 14006,11843 14127,11811 14272,11775
@@ -34352,7 +34353,7 @@ Einmündungsbereich mit Kopfsteinpflaster	Q2- 10945,12150
 Einmündungsbereich asphaltiert	Q0 7624,15083
 Einmündungsbereich mit Kopfsteinpflaster	Q2 7461,14986
 Einmündungsbereich mit Kopfsteinpflaster	Q2 7409,14954
-Kreuzungsbereich mit Kopfsteinpflaster	Q2 7259,14870
+Kreuzungsbereich mit Kopfsteinpflaster	Q2 7260,14863
 Kreuzungsbereich mit Kopfsteinpflaster	Q2 17890,9580
 Kreuzungsbereich asphaltiert	Q0 10510,-2642
 Einmündungsbereich asphaltiert	Q0 10505,-2552

@@ -12659,7 +12659,8 @@ EOF
        until => $isodate2epoch->("2029-12-31 23:59:59"), # $isodate2epoch->("2026-10-30 23:59:59"), #  1222811999, # 2008-09-30 23:59
 #      text  => 'Glinkastr. (Mitte) in Richtung Leipziger Str. zwischen Behrenstr. und Jägerstr. Baustelle, Fahrtrichtung gesperrt (bis Ende 09.2008)',
 #      text  => 'Glinkastr.: Bauarbeiten, Einbahnstraßenregelung, offen Richtung Süden, möglicherweise bis Ende Oktober 2026',
-       text  => 'Glinkastr./Jägerstr.: Bauarbeiten, Einbahnstraßenregelungen, Glinkastr. offen Richtung Süden, Jägerstr. offen Richtung Westen, evtl. ist auch der Radverkehr betroffen, bis Ende 2029 (Stand 3.12.2026: Baustelle wurde noch nicht eingerichtet)',
+#      text  => 'Glinkastr./Jägerstr.: Bauarbeiten, Einbahnstraßenregelungen, Glinkastr. offen Richtung Süden, Jägerstr. offen Richtung Westen, evtl. ist auch der Radverkehr betroffen, bis Ende 2029 (Stand 3.12.2026: Baustelle wurde noch nicht eingerichtet)',
+       text  => 'Glinkastr./Jägerstr.: Bauarbeiten, Einbahnstraßenregelungen, Glinkastr. offen Richtung Süden, Jägerstr. offen Richtung Westen, geplant bis Ende 2029',
        type  => 'gesperrt',
        data  => <<EOF,
 #: source_id: LMS-BR:429983/72 viz2021:13.38637,52.5137,01.12.2026,07:00 vizapi2026:163/2026 (Glinkastr., Einbahnstraßenregelung für Kfz-Verkehr, 01.12.2026 bis 31.12.2029)
@@ -12668,11 +12669,14 @@ EOF
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261130
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n3liijfsd22s
 #: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreiabt4tnschm6lbnqg3c5brlek6n7ocwej2zx7gmq7lujrps2reux4 (laut Vz-Plan keine Ausnahmen für den Radverkehr)
-#: last_checked: 2026-12-03 vvv
-#: check_frequency: 7d vvv
+#: osm_watch: note 5665209 1
+#: last_checked: 2026-12-05 vvv
+#: check_frequency: 30d (am Anfang höhere Frequenz) vvv
 #: next_check: 2029-12-31 (VIZ-Verkehrsmeldung + planb: Ende) vvv
+#: note: etwa 40m gesperrt, auch der östliche Bürgersteig gesperrt
 Glinkastr.: Einbahnstraße, Richtung Norden gesperrt	q4::inwork; 9195,11972 9183,12076
-Jägerstr.:  Einbahnstraße, Richtung Westen gesperrt	q4::inwork; 9393,12000 9195,11972
+#: note: wegen der Kürze relativ zum Straßenabschnitt: q4 -> q3; für Fußgänger auf der nördlichen Seite ist ein Bereich auf der Fahrbahn markiert
+Jägerstr.:  Einbahnstraße, etwa 40m langer Abschnitt Richtung Westen gesperrt	q3::inwork; 9393,12000 9195,11972
 #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
@@ -22675,7 +22679,7 @@ EOF
 #: source_id[inactive]: bvg2024:142#HIM_FREETEXT_230218 (bis 31.10.2024) (bis auf weiteres) (bis 15.11.2024)
 #: source_id[inactive]: bvg2024:142#HIM_FREETEXT_230219 (bis 31.10.2024) (bis auf weiteres) (bis 15.11.2024)
 #: source_id: viz2021:13.35879,52.53996,02.07.2024,07:00 (bis 14.11.2024) (inaktiv)
-# REMOVED (hier nicht) ---	q4::inwork; 7259,14870 7209,14927
+# REMOVED (hier nicht) ---	q4::inwork; 7260,14863 7209,14927
 # REMOVED --- Tegeler Str.	q4::inwork; 7209,14927 7182,14986 7178,14996 7131,15109
 # REMOVED (hier nicht) ---	q4::inwork; 7131,15109 7085,15226
 # REMOVED --- Sprengelstr.: Anbindung an Tegeler Str. über Fußgängerfurt	q3::inwork 6945,15045 7131,15109 7281,15175
@@ -23702,6 +23706,7 @@ EOF
        type  => 'gesperrt',
        data  => <<EOF,
 #: by: https://www.weihnachtsmarkt-sophienstrasse.de/
+#: source_id: LMS-BR:430345/72 viz2021:13.40333,52.525,28.11.2026,00:00 (bis 20.12.2026)
 #: tempex: before(2nd_advent,sa) - +1d
 	2::xmas 9986,13412 10321,13259
 EOF
@@ -30342,11 +30347,11 @@ EOF
 #: next_check_id: LYNAR-2022
 #: source_id: 2147343528 (bis Mitte September 2019) (inaktiv)
 # REMOVED --- #: note: bei fritz in beiden Richtungen gesperrt?
-# REMOVED (sogar Autos dürfen in beide Richtungen fahren) ---	q3::inwork; 7259,14870 7308,14814 7353,14767 7429,14667 7458,14643
+# REMOVED (sogar Autos dürfen in beide Richtungen fahren) ---	q3::inwork; 7260,14863 7308,14814 7353,14767 7429,14667 7458,14643
 #: note: abgesperrter Bereich etwa 40m, zeitweise könnte die Absperrung schon ab Sparrstr. gelten
 #: also_indoor: traffic (G,W)
 # REMOVED --- #: add_fragezeichen: Ist der Straßenabschnitt zwischen Tegeler Str. und Sparrstr. weiterhin gesperrt? --- #: priority: #B vvv --- #: last_checked: 2024-11-03 vvv --- #: check_frequency: 45d vvv --- # REMOVED --- #: next_check: 2024-12-31 vvv --- #: next_check: 2024-11-15 vvv
-	q3::inwork 7259,14870 7409,14954
+	q3::inwork 7260,14863 7409,14954
 #: source_id: viz2021:13.36175,52.541,04.11.2024,07:00 (bis 15.11.2024) (inaktiv)
 Lynarstr. zwischen Sparrplatz und Müllerstr.	q3::inwork 7409,14954 7461,14986 7624,15083 7694,15125 7745,15160
 # REMOVED --- #: next_check ^^^ --- #: check_frequency ^^^ --- #: last_checked ^^^ --- #: priority ^^^
@@ -36693,11 +36698,11 @@ EOF
 #: source_id: viz2021:13.358728,52.540006,29.09.2022,18:39 (inaktiv)
 #: note: auch beim rbb mittlerweile (15.12.2022) vorfristig inaktiv
 # REMOVED --- #: add_fragezeichen: Wie lange dauern die Bauarbeiten an? --- #: also_indoor: traffic (G(falsch?),B(teilweise)) --- #: priority: #B --- #: last_checked: 2022-11-19 vvv --- #: check_frequency: 60d vvv --- #: next_check: 2022-12-16 vvv
-	q4::inwork; 7259,14870 7209,14927 7182,14986
+	q4::inwork; 7260,14863 7209,14927 7182,14986
 	q4::inwork; 6945,15045 7007,14911 7000,14832
 # REMOVED (hier vermutlich nicht?) ---	q4::inwork; 7182,14986 7178,14996 7131,15109
 #: note: zumindest am 2022-05-01 konnte man hier ohne Einschränkungen fahren, aber vielleicht werden die Absperrungen während der Arbeitszeiten geschlossen
-	q2::inwork 7259,14870 7409,14954
+	q2::inwork 7260,14863 7409,14954
 # REMOVED --- #: next_check ^^^ --- #: check_frequency ^^^ --- #: last_checked ^^^
 EOF
      },
@@ -38800,13 +38805,13 @@ EOF
 # REMOVED (hier nicht) ---	q4::inwork 16576,12612 16470,12612 16432,12612 16409,12612
 # REMOVED --- #: next_check ^^^ --- #: check_frequency ^^^ --- #: last_checked ^^^ --- #: XXX ^^^ --- #: also_indoor ^^^
 # REMOVED (alter Eintrag) --- #: note: Außerdem ist der Bürgersteig in der angrenzenden Siegfriedstr. gesperrt (wegen der gleichen Bauarbeiten?), gemeinsame Führung mit dem Radverkehr --- #: also_indoor: traffic (T,B) --- # REMOVED --- #: add_fragezeichen: Besteht die Sperrung der Gotlindestr. weiterhin? --- #: last_checked: 2025-02-23 --- #: check_frequency: 30d ---	q4::inwork 16720,12614 16859,12613
-#: also_indoor: traffic (G,ex-H,T)
+#: also_indoor: traffic (G[nur noch ganz kurz],re-H,T)
 #: source_id: planb2026:13.49371374,52.51834777,12.10.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 13.11.2026) (inaktiv)
 #: source_id: planb2026:13.49378597,52.51834355,13.11.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 04.12.2026) (vorfristig inaktiv)
 #: source_id: planb2026:13.49263012,52.51836095,13.11.2026,06:00 ("Sicherung gemäß Vz.-plan", evtl. nur im nördlichen Bürgersteigbereich, bis 08.01.2027)
 #: source_id: planb2026:13.49483264,52.51830844,04.12.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 08.01.2027)
 #: add_fragezeichen: Besteht die Sperrung der Fahrbahn weiterhin?
-#: last_checked: 2026-11-15
+#: last_checked: 2026-12-05 (traffic)
 #: check_frequency: 21d
 #: next_check: 2027-01-08 (planb)
 	q4::inwork 16409,12612 16432,12612 16470,12612
@@ -39812,7 +39817,7 @@ EOF
 # REMOVED ---	q2::inwork 12173,15040 12095,14888
 #: source_id: planb2026:13.43088816,52.54053279,23.11.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 02.01.2027)
 #: also_indoor: traffic (none)
-#: last_checked: 2026-12-02
+#: last_checked: 2026-12-05
 # REMOVED --- #: check_frequency: 4d (traffic)
 #: next_check: 2027-01-02 (planb: Ende)
 Ella-Kay-Str.: kurze Abschnitt der Fahrbahn gesperrt	q3::inwork 12173,15040 12095,14888
@@ -43168,7 +43173,7 @@ EOF
 #: source_id: LMS-BR:422260/72 viz2021:13.348504,52.539088,14.09.2026,06:00 (Baustelle zwischen Föhrer Str. und Fehmarner Str., bis 26.09.2026) (inaktiv)
 #: source_id: LMS-BR:422273/72 viz2021:13.34873,52.53891,14.09.2026,07:00 vizapi2026:908/2026 (Markierungsarbeiten zwischen Buchstr. und Fehmarner Str., Vollsperrung für Kfz-Verkehr, bis 02.10.2026) (inaktiv)
 #: source_id: vizapi2026:910/2026 (zwischen Fehmarner Straße und Torfstraße Markierungsarbeiten, Vollsperrung für Kfz-Verkehr, bis 02.10.2026) (inaktiv)
-Nordufer: zwischen Tegeler Str. und Föhrer Str.	q4::inwork 7129,14787 7000,14832 6929,14845 6849,14831 6824,14821 6709,14782 6596,14740
+Nordufer: zwischen Tegeler Str. und Föhrer Str.	q4::inwork 7121,14784 7061,14811 7000,14832 6929,14845 6849,14831 6824,14821 6709,14782 6596,14740
 # REMOVED (hier anscheinend schon fertig) --- Nordufer: zwischen Tegeler Str. und Föhrer Str.	q4::inwork 6596,14740 6513,14725 6334,14756
 # REMOVED (kürzere Variante) ---	q4::inwork 7000,14832 6929,14845 6849,14831
 # REMOVED --- #: source_id: viz2021:13.348039,52.538941,25.09.2023,07:00 (hier nur Kfz-Verkehr betroffen, bis 18.09.2024) (bis 07.10.2024) (bis 30.11.2024) (inaktiv)
@@ -48631,7 +48636,7 @@ EOF
 #: by: https://www.tagesspiegel.de/berlin/anschlag-auf-israelische-botschaft-in-berlin-geplant-funf-festnahmen-nach-durchsuchungen-in-potsdam-13249681.html (vom 22.02.2025)
 #: osm_watch: note 4188310 4
 #: also_indoor: traffic (G[nur noch Reinerzstr.],T,W[degradiert zu NN],no-H)
-#: last_checked: 2026-10-07 (traffic) vvv
+#: last_checked: 2026-12-05 (traffic) vvv
 # REMOVED --- #: check_frequency: 120d vvv
 #: check_frequency: 60d (traffic) vvv
 # REMOVED --- #: check_frequency: 30d (traffic) vvv
@@ -50763,8 +50768,8 @@ EOF
 #: by: https://www.deutsches-architekturforum.de/thread/7961-molkenmarkt-klosterviertel-neuplanung-und-kleinere-bv/?postID=791331#post791331
 #: also_indoor: traffic (ex-G,ex-T,ex-B)
 #: source_id: planb2026:13.41359234,52.51568692,13.12.2023, ("Fahrstreifen-Reduzierung" in der Stralauer Allee, bis 30.10.2026) (vorfristig inaktiv)
-#: source_id: LMS-BR:427613/72 viz2021:13.41227,52.51584, vizapi2026:1209/2026 (Verengung in der Stralauer Allee, hat wohl nichts mit der Baustelle in der Klosterstr. zu tun, bis 16.11.2026) (bis 04.12.2026)
-#: last_checked: 2026-12-03
+#: source_id: LMS-BR:427613/72 viz2021:13.41227,52.51584, vizapi2026:1209/2026 (Verengung in der Stralauer Allee, hat wohl nichts mit der Baustelle in der Klosterstr. zu tun, bis 16.11.2026) (bis 04.12.2026) (inaktiv)
+#: last_checked: 2026-12-05
 #: check_frequency: 14d
 # REMOVED --- #: next_check: 2026-10-30 (ex-planb)
 	q4::inwork 10951,12249 10957,12401
@@ -53677,7 +53682,7 @@ EOF
 EOF
      },
      { from  => 1774506839, # 2026-03-26 07:33
-       until => undef, # $isodate2epoch->("2026-11-13 23:59:59"), # $isodate2epoch->("2026-11-30 23:59:59"), # $isodate2epoch->("2026-09-10 23:59:59"),
+       until => 1796474291, # undef, # $isodate2epoch->("2026-11-13 23:59:59"), # $isodate2epoch->("2026-11-30 23:59:59"), # $isodate2epoch->("2026-09-10 23:59:59"),
 #      text  => 'Milastr.: Anbindung an die Schönhauser Allee gesperrt, evtl. ist auch der Radverkehr betroffen, bis Mitte September 2026',
 #      text  => 'Milastr.: Anbindung an die Schönhauser Allee (Fahrbahn) gesperrt, voraussichtlich bis Ende November 2026',
        text  => 'Milastr.: Anbindung an die Schönhauser Allee (Fahrbahn) gesperrt, geplant bis Anfang Dezember 2026, evtl. wird die Baustelle verlängert',
@@ -53689,9 +53694,7 @@ EOF
 #: source_id: planb2026:13.41270765,52.54491963,16.03.2026, ("Sicherung gemäß Vz.-plan", bis 10.09.2026) (vorfristig inaktiv)
 #: source_id: planb2026:13.41257309,52.54443858,28.07.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 30.11.2026) (vorfristig inaktiv) (bis 27.09.2026) (vorfristig inaktiv)
 #: note: Länge der Sperrung: ca. 50m (könnte für q4+/q3- reichen, sobald es unterstützt wird)
-#: XXX existiert die Sperrung weiterhin?
-#: last_checked: 2026-11-22 (mapillary)
-#: next_check: 2026-12-04 (VIZ-Verkehrsmeldung)
+# REMOVED --- #: XXX existiert die Sperrung weiterhin? ---  #: last_checked: 2026-11-22 (mapillary) --- #: next_check: 2026-12-04 (VIZ-Verkehrsmeldung)
 	q4::inwork 10768,15534 10917,15525
 EOF
      },
@@ -54037,10 +54040,7 @@ EOF
 #: source_id: LMS-BR:405615/72 viz2021:13.41291,52.5453,22.04.2026,07:00 vizapi2026:361/2026 (bis 10.09.2026) (bis 22.09.2026) (zwischenzeitlich nur noch bei der alten API aktiv) (bis 13.11.2026) (bis 27.11.2026) (bis 04.12.2026) (inaktiv)
 #: source_id: planb2026:13.41257309,52.54443858,28.07.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 30.11.2026) (vorfristig inaktiv) (bis 27.09.2026) (vorfristig inaktiv)
 #: note: geschätzt ist der halbe Straßenabschnitt gesperrt
-#: XXX existiert die Sperrung weiterhin?
-#: last_checked: 2026-11-14 (mapillary)
-#: check_frequency: 60d
-#: next_check: 2026-12-04 (VIZ-Verkehrsmeldung)
+# REMOVED --- #: XXX existiert die Sperrung weiterhin? ---  #: last_checked: 2026-11-14 (mapillary) --- #: check_frequency: 60d --- #: next_check: 2026-12-04 (VIZ-Verkehrsmeldung)
 	q4::inwork 11055,15504 10917,15525
 EOF
      },
@@ -55510,7 +55510,7 @@ EOF
 #: note: wegen der Kürze der Baustelle: q4 -> q3
 #: note: Laut Baustellenschild der Wasserbetriebe Bauarbeiten bis Oktober 2027 (!)
 #: XXX Sind die Bauarbeiten beendet?
-#: last_checked: 2026-12-03
+#: last_checked: 2026-12-05
 #: check_frequency: 30d
 # REMOVED --- #: next_check: 2026-12-11 (planb)
 # REMOVED --- #: next_check: 2027-10-31 (Wasserbetriebe, evtl. Gesamtmaßnahme)
@@ -56053,7 +56053,7 @@ EOF
 #: by: https://www.entwicklungsstadt.de/mauerpark-in-pankow-schwedter-strasse-nach-absenkungen-gesperrt/
 #: by: https://www.tagesspiegel.de/berlin/bezirke/pankow/erneute-sperrung-im-berliner-mauerpark-schon-wieder-boden-abgerutscht--ist-eine-unterirdische-baustelle-der-grund-15958943.html
 #: add_fragezeichen: Ist die Fahrbahn der Schwedter Str. weiterhin gesperrt?
-#: last_checked: 2026-12-01 (mapillary)
+#: last_checked: 2026-12-05
 	q4::inwork 10130,15653 10186,15481
 EOF
      },
@@ -57760,7 +57760,7 @@ EOF
 #: source_id: LMS-BR:425168/72 viz2021:13.448076,52.512543,12.10.2026,00:00 (bis 16.10.2026) (bis 20.10.2026) (bis 30.10.2026) (bis 20.11.2026) (bis 04.12.2026) (bis 18.12.2026)
 #: also_indoor: traffic (ex-G,ex-T,H,ex-W)
 #: note: manchmal (außerhalb der Arbeitszeiten und am Wochenende?) mit weggeschobenen Barrieren im Zuge der Gubener Str. (seen 2026-10-18 Sun 09:45, 2026-10-27 Tue 17:25, 2026-10-31 Sat 13:00) oder auch Am Comeniusplatz (seen 2026-10-28 Wed 17:44, 2026-11-01 Sun 09:43)
-#: last_checked: 2026-12-03 vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 10d vvv
 #: next_check: 2026-12-18 (VIZ-Verkehrsmeldung) vvv
 Gubener Str./Am Comeniusplatz: Bauarbeiten, Sperrung im Einmündungsbereich	q3::inwork 13467,11778 13406,11896 13352,12003
@@ -58023,7 +58023,7 @@ EOF
 #: by: https://fahrinfo.vbb.de/him-uploads/1794573933925_1.jpg
 #: note: der östliche Bürgersteig grenzt an eine Grünfläche und ist nicht besonders frequentiert
 #: traffic_note: Mittlerweile Ausweichverkehr über Kadiner Str. und Hildegard-Jadamowitz-Str.
-#: last_checked: 2026-12-01
+#: last_checked: 2026-12-05
 #: check_frequency: 14d
 #: next_check: 2026-12-30
 	q4::inwork 13086,12186 13019,12316
@@ -58089,8 +58089,8 @@ EOF
        data  => <<'EOF',
 #: source_id: planb2026:13.32825901,52.56549465,12.11.2026,06:00 ("Sperrung einer Fahrtrichtung", bis 11.12.2026)
 #: also_indoor: traffic (no-G,ex-T,no-H,no-W)
-#: add_fragezeichen: Gibt es hier tatsächlich bereits eine Einbahnstraßenregelung?
-#: last_checked: 2026-12-02 (traffic)
+#: add_fragezeichen: Gibt es hier tatsächlich eine Einbahnstraßenregelung?
+#: last_checked: 2026-12-05 (traffic)
 #: check_frequency: 4d (traffic)
 #: next_check: 2026-12-11 (planb)
 	q4::inwork; 4946,17701 5144,17659
@@ -58150,12 +58150,12 @@ EOF
 EOF
      },
      { from  => $isodate2epoch->("2026-11-25 00:00:00"),
-       until => 1796065289, # $isodate2epoch->("2026-12-19 23:59:59"),
+       until => $isodate2epoch->("2026-12-19 23:59:59"),
        text  => 'Bossestr.: Bauarbeiten, Fahrbahn kann gesperrt sein, 25.11.2026 bis 19.12.2026',
        type  => 'handicap',
        data  => <<'EOF',
 #: source_id: planb2026:13.46083747,52.50091848,25.11.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 19.12.2026)
-#: source_id: LMS-BR:429463/72 viz2021:13.4612,52.50101,25.11.2026,07:00 (Fahrbahnerneuerung, bis 19.12.2026) (nur noch Verengung -> close)
+#: source_id: LMS-BR:429463/72 viz2021:13.4612,52.50101,25.11.2026,07:00 (Fahrbahnerneuerung, bis 19.12.2026) (nur noch Verengung -> close) (reopened again)
 #: also_indoor: traffic (G,T,H,W)
 #: note: Fahrbahnerneuerung, ein Strang könnte jeweils befahrbar sein (27.11.2026: westlicher Strang offen, östlicher Strang aufgerissen, allerdings gibt es Verbotsschilder am südlichen Ende)
 # REMOVED --- #: note: Evtl. nur Haltestelle für einen SEV? --- #: last_checked: 2026-11-22 --- #: next_check: 2026-11-25 (planb)
@@ -58193,8 +58193,9 @@ EOF
 EOF
      },
      { from  => 1795906800, # 2026-11-29 00:00
-       until => $isodate2epoch->("2026-12-04 20:00:00"),
-       text  => 'Charlottenstr.: Kranarbeiten, zwischen Französische Str. und Behrenstr. gesperrt, vom 30.11.2026 bis 04.12.2026',
+       until => undef, # $isodate2epoch->("2026-12-04 20:00:00"),
+#      text  => 'Charlottenstr.: Kranarbeiten, zwischen Französische Str. und Behrenstr. gesperrt, vom 30.11.2026 bis 04.12.2026',
+       text  => 'Charlottenstr.: Kranarbeiten, zwischen Französische Str. und Behrenstr. gesperrt, geplant bis 04.12.2026, Sperrung wurde verlängert',
        type  => 'handicap',
        data  => <<'EOF',
 #: source_id: planb2026:13.39093285,52.51567335,30.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 04.12.2026)
@@ -58202,6 +58203,9 @@ EOF
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261127
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n3ivjgzwku2w
 #: by: https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreiayhcfvnbjg5co7rid2v3oiu4dug4x7o3jg3mh6aygkyu7og2b4qu
+#: add_fragezeichen: Ist die Charlottenstr. weiterhin gesperrt?
+#: last_checked: 2026-12-05
+#: check_frequency: 7d
 	q4::inwork 9496,12215 9509,12117
 EOF
      },
@@ -58226,6 +58230,29 @@ EOF
 #: last_checked: 2026-12-04 (BVV-Drucksache)
 #: check_frequency: 90d
 	2::inwork 283,-35 297,-100 353,-127 507,-100 639,-82 822,-74 949,-103 1159,-249 1357,-306 1453,-306
+EOF
+     },
+     { from  => undef, # 
+       until => undef, # XXX
+       text  => 'Gaudystr.: Einfahrt ab Cantianstr. kann verboten sein (Klappschild)',
+       type  => 'gesperrt',
+       data  => <<'EOF',
+#: note: evtl. nur bei Veranstaltungen in der Max-Schmelling-Halle? oder immer?
+#: osm_watch: note 5664996 1
+	q4::temp; 10733,15638 10547,15586
+EOF
+     },
+     { from  => $isodate2epoch->("2026-12-05 00:00:00"),
+       until => $isodate2epoch->("2027-03-30 23:59:59"),
+       text  => 'Fritz-Elsas-Str.: Sperrung zwischen Dominicusstr. und Martin-Luther-Str., evtl. ist auch der Radverkehr betroffen, geplant bis Ende März 2027',
+       type  => 'handicap',
+       data  => <<'EOF',
+#: source_id: planb2026:13.34632036,52.4825757,23.11.2026, ("Vollsperrung beider Fahrbahnen", bis 30.03.2027)
+#: also_indoor: traffic (no-G,T,no-H,no-W)
+#: last_checked: 2026-12-05 (traffic)
+#: check_frequency: 4d (traffic)
+#: next_check: 2027-03-30 (planb: Ende)
+Fritz-Elsas-Str.: Sperrung	q4::inwork 6575,8469 6458,8472
 EOF
      },
     );

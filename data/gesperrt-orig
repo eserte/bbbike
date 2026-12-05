@@ -4163,7 +4163,7 @@ Fürst-Bismarck-Steg: gesperrt	2::inwork 3879,22574 3907,22560
 # 
 #: next_check_id: UDL-2026
 #: traffic_note: Ausweichverkehr nun in der Oberwallstr. zwischen Französische Str. und Unter den Linden sowie Schinkelplatz
-#: last_checked: 2026-12-01 vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 60d vvv
 #: next_check: 2027-08-13 vvv
 #: valid: 20261126-20270813 vvv
@@ -4217,7 +4217,7 @@ Landsberger Allee [Nebenfahrbahn]: wegen Tiefbauarbeiten gesperrt	2::inwork 1752
 #: source_id: planb2026:13.4389493,52.51163164,20.04.2026,06:00 ("Fahrstreifen-Verschwenkung", bis 31.03.2028)
 #: source_id: planb2026:13.4421069,52.5107065,24.08.2026,10:30 ("Fahrbahneinengung", bis 30.09.2026) (inaktiv)
 #: note: Manchmal kann es zu Sperrung der Fahrbahn kommen, wie z.B. am 2024-05-07 im nördlichen Strang, vermutlich für eine Kranaufstellung.
-#: last_checked: 2026-11-21 vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 60d vvv
 #: next_check: 2028-03-31 (entwicklungsstadt, planb) vvv
 #: osm_watch: way id="1054783030" version="11"
@@ -4256,7 +4256,7 @@ Rue Racine: Sperrung (Fahrbahn und Bürgersteig)	2::inwork 4334,21540 4307,21506
 # 
 #: next_check_id: GRUENANLAGEBERGHAIN-2026
 #: note: mit festen Zäunen gesperrt
-#: last_checked: 2026-11-23
+#: last_checked: 2026-12-05
 #: check_frequency: 90d
 (Am Wriezener Bahnhof - Rüdersdorfer Str.): gesperrt	2::inwork 12944,11760 13052,11867
 # 
@@ -4286,16 +4286,6 @@ Ludwig-Prandtl-Str.: wann wird die Straße geöffnet?	2::inwork 20078,-1029 20346,
 #: next_check: 2027-02-28
 #: valid: -20270228
 Streustr.: Bauarbeiten, Einbahnstraßenregelung	1s:q3::inwork 12890,16121 12675,16214
-# 
-#: next_check_id: FENN-2026
-#: source_id: planb2026:13.36067702,52.53741246,11.08.2026, ("Sicherung gemäß Vz.-plan", bis 04.06.2027)
-#: source_id: LMS-BR:419146/72 viz2021:13.36167,52.53792,11.08.2026,07:00 (bis 04.06.2027)
-#: by: https://bsky.app/profile/vizberlin.bsky.social/post/3msrv4hnc6s2l (bis Mitte 2027)
-#: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreie7d4xrms4jdia3kvcuf7pkmxcwzdwysmuuroyjzggf6d7vzvon2a
-#: note: außerdem: Fußgängerampel Richtung Tegeler Str. verschoben; Radwegbenutzungspflicht im Baustellenbereich
-#: last_checked: 2026-10-10
-#: next_check: 2027-06-04 (planb + VIZ-Verkehrsmeldung)
-Fennstr.: im Baustellenbereich Überqueren nicht möglich	3nocross::inwork 7480,14660 7514,14687 7533,14702 7911,15008
 # 
 #: next_check_id: GOERLITZERBRUECKEN-2026
 #: by: https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1663549.php
@@ -4572,7 +4562,7 @@ Magdeburger Str. (Brandenburg)	2::inwork -48735,-304 -47897,-353
 #: osm_watch: way id="423457085" version="18"
 #: source_id: planb2026:13.36504453,52.53376599,11.08.2025,06:00 ("Fahrstreifen-Reduzierung", bis 30.07.2027)
 #: add_fragezeichen: Besteht die Einbahnstraßenregelung weiterhin? vvv
-#: last_checked: 2026-11-24 (daf) vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2027-07-30 (planb) vvv
 #: osm_watch: way id="752856111" version="16"
@@ -4624,7 +4614,7 @@ Hedwig-Porschütz-Str.: Einbahnstraßenregelung	1s:q4:inwork 7757,14318 7735,14305
 #: osm_watch: way id="202157026" version="11"
 #: osm_watch: way id="202157023" version="9"
 #: osm_watch: way id="1051153667" version="5"
-#: last_checked: 2026-12-03 vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 60d vvv
 #: next_check: 2027-12-31 (Tsp, entwicklungsstadt, MoPo) vvv
 Marx-Engels-Forum: Umbauarbeiten, Sperrungen	2::inwork 10300,12587 10363,12535 10405,12462 10416,12394
@@ -5219,7 +5209,7 @@ Mittelheide: umgefallene Baumstämme	2 24356,7644 24275,7550
 #: by: https://www.entwicklungsstadt.de/bernhard-lichtenberg-haus-am-bebelplatz-neubau-zeigt-seine-fassade/
 #: osm_watch: way id="28120501" version="15"
 #: source_id: planb2026:13.39547991,52.51516663,27.04.2020, ("Sicherung nach Regelplan", nur die Straße "Hinter der Katholischen Kirche", bis 28.02.2027)
-#: last_checked: 2026-12-03
+#: last_checked: 2026-12-05
 #: check_frequency: 30d
 #: next_check: 2027-02-28 (planb)
 Hedwigskathedrale: Durchgang wegen Bauarbeiten gesperrt	2::inwork 9808,12182 9775,12178 9771,12190 9747,12205 9755,12144
@@ -5535,7 +5525,7 @@ Gleisdreieckpark: Querverbindung unter Hochbahnviadukt wegen Bauarbeiten gesperr
 #: by: https://www.entwicklungsstadt.de/molkenmarkt-in-berlin-bauplaene-millionenbudget-und-zeitplan-bis-2034/
 #: by: https://www.entwicklungsstadt.de/molkenmarkt-in-berlin-534-mio-euro-fuer-planung-und-noch-keine-einzige-wohnung/
 #: XXX evtl. wird hier wieder ein Gehweg entstehen, aber ohne Überquerungsmöglichkeit an der künftigen Straße "Molkenmarkt"; im B-Plan 1-14-1 weiterhin als "Fußgängerbereich" enthalten
-#: last_checked: 2026-12-03
+#: last_checked: 2026-12-05
 #: check_frequency: 180d
 # REMOVED --- #: check_frequency: 90d
 (Molkenmarkt - Parochialstr.): wegen Bauarbeiten komplett eingezäunt und gesperrt	2::inwork 10746,12364 10831,12371
@@ -5544,7 +5534,7 @@ Gleisdreieckpark: Querverbindung unter Hochbahnviadukt wegen Bauarbeiten gesperr
 # 
 #: next_check_id: MOLKENMARKT-2021
 # REMOVED (wird nicht mehr aktualisiert) --- #: also_indoor: webcam https://molkenmarkt02.hi-res-cam.com/
-#: last_checked: 2026-12-03
+#: last_checked: 2026-12-05
 #: check_frequency: 60d
 Jüdenstr.: zwischen Grunerstr. und Parochialstr. komplett gesperrt	2::inwork 10783,12502 10807,12451 10831,12371
 # 
@@ -5741,9 +5731,10 @@ Jüdenstr.: zwischen Grunerstr. und Parochialstr. komplett gesperrt	2::inwork 107
 #: XXX danach könnte die Qualität der Wege besser sein
 #: by: http://www.stadtentwicklung.berlin.de/aktuell/pressebox/archiv_volltext.shtml?arch_1608/nachricht6146.html
 #: by: http://www.berlin.de/b-intern.de/wb/landesverwaltungsamt/_assets/aufgabenbereiche/amtsblatt-archiv/abl-2017/abl_2017_13_1401_1520_online.pdf (Widmung als Grünanlage)
-#: last_checked: 2026-11-24 vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 60d vvv
 #: source_id: 2147341188 (inaktiv)
+#: osm_watch: way id="1039765907" version="7"
 #: osm_watch: way id="593108603" version="3"
 Nordhafenpark West: mit Bauzaun gesperrt, kein Zugang unter der Brücke	2::inwork 7661,14398 7636,14414 7612,14449 7551,14464
 #: osm_watch: way id="633754177" version="3"
@@ -5889,7 +5880,7 @@ Valeska-Gert-Str. - Am Postbahnhof: wegen Bauarbeiten gesperrt	2::inwork 12825,1
 #: source_id: LMS-BR:290429/72 viz2021:13.3707,52.52584,03.01.2023,13:38 viz2021:13.3707,52.52584, (bis 31.12.2026)
 #: also_indoor: traffic
 #: XXX tatsächlich schon wieder offen?
-#: last_checked: 2026-12-01 (osm) vvv
+#: last_checked: 2026-12-05 vvv
 #: check_frequency: 180d vvv
 #: next_check: 2026-12-31 vvv
 #: osm_watch: way id="154807176" version="72"
