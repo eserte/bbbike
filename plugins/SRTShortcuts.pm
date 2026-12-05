@@ -1952,7 +1952,8 @@ sub set_penalty_fragezeichen {
 }
 
 sub use_unique_matches_last_365d {
-    my $penalty_file = "$bbbike_rootdir/tmp/unique-matches-last365d.bbd";
+    my $penalty_file_frag = "tmp/unique-matches-last365d.bbd";
+    my $penalty_file = "$bbbike_rootdir/$penalty_file_frag";
     if (!-r $penalty_file || -M $penalty_file >= 0.5) {
 	require POSIX;
 	require File::Temp;
@@ -1978,7 +1979,7 @@ sub use_unique_matches_last_365d {
 	    or main::status_message("Renaming to $penalty_file failed: $!", 'die');
     }
 
-    set_penalty($penalty_file);
+    set_penalty($penalty_file_frag);
 }
 
 # XXX $namedraw does not work
