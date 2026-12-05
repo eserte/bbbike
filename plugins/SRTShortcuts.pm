@@ -7,8 +7,7 @@
 # This package is free software; you can redistribute it and/or
 # modify it under the same terms as Perl itself.
 #
-# Mail: slaven@rezic.de
-# WWW:  http://www.rezic.de/eserte/
+# WWW:  https://github.com/eserte/bbbike
 #
 
 # Description (en): My shortcuts for BBBike
@@ -25,7 +24,7 @@ BEGIN {
 
 use strict;
 use vars qw($VERSION);
-$VERSION = 2.29;
+$VERSION = 2.30;
 
 use File::Glob qw(bsd_glob);
 
@@ -332,6 +331,11 @@ EOF
 		    ];
 		} @acc_cat_split_streets_years
 		),
+		[Radiobutton => $do_compound->("last 365d"),
+		 -command => sub { use_unique_matches_last_365d() },
+		 -variable => \$penalty_unique_matches,
+		 -value => 'last 365d',
+	        ],
 		'-',
 		[Radiobutton => $do_compound->('unset'),
 		 -command => sub { unset_penalty() },
@@ -1945,6 +1949,36 @@ sub set_penalty_fragezeichen {
     $BBBikeEdit::bbd_penalty_invert = 1;
     $BBBikeEdit::bbd_penalty_file = "$bbbike_rootdir/tmp/fragezeichen-outdoor-nextcheck.bbd";
     BBBikeEdit::build_bbd_penalty_for_search();
+}
+
+sub use_unique_matches_last_365d {
+    my $penalty_file = "$bbbike_rootdir/tmp/unique-matches-last365d.bbd";
+    if (!-r $penalty_file || -M $penalty_file >= 0.5) {
+	require POSIX;
+	require File::Temp;
+	require IPC::Run;
+
+	my $cutoff_date = POSIX::strftime("%Y%m%d", localtime(time-86400*365));
+	my $last_year_matches = "$bbbike_rootdir/tmp/matches-since" . (POSIX::strftime("%Y", localtime)-1) . ".bbd";
+	my $this_year_matches = "$bbbike_rootdir/tmp/matches-since" . (POSIX::strftime("%Y", localtime)) . ".bbd";
+	open my $fh, $last_year_matches
+	    or main::status_message("Can't open $last_year_matches: $!", 'die');
+	my $last_year_tempfile = File::Temp->new(UNLINK => 1, SUFFIX => ".bbd");
+	while(<$fh>) {
+	    next if !/^(\d{8})/;
+	    next if $1 lt $cutoff_date;
+	    $last_year_tempfile->print($_);
+	}
+	close $last_year_tempfile
+	    or main::status_message("Error while writing $last_year_tempfile: $!", 'die');
+
+	IPC::Run::run(['cat', "$last_year_tempfile", $this_year_matches], '|', [$^X, "$bbbike_rootdir/miscsrc/combine_streets.pl", "-"], '>', "$penalty_file~")
+		or main::status_message("Running combine_streets.pl failed", 'die');
+	rename "$penalty_file~", $penalty_file
+	    or main::status_message("Renaming to $penalty_file failed: $!", 'die');
+    }
+
+    set_penalty($penalty_file);
 }
 
 # XXX $namedraw does not work
