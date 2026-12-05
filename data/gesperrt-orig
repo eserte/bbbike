@@ -4151,12 +4151,14 @@ Schwingtor	BNP:5::trailer=10 9291,13952
 #: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/brueckenbau/fuerst-bismarck-steg/ (2026, Bauzeit halbes Jahr) (voraussichtliche Bauzeit: 2026 bis 2027)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24727.pdf (Beginn der Bauarbeiten im Betrachtungsraum 2026 bis 2028)
 #: by: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2026/pressemitteilung.1746839.php ("... Brücke umgehend vollgesperrt")
+#: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/brueckenbau/fuerst-bismarck-steg/?date=20261204 (voraussichtlicher Baubeginn: III. Quartal 2027)
+#: by: https://www.morgenpost.de/berlin/article413846456/einsturzgefahr-beliebte-bruecke-auf-schulweg-in-reinickendorf-wird-abgerissen.html
 #: also_indoor: url https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/brueckenbau/fuerst-bismarck-steg/
 #: XXX Neubau geplant
 #: osm_watch: way id="25722363" version="12"
 #: last_checked: 2026-12-02 (BA-Pressemitteilung)
-#: check_frequency: 120d
-# REMOVED --- #: next_check: 2026-03-15 (SenMVKU website)
+# REMOVED --- #: check_frequency: 120d
+#: next_check: 2028-03-15 (SenMVKU website: Baubeginn + angenommene über 6 Monate)
 Fürst-Bismarck-Steg: gesperrt	2::inwork 3879,22574 3907,22560
 # 
 #: next_check_id: UDL-2026
@@ -4333,6 +4335,7 @@ Fennstr.: im Baustellenbereich Überqueren nicht möglich	3nocross::inwork 7480,14
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-27256.pdf
 #: by: https://www.entwicklungsstadt.de/goerlitzer-bruecken-neue-details-zur-sanierung-und-moeglichen-wiedereroeffnung/
 #: by: https://www.entwicklungsstadt.de/goerlitzer-bruecken-bleiben-dicht-bringt-ein-runder-tisch-die-wende/
+#: by: https://www.morgenpost.de/bezirke/friedrichshain-kreuzberg/article413842478/goerlitzer-bahnbruecken-seit-monaten-gesperrt-initiative-macht-druck-auf-politik.html
 #: osm_watch: note 5278957 5
 #: osm_watch: way id="24042478" version="22"
 #: alias: Görlitzer Bahnbrücken
@@ -4678,8 +4681,9 @@ Bitterfelder Brücke: Zugang gesperrt	2::inwork 20354,16563 20336,16581 20297,165
 #: note: siehe auch Kattegatstr. --- hier muss die Einbahnstraßenregelung umgedreht werden
 #: source_id: bvg2024:250#HIM_FREETEXT_308566 (zwischenzeitlich entfernt)
 #: source_id: bvg2024:250#HIM_FREETEXT_307841 (zwischenzeitlich entfernt, 2x)
+#: source_id: planb2026:13.39284854,52.5646458,02.11.2026, ("Fahrbahneinengung", Nordbahnstr., bis 31.12.2026)
 #: last_checked: 2026-11-22 (bahninfo-forum) vvv
-#: next_check: 2026-12-31 (VIZ-Verkehrsmeldung) vvv
+#: next_check: 2026-12-31 (VIZ-Verkehrsmeldung + planb) vvv
 #: osm_watch: way id="1199394070" version="8"
 Sternstr.: temporäre Einbahnstraßenregelung	1::inwork 9323,17667 9383,17757
 #: osm_watch: way id="174271093" version="26"

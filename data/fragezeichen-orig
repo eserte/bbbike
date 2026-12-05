@@ -21,7 +21,7 @@
 #: source_id: 2147344783 (Leitungsarbeiten bis 4.12.2020) (inaktiv)
 #: source_id: 2147345057 (Leitungsarbeiten bis 30.4.2021) (inaktiv)
 #: source_id: viz2021:13.313808,52.486798,04.11.2019,14:00 (Leitungsarbeiten bis 4.11.2021) (inaktiv)
-#: osm_watch: way id="4387786" version="38"
+#: osm_watch: way id="4387786" version="39"
 #: osm_watch: way id="1117691909" version="8"
 #: osm_watch: way id="1470248762" version="2"
 #: XXX laut rbb Arbeiten bis 25.10.2021, mittlerweile bis 30.8.2022
@@ -2061,14 +2061,14 @@ Heerstr.: Verbesserung des Radwegs geplant? ("neuer breiterer Gehweg")	?::projec
 #: XXX unklare Lage --- Radwege sind bereits asphaltiert (zumindest im östlichen Abschnitt), aber scheint nicht allzu frisch zu sein; nur im Bereich Am Zeppelinpark wurde der Radweg stadtauswärts neu gemacht
 #: osm_watch: way id="1158951853" version="7"
 #: osm_watch: way id="967256183" version="11"
-#: source_id: planb2026:13.14026194,52.52481768,20.07.2026, ("Sicherung gemäß Vz.-plan", bis 28.08.2026) (bis 16.10.2026) (inaktiv) (bis 09.11.2026) (bis 04.12.2026)
+#: source_id: planb2026:13.14026194,52.52481768,20.07.2026, ("Sicherung gemäß Vz.-plan", bis 28.08.2026) (bis 16.10.2026) (inaktiv) (bis 09.11.2026) (bis 04.12.2026) (bis 18.12.2026)
 #: source_id: planb2026:13.13703101,52.52566616,20.04.2026,07:00 ("Fahrbahneinengung", bis 30.09.2026) (inaktiv)
 #: source_id: LMS-BR:416792/72 viz2021:13.13957,52.52499,23.07.2026,07:00 vizapi2026:737/2026 (bis 28.08.2026) (inaktiv) (bis 16.10.2026) (bis 09.11.2026) (bis 04.12.2026) (bis 18.12.2026)
 #: source_id: LMS-BR:428182/72 viz2021:13.13957,52.52499,12.11.2026,08:00 (bis 04.12.2026) (vorfristig inaktiv)
 #: last_checked: 2025-07-05
 # REMOVED --- #: check_frequency: 360d
 # REMOVED --- #: check_frequency: 180d
-#: next_check: 2026-12-18 (VIZ-Verkehrsmeldung)
+#: next_check: 2026-12-18 (VIZ-Verkehrsmeldung + planb)
 Heerstr.: evtl. Sanierung des Radwegs? Beidseitig	?::projected -7294,12833 -7344,12854 -7600,12934 -7716,12970 -8040,13077 -8050,13080 -8313,13167 -8384,13191 -8437,13208 -8784,13321 -8892,13351 -9005,13354
 # 
 # REMOVED (mit RW1 und Kommentar markiert) --- Heerstr.: Nebenfahrbahnen mit aufnehmen	? -3692,11681 -3708,11686 -3820,11721 -4033,11786 -4078,11800
@@ -5153,6 +5153,10 @@ Teltower Damm: wird die Benutzungspflicht wieder eingeführt?	? 1345,184 1322,352
 #: by: https://viz.berlin.de/aktuelle-meldungen/der-teltower-damm-bekommt-neue-ver-und-entsorgungsrohre/
 #: by: https://www.entwicklungsstadt.de/fuenf-jahre-bauzeit-teltower-damm-in-zehlendorf-wird-umfassend-saniert/
 #: by: https://www.tagesspiegel.de/berlin/bezirke/steglitz-zehlendorf/baken-busse-baumassnahme-berliner-hauptverkehrsader-wird-fur-viereinhalb-jahre-aufgebuddelt-15960022.html (Beginn August 2026)
+#: by: https://bvv-steglitz-zehlendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9952 (Antrag)
+#: by: https://bvv-steglitz-zehlendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9963 (Anfrage)
+#: by: https://bvv-steglitz-zehlendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9967 (Anfrage)
+#: by: https://bvv-steglitz-zehlendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9968 (Anfrage)
 #: source_id: planb2026:13.26505743,52.41942845,15.06.2026,06:00 ("keine Fahrbahn-Einschränkung", östlicher Gehwegbereich, bis 31.01.2027)
 #: XXX Richtung Norden kann der Verkehr (Kfz-Verkehr?) weiter fließen, Richtung Süden wird (nur der Kfz-Verkehr, da ein Radweg existiert?) umgeleitet; Einbahnstraßenregelungen im Kiez wegen der Busumleitungen (wo?)
 #: XXX erster Bauabschnitt (September 2026 bis August 2027) (widersprüchlich: könnte schon am 27. Juli 2026 starten?!)
@@ -5803,10 +5807,11 @@ Lindenberger Straße/Dorfstraße	? 17996,18928 18007,18938 18021,18948
 #: by: https://www.berliner-zeitung.de/news/fussgaengerueberweg-vor-grundschule-fehlt-cdu-lichtenberg-hakt-beim-senat-nach-li.2300061
 #: by: https://www.berliner-woche.de/bezirk-lichtenberg/c-verkehr/fussgaengerueberweg-fuer-grundschueler-gefordert_a437446 (hier: Höhe 77C)
 #: by: https://www.entwicklungsstadt.de/zebrastreifen-fuer-lichtenberg-zwoelf-standorte-sind-in-arbeit/ (Baubeginn 2027?)
-#: source_id: planb2026:13.50731173,52.53930475,09.11.2026,07:00 ("Sicherung gemäß Vz.-plan" (für den Zebrastreifen?), bis 04.12.2026)
+#: source_id: planb2026:13.50731173,52.53930475,09.11.2026,07:00 ("Sicherung gemäß Vz.-plan" (für den Zebrastreifen?), bis 04.12.2026) (inaktiv)
+#: source_id: planb2026:13.50689326,52.53932468,19.05.2025,06:00 ("Sicherung gemäß Vz.-plan" (für den Zebrastreifen?), bis 09.05.2027)
 #: note: etwas weiter westlich (vor 73C) existiert bereits ein provisorischer Zebrastreifen
 #: last_checked: 2026-09-13
-#: next_check: 2026-12-04 (planb)
+#: next_check: 2026-12-04 (planb (alter Eintrag))
 Schleizer Str./Arendsweg: Fußgängerüberweg (Zebrastreifen?) geplant	?::projected 17353,15006 17406,14986 17356,14966
 #: by: https://bvv-lichtenberg.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9728 (für 2026 vorgesehen, Bauarbeiten sollen im Juli 2026 beginnen)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25977.pdf (Erwähnung)
@@ -6519,7 +6524,7 @@ Märkische Allee: Radverkehrsanlagen werden entstehen, evtl. als PBL	?::projected
 #: source_id: LMS-BR:406301/72 viz2021:13.23182,52.52771,28.04.2026,07:00 vizapi2026:385/2026 (Leitungsarbeiten, bis 15.05.2026) (bis 19.06.2026) (bis 04.09.2026) (inaktiv)
 #: source_id: LMS-BR:415652/72 viz2021:13.222558,52.528793,13.07.2026,07:00 vizapi2026:692/2026 (Verengung, bis 24.07.2026) (inaktiv) (bei vizapi2026 bis 27.11.2026) (bei vizapi2026 bis 21.12.2026)
 #: source_id[inactive]: bvg2024:m45#HIM_FREETEXT_348911
-#: source_id: planb2026:13.21664755,52.5269622,21.09.2026, ("Sicherung gemäß Vz.-plan", 21.09.2026 bis 27.11.2026) (inaktiv)
+#: source_id: planb2026:13.21664755,52.5269622,21.09.2026, ("Sicherung gemäß Vz.-plan", 21.09.2026 bis 27.11.2026) (inaktiv) (bis 21.12.2026)
 #: source_id: planb2026:13.21592663,52.52686922,14.03.2025, ("Fahrstreifen-Reduzierung", bis 31.12.2026)
 #: source_id: LMS-BR:423747/72 viz2021:13.22434,52.52888,29.09.2026,06:00 (Fahrbahnverengung, bis 27.11.2026) (bis 21.12.2026)
 #: last_checked: 2026-10-14 (mapillary) vvv
@@ -8666,12 +8671,13 @@ Bindow: Brückenneubau, Radweg	?::projected 33508,-13362 33989,-13281
 #: by: https://www.o-sp.de/download/lbvbrandenburg/196344
 #: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~03-02-2026-wublitzbruecke-an-der-l902 (Bau eines Damms zur Umfahrung bis Ende August 2026)
 #: by: https://www.mobil-potsdam.de/de/baustellen/aktuell/?c=5427 (Gegenverkehrsregelung bis 21.08.2026) (bis 31.12.2026)
+#: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~04-12-2026-l902-zwischen-grube-und-leest_planung-neuer-wublitzbruecke (kein Bauzeitraum)
 #: source_id: LS/223-P/26/017 (bis 21.08.2026) (inaktiv)
 #: XXX Wird die alte Brücke zum Radweg?
-#: last_checked: 2026-02-03 (ls website)
-# REMOVED --- #: check_frequency: 360d
+#: last_checked: 2026-12-05 (ls website)
+#: check_frequency: 360d
 # REMOVED --- #: check_frequency: 90d (indoor research)
-#: next_check: 2026-12-31 (mobil-potsdam)
+# REMOVED --- #: next_check: 2026-12-31 (mobil-potsdam)
 Wublitz, Straßenbrücke Grube-Leest: Brückenneubau	?::projected -19987,2459 -20268,2533 -20616,2567
 # 
 # REMOVED (fertig) --- #: by: https://www.berliner-woche.de/adlershof/c-verkehr/neuer-radweg-auf-dem-adlergestell_a374495 (Baubeginn vermutlich noch nicht 2023) --- #: by: https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=7496 (Antrag) --- #: by: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2023/pressemitteilung.1348146.php (Erwähnung von 2,64km, vermutlich hier (passt von der Streckenlänge)) --- #: by: https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2023/pressemitteilung.1372807.php (Bauarbeiten ab 9.10.2023 bis voraussichtlich 24. November 2023) --- #: by: https://www.berliner-woche.de/adlershof/c-verkehr/radweg-wird-auf-dem-adlergestell-markiert_a395959 --- #: by: https://www.infravelo.de/projekt/adlergestell-1/ (4. Quartal 2023 - 3. Quartal 2024) --- #: source_id: viz2021:13.534946,52.439721,09.10.2023,07:00 (bis 22.11.2023) (inaktiv) (bis 15.12.2023) (bis 23.12.2023) (bis 22.12.2023) (inaktiv) --- #: source_id: viz2021:13.518694,52.450631,22.12.2023,15:00 (ab S-Bhf. Johannisthal, bis 02.01.2024) (inaktiv) --- #: source_id: viz2021:13.518694,52.450631,02.01.2024,07:00 (ab S-Bhf. Johannisthal, bis 16.02.2024) (bis 07.03.2024) (bis 19.04.2024) (bis 03.05.2024) (bis 31.05.2024) (inaktiv) --- #: source_id: viz2021:13.5414,52.43546,02.01.2024,16:00 (bis 03.05.2024) (inaktiv) --- #: osm_watch: way id="886496559" version="7" --- #: osm_watch[closed]: note 3998167 2 --- #: osm_watch[closed]: note 3938423 1 --- #: note: laut rbb im südlichen Abschnitt verlängert bis 02.01.2024 --- #: XXX laut osm bereits weitgehend realisiert und eingetragen --- #: last_checked: 2024-06-09 --- #: check_frequency: 21d
@@ -8777,14 +8783,14 @@ Stubenrauchstr.: geschützte Radstreifen (mit Leitboys) waren geplant	? 16135,213
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mzhlvp7aby2m
 #: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreidgk4pbtcmoesbyky74ugjdvwnypqo7vunxyj3x4som3idnuscrrq
 #: source_id: LMS-BR:414865/72 viz2021:13.33667,52.4187,06.07.2026,07:00 (Gegenverkehrsregelung, bis 31.07.2026) (bis 07.08.2026) (inaktiv)
-#: source_id: planb2026:13.33520828,52.42057277,04.11.2026, ("Gegenverkehrsregelung", bis 20.11.2026) (vorfristig inaktiv) (bis 20.11.2026) (bis 04.12.2026)
+#: source_id: planb2026:13.33520828,52.42057277,04.11.2026, ("Gegenverkehrsregelung", bis 20.11.2026) (vorfristig inaktiv) (bis 20.11.2026) (bis 04.12.2026) (bis 18.12.2026)
 #: source_id: vizapi2026:1179/2026 (bis 27.11.2026)
 #: source_id: LMS-BR:427399/72 viz2021:13.334908,52.420992,04.11.2026,07:00 (Geraer Str., bis 27.11.2026) (bis 04.12.2026)
 #: source_id: LMS-BR:427398/72 viz2021:13.33494,52.421,04.11.2026,07:00 vizapi2026:1179/2026 (Mariannenstr., bis 27.11.2026) (bis 04.12.2026) (bis 18.12.2026)
 #: note: früher angenommen, dass ein Zebrastreifen in Höhe der Georgenstr. gebaut wird
 #: last_checked: 2026-08-02
 # REMOVED --- #: check_frequency: 120d
-#: next_check: 2026-12-18 (VIZ-Verkehrsmeldung)
+#: next_check: 2026-12-18 (VIZ-Verkehrsmeldung + planb)
 Mariannenstr./Geraer Str.: Zebrastreifen in Bau	?::inwork 5901,1591 5908,1612 5932,1603
 # 
 # REMOVED (eingeschaltet) --- #: next_check_id: TRESKOWALLEE-2022 --- #: source_id: viz2021:13.519868,52.47368,23.06.2023,07:00 (Leitungsbaustelle, bis 01.11.2023) --- #: osm_watch: node id="11114247746" version="1" --- #: XXX Ampelanlage weitgehend fertig, ist aber noch nicht eingeschaltet --- #: last_checked: 2023-09-17 --- #: check_frequency: 30d --- Treskowallee/Hegemeisterweg: Ampel wird gebaut	?::inwork 18388,7800 18406,7760 18429,7715
@@ -10538,6 +10544,13 @@ B273 - Fahrland: geplanter Geh- und Radweg	?::projected -18598,5444 -17364,5667 
 #: source_id: planb2026:13.29816025,52.58494094,07.12.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 14.05.2027)
 #: next_check: 2026-12-07 (planb)
 Borsigwalder Weg: Bauarbeiten, wird der Radverkehr betroffen sein?	? 3021,19780 3075,19850 3089,19869 3125,19918
+# 
+#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/artikel.205944.php?date=20261123 (Bauarbeiten ab 30.11.2026)
+#: source_id: planb2026:13.38812538,52.48996819,07.12.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 31.12.2026)
+#: XXX außerdem: die entsprechende "note" in zebrastreifen entfernen
+#: next_check: 2026-12-07 (planb)
+# ACTIVATE_LATER --- #: next_check: 2026-12-30 (einen Monat nach Beginn der Bauarbeiten)
+Bergmannstr.: Zebrastreifen wird verstetigt, gibt es während der Bauarbeiten eine Einbahnstraßenregelung oder Verengung?	? 9406,9343 9380,9315
 # 
 ######################################################################
 #
@@ -12294,6 +12307,7 @@ Bebauungsplan 10-45: Rad/Gehweg geplant	?::projected 23300,14933 23277,14927 231
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-27253.pdf
 #: by: https://www.entwicklungsstadt.de/ortsumfahrung-ahrensfelde-berlin-und-brandenburg-einigen-sich-auf-verkehrsloesung/
 #: by: https://marzahn-hellersdorf.com/ortsumfahrung-ahrensfelde-bahnuebergang-an-der-maerkischen-allee-soll-verschwinden/
+#: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/20/SchrAnfr/S20-10086.pdf
 #: XXX außerdem Umgestaltung diverser Kreuzungsbereiche (Märkische Allee, Eiche - Ahrensfelde ...), Bau einiger Radwege
 #: XXX wird die Straße Ahrensfelde - Mehrow umverlegt?
 #: last_checked: 2026-03-04

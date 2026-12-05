@@ -6779,40 +6779,40 @@ Hönower Weg	2::inwork 17383,9719 17471,9688
 #: source_id: viz2021:13.301971,52.571657,21.03.2023,09:00 (bis 31.12.2024) (bis 31.12.2025) (inaktiv)
 #: source_id: adac:1512175170 (bis 31.12.2025) (neue ID -> inaktiv)
 #: source_id: LMS-BR:296094/72 viz2021:13.302054,52.571778, (bis 31.12.2025) (bis 31.12.2026)
-#: source_id: planb2026:13.30275141,52.57198814,26.05.2025,06:00 ("Vollsperrung beider Fahrbahnen", bis 31.12.2026)
-#: osm_watch: note 4444225 3
+#: source_id: planb2026:13.30275141,52.57198814,26.05.2025,06:00 ("Vollsperrung beider Fahrbahnen", bis 31.12.2026) (bis 31.12.2027)
+#: osm_watch: note 4444225 4
 #: also_indoor: traffic (H,G,W)
 #: historical_note: früher q2, allerdings ist mittlerweile (Juni 2025) ein längerer Abschnitt der Fahrbahn gesperrt, deshalb q3
 #: note: September 2025: die Fahrbahn südlich der Brücke ist für Baufahrzeuge reserviert
 #: last_checked: 2026-10-10
 #: check_frequency: 360d
-#: next_check: 2026-12-31 (VIZ-Verkehrsmeldung, planb)
+#: next_check: 2027-12-31 (planb)
 	q3::inwork 3213,18115 3420,18470
 ',
          'from' => 1687609413,
          'id' => 3834,
-         'text' => 'Otisstr..: Baustelle unter der U-Bahnbrücke, Gehweg für Radfahrer frei, Bordstein, voraussichtlich bis Ende 2026',
+         'text' => 'Otisstr..: Baustelle unter der U-Bahnbrücke, Gehweg für Radfahrer frei, Bordstein, geplant bis Ende 2027',
          'type' => 'handicap',
-         'until' => 1798757999
+         'until' => 1830293999
        },
        {
          'data' => '#: next_check_id: U6-2022
 #: by: https://www.deutsches-architekturforum.de/thread/4128-berliner-stadtverkehr-stra%C3%9Fe-bus-und-bahn-wasserstra%C3%9Fen-geb%C3%A4ude/?postID=749262#post749262
 #: source_id: viz2021:13.298741,52.573871,27.03.2023,09:00 (bis 31.12.2024) (bis 31.12.2025) (inaktiv)
 #: source_id: LMS-BR:296321/72 viz2021:13.29736,52.57318,27.03.2023,09:00 vizapi2026:1063/2026 (bis 31.12.2025) (inaktiv) (bis 31.12.2025) (bis 31.12.2026)
-#: source_id: planb2026:13.2990355,52.57395562,28.04.2025,06:00 ("Vollsperrung beider Fahrbahnen", bis 31.12.2026)
-#: osm_watch: note 4444221 3
+#: source_id: planb2026:13.2990355,52.57395562,28.04.2025,06:00 ("Vollsperrung beider Fahrbahnen", bis 31.12.2026) (bis 31.12.2027)
+#: osm_watch: note 4444221 4
 #: note: außerhalb der Arbeitszeiten (gesehen 2023-10-03) kann die Fahrbahn offen sein
 #: last_checked: 2026-05-27 (daf)
 #: check_frequency: 360d
-#: next_check: 2026-12-31 (VIZ-Verkehrsmeldung, planb)
+#: next_check: 2027-12-31 (planb)
 	q2::inwork 3267,18767 3008,18464
 ',
          'from' => 1687609413,
          'id' => 3835,
-         'text' => 'Flohrstr.: Baustelle unter der U-Bahnbrücke, Gehweg für Radfahrer frei, voraussichtlich bis Ende 2026',
+         'text' => 'Flohrstr.: Baustelle unter der U-Bahnbrücke, Gehweg für Radfahrer frei, geplant bis Ende 2027',
          'type' => 'handicap',
-         'until' => 1798757999
+         'until' => 1830293999
        },
        undef,
        undef,
@@ -8549,10 +8549,10 @@ Zinsgutstr.: mögliche Bauarbeiten	q4::inwork 20679,3944 20845,3825
        undef,
        {
          'data' => '#: also_indoor: traffic (G[later,nur nördlicher Abschnitt],re-T[nur nördlicher Abschnitt],W[later],no-H)
-#: source_id: planb2026:13.32579475,52.45558476,01.10.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 01.12.2026) (vorfristig inaktiv) (bis 08.12.2026) (vorfristig inaktiv)
+#: source_id: planb2026:13.32579475,52.45558476,01.10.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 01.12.2026) (vorfristig inaktiv) (bis 08.12.2026) (vorfristig inaktiv) (bis 06.01.2027)
 #: last_checked: 2026-12-03 (traffic)
-#: check_frequency: 4d (traffic)
-#: next_check: 2026-12-08 (ex-planb: Ende)
+#: check_frequency: 14d (traffic)
+#: next_check: 2027-01-06 (planb: Ende)
 	q4::inwork 5183,5437 5274,5557 5276,5622
 # REMOVED (alte Sperrung) --- #: also_indoor: traffic (re-G[Südendstr+ex-Heesestr],ex-T[Südendstr],ex-W[Südendstr],A[Heesestr+Südendstr])
 # REMOVED (alte Sperrung) --- #: osm_watch: way id="1237862681" version="7"
@@ -8573,7 +8573,7 @@ Zinsgutstr.: mögliche Bauarbeiten	q4::inwork 20679,3944 20845,3825
 ',
          'from' => undef,
          'id' => 4312,
-         'text' => 'Heesestr.: Sperrung der Fahrbahn, evtl. ist der Radverkehr betroffen, geplant bis Anfang Dezember 2026',
+         'text' => 'Heesestr.: Sperrung der Fahrbahn, evtl. ist der Radverkehr betroffen, geplant bis Anfang Januar 2027',
          'type' => 'handicap',
          'until' => undef
        },
@@ -9264,7 +9264,7 @@ Bleibtreustr./Sächsische Str.	q3::inwork 4638,10162 4659,10335 4672,10552
 #: source_id: bvg2024:156#HIM_FREETEXT_303396 (zwischenzeitlich entfernt)
 #: source_id: planb2026:13.45429623,52.56206157,20.10.2025,06:00 ("Vollsperrung beider Fahrbahnen", bis 21.08.2026) (inaktiv)
 #: source_id: planb2026:13.45430719,52.56206198,03.08.2026,06:00 ("Sperrung einer Fahrtrichtung", Verlängerung der Sperrung bis Große Seestr., 03.08.2026 bis 13.11.2026) (inaktiv) (bis 31.12.2026) (vorfristig inaktiv) (bis 31.12.2026)
-#: source_id: planb2026:13.44895137,52.55991772,09.11.2026,06:00 ("Sicherung gemäß Vz.-plan", ab Amalienstr., bis 04.12.2026)
+#: source_id: planb2026:13.44895137,52.55991772,09.11.2026,06:00 ("Sicherung gemäß Vz.-plan", ab Amalienstr., bis 04.12.2026) (inaktiv)
 # REMOVED (s.u.) --- Amalienstr.: Einbahnstraßenregelung	q4::inwork; 13342,17180 13581,16968
 Amalienstr.: Anbindung Gustav-Adolf-Str. gesperrt	q3::inwork 13342,17180 13581,16968
 # REMOVED (nicht mehr) --- Wigandstaler Str.: Einfahrt verboten	q3::inwork; 12910,17123 13037,16957
@@ -10060,25 +10060,7 @@ Firlstr.	q3::inwork 18700,6604 18771,6699
          'until' => 1806530399
        },
        undef,
-       {
-         'data' => '#: next_check_id: BUCHHOLZER-2026
-#: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mk2npuw5xs2k
-#: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreid4y7xizfc6tyab3rgfg4im6jxup6topqj3pjhccstvdccxdvlmpm
-#: source_id: LMS-BR:405615/72 viz2021:13.41291,52.5453,22.04.2026,07:00 vizapi2026:361/2026 (bis 10.09.2026) (bis 22.09.2026) (zwischenzeitlich nur noch bei der alten API aktiv) (bis 13.11.2026) (bis 27.11.2026) (bis 04.12.2026) (inaktiv)
-#: source_id: planb2026:13.41257309,52.54443858,28.07.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 30.11.2026) (vorfristig inaktiv) (bis 27.09.2026) (vorfristig inaktiv)
-#: note: geschätzt ist der halbe Straßenabschnitt gesperrt
-#: XXX existiert die Sperrung weiterhin?
-#: last_checked: 2026-11-14 (mapillary)
-#: check_frequency: 60d
-#: next_check: 2026-12-04 (VIZ-Verkehrsmeldung)
-	q4::inwork 11055,15504 10917,15525
-',
-         'from' => 1776747600,
-         'id' => 4591,
-         'text' => 'Buchholzer Str.: Bauarbeiten, Sperrung zwischen Schönhauser Allee und Greifenhagener Str., bis voraussichtlich Anfang Dezember 2026',
-         'type' => 'handicap',
-         'until' => 1796425199
-       },
+       undef,
        undef,
        undef,
        undef,
@@ -10143,7 +10125,7 @@ Hechelstr./Zobeltitzstr.	q4::inwork 4786,18168 4739,17960 4683,17669
 Zobeltitzstr.: zwischen Engelmannweg und Hechelstr. gesperrt	q4::inwork 4492,18013 4543,18001 4644,17978
 # 
 #: source_id: LMS-BR:428989/72 viz2021:13.31539,52.56922,20.11.2026,07:00 vizapi2026:1256/2026 (20.11.2026 bis 04.12.2026) (bis 18.12.2026)
-#: source_id: planb2026:13.31677203,52.56900174,18.11.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 04.12.2026)
+#: source_id: planb2026:13.31677203,52.56900174,18.11.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 04.12.2026) (inaktiv)
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261119
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n2pvyptuup2o
 #: next_check: 2026-12-18 (VIZ-Verkehrsmeldung) vvv
@@ -11003,7 +10985,7 @@ Klausdorf - Zossen (Thomas-Müntzer-Straße): Sperrung des Bahnübergangs	2::inwork
        },
        {
          'data' => '#: source_id: LMS-BR:418996/72 viz2021:13.45882,52.44023,10.08.2026,07:00 vizapi2026:805/2026 (bis 24.08.2026 + weitere Arbeiten) (bis 04.09.2026) (vermutete Verlängerung) (inaktiv) (bis 23.10.2026) (bis 25.11.2026) (bis 31.03.2027)
-#: source_id: planb2026:13.46032981,52.4391609,10.08.2026, ("Sicherung gemäß Vz.-plan", bis 24.08.2026) (inaktiv) (bis 04.09.2026) (inaktiv) (nun ohne Laubsängerweg, bis 21.10.2026) (bis 25.11.2026) (inaktiv)
+#: source_id: planb2026:13.46032981,52.4391609,10.08.2026, ("Sicherung gemäß Vz.-plan", bis 24.08.2026) (inaktiv) (bis 04.09.2026) (inaktiv) (nun ohne Laubsängerweg, bis 21.10.2026) (bis 25.11.2026) (inaktiv) (bis 14.12.2026)
 #: source_id: vizapi2026:806/2026 (Vollsperrung Laubsängerweg, bis 21.10.2026 + weitere Arbeiten) (inaktiv)
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3myeccemlgq2s
 #: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreif7gfgb37gowtfx7uulfpi6kqmiyr4p2ghdc6u7s3rlkgrdg2xr7q (Laubsängerweg weiterhin als gesperrt gekennzeichnet)
@@ -11162,6 +11144,7 @@ Rhinstr.: Fahrbahn und Bürgersteig Richtung Süden gesperrt, Kfz-Verkehr wird übe
        },
        {
          'data' => '#: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~04-09-2026-l-100-beseitigung-boeschungsschaden-henkinshain
+#: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~03-12-2026-verzoegerung-bei-der-boeschungssanierung-auf-der-l-100-bei-henkinshain
 #: source_id: LS/221-E/26/089 (bis 02.12.2026) (bis 31.03.2027)
 	2::inwork 25695,82276 25786,82784
 ',
@@ -11578,6 +11561,8 @@ Lexisstr.	q3::inwork 13063,9422 12987,9481
 #: by: https://www.entwicklungsstadt.de/sperrung-am-bierpinsel-bezirk-prueft-zwangsmassnahmen-gegen-eigentuemer/
 #: by: https://www.tagesspiegel.de/berlin/bezirke/steglitz-zehlendorf/blitzer-macht-nur-ausnahmen-fur-die-bvg-arger-um-geisterfahrer-am-gesperrten-berliner-bierpinsel-16302525.html
 #: by: https://www.tagesspiegel.de/berlin/bezirke/steglitz-zehlendorf/wir-eltern-sind-entsetzt-uber-die-komplette-situation-sperrung-am-berliner-bierpinsel-sorgt-jetzt-fur-verstopfte-seitenstrassen-16358243.html
+#: by: https://bvv-steglitz-zehlendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9950 (Anfrage)
+#: by: https://bvv-steglitz-zehlendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9970 (Anfrage)
 #: source_id: planb2026:-
 #: source_id[inactive]: bvg2024:282#HIM_FREETEXT_363348 (zwischenzeitlich 2x inaktiv)
 #: source_id[inactive]: bvg2024:m48#HIM_FREETEXT_369411 (Umleitung) (mittlerweile nur kein Halt Kieler Straße) (wieder aktiv - inaktiv - aktiv - inaktiv)
@@ -11653,14 +11638,14 @@ An der Nordbahn: Sanierung mit Sperrung	2::inwork 7446,19522 7431,19545 7309,196
        undef,
        {
          'data' => '#: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261009
-#: source_id: planb2026:13.44808156,52.54700524,10.06.2026, ("Sicherung gemäß Vz.-plan", bis 20.11.2026) (bis 04.12.2026) (bis 07.12.2026) (vorfristig inaktiv)
+#: source_id: planb2026:13.44808156,52.54700524,10.06.2026, ("Sicherung gemäß Vz.-plan", bis 20.11.2026) (bis 04.12.2026) (bis 07.12.2026) (vorfristig inaktiv) (bis 18.12.2026)
 	q4::inwork 13623,15954 13614,15984 13625,16054
 ',
          'from' => 1791669600,
          'id' => 4796,
-         'text' => 'Tassostr.: Leitungsarbeiten, Anbindung an die Berliner Allee gesperrt, vom 12.10.2026 bis voraussichtlich 07.12.2026',
+         'text' => 'Tassostr.: Leitungsarbeiten, Anbindung an die Berliner Allee gesperrt, vom 12.10.2026 bis voraussichtlich 18.12.2026',
          'type' => 'handicap',
-         'until' => 1796684399
+         'until' => 1797634799
        },
        {
          'data' => '#: by: https://www.entwicklungsstadt.de/umgestaltung-im-wedding-entsiegelung-der-genter-strasse-bis-2027/ (Baubeginn September 2026)
@@ -11754,20 +11739,7 @@ Ackerstr.	q3::inwork 9048,14681 8945,14764
          'type' => 'gesperrt',
          'until' => 1798052400
        },
-       {
-         'data' => '#: source_id: planb2026:13.41221222,52.57319984,10.11.2025,07:00 ("Vollsperrung beider Fahrbahnen", bis 04.11.2026) (bis 04.12.2026)
-#: also_indoor: traffic (G,T,no-H,no-W)
-# REMOVED (hier nicht mehr) --- Wolfshagener Str.: kurze Sperrung der Fahrbahn (etwa 20m)	q4::inwork 10729,18584 10813,18627
-# REMOVED (hier nicht) ---	q4::inwork 10813,18627 10860,18650
-Wolfshagener Str.: Sperrung der Fahrbahn	q4::inwork 10860,18650 10905,18671
-Wolfshagener Str.: kurze Sperrung vor Amalienstr	q2::inwork 10905,18671 11220,18992
-',
-         'from' => 1762642800,
-         'id' => 4805,
-         'text' => 'Wolfshagener Str.: Bauarbeiten, Sperrung der Fahrbahn, vom 10.11.2025 bis 04.12.2026',
-         'type' => 'handicap',
-         'until' => 1796425199
-       },
+       undef,
        {
          'data' => '#: source_id: planb2026:13.46858665,52.51662049,01.09.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 10.11.2026) (vorfristig inaktiv) (bis 18.12.2026)
 #: also_indoor: traffic (none)
@@ -11824,7 +11796,7 @@ Zwiestädter Str.: Sperrung der Fahrbahn (ungefähr 100m)	q4::inwork 13392,7648 13
          'until' => undef
        },
        {
-         'data' => '#: source_id: planb2026:13.28863802,52.4793914,26.10.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 04.12.2026) (vorfristig inaktiv) (bis 04.12.2026)
+         'data' => '#: source_id: planb2026:13.28863802,52.4793914,26.10.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 04.12.2026) (vorfristig inaktiv) (bis 04.12.2026) (inaktiv)
 #: source_id: planb2026:13.28818953,52.47942333,01.01.2025,07:00 ("Sperrung einer Fahrtrichtung", bis 31.12.2026)
 #: source_id: LMS-BR:426514/72 viz2021:13.287606,52.479421,26.10.2026,06:00 (bis 04.12.2026) (bis 21.12.2026)
 	q4::inwork 2642,8040 2474,8046 2433,8018
@@ -12051,7 +12023,7 @@ Trautenaustr.: Bauarbeiten, Sperrung, auch für den Radverkehr?	q4::inwork 5176,9
        },
        {
          'data' => '#: source_id: planb2026:13.44849499,52.5121092,12.10.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 16.10.2026) (vorfristig inaktiv) (bis 20.10.2026) (bis 30.10.2026) (ersetzt und inaktiv)
-#: source_id: planb2026:13.44849499,52.5121092,28.09.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 20.11.2026) (vorfristig inaktiv) (bis 04.12.2026)
+#: source_id: planb2026:13.44849499,52.5121092,28.09.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 20.11.2026) (vorfristig inaktiv) (bis 04.12.2026) (inaktiv)
 #: source_id: LMS-BR:425168/72 viz2021:13.448076,52.512543,12.10.2026,00:00 (bis 16.10.2026) (bis 20.10.2026) (bis 30.10.2026) (bis 20.11.2026) (bis 04.12.2026) (bis 18.12.2026)
 #: also_indoor: traffic (ex-G,ex-T,H,ex-W)
 #: note: manchmal (außerhalb der Arbeitszeiten und am Wochenende?) mit weggeschobenen Barrieren im Zuge der Gubener Str. (seen 2026-10-18 Sun 09:45, 2026-10-27 Tue 17:25, 2026-10-31 Sat 13:00) oder auch Am Comeniusplatz (seen 2026-10-28 Wed 17:44, 2026-11-01 Sun 09:43)
@@ -12183,18 +12155,7 @@ Düppelstr.	q4::inwork 5141,5744 5114,5705
          'type' => 'handicap',
          'until' => 1797894000
        },
-       {
-         'data' => '#: source_id: planb2026:13.35627482,52.5194664,09.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 04.12.2026)
-#: also_indoor: traffic (no-G,T,no-W,no-H)
-# REMOVED --- #: next_check: 2026-11-09 (planb)
-Joachim-Karnatz-Allee	q4::inwork 7077,12575 7139,12589
-',
-         'from' => 1794178800,
-         'id' => 4844,
-         'text' => 'Joachim-Karnatz-Allee: Bauarbeiten, mögliche Sperrung der Fahrbahn, evtl. ist auch der Radverkehr betroffen, 09.11.2026 bis 04.12.2026',
-         'type' => 'handicap',
-         'until' => 1796425199
-       },
+       undef,
        {
          'data' => '#: source_id: planb2026:13.31303853,52.46004657,02.11.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 22.01.2027)
 #: also_indoor: traffic (no-G,T,no-H,no-W)
@@ -12249,17 +12210,7 @@ Joachim-Karnatz-Allee	q4::inwork 7077,12575 7139,12589
          'type' => 'gesperrt',
          'until' => 1803682800
        },
-       {
-         'data' => '#: source_id: planb2026:13.48905969,52.51166122,13.10.2026,07:00 ("Sicherung gemäß Vz.-plan", bis 04.12.2026)
-#: note: kurzer Abschnitt (10-20m) ist gesperrt, deshalb q4 -> q3
-	q3::inwork 15952,11905 16128,11881
-',
-         'from' => 1791842400,
-         'id' => 4849,
-         'text' => 'Frankfurter Allee [Wohngebiet]: Bauarbeiten, kurzer Abschnitt der Fahrbahn gesperrt, voraussichtlich bis 4.12.2026',
-         'type' => 'handicap',
-         'until' => 1796425200
-       },
+       undef,
        {
          'data' => '#: source_id: planb2026:13.46255915,52.51080594,02.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 02.04.2027)
 #: also_indoor: traffic (no-G,T,no-H,no-W)
@@ -12425,6 +12376,7 @@ Krumme Lanke: zwischen Fischerhüttenstraße und Ottmachauer Straße	2::inwork -753
        undef,
        {
          'data' => '#: source_id: LS/223-P/26/143 (bis 29.01.2027)
+#: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~04-12-2026-l86-bei-etzin_erneuerung-unter-vollsperrung (Winterpause ab Ende Dezember 2026, aber weiterhin gesperrt, Gesamtmaßnahme bis Sommer 2027)
 	2::inwork -26940,13019 -27001,12390 -26990,12005 -26928,11917
 ',
          'from' => 1796533200,
@@ -12443,6 +12395,21 @@ Krumme Lanke: zwischen Fischerhüttenstraße und Ottmachauer Straße	2::inwork -753
          'text' => 'Wuhlewanderweg: Sperrung zwischen Parchimer Str. und Sportanlage Teterower Ring, vom 04.12.2026 bis voraussichtlich 06.12.2026',
          'type' => 'gesperrt',
          'until' => 1796598000
+       },
+       {
+         'data' => '#: by: https://bvv-steglitz-zehlendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9954 (Sanierung 2027)
+#: add_fragezeichen: Ist der Mauerweg weiterhin gesperrt?
+#: osm_watch: way id="135432427" version="19"
+#: osm_watch: note 5583675 2
+#: last_checked: 2026-12-04 (BVV-Drucksache)
+#: check_frequency: 90d
+	2::inwork 283,-35 297,-100 353,-127 507,-100 639,-82 822,-74 949,-103 1159,-249 1357,-306 1453,-306
+',
+         'from' => undef,
+         'id' => 4869,
+         'text' => 'Teltower Damm - Sachtlebenstr.: Weg ist gesperrt, Ende der Sperrung unbekannt',
+         'type' => 'gesperrt',
+         'until' => undef
        }
      
 );
