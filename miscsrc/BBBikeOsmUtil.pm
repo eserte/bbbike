@@ -14,7 +14,7 @@ package BBBikeOsmUtil;
 
 use strict;
 use vars qw($VERSION);
-$VERSION = 1.33;
+$VERSION = 1.34;
 
 use vars qw(%osm_layer %images @cover_grids %seen_grids $last_osm_file $defer_restacking
 	  );
@@ -485,6 +485,7 @@ sub plot_osm_files {
 	    # following some stuff which is not that interesting for BBBike editing
 	    if ((exists $tag{'railway'} && ($tag{'railway'} =~ ABANDONED_RX || $tag{'railway'} =~ PLANNED_RX) && !exists $tag{'highway'}) ||
 		(exists $tag{'highway'} && ($tag{'highway'} =~ ABANDONED_RX || $tag{'highway'} =~ PLANNED_RX)) ||
+		exists $tag{'disused:highway'}  ||
 		(exists $tag{'disused'} && $tag{'disused'} eq 'yes') ||
 		exists $tag{'demolished:historic'} ||
 		(exists $tag{'historic'} && $tag{'historic'} eq 'path') ||
@@ -495,6 +496,7 @@ sub plot_osm_files {
 		exists $tag{'barrier'} ||
 		exists $tag{'abandoned:barrier'} ||
 		exists $tag{'abandoned:power'} ||
+		exists $tag{'abandoned:waterway'} ||
 	        exists $tag{'removed:power'} ||
 		# XXX seen around B115 north of Schlenzer, maybe a mapping error (highway=abandoned missing)? vvv
 		(exists $tag{'abandoned'} && $tag{'abandoned'} eq 'track') ||
