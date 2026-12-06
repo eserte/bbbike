@@ -7675,7 +7675,7 @@ Gerlinger Str.: geplanter Radstreifen	?::projected 11791,834 11997,874 12107,898
 #: osm_watch: way id="1391134939" version="10"
 #: osm_watch: way id="138618795" version="31"
 #: XXX außerdem wird in Höhe Württembergische Str. wohl eine signalisierte Linksabbiegemöglichkeit für Radfahrer entstehen
-#: last_checked: 2026-11-07
+#: last_checked: 2026-11-13 (mapillary)
 #: check_frequency: 30d
 # REMOVED --- #: next_check: 2026-08-05 (VIZ-Verkehrsmeldung, infravelo)
 # REMOVED --- #: next_check: 2026-06-30 (infravelo+BA)
@@ -10314,7 +10314,7 @@ Puschkinallee - Am Treptower Park: wie wird die endgültige Ausschilderung ausseh
 #: osm_watch: way id="115724949" version="19"
 #: also_indoor: traffic (none)
 #: XXX kommt es zu Sperrungen während der Bauarbeiten ab dem 26.10.2026?
-#: last_checked: 2026-11-30 (traffic)
+#: last_checked: 2026-12-06 (traffic)
 #: check_frequency: 7d (traffc)
 # REMOVED --- #: next_check: 2026-10-26 (planb)
 #: next_check: 2026-12-31 (osm note)
@@ -10449,14 +10449,14 @@ Monumentenstr./Kreuzbergstr.: geplante Bauarbeiten, wird der Radverkehr betroffe
 # 
 #: source_id: planb2026:13.58021032,52.43890134,30.11.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 26.02.2027)
 #: also_indoor: traffic (none)
-#: last_checked: 2026-12-03 (traffic)
+#: last_checked: 2026-12-06 (traffic)
 #: check_frequency: 4d (traffic)
 # REMOVED --- #: next_check: 2026-11-30 (planb)
 Charlottenstr. (Köpenick): geplante Einbahnstraßenregelung, wird der Radverkehr betroffen sein?	? 22456,3889 22538,3889
 # 
 #: source_id: planb2026:13.3166597,52.46440901,30.11.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 16.01.2027)
 #: also_indoor: traffic (none)
-#: last_checked: 2026-12-03 (traffic)
+#: last_checked: 2026-12-06 (traffic)
 #: check_frequency: 4d (traffic)
 # REMOVED --- #: next_check: 2026-11-30 (planb)
 Gritznerstr. (mittlerer Abschnitt): geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 4555,6403 4630,6534
@@ -10483,12 +10483,13 @@ Muthesiusstr.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 4772,
 Paplitzer Str.: Kopfsteinpflaster wird abgeschliffen	? 10735,-3142 10769,-3064 10783,-3033 10831,-2919 10884,-2795 10900,-2756 10927,-2687 10949,-2635
 # 
 #: source_id: planb2026:13.32730295,52.43948232,07.12.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 26.02.2027)
+#: also_indoor: traffic (none)
 #: next_check: 2026-12-07 (planb)
 Gärtnerstr. (Licherfelde): geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 5332,3696 5364,3605
 # 
 #: source_id: planb2026:13.35392166,52.48851858,30.11.2026, ("Vollsperrung beider Fahrbahnen", bis 23.12.2026)
 #: also_indoor: traffic (none)
-#: last_checked: 2026-12-03 (traffic)
+#: last_checked: 2026-12-06 (traffic)
 #: check_frequency: 4d (traffic)
 # REMOVED --- #: next_check: 2026-11-30 (planb)
 Akazienstr.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 7101,9027 7029,9156 7007,9220 7001,9253
@@ -10528,11 +10529,13 @@ B273 - Fahrland: geplanter Geh- und Radweg	?::projected -18598,5444 -17364,5667 
 Überführung am alten Bahnhof Fangschleuse: Fertigstellung des Radwegs?	?::inwork 39265,180 39244,292 39213,374 39284,437 39339,627 39281,799 39265,846
 # 
 #: source_id: planb2026:13.29816025,52.58494094,07.12.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 14.05.2027)
+#: also_indoor: traffic (none)
 #: next_check: 2026-12-07 (planb)
 Borsigwalder Weg: Bauarbeiten, wird der Radverkehr betroffen sein?	? 3021,19780 3075,19850 3089,19869 3125,19918
 # 
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/artikel.205944.php?date=20261123 (Bauarbeiten ab 30.11.2026)
 #: source_id: planb2026:13.38812538,52.48996819,07.12.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 31.12.2026)
+#: also_indoor: traffic (none)
 #: XXX außerdem: die entsprechende "note" in zebrastreifen entfernen
 #: next_check: 2026-12-07 (planb)
 # ACTIVATE_LATER --- #: next_check: 2026-12-30 (einen Monat nach Beginn der Bauarbeiten)

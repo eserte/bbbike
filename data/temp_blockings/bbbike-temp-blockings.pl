@@ -49558,7 +49558,7 @@ EOF
 #: source_id: viz2021:13.370567,52.455681,14.04.2025,07:00 (bis 13.06.2025 + weitere Arbeiten) (bis 11.07.2025 + ...) (inaktiv)
 #: source_id: LMS-BR:366727/72 viz2021:13.37222,52.4556, (bis 31.10.2025) (bis 28.11.2025) (bis 31.12.2025) (bis 02.01.2026) (inaktiv)
 #: source_id: LMS-BR:408759/72 viz2021:13.37222,52.4556, vizapi2026:493/2026 (bis 13.11.2026) (bis 15.01.2027) (bis 31.12.2027)
-#: osm_watch: way id="35072919" version="19"
+#: osm_watch: way id="35072919" version="20"
 #: add_fragezeichen: Gibt es hier eine Sperrung oder Einbahnstraßenregelung? Gilt diese auch für den Radverkehr?
 	q4::inwork 8365,5502 8365,5418
 EOF
@@ -55679,9 +55679,9 @@ EOF
 #: source_id: planb2026:13.38263329,52.48208211,21.04.2026,07:00 ("Fahrbahneinengung", bis 14.09.2026) (inaktiv) (bis 31.07.2027)
 #: source_id: LMS-BR:415346/72 vizapi2026:699/2026 (bis 08.05.2027 + weitere Arbeiten) (bis 31.07.2027)
 #: osm_watch: note 5278398 6
-#: osm_watch: way id="151571095" version="31"
-#: osm_watch: way id="1152289359" version="9"
-#: osm_watch: way id="318665525" version="16"
+#: osm_watch: way id="151571095" version="32"
+#: osm_watch: way id="1152289359" version="10"
+#: osm_watch: way id="318665525" version="17"
 #: osm_watch: way id="1546133695" version="5"
 #: osm_watch: way id="1152238833" version="6"
 #: osm_watch: way id="1546136696" version="1"
@@ -56005,7 +56005,7 @@ EOF
 #: by: https://www.berlin-dresden.de/bautagebuch.html?date=20260817
 #: by: https://bauprojekte.deutschebahn.com/p/berlin-dresden/infobauarbeiten?date=20260818
 #: source_id: 267201643 (19.10.2026 bis 30.10.2026) (inaktiv)
-#: source_id: 267202321 (28.11.2026 bis 05.12.2026)
+#: source_id: 267202321 (28.11.2026 bis 05.12.2026) (inaktiv)
 Klausdorf - Zossen (Thomas-Müntzer-Straße): Sperrung des Bahnübergangs	2::inwork 13014,-22300 13528,-21855 13960,-21244
 EOF
      },
@@ -57941,7 +57941,7 @@ EOF
        data  => <<'EOF',
 #: source_id: planb2026:13.31717111,52.60798147,02.11.2026,06:00 ("Sperrung einer Fahrtrichtung", bis 23.12.2026)
 #: also_indoor: traffic (no-G,T,no-H,no-W)
-#: last_checked: 2026-11-23 (traffic)
+#: last_checked: 2026-12-06 (traffic)
 #: check_frequency: 14d (traffic)
 #: next_check: 2026-12-23 (planb)
 	q4::inwork; 4119,22634 4232,22458 4280,22383

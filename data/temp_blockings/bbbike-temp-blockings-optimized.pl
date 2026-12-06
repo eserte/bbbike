@@ -3727,29 +3727,7 @@ Kleistpark	2::night 7310,9622 7307,9528
          'until' => 1797807599
        },
        undef,
-       {
-         'data' => '#: by: https://www.weihnachteninberlin.de/weihnachtsmaerkte/971805-955635-adventsmarkt-am-kollwitzplatz.html
-#: tempex: 2nd_advent & T12-T19
-	2::xmas 11317,14564 11247,14578 11155,14554
-',
-         'from' => 1796468400,
-         'id' => 2519,
-         'periodic' => 1,
-         'recurrences' => [
-                            [
-                              'yearly',
-                              'days',
-                              3,
-                              'months',
-                              12,
-                              'start',
-                              '2022-01-01T00:00:00'
-                            ]
-                          ],
-         'text' => 'Advents-Ökomarkt am Kollwitzplatz: Wörther Str. zwischen Kollwitz- bis Knaackstraße gesperrt, 06.12.2026, 12:00 bis 19:00 Uhr',
-         'type' => 'gesperrt',
-         'until' => 1796580000
-       },
+       undef,
        {
          'data' => '#: by: https://www.weihnachteninberlin.de/weihnachtsmaerkte/971805-955635-adventsmarkt-am-kollwitzplatz.html
 #: tempex: 3rd_advent & T12-T19
@@ -3847,36 +3825,7 @@ Brandenburger Str.	2::xmas -13556,-1140 -13525,-1131 -13410,-1101 -13289,-1071 -
        },
        undef,
        undef,
-       {
-         'data' => '#: by: https://www.berlin.de/weihnachtsmarkt/5685707-3496862-rudower-weihnachtsmeile.html (findet 2021 nicht statt)
-#: by: http://www.weihnachtsmarkt-deutschland.de/berlin-rudow-weihnachtsmarkt.html
-#: by: https://viz.berlin.de/aktuelle-meldungen/verkehrsvorschau/?date=20241219
-#: by: https://www.hauptstadtkultur.berlin/events/?date=20260919
-#: source_id: IM_020883 (inaktiv)
-#: source_id: 2147345257 (inaktiv)
-#: source_id: LMS-BR:393851/72 viz2021:13.49469,52.42125,20.12.2025,12:00 (bis 21.12.2025) (inaktiv)
-#: source_id: planb2026:13.49495436,52.41804754,04.12.2026,12:00 ("Vollsperrung beider Fahrbahnen", bis 06.12.2026)
-Alt-Rudow zwischen Köpenicker Str. und Krokusstr.	2::xmas 16849,1437 16805,1488 16610,1715
-Krokusstr.	2::xmas 16610,1715 16767,1831
-',
-         'from' => 1796382000,
-         'id' => 2529,
-         'periodic' => 1,
-         'recurrences' => [
-                            [
-                              'yearly',
-                              'days',
-                              1,
-                              'months',
-                              12,
-                              'start',
-                              '2022-01-01T00:00:00'
-                            ]
-                          ],
-         'text' => 'Krokusstraße: Rudower Weihnachtsmeile, Straße gesperrt, 05.12.2026 und 06.12.2026',
-         'type' => 'gesperrt',
-         'until' => 1796587200
-       },
+       undef,
        undef,
        undef,
        undef,
@@ -8606,7 +8555,7 @@ Sedanstr.: Sperrung der Fahrbahn	q4::inwork 5630,4476 5658,4548 5668,4584 5691,4
          'data' => '#: source_id: viz2021:13.370567,52.455681,14.04.2025,07:00 (bis 13.06.2025 + weitere Arbeiten) (bis 11.07.2025 + ...) (inaktiv)
 #: source_id: LMS-BR:366727/72 viz2021:13.37222,52.4556, (bis 31.10.2025) (bis 28.11.2025) (bis 31.12.2025) (bis 02.01.2026) (inaktiv)
 #: source_id: LMS-BR:408759/72 viz2021:13.37222,52.4556, vizapi2026:493/2026 (bis 13.11.2026) (bis 15.01.2027) (bis 31.12.2027)
-#: osm_watch: way id="35072919" version="19"
+#: osm_watch: way id="35072919" version="20"
 #: add_fragezeichen: Gibt es hier eine Sperrung oder Einbahnstraßenregelung? Gilt diese auch für den Radverkehr?
 	q4::inwork 8365,5502 8365,5418
 ',
@@ -10769,9 +10718,9 @@ Borussiastr.	q3::inwork 8846,6781 9046,6784 9245,6791
 #: source_id: planb2026:13.38263329,52.48208211,21.04.2026,07:00 ("Fahrbahneinengung", bis 14.09.2026) (inaktiv) (bis 31.07.2027)
 #: source_id: LMS-BR:415346/72 vizapi2026:699/2026 (bis 08.05.2027 + weitere Arbeiten) (bis 31.07.2027)
 #: osm_watch: note 5278398 6
-#: osm_watch: way id="151571095" version="31"
-#: osm_watch: way id="1152289359" version="9"
-#: osm_watch: way id="318665525" version="16"
+#: osm_watch: way id="151571095" version="32"
+#: osm_watch: way id="1152289359" version="10"
+#: osm_watch: way id="318665525" version="17"
 #: osm_watch: way id="1546133695" version="5"
 #: osm_watch: way id="1152238833" version="6"
 #: osm_watch: way id="1546136696" version="1"
@@ -10921,7 +10870,7 @@ Kleine Lindenstr. - Business Park Berlin: Bauzäune	2::inwork 20723,-1324 20817,-
 #: by: https://www.berlin-dresden.de/bautagebuch.html?date=20260817
 #: by: https://bauprojekte.deutschebahn.com/p/berlin-dresden/infobauarbeiten?date=20260818
 #: source_id: 267201643 (19.10.2026 bis 30.10.2026) (inaktiv)
-#: source_id: 267202321 (28.11.2026 bis 05.12.2026)
+#: source_id: 267202321 (28.11.2026 bis 05.12.2026) (inaktiv)
 Klausdorf - Zossen (Thomas-Müntzer-Straße): Sperrung des Bahnübergangs	2::inwork 13014,-22300 13528,-21855 13960,-21244
 ',
          'from' => 1800745200,
@@ -12166,7 +12115,7 @@ Düppelstr.	q4::inwork 5141,5744 5114,5705
        {
          'data' => '#: source_id: planb2026:13.31717111,52.60798147,02.11.2026,06:00 ("Sperrung einer Fahrtrichtung", bis 23.12.2026)
 #: also_indoor: traffic (no-G,T,no-H,no-W)
-#: last_checked: 2026-11-23 (traffic)
+#: last_checked: 2026-12-06 (traffic)
 #: check_frequency: 14d (traffic)
 #: next_check: 2026-12-23 (planb)
 	q4::inwork; 4119,22634 4232,22458 4280,22383
