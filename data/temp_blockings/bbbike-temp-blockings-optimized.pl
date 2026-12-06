@@ -5819,11 +5819,11 @@ Saalestr.: Fahrbahn abschnittsweise gesperrt, Bordsteine, Umwege	q4::inwork 1364
 #: source_id: planb2026:13.44947274,52.47920544,09.05.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 31.12.2026)
 #: note: laut Baustellenschild der Wasserbetriebe bis Februar 2028; mittlerweile am Baustellenschild Weserstr./Innstr. nur bis August 2026; mittlerweile (Sommer 2026) ist eine Durchfahrt wieder möglich, zumindest inoffiziell; November 2026: neue Bauarbeiten, nun für die Fahrradstraße, Fahrbahn kann gesperrt sein
 #: osm_watch: note 4794007 3
-#: last_checked: 2026-11-27 (mapillary) vvv
+#: last_checked: 2026-12-06 vvv
 #: check_frequency: 14d (höhere Frequenz zu Beginn) vvv
 # REMOVED --- #: next_check: 2026-12-31 (planb + VIZ-Verkehrsmeldung) vvv
 #: next_check: 2027-09-30 (infravelo) vvv
-Weserstr. zwischen Innstr. und Treptower Str.: Fahrbahn gesperrt, gemeinsamer Rad- und Gehweg auf dem alten Bürgersteig	q3::inwork 13217,8493 13384,8354
+Weserstr. zwischen Innstr. und Treptower Str.: Fahrbahn offiziell gesperrt, gemeinsamer Rad- und Gehweg auf dem alten Bürgersteig	q3::inwork 13217,8493 13384,8354
 #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
@@ -9872,7 +9872,7 @@ Blockdammweg - Wandlitzstr.	2::inwork 17736,8850 17754,8863 17915,8945
        undef,
        {
          'data' => '#: next_check_id: BAB100-2022
-#: note: offen, seen: 2026-11-14 Sat 11:20
+#: note: offen, seen: 2026-11-14 Sat 11:20 + 2026-12-06 Sun 13:07
 #: osm_watch: way id="612109178" version="4"
 #: osm_watch: node id="13175710335" version="1"
 #: osm_watch: note 5632420 1
@@ -10398,8 +10398,9 @@ Bäumerplan: Sperrung der Fahrbahn	q4::inwork 8527,8293 8482,8227 8461,8097
          'data' => '#: next_check_id: PARKWEGJOHANNISTHALERGUTSCHMIDT-2026
 #: by: https://www.berlin.de/ba-neukoelln/aktuelles/pressemitteilungen/2026/pressemitteilung.1672156.php (Bauarbeiten südlich Severingstr. bis Sommer 2027)
 #: osm_watch: note 5370059 1
-#: last_checked: 2026-08-26
-#: check_frequency: 90d
+#: last_checked: 2026-12-06
+#: check_frequency: 120d (Winterfrequenz)
+# ACTIVATE_LATER (im Frühjahr) --- #: check_frequency: 90d
 #: next_check: 2027-09-20 (BA)
 	q3::inwork 13807,2863 13761,2993 13763,3015 13730,3111
 # REMOVED (hier nicht) ---	q3::inwork 13730,3111 13740,3252
@@ -12367,10 +12368,14 @@ Krumme Lanke: zwischen Fischerhüttenstraße und Ottmachauer Straße	2::inwork -753
          'data' => '#: source_id: planb2026:13.46083747,52.50091848,25.11.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 19.12.2026)
 #: source_id: LMS-BR:429463/72 viz2021:13.4612,52.50101,25.11.2026,07:00 (Fahrbahnerneuerung, bis 19.12.2026) (nur noch Verengung -> close) (reopened again)
 #: also_indoor: traffic (G,T,H,W)
-#: note: Fahrbahnerneuerung, ein Strang könnte jeweils befahrbar sein (27.11.2026: westlicher Strang offen, östlicher Strang aufgerissen, allerdings gibt es Verbotsschilder am südlichen Ende)
-# REMOVED --- #: note: Evtl. nur Haltestelle für einen SEV? --- #: last_checked: 2026-11-22 --- #: next_check: 2026-11-25 (planb)
+#: note: Fahrbahnerneuerung, ein Strang könnte jeweils befahrbar sein (27.11.2026: westlicher Strang offen, östlicher Strang aufgerissen, allerdings gibt es Verbotsschilder am südlichen Ende; 06.12.2026: Fahrbahn komplett gesperrt)
+# REMOVED --- #: note: Evtl. nur Haltestelle für einen SEV? ---
+#: last_checked: 2026-12-06 vvv
+#: next_check: 2026-12-29 (planb + VIZ) vvv
 Bossestr.	q4::inwork 14265,10579 14286,10613 14312,10657
 Bossestr. [Nebenstrang]	q4::inwork 14286,10613 14282,10618 14289,10663
+#: next_check ^^^
+#: last_checked ^^^
 ',
          'from' => 1795561200,
          'id' => 4864,

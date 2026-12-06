@@ -161,7 +161,7 @@ Pannierstr.: Asphalt	Q0 12240,8964 12198,8887
 # REMOVED --- #: next_check ^^^ --- #: check_frequency ^^^ --- #: last_checked ^^^
 #: by: http://www.berlin.de/ba-neukoelln/aktuelles/pressemitteilungen/2018/pressemitteilung.710754.php (Bauarbeiten 2019)
 #: osm_watch: way id="65707583" version="23"
-#: last_checked: 2026-11-27 (mapillary)
+#: last_checked: 2026-12-06
 #: check_frequency: 60d
 Donaustr.: Kopfsteinpflaster	Q2 12884,8305 12911,8232
 #: by: ^^^
@@ -32999,8 +32999,9 @@ Gielower Str.: Asphalt	Q0 13825,4240 14012,4184
 #: historical_note: früher: Asphalt, einzelne Wurzelhebungen, Q0-; dann wieder nur Asphalt, Q0; jetzt wieder Wurzelhebungen
 #: next_check_id: PARKWEGJOHANNISTHALERGUTSCHMIDT-2026
 #: XXX werden bei den Bauarbeiten die Schäden durch Wurzelhebungen behoben? wird es Sperrungen geben?
-#: last_checked: 2026-08-26
-#: check_frequency: 90d
+#: last_checked: 2026-12-06
+#: check_frequency: 120d (Winterfrequenz)
+# ACTIVATE_LATER (im Frühjahr) --- #: check_frequency: 90d
 #: next_check: 2027-09-20 (BA)
 (Parkweg Johannisthaler Chaussee - Gutschmidtstr.): Asphalt, einzelne Wurzelhebungen	Q0- 13807,2863 13761,2993 13763,3015 13730,3111 13740,3252
 #: confirmed_by: srt
