@@ -64,7 +64,7 @@ sub xpath_checks ($$&);
 	      check_cgi_testing check_gui_testing check_network_testing check_devel_cover_testing
 	      on_author_system maybe_skip_mail_sending_tests
 	      get_pmake image_ok zip_ok create_temporary_content static_url
-	      get_cgi_config selenium_diag noskip_diag
+	      get_cgi_config noskip_diag
 	      pdfinfo pdfinfo_with_exiftool pdfinfo_with_poppler
 	      checkpoint_apache_errorlogs output_apache_errorslogs
 	      my_note lwp_github_hack
@@ -1245,24 +1245,6 @@ sub get_cgi_config (;@) {
     if ($respref) { $$respref = $resp }
     my $data = $decode_json->($resp->decoded_content(charset => 'none'));
     $data;
-}
-
-sub selenium_diag () {
-    Test::More::diag(<<EOF);
-
-ERROR: Please remember to start the Selenium server first, e.g.
-
-    java -jar ~/Downloads/selenium-server-standalone-3.0.1.jar
-
-or an older version (selenium 3 requires java 8):
-
-    java -jar ~/Downloads/selenium-server-standalone-2.53.1.jar
-
-To download selenium check
-
-    http://www.seleniumhq.org/download/
-
-EOF
 }
 
 sub noskip_diag () {
