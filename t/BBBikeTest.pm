@@ -896,24 +896,19 @@ sub isnt_number ($;$) {
 }
 
 sub _update_bbbike_test_data () {
-    my $make = get_pmake;
-
-    local $ENV{MAKEFLAGS}; # protect from gnu make brain damage (MAKEFLAGS is set to "w" in recursive calls)
-
     my $lock_fh;
     eval {
 	require Fcntl;
-	open $lock_fh, "$testdir/data-test/BSDmakefile"
-	    or die "Opening BSDmakefile failed: $!";
+	open $lock_fh, ">>", "$testdir/data-test/.doit.lock"
+	    or die "Opening data-test lock failed: $!";
 	flock $lock_fh, Fcntl::LOCK_EX
 	    or die "Locking failed: $!";
     };
     warn "Problems while acquire a lock: $@\n" if $@;
 
-    # -f BSDmakefile needed for old pmake (which may be found in Debian)
-    my $cmd = "cd $testdir/data-test && $make -f BSDmakefile PERL=$^X MISCSRCDIR=" . bbbike_root . "/miscsrc";
-    system $cmd;
-    Test::More::diag("Error running '$cmd', expect test failures...") if $? != 0;
+    my @cmd = ($^X, "$testdir/data-test/doit.pl");
+    system @cmd;
+    Test::More::diag("Error running '@cmd', expect test failures...") if $? != 0;
 }
 
 # Call this function whenever you make use of the data set in t/data.

@@ -19,7 +19,6 @@ use File::Temp ();
 use Test::More 'no_plan';
 
 use BBBikeTest qw(using_bbbike_test_data xmllint_string xpath_checks);
-use BBBikeBuildUtil qw(get_pmake);
 
 my $bbd2osm = realpath("$FindBin::RealBin/../miscsrc/bbd2osm");
 if ($^O eq 'MSWin32') {
@@ -28,17 +27,13 @@ if ($^O eq 'MSWin32') {
     ok -x $bbd2osm;
 }
 
-SKIP: {
-    skip "No pmake available, needed for building test data", 1
-	if !eval { get_pmake(fallback => 0); 1 };
+using_bbbike_test_data;
 
-    using_bbbike_test_data;
-
-    for my $def (
+for my $def (
 	['optimize for mapnik', ['--optimize-for=mapnik-bbbike', "$FindBin::RealBin/data-test"], 0],
 	['optimize for garmin', ['-experiment=mount', '-optimize-for=garmin', "$FindBin::RealBin/data-test"], 0],
 	($ENV{BBBIKE_LONG_TESTS} ? ['full bbbike data test (mapnik-bbbike)', ['--optimize-for=mapnik-bbbike'], 1] : ()),
-    ) {
+ ) {
 	my($testlabel, $opts, $skip_data_checks) = @$def;
 	my @opts = @$opts;
 
@@ -72,8 +67,5 @@ SKIP: {
 		ok $doc->findnodes('/osm/way/tag[@k="FIXME" and @v="Fragezeichen1"]'), 'found a fragezeichen entry in test data';
 	    };
 	}
-    }
 }
-
-
 __END__
