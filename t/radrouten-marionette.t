@@ -10,6 +10,11 @@ use Test::More;
 
 use BBBikeTest qw($mapserverstaticurl);
 
+if ($ENV{BBBIKE_TEST_SKIP_MAPSERVER}) {
+    plan skip_all => 'Skipping mapserver-related tests';
+    exit;
+}
+
 my $doit = $ENV{BBBIKE_TEST_WITH_MARIONETTE};
 my $debug;
 my $root_url = "$mapserverstaticurl/brb/radroute.html";
@@ -96,4 +101,3 @@ if ($@) {
 }
 
 $firefox->quit() unless $debug;
-done_testing;

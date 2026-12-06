@@ -10,9 +10,11 @@ use Time::HiRes qw(time sleep);
 use Getopt::Long;
 use Test::More;
 
+use BBBikeTest qw($cgidir);
+
 my $doit = $ENV{BBBIKE_TEST_WITH_MARIONETTE};
 my $debug;
-my $url = 'http://bbbike-pps-bookworm/cgi-bin/bbbikeleaflet.cgi?bm=B&zoom=17&lat=52.516475&lon=13.377399';
+my $url = $cgidir . '/bbbikeleaflet.cgi?bm=B&zoom=17&lat=52.516475&lon=13.377399';
 GetOptions(
            'doit' => \$doit,
            'debug' => \$debug,
@@ -129,4 +131,3 @@ if (!$ok) {
 }
 
 $firefox->quit() unless $debug;
-done_testing;

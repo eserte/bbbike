@@ -584,7 +584,7 @@ sub ci {
 	 BBBIKE_LONG_TESTS          => 1,
 	 BBBIKE_TEST_SKIP_MAPSERVER => 1,
 	 BBBIKE_TEST_GUI            => 0,
-	 BBBIKE_TEST_WITH_SELENIUM  => 0,
+	 BBBIKE_TEST_WITH_MARIONETTE=> 0,
 	 BBBIKE_TEST_FOR_LIVE       => 1,
 	 PERL_CPANM_OPT             => "--mirror https://cpan.metacpan.org --mirror http://cpan.cpantesters.org",
 	 CPAN_INSTALLER             => "cpm",
@@ -785,7 +785,7 @@ RUN /bin/bash --login -e -c "wrapper install_non_perl_dependencies"
 RUN /bin/bash --login -e -c "wrapper install_old_perl_dependencies"
 RUN /bin/bash --login -e -c "wrapper install_perl_testonly_dependencies"
 RUN /bin/bash --login -e -c "wrapper install_webserver_dependencies"
-RUN /bin/bash --login -e -c "wrapper install_selenium"
+RUN /bin/bash --login -e -c "wrapper install_marionette"
 RUN /bin/bash --login -e -c "wrapper install_perl_dependencies"
 EOF
 
@@ -846,7 +846,7 @@ EOF
     }
 
     # Start all services and finally run the test suite
-    $dockerfile .= qq{CMD /bin/bash --login -e -c "wrapper start_webserver && wrapper start_xserver && wrapper init_webserver_environment && wrapper start_selenium && wrapper init_data && perl Makefile.PL && make distcheck && };
+    $dockerfile .= qq{CMD /bin/bash --login -e -c "wrapper start_webserver && wrapper start_xserver && wrapper init_webserver_environment && wrapper init_data && perl Makefile.PL && make distcheck && };
     if (defined $opt{'cover-dir'}) {
 	$dockerfile .= qq{make ext coverage && used_config};
     } elsif (!$opt{'with-data-build'}) {

@@ -19,7 +19,7 @@ runit:
     - wrapper install_perl_testonly_dependencies
     - wrapper install_old_perl_dependencies
     - wrapper install_webserver_dependencies
-    - wrapper install_selenium
+    - wrapper install_marionette
     - wrapper install_perl_dependencies
     - wrapper init_cgi_config
     - wrapper fix_cgis
@@ -27,7 +27,6 @@ runit:
     - wrapper start_webserver
     - wrapper start_xserver
     - wrapper init_webserver_environment
-    - wrapper start_selenium
     - wrapper init_data
     - perl Makefile.PL && make test HARNESS_OPTIONS=j8 HARNESS_TIMER=1
     - make distcheck

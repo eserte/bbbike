@@ -1012,6 +1012,8 @@ sub on_author_system () {
     }
 }
 
+# XXX This should be made better, e.g. by providing an API config field
+#     which tells if the server is supposed to have mail-sending configured.
 sub maybe_skip_mail_sending_tests (;$) {
     my $test_no = shift || 1;
     Test::More::skip("Do not run mail-sending tests here", $test_no)

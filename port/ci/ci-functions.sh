@@ -105,7 +105,7 @@ init_env_vars() {
         # as a side-effect, CODENAME should be set
 	if [ "$CODENAME" = "" ]
 	then
-	    echo "WARNING: don't know what linux distribution is running. Failures are possible."
+	    echo "WARNING: don't know what linux distribution + version (CODENAME) is running. Failures are possible."
 	fi
 	export CODENAME
     else
@@ -647,51 +647,45 @@ init_data() {
     (cd data && perl -I.. -MBBBikeBuildUtil=run_pmake -e 'run_pmake' -- -j4 live-deployment-targets)
 }
 
-install_selenium() {
-    if [ "$BBBIKE_TEST_WITH_SELENIUM" = "1" ]
+# XXX firefox @ ubuntu is installed in a snap, which
+# is incompatible with Firefox::Marionette. Until
+# this is fixed (i.e. using the mozilla-provided
+# package) do NOT use BBBIKE_TEST_WITH_MARIONETTE=1
+# on ubuntu.
+install_marionette() {
+    if [ "$BBBIKE_TEST_WITH_MARIONETTE" = "1" ]
     then
-	# download selenium
-	wget -O /tmp/selenium-server-standalone-2.53.1.jar https://selenium-release.storage.googleapis.com/2.53/selenium-server-standalone-2.53.1.jar
+	# the current distro id (e.g. "debian")
+	distro=$(grep '^ID=' /etc/os-release | cut -d= -f2 | tr -d '"')
 
 	# firefox package
-	if debian_ubuntu_version eq debian/jessie || debian_ubuntu_version eq debian/stretch
+	if [ "$distro" = "debian" ]
 	then
 	    apt_packages=firefox-esr
 	else
 	    apt_packages=firefox
 	fi
 
-	# java package (if not yet installed)
-	if ! which java >/dev/null 2>&1
+	need_firefox_marionette_from_cpanm=1
+	# Firefox::Marionette
+	if [ "$USE_SYSTEM_PERL" = "1" ] && { { [ "$distro" = "debian" ] && debian_ubuntu_version ge debian/bookworm; } || debian_ubuntu_version eq ubuntu/jammy; }
 	then
-	    if debian_ubuntu_version le debian/jessie
-	    then
-		apt_packages+=" openjdk-7-jre-headless"
-	    elif debian_ubuntu_version eq debian/stretch
-	    then
-	        apt_packages+=" openjdk-8-jre-headless"
-	    else
-	        apt_packages+=" openjdk-11-jre-headless"
-	    fi
-	fi
-
-	# Test::WWW::Selenium
-	if [ "$USE_SYSTEM_PERL" = "1" ]
-	   apt_packages+=" libtest-www-selenium-perl"
-	then
-	    cpanm --quiet --notest Test::WWW::Selenium
+	    apt_packages+=" libfirefox-marionette-perl"
+	    need_firefox_marionette_from_cpanm=
 	fi
 
 	# outstanding installs
 	sudo apt-get install -y $apt_quiet --no-install-recommends $apt_packages
 
-    fi
-}
+	if [ "$need_firefox_marionette_from_cpanm" = "1" ]
+	then
+	    if ! cpanm --quiet --notest Firefox::Marionette
+	    then
+		cat ~/.cpanm/work/*/build.log
+		false
+	    fi
+	fi
 
-start_selenium() {
-    if [ "$BBBIKE_TEST_WITH_SELENIUM" = "1" ]
-    then
-	MOZ_HEADLESS=1 java -jar /tmp/selenium-server-standalone-2.53.1.jar &
     fi
 }
 
@@ -713,7 +707,7 @@ BBBIKE_LONG_TESTS:          $BBBIKE_LONG_TESTS
 BBBIKE_TEST_GUI:            $BBBIKE_TEST_GUI
 BBBIKE_TEST_SKIP_MODPERL:   $BBBIKE_TEST_SKIP_MODPERL
 BBBIKE_TEST_SKIP_MAPSERVER: $BBBIKE_TEST_SKIP_MAPSERVER
-BBBIKE_TEST_WITH_SELENIUM:  $BBBIKE_TEST_WITH_SELENIUM
+BBBIKE_TEST_WITH_MARIONETTE:$BBBIKE_TEST_WITH_MARIONETTE
 BBBIKE_TEST_NO_NETWORK:     $BBBIKE_TEST_NO_NETWORK
 BBBIKE_TEST_NO_CGI_TESTS:   $BBBIKE_TEST_NO_CGI_TESTS
 ======================================================================

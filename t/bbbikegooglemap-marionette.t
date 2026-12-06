@@ -12,7 +12,7 @@ use URI ();
 use URI::QueryParam ();
 use Test::More;
 
-use BBBikeTest qw($cgidir);
+use BBBikeTest qw($cgidir maybe_skip_mail_sending_tests);
 
 use constant GOOGLEMAPS_GEOCODING_WORKS => 0;
 
@@ -172,9 +172,11 @@ JS
     fill('//*[@name="comment"]', 'TEST IGNORE (created by bbbikegooglemap-marionette.t)');
     fill('//*[@name="author"]', 'TEST IGNORE');
     click_xpath('//*[.="Senden"]');
-    ok(wait_for_js('document.getElementById("answer") && /Danke, der folgende Kommentar/.test(document.getElementById("answer").innerText)'),
-       'comment was accepted');
-
+ SKIP: {
+	my $mail_result = wait_for_js('document.getElementById("answer") && /Danke, der folgende Kommentar/.test(document.getElementById("answer").innerText)');
+	maybe_skip_mail_sending_tests;
+	ok($mail_result, 'comment was accepted');
+    }
     my $coord_text = '//*[@name="wpt_or_trk"]';
     my $coord_button = "$coord_text/../..//button";
     my $polar = '//*[@name="coordsystem" and @value="polar"]';
@@ -206,4 +208,3 @@ if (!$ok) {
 }
 
 $firefox->quit() unless $debug;
-done_testing;
