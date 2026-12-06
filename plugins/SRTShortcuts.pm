@@ -1954,7 +1954,7 @@ sub set_penalty_fragezeichen {
 sub use_unique_matches_last_365d {
     my $penalty_file_frag = "tmp/unique-matches-last365d.bbd";
     my $penalty_file = "$bbbike_rootdir/$penalty_file_frag";
-    if (!-r $penalty_file || -M $penalty_file >= 0.5) {
+    if (!-r $penalty_file || do { my $age_days = (time - (stat($penalty_file))[9]) / 86400; $age_days >= 0.5 }) {
 	require POSIX;
 	require File::Temp;
 	require IPC::Run;
