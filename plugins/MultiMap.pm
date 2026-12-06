@@ -19,7 +19,7 @@ push @ISA, 'BBBikePlugin';
 
 use strict;
 use vars qw($VERSION);
-$VERSION = 2.63;
+$VERSION = 2.64;
 
 use BBBikeUtil qw(bbbike_aux_dir module_exists deg2rad);
 
@@ -86,6 +86,13 @@ sub register {
 	  ($images{OpenStreetMap} ? (icon => $images{OpenStreetMap}) : ()),
 	  order => 'first',
 	  tags => [qw(pubtrans bicycle osm)],
+	};
+    $main::info_plugins{__PACKAGE__ . '_DBInfo'} =
+	{ name => 'DB Info',
+	  callback => sub { showmap_dbinfo(@_) },
+	  callback_3_std => sub { showmap_url_dbinfo(@_) },
+	  tags => [qw(pubtrans)],
+	  ($images{DBInfo} ? (icon => $images{DBInfo}) : ()),
 	};
     $main::info_plugins{__PACKAGE__ . "_MapCompare"} =
 	{ name => "Map Compare (Google/OSM)",
@@ -518,6 +525,15 @@ ubZ0/ouPL33SkXgj5ehcYiIdeP5Wfat5/afJmQ/ffv29tX9nYmRkJHfmuPP1zLKqGu1cdFV8b35+
 PuY/lFI5EfF4jBIRlFJq6Nix3qwxanFxsfp49H/+AUEPkL9IoET7AAAAAElFTkSuQmCC
 EOF
 	}
+
+    if (!defined $images{DBInfo}) {
+	# Native 16x16 icon from https://verkehrslage.db.info/favicon.ico.
+	$images{DBInfo} = $main::top->Photo
+	    (-format => 'png',
+	     -data => <<EOF);
+iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAAFVBMVEX////7AAf9l5r////8e3/9urz8YGVW2WbYAAAAAXRSTlMAQObYZgAAAAFiS0dEAIgFHUgAAAAHdElNRQfqDAYLMRk182AKAAAAQUlEQVQI12NgwACMgmAgwCBkDAaKDMKOgsGGgsmGQIaZsKGyEIhhLGSoLAxmiBkKOsNEhFDUgHQB1cDNgZuMGwAAzbUMoab9WicAAAAldEVYdGRhdGU6Y3JlYXRlADIwMjYtMTItMDZUMTE6NDk6MjUrMDE6MDCY20clAAAAJXRFWHRkYXRlOm1vZGlmeQAyMDI2LTEyLTA2VDExOjQ5OjI1KzAxOjAw6Yb/mQAAAABJRU5ErkJggg==
+EOF
+    }
 
     if (!defined $images{BvgStadtplan}) {
 	# Fetched http://www.bvg.de/images/favicon.ico
@@ -1282,6 +1298,38 @@ sub showmap_historic_maps_berlin {
     my(%args) = @_;
     my $url = showmap_url_historic_maps_berlin(%args);
     start_browser($url);
+}
+
+######################################################################
+# DB Info
+
+sub _base36 {
+    my $n = int(shift);
+    my $sign = $n < 0 ? 'n' : '';
+    $n = abs($n);
+    my @digits = (0..9, 'a'..'z');
+    my $s = '';
+    do {
+	$s = $digits[$n % 36] . $s;
+	$n = int($n / 36);
+    } while $n;
+    $sign . $s;
+}
+
+sub showmap_url_dbinfo {
+    my(%args) = @_;
+    my($x, $y) = _wgs84_to_pseudo_mercator($args{px}, $args{py});
+    my $scale = 17 - log(($args{mapscale_scale})/3000)/log(2);
+    $scale = 19 if $scale > 19;
+    my $zoom = _base36(int($scale * 100 + 0.5));
+    sprintf 'https://verkehrslage.db.info/de?f=1!mxb0me80!mxcg28vz!1!1!1!0!%s!%s!%s',
+	$zoom, _base36(int($x * 100 + ($x < 0 ? -0.5 : 0.5))),
+	_base36(int($y * 100 + ($y < 0 ? -0.5 : 0.5)));
+}
+
+sub showmap_dbinfo {
+    my(%args) = @_;
+    start_browser(showmap_url_dbinfo(%args));
 }
 
 ######################################################################
