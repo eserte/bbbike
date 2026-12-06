@@ -13717,7 +13717,7 @@ EOF
        text  => 'K 6636 Kraftwerkstr. OL Lübbenau, Bereich Bahnübergang Straßeninstandsetzungsarb. Vollsperrung 17.12.2008-19.12.2008 ',
        type  => 'gesperrt',
        data  => <<EOF,
-	2::inwork 50112,-59987 50161,-60073 50337,-60337
+	2::inwork 50043,-60049 50147,-60148 50217,-60255 50347,-60273
 EOF
      },
      { from  => 1229036400, # 2008-12-12 00:00
@@ -17524,7 +17524,7 @@ EOF
        text  => 'L 049 Berliner Straße OL Lübbenau, Bahnübergang, zw. Bahnhofstr. u. Berl. Str. Gleisbauarbeiten Vollsperrung 02.11.2009-15.11.2009 ',
        type  => 'gesperrt',
        data  => <<EOF,
-	2::inwork 49758,-59763 49226,-59451 47862,-59500
+# REMOVED (Bahnübergang existiert nicht mehr) ---	2::inwork 49762,-59749 49226,-59451 48414,-59476
 EOF
      },
      { from  => 1257404794, # 2009-11-05 08:06
@@ -49558,6 +49558,8 @@ EOF
 #: source_id: viz2021:13.370567,52.455681,14.04.2025,07:00 (bis 13.06.2025 + weitere Arbeiten) (bis 11.07.2025 + ...) (inaktiv)
 #: source_id: LMS-BR:366727/72 viz2021:13.37222,52.4556, (bis 31.10.2025) (bis 28.11.2025) (bis 31.12.2025) (bis 02.01.2026) (inaktiv)
 #: source_id: LMS-BR:408759/72 viz2021:13.37222,52.4556, vizapi2026:493/2026 (bis 13.11.2026) (bis 15.01.2027) (bis 31.12.2027)
+#: osm_watch: way id="35072919" version="19"
+#: add_fragezeichen: Gibt es hier eine Sperrung oder Einbahnstraßenregelung? Gilt diese auch für den Radverkehr?
 	q4::inwork 8365,5502 8365,5418
 EOF
      },
@@ -54211,6 +54213,8 @@ EOF
        type  => 'handicap',
        data  => <<'EOF',
 #: source_id: LMS-BR:408760/72 viz2021:13.36755,52.45578, vizapi2026:494/2026 (bis 14.11.2026) (bis 15.01.2027) (bis 31.12.2027)
+#: osm_watch: way id="25155731" version="31"
+#: add_fragezeichen: Gibt es hier eine Sperrung oder Einbahnstraßenregelung? Gilt diese auch für den Radverkehr?
 	q4::inwork 8165,5447 8059,5457 8038,5514
 EOF
      },
@@ -55674,9 +55678,9 @@ EOF
 #: source_id: planb2026:13.38263329,52.48208211,21.04.2026,07:00 ("Fahrbahneinengung", bis 14.09.2026) (inaktiv) (bis 31.07.2027)
 #: source_id: LMS-BR:415346/72 vizapi2026:699/2026 (bis 08.05.2027 + weitere Arbeiten) (bis 31.07.2027)
 #: osm_watch: note 5278398 6
-#: osm_watch: way id="151571095" version="30"
-#: osm_watch: way id="1152289359" version="8"
-#: osm_watch: way id="318665525" version="15"
+#: osm_watch: way id="151571095" version="31"
+#: osm_watch: way id="1152289359" version="9"
+#: osm_watch: way id="318665525" version="16"
 #: osm_watch: way id="1546133695" version="5"
 #: osm_watch: way id="1152238833" version="6"
 #: osm_watch: way id="1546136696" version="1"
@@ -56026,7 +56030,7 @@ EOF
        data  => <<'EOF',
 #: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~14-08-2026-l49-zwischen-boblitz-und-luebbenauspreewald-ab-24-august-voll-gesperrt
 #: source_id: LS/222-C/25/035 (Vollsperrung bis 11.09.2026, Gesamtmaßnahme bis 30.06.2027) (inaktiv) (geringfügige Einschränkungen, bis 30.06.2027)
-	2::inwork 50532,-60892 50337,-60337 50161,-60073
+	2::inwork 50532,-60892 50347,-60273 50217,-60255 50147,-60148
 EOF
      },
      { from  => undef, # 
@@ -58198,14 +58202,15 @@ EOF
        text  => 'Charlottenstr.: Kranarbeiten, zwischen Französische Str. und Behrenstr. gesperrt, geplant bis 04.12.2026, Sperrung wurde verlängert',
        type  => 'handicap',
        data  => <<'EOF',
-#: source_id: planb2026:13.39093285,52.51567335,30.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 04.12.2026)
+#: source_id: planb2026:13.39093285,52.51567335,30.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 04.12.2026) (verspätet inaktiv)
 #: source_id: LMS-BR:429881/72 viz2021:13.39108,52.51487,30.11.2026,06:00 vizapi2026:1297/2026 (30.11.2026 bis 04.12.2026) (inaktiv)
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261127
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n3ivjgzwku2w
 #: by: https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreiayhcfvnbjg5co7rid2v3oiu4dug4x7o3jg3mh6aygkyu7og2b4qu
+#: also_indoor: traffic (no-G,T,no-W,no-H)
 #: add_fragezeichen: Ist die Charlottenstr. weiterhin gesperrt?
-#: last_checked: 2026-12-05
-#: check_frequency: 7d
+#: last_checked: 2026-12-06 (traffic)
+#: check_frequency: 3d
 	q4::inwork 9496,12215 9509,12117
 EOF
      },

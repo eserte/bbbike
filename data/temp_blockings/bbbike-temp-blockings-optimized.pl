@@ -8606,6 +8606,8 @@ Sedanstr.: Sperrung der Fahrbahn	q4::inwork 5630,4476 5658,4548 5668,4584 5691,4
          'data' => '#: source_id: viz2021:13.370567,52.455681,14.04.2025,07:00 (bis 13.06.2025 + weitere Arbeiten) (bis 11.07.2025 + ...) (inaktiv)
 #: source_id: LMS-BR:366727/72 viz2021:13.37222,52.4556, (bis 31.10.2025) (bis 28.11.2025) (bis 31.12.2025) (bis 02.01.2026) (inaktiv)
 #: source_id: LMS-BR:408759/72 viz2021:13.37222,52.4556, vizapi2026:493/2026 (bis 13.11.2026) (bis 15.01.2027) (bis 31.12.2027)
+#: osm_watch: way id="35072919" version="19"
+#: add_fragezeichen: Gibt es hier eine Sperrung oder Einbahnstraßenregelung? Gilt diese auch für den Radverkehr?
 	q4::inwork 8365,5502 8365,5418
 ',
          'from' => 1779141600,
@@ -10064,6 +10066,8 @@ Firlstr.	q3::inwork 18700,6604 18771,6699
        undef,
        {
          'data' => '#: source_id: LMS-BR:408760/72 viz2021:13.36755,52.45578, vizapi2026:494/2026 (bis 14.11.2026) (bis 15.01.2027) (bis 31.12.2027)
+#: osm_watch: way id="25155731" version="31"
+#: add_fragezeichen: Gibt es hier eine Sperrung oder Einbahnstraßenregelung? Gilt diese auch für den Radverkehr?
 	q4::inwork 8165,5447 8059,5457 8038,5514
 ',
          'from' => 1779141600,
@@ -10764,9 +10768,9 @@ Borussiastr.	q3::inwork 8846,6781 9046,6784 9245,6791
 #: source_id: planb2026:13.38263329,52.48208211,21.04.2026,07:00 ("Fahrbahneinengung", bis 14.09.2026) (inaktiv) (bis 31.07.2027)
 #: source_id: LMS-BR:415346/72 vizapi2026:699/2026 (bis 08.05.2027 + weitere Arbeiten) (bis 31.07.2027)
 #: osm_watch: note 5278398 6
-#: osm_watch: way id="151571095" version="30"
-#: osm_watch: way id="1152289359" version="8"
-#: osm_watch: way id="318665525" version="15"
+#: osm_watch: way id="151571095" version="31"
+#: osm_watch: way id="1152289359" version="9"
+#: osm_watch: way id="318665525" version="16"
 #: osm_watch: way id="1546133695" version="5"
 #: osm_watch: way id="1152238833" version="6"
 #: osm_watch: way id="1546136696" version="1"
@@ -10919,11 +10923,11 @@ Kleine Lindenstr. - Business Park Berlin: Bauzäune	2::inwork 20723,-1324 20817,-
 #: source_id: 267202321 (28.11.2026 bis 05.12.2026)
 Klausdorf - Zossen (Thomas-Müntzer-Straße): Sperrung des Bahnübergangs	2::inwork 13014,-22300 13528,-21855 13960,-21244
 ',
-         'from' => 1795734000,
+         'from' => 1800745200,
          'id' => 4716,
-         'text' => 'Klausdorf - Zossen (Thomas-Müntzer-Straße): Arbeiten am Bahnübergang, Sperrung, nächster Termin geplant: 28.11.2026 bis 5.12.2026',
+         'text' => 'Klausdorf - Zossen (Thomas-Müntzer-Straße): Arbeiten am Bahnübergang, Sperrung, nächster Termin geplant: 25.1.2027 bis 22.2.2027',
          'type' => 'gesperrt',
-         'until' => 1796511599
+         'until' => 1803337199
        },
        undef,
        undef,
@@ -12387,14 +12391,15 @@ Bossestr. [Nebenstrang]	q4::inwork 14286,10613 14282,10618 14289,10663
          'until' => 1801249200
        },
        {
-         'data' => '#: source_id: planb2026:13.39093285,52.51567335,30.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 04.12.2026)
+         'data' => '#: source_id: planb2026:13.39093285,52.51567335,30.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 04.12.2026) (verspätet inaktiv)
 #: source_id: LMS-BR:429881/72 viz2021:13.39108,52.51487,30.11.2026,06:00 vizapi2026:1297/2026 (30.11.2026 bis 04.12.2026) (inaktiv)
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261127
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n3ivjgzwku2w
 #: by: https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreiayhcfvnbjg5co7rid2v3oiu4dug4x7o3jg3mh6aygkyu7og2b4qu
+#: also_indoor: traffic (no-G,T,no-W,no-H)
 #: add_fragezeichen: Ist die Charlottenstr. weiterhin gesperrt?
-#: last_checked: 2026-12-05
-#: check_frequency: 7d
+#: last_checked: 2026-12-06 (traffic)
+#: check_frequency: 3d
 	q4::inwork 9496,12215 9509,12117
 ',
          'from' => 1795906800,
