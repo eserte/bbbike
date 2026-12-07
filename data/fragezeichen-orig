@@ -54,7 +54,7 @@ Berliner Str. (Wilmersdorf): wird es hier Radspuren geben?	? 3951,8992 3989,8982
 # REMOVED (hier fertig) --- Mehringdamm: Radspuren oder Sanierung geplant	?::projected; 9232,9187 9248,9350
 # REMOVED (hier fertig) --- Mehringdamm: Sanierung des Radwegs (Asphaltierung + Verbreiterung)	?::inwork; 9248,9350 9283,9487 9334,9670
 #: XXX Bauarbeiten haben angefangen, alter Radweg ist teilweise abgesperrt, getrennter/gemeinsamer Geh -und Radweg; mittlerweile (Dezember 2022) keine Bauarbeiten mehr, bezüglich des Radwegs ist nichts passiert
-#: last_checked: 2026-12-01 (mapillary)
+#: last_checked: 2026-12-07
 #: check_frequency: 90d
 # REMOVED (bislang nichts passiert) --- #: next_check: 2022-12-31
 Mehringdamm: Radspuren oder Sanierung geplant	?::projected; 9334,9670 9387,9804 9444,9919 9448,10014
@@ -85,7 +85,7 @@ Mehringdamm: Radspuren oder Sanierung geplant	?::projected; 9334,9670 9387,9804 
 #: source_id: viz2021:13.4468,52.50269,14.12.2022,13:24 (bis 13.1.2023) (inaktiv)
 #: source_id: viz2021:13.457826,52.499571,30.03.2022,07:00 (bis 30.9.2022) (bis 16.12.2022) (bis 27.12.2022) (bis 27.1.2023) (bis 31.1.2023) (inaktiv)
 # REMOVED --- #: XXX ab 30.3.2022 beginnen Bauarbeiten zwischen Ehrenbergstr. und Modersohnstr., laut rbb bis 17.7.2022, mittlerweile bis 27.1.2023 (Ehrenbergstr. - Bossestr.)
-#: last_checked: 2026-11-30
+#: last_checked: 2026-12-07
 #: check_frequency: 90d
 # REMOVED --- #: next_check: 2022-12-16
 Stralauer Allee: wird hier auch eine Radspur entstehen?	?::projected; 13332,10832 13394,10805 13496,10763 13549,10741 13596,10722
@@ -1969,7 +1969,7 @@ Tollerstr.: Asphaltierung geplant	?::projected 7751,19696 7769,19736 7807,19811 
 #: osm_watch: way id="272532028" version="15"
 #: osm_watch: way id="73682384" version="16"
 #: osm_watch: way id="272532027" version="11"
-#: last_checked: 2026-08-10 (mapillary) vvv
+#: last_checked: 2026-11-22 (mapillary) vvv
 # REMOVED --- #: check_frequency: 30d vvv
 #: check_frequency: 120d vvv
 # REMOVED (realisiert) --- Hielscherstr.: Asphaltierung geplant	?::projected 7558,19886 7604,19988
@@ -2420,7 +2420,7 @@ Buckower Damm: ein Zweirichtungsradweg soll entstehen	?::projected 12939,1469 12
 #: source_id: bvg2024:165#HIM_FREETEXT_357977 (Umleitung via Wrangelstr. ab 31.08.2026, zwischenzeitlich 2x entfernt)
 #: source_id[inactive]: bvg2024:140#HIM_FREETEXT_357976 (ab 31.08.2026)
 #: XXX Umleitung des Busverkehrs über die Wrangelstr. -> wird es hier eine Einbahnstraßenregelung geben (-> vermutlich nicht; allerdings werden gerade noch provisorische Bushaltestellen (2x?) gebaut)? Außerdem: es sieht so aus, als ob es eine provisorische Überfahrt zwischen Engeldamm und Bethaniendamm geben könnte -> wurde am 2026-08-20 asphaltiert.
-#: last_checked: 2026-12-01
+#: last_checked: 2026-12-07
 #: check_frequency: 45d
 #: next_check: 2026-12-21 (ex-planb, infravelo, VIZ-Verkehrsmeldung)
 Köpenicker Str.: Umbau der Radfahrstreifen (Protektion, Verbreiterung)	?::inwork 12060,11323 12124,11280 12314,11152 12416,11084 12509,11025 12521,11016 12532,11008 12683,10896 12879,10750 12985,10665
@@ -3669,7 +3669,7 @@ Möckernstr./Obentrautstr.: Zebrastreifen geplant	?::projected 8809,10190 8790,10
 #: by: https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2025/2025-10-14_0921-v_zebrastreifen-ueber-die-finckensteinallee-inweg-an-der-kreuzung-baseler-strasse_top-08pdf.pdf (in Planung)
 #: last_checked: 2026-05-09
 # REMOVED --- #: check_frequency: 180d
-#: next_check: 2026-12-08 (VIZ-Eintrag für benachbarte Baustelle)
+#: next_check: 2027-01-31 (VIZ-Eintrag für benachbarte Baustelle)
 Finckensteinallee/Baseler Str.: Zebrastreifen geplant	?::projected 3147,2888 3171,2848 3203,2802
 #: XXX eine Mittelinsel existiert bereits, und vielleicht bleibt es dabei, deshalb check_frequency 120d -> 180d
 #: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/verkehrsplanung/fussverkehr/infrastruktur/bau-von-querungshilfen/ (Maßnahme beendet, unklar ob nur die bereits vorhandene Querungshilfe gemeint ist oder ein Zebrastreifen)
@@ -5835,7 +5835,7 @@ Schottstr./Alfredstr./Fanningerstr.: Fußgängerüberweg (Zebrastreifen?) entsteht	
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/S18-26890.pdf (Mittelzusagen)
 #: by: https://www.berlin.de/sen/uvk/verkehr/verkehrsplanung/fussverkehr/infrastruktur/bauprojekte/2021/#fussgaengerueberwege
 #: priority: #D
-#: last_checked: 2026-12-03
+#: last_checked: 2026-12-07
 #: check_frequency: 90d
 # REMOVED --- #: next_check: 2024-07-17
 Wallstr./Inselstr.: Zebrastreifen geplant	?::projected 10862,11908 10908,11908 10950,11908
@@ -6025,7 +6025,7 @@ Huttenstr.: werden die Radspuren hier verlängert?	? 5116,13457 5248,13434
 # REMOVED (nicht realisiert) --- #: XXX evtl. besteht hier ein Zusammenhang mit der geplanten Ampel
 #: osm_watch: way id="496239503" version="27"
 #: note: zurzeit existiert hier nur ein provisorisch asphaltierter Radweg
-#: last_checked: 2026-11-20
+#: last_checked: 2026-12-07
 #: check_frequency: 60d
 # REMOVED --- #: next_check: 2022-02-11
 Blücherstr.: Sanierung des Radwegs (oder werden gleich Radspuren erstellt?)	?; 10006,9942 9950,9987
@@ -6718,7 +6718,7 @@ Aronsstr.: wird hier ein Zebrastreifen entstehen?	?::projected 14562,7597 14583,
 #: by: http://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/bezirksamt/sitzungen/2017/beschluss-v_081_17.pdf
 #: XXX mittlerweile Bauarbeiten hinter der Kreuzung Zeughofstr. Richtung NW, unklare Einbahnstraßenregelung; 2024-05-27: alle Einfahrt-verboten-Schilder haben nun Radfahrer-frei-Zusatzschilder, bei den Einbahnstraßenschildern fehlen sie weiterhin; mittlerweile scheint diese Baustelle fertig zu sein
 #: priority: #D
-#: last_checked: 2026-11-24
+#: last_checked: 2026-12-07
 #: check_frequency: 60d
 Wrangelstr./Zeughofstr.: wird hier ein Zebrastreifen markiert?	? 12525,10710 12531,10676 12536,10640
 # 
@@ -7685,7 +7685,7 @@ Hohenzollerndamm/Württembergische Str.: Ampelanlage in Bau	?::inwork 4396,9349 4
 #: by: https://www.berliner-zeitung.de/mensch-metropole/neue-wege-das-bringt-2021-den-radfahrern-in-berlin-li.131383 (2021)
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/gremien/verkehrswenderat/artikel.1001430.php (Erwähnung, Planung)
 #: XXX wo genau?
-#: last_checked: 2026-11-30
+#: last_checked: 2026-12-07
 #: check_frequency: 180d
 Lindenstr.: PBL geplant	?::projected 10020,11262 9973,11150 9935,11067 9834,10840 9829,10830 9807,10788 9797,10771 9777,10719 9770,10590 9795,10512 9858,10350 9873,10285
 # 
@@ -7883,7 +7883,7 @@ Balzerplatz: wird hier ein verkehrsberuhigter Bereich entstehen	? 20937,9229 210
 Grünberger Str.: geschützte Radfahrstreifen geplant	?::projected 13696,11920 13515,11969 13352,12003
 # 
 #: by[removed]: https://www.infravelo.de/projekt/wedekindstrasse/ (4. Quartal 2022 - 3. Quartal 2023) (mittlerweile 3. Quartal 2023 - 4. Quartal 2023) (2. Quartal 2024 - 4. Quartal 2024) (entfernt)
-#: last_checked: 2026-12-05
+#: last_checked: 2026-12-07
 #: check_frequency: 180d
 # REMOVED --- #: next_check: 2024-12-31
 Wedekindstr.: geschützte Radfahrstreifen geplant	?::projected 13352,12003 13217,11936 13066,11854
@@ -8127,7 +8127,7 @@ Am Treptower Park: Radfahrstreifen Eisenbahnüberführung bis Rethelstr.	?::projec
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/gremien/verkehrswenderat/2020-03-05_vwr_vortrag_hallesches_tor_bund_internet.pdf
 #: XXX mögliche Lösungen: Blücherstr. wird zurückgebaut (komplett oder nur für den Kfz-Verkehr), Reaktivierung der alten Verbindung Hallesches Tor - Urbanstr., ... dabei Straßenbahnplanungen beachten
 # REMOVED (beendet) --- #: XXX zurzeit (Dez 2021) gibt es Bauarbeiten südlich der AGB; Radfahrer haben Richtung Westen nun eine Radspur auf etwa 150m Länge
-#: last_checked: 2026-11-20
+#: last_checked: 2026-12-07
 #: check_frequency: 1080d
 Blücherstr., Eva-Mamlok-Platz: Umgestaltung	?::projected 9448,10014 9521,10010 9722,10036 9827,10051
 # 
@@ -8452,7 +8452,7 @@ Orankestrand: Widmung einer öffentlichen Grünanlage, wird das Radfahren hier in 
 #: by: https://berliner-abendblatt.de/2023/01/25/so-soll-der-checkpoint-charlie-in-zukunft-aussehen/
 #: by: https://www.berliner-woche.de/kreuzberg/c-bauen/staedtebauliches-dialogverfahren-zum-checkpoint-charlie-beendet_a371258
 #: by: https://www.berliner-woche.de/mitte/c-verkehr/bvv-beschliesst-teileinziehung-der-suedlichen-friedrichstrasse_a377366 (Erwähnung)
-#: last_checked: 2026-12-03
+#: last_checked: 2026-12-07
 #: check_frequency: 360d
 Zimmerstr.: wird hier eine Fahrradstraße entstehen?	? 9155,11283 9478,11317 9603,11328 9737,11349 9945,11371 10072,11384
 # 
@@ -8488,7 +8488,7 @@ Friedrichstr.: Straße soll zwischen Checkpoint Charlie und Schützenstr. "eingezo
 #: by: https://viz.berlin.de/2023/02/radfahrstreifen-zossener-str/
 #: source_id: viz2021:13.39518,52.49613,27.02.2023,07:00 (bis 21.04.2023) (inaktiv)
 #: source_id: viz2021:13.39505,52.493771,27.02.2023,07:00 (bis 07.04.2023) (bis 21.04.2023) (bis 12.5.2023) (bis 26.05.2023) (inaktiv)
-#: last_checked: 2026-11-20
+#: last_checked: 2026-12-07
 #: check_frequency: 60d
 # REMOVED --- #: next_check: 2023-05-26
 # REMOVED (fertig) --- Zossener Str./Brücke: Radfahrstreifen bekommen Protektionselemente (niedrige Protektion)	? 9827,10051 9837,10117
@@ -8756,7 +8756,7 @@ Prenzlauer Promenade: Sanierung geplant, Richtung Norden wird es dann eine Radve
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2023/pressemitteilung.1316549.php (Sperrung der Bergmannstr. frühestens 2025)
 #: by: https://www.berliner-woche.de/kreuzberg/c-bauen/suedliche-zossener-strasse-kann-fuer-autos-gesperrt-werden_a380752
 #: by: https://bvv-friedrichshain-kreuzberg.berlin.de/pi-r/vo020_r.asp?VOLFDNR=12180 (Antrag)
-#: last_checked: 2026-11-18
+#: last_checked: 2026-12-07
 #: check_frequency: 360d
 # REMOVED --- #: next_check: 2025-12-31
 # REMOVED (hier nicht) --- Zossener Str./Friesenstr.: werden diese Straßen verkehrsberuhigt?	? 9827,10051 9837,9856 9820,9718 9790,9528
@@ -10128,14 +10128,14 @@ S-Bhf. Zehlendorf, Neubau der Eisenbahnüberführung: mögliche bauzeitliche Einsch
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2026/pressemitteilung.1702726.php
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/service-und-organisationseinheiten/klima-und-internationales/planungsstand-gartenstr-rudolfplatz-august-2026.pdf
 #: by: https://www.entwicklungsstadt.de/schwammstadt-am-rudolfplatz-wie-die-danneckerstrasse-gruener-werden-soll/
-#: last_checked: 2026-12-06
+#: last_checked: 2026-12-07
 #: check_frequency: 90d
 #: next_check: 2027-12-31 (BA-Seite)
 Rudolfstr.: beabsichtigte Teileinziehung	?::projected 13886,10939 14026,10869
 # 
 #: osm_watch: note 5663958 1
 #: osm_watch: way id="1487811953" version="1"
-#: last_checked: 2026-12-06
+#: last_checked: 2026-12-07
 #: check_frequency: 10d
 Corinthstr.: mögliche Radspuren?	? 14170,10675 14011,10812
 # 
@@ -10370,14 +10370,14 @@ Stargarder Str./Lychener Str.: geplante Bauarbeiten, wird der Radverkehr betroff
 # 
 #: source_id: planb2026:13.42547527,52.55046499,13.11.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 18.12.2026)
 #: also_indoor: traffic (no-G[ex-constr-work ohne Sperrung],no-T,no-H,no-W)
-#: last_checked: 2026-12-04 (traffic)
+#: last_checked: 2026-12-07 (traffic)
 #: check_frequency: 4d (traffic)
 # REMOVED ---  #: next_check: 2026-11-13 (planb)
 Gudvanger Str./Krüger Str.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 11673,16003 11694,16034 11750,16116
 # 
 #: source_id: planb2026:13.44918849,52.47350022,16.11.2026, ("Vollsperrung beider Fahrbahnen", bis 14.04.2027)
 #: also_indoor: traffic (no-G,ex-T[toggles],no-W,no-H)
-#: last_checked: 2026-12-04 (traffic)
+#: last_checked: 2026-12-07 (traffic)
 #: check_frequency: 4d (traffic)
 # REMOVED --- #: next_check: 2026-11-16 (planb)
 Böhmische Str.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 13566,7649 13553,7594 13513,7532 13499,7505 13518,7477
@@ -10438,13 +10438,14 @@ Gotlindestr.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 16859,
 # REMOVED --- Waldsteg: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 8364,19166 8337,19160 8277,19210 8166,19308 7940,19521
 # 
 #: source_id: planb2026:13.37358011,52.48770226,23.11.2026, ("Vollsperrung beider Fahrbahnen", bis 15.01.2027)
-#: source_id: vizapi2026:1317/2026 (Vollsperrung des gesamten Kreuzungsbereiches für den Kfz-Verkehr, 07.12.2026 bis 15.01.2027)
-#: also_indoor: traffic (none)
+#: source_id: LMS-BR:430516/72 viz2021:13.3736,52.48787,07.12.2026,07:00 vizapi2026:1317/2026 (Vollsperrung des gesamten Kreuzungsbereiches für den Kfz-Verkehr, 07.12.2026 bis 15.01.2027)
+#: also_indoor: traffic (G[nur Am Lokdepot],no-T,no-H,W)
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261204 (hier: nur für den Kfz-Verkehr gesperrt)
+#: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n42m5ckxso2c
 #: XXX Sackgassenschilder bereits vorbereitet
-#: last_checked: 2026-12-02 (traffic)
-# REMOVED --- #: check_frequency: 4d (traffic)
-#: next_check: 2026-12-07 (VIZ)
+#: last_checked: 2026-12-07 (traffic)
+#: check_frequency: 3d (traffic or live)
+# REMOVED --- #: next_check: 2026-12-07 (VIZ)
 Monumentenstr./Kreuzbergstr.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 8480,9080 8389,9087 8180,9099
 # 
 #: source_id: planb2026:13.58021032,52.43890134,30.11.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 26.02.2027)
@@ -10464,8 +10465,9 @@ Gritznerstr. (mittlerer Abschnitt): geplante Bauarbeiten, wird der Radverkehr be
 #: source_id: planb2026:13.31936712,52.4593802,15.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 13.01.2027) (vor Beginn vorfristig inaktiv)
 #: source_id: planb2026:13.31936712,52.4593802,03.12.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 10.02.2027)
 #: also_indoor: traffic (none)
-#: last_checked: 2026-12-02 (traffic)
-#: next_check: 2026-12-03 (planb)
+#: last_checked: 2026-12-07 (traffic)
+#: check_frequency: 7d (traffic)
+#: next_check: 2027-02-10 (planb: Ende)
 Muthesiusstr.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 4772,5857 4936,5766
 # 
 #: note: frühere URLs zum Thema "Lichtenrade: Sanierung von Pflasterstraßen"
@@ -10484,7 +10486,9 @@ Paplitzer Str.: Kopfsteinpflaster wird abgeschliffen	? 10735,-3142 10769,-3064 1
 # 
 #: source_id: planb2026:13.32730295,52.43948232,07.12.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 26.02.2027)
 #: also_indoor: traffic (none)
-#: next_check: 2026-12-07 (planb)
+#: last_checked: 2026-12-07 (traffic)
+#: check_frequency: 4d (traffic)
+#: next_check: 2027-02-26 (planb: Ende)
 Gärtnerstr. (Licherfelde): geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 5332,3696 5364,3605
 # 
 #: source_id: planb2026:13.35392166,52.48851858,30.11.2026, ("Vollsperrung beider Fahrbahnen", bis 23.12.2026)
@@ -10528,25 +10532,22 @@ B273 - Fahrland: geplanter Geh- und Radweg	?::projected -18598,5444 -17364,5667 
 # REMOVED --- #: next_check: 2026-11-30 (ls.brandenburg: Freigabe)
 Überführung am alten Bahnhof Fangschleuse: Fertigstellung des Radwegs?	?::inwork 39265,180 39244,292 39213,374 39284,437 39339,627 39281,799 39265,846
 # 
-#: source_id: planb2026:13.29816025,52.58494094,07.12.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 14.05.2027)
-#: also_indoor: traffic (none)
-#: next_check: 2026-12-07 (planb)
-Borsigwalder Weg: Bauarbeiten, wird der Radverkehr betroffen sein?	? 3021,19780 3075,19850 3089,19869 3125,19918
-# 
-#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/artikel.205944.php?date=20261123 (Bauarbeiten ab 30.11.2026)
-#: source_id: planb2026:13.38812538,52.48996819,07.12.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 31.12.2026)
-#: also_indoor: traffic (none)
-#: XXX außerdem: die entsprechende "note" in zebrastreifen entfernen
-#: next_check: 2026-12-07 (planb)
-# ACTIVATE_LATER --- #: next_check: 2026-12-30 (einen Monat nach Beginn der Bauarbeiten)
-Bergmannstr.: Zebrastreifen wird verstetigt, gibt es während der Bauarbeiten eine Einbahnstraßenregelung oder Verengung?	? 9406,9343 9380,9315
-# 
 ######################################################################
 #
 #  ISOLIERTE EINTRÄGE (ebenfalls privat) (keine Verknüpfung zum Netz)
 # 
 #: section isolated entries vvv
 #: ignore vvv
+# 
+#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/artikel.205944.php?date=20261123 (Bauarbeiten ab 30.11.2026)
+#: source_id: planb2026:13.38812538,52.48996819,07.12.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 31.12.2026)
+#: also_indoor: traffic (none)
+#: XXX außerdem: die entsprechende "note" in zebrastreifen entfernen
+#: last_checked: 2026-12-07
+#: check_frequency: 7d
+# REMOVED (nichts passiert) --- #: next_check: 2026-12-07 (planb)
+#: next_check: 2026-12-31 (planb: Ende)
+Bergmannstr.: Zebrastreifen wird verstetigt, gibt es während der Bauarbeiten eine Einbahnstraßenregelung oder Verengung?	? 9406,9343 9380,9315
 # 
 # REMOVED (S-Bahnhof verschoben) --- #: by: https://bauprojekte.deutschebahn.com/p/dresdner-bahn/infobauarbeiten?date=20250912 (am 22.09.2025) --- #: next_check: 2025-09-22 --- S-Bhf. Blankenfelde: Kombibahnsteig wird eröffnet	? 11575,-7519 11620,-7638
 # REMOVED --- #: by: https://bauprojekte.deutschebahn.com/p/eichwalde-zeuthen-bf (Ende 2025) (Mitte Januar 2026) --- #: next_check: 2026-01-20 (DB) --- S-Bhf. Zeuthen: Aufzugbau	? 25956,-6072
@@ -13844,7 +13845,7 @@ BVG-Betriebshof an der Säntisstraße: in Bau	?::inwork 9105,968 9106,932 9128,885
 #: by: https://www.entwicklungsstadt.de/bvg-betriebshof-in-schoeneweide-fassade-wird-sichtbar/
 #: by: https://www.entwicklungsstadt.de/bvg-betriebshof-schoeneweide-erste-e-busse-stehen-bereit/
 #: priority: #D
-#: last_checked: 2026-11-27 (mapillary)
+#: last_checked: 2026-12-06 (daf)
 #: next_check: 2027-04-30 (nd, bvg)
 BVG-Betriebshof "Spree": in Bau	?::inwork 16838,6708 16858,6685 17056,6861 16995,7005 16965,6994 16962,7020 16849,6902 16775,6813 16768,6790 16805,6747 16838,6708
 # 

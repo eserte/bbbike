@@ -2278,7 +2278,7 @@ Ibsenstr.	1s:q3 10295,16667 10209,16674
 #: by: https://www.berlin.de/ba-charlottenburg-wilmersdorf/politik/gremien/fahr-rat/protokoll_16_sitzung.pdf vvv
 #: by: https://www.infravelo.de/projekt/ahornallee/ (2. Quartal 2021 - 4. Quartal 2021, keine Erwähnung der Lindenallee, mittlerweile status "Abgeschlossen")
 # REMOVED (Umbau ist erfolgt) --- #: source_id: 2147347235 (bis 13.8.2021: Umbau der Ampelanlage) --- #: source_id: viz2021:13.273928,52.509767,31.05.2021,07:00 (bis 10.9.2021: Umbau der Ampelanlage) --- #: osm_watch: way id="850742955" version="1" --- #: last_checked: 2021-09-05 --- #: check_frequency: 180d --- #: next_check: 2021-09-10 --- Ahornallee	1s:q3 1586,11483 1566,11409 1574,11379
-#: osm_watch: way id="24852084" version="16"
+#: osm_watch: way id="24852084" version="17"
 #: last_checked: 2026-10-01 (mapillary)
 #: check_frequency: 180d
 # REMOVED --- #: next_check: 2021-12-31
@@ -4147,6 +4147,11 @@ Schwingtor	BNP:5::trailer=10 9291,13952
 #: temporary: vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
 #: section in Berlin vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
 # 
+#: osm_watch: note 5450363 1
+#: last_checked: 2026-12-07
+#: check_frequency: 14d
+Brachvogelstr. - Carl-Herz-Ufer: Bauzäune, Weg gesperrt	2::inwork 10066,10071 10168,10085 10218,10085
+# 
 #: next_check_id: FUERSTBISMARCKSTEG-2026
 #: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/brueckenbau/fuerst-bismarck-steg/ (2026, Bauzeit halbes Jahr) (voraussichtliche Bauzeit: 2026 bis 2027)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24727.pdf (Beginn der Bauarbeiten im Betrachtungsraum 2026 bis 2028)
@@ -4176,7 +4181,7 @@ Bebelplatz: Sperrung vor Unter den Linden	2::inwork 9702,12307 9713,12392
 #: last_checked ^^^
 # 
 #: next_check_id: WAISENTUNNEL-2026
-#: last_checked: 2026-12-03
+#: last_checked: 2026-12-07
 #: check_frequency: 30d
 #: next_check: 2030-12-31 (entwicklungsstadt)
 Rolandufer: Fahrbahn und Bürgersteige wegen Bauarbeiten gesperrt	2::inwork 11155,12184 11278,12185
@@ -4241,10 +4246,12 @@ Wriezener Karree	1s:q3::inwork 12959,11631 12728,11850
 # REMOVED (hier nicht) --- Mehlbeerenweg (Sackgasse): Bauarbeiten, Sperrung, ist der Radverkehr betroffen?	? 11993,11978 11940,11982
 Mehlbeerenweg (Sackgasse): Bauarbeiten, Sperrung	2::inwork 11940,11982 11909,11985
 # 
-#: also_indoor: traffic (G,no-T,no-H,W)
+#: also_indoor: traffic (G,T[later],no-H,W)
+#: source_id: planb2026:13.31813387,52.60097508,19.10.2026,06:00 ("Gegenverkehrsregelung" (?), bis 24.05.2027)
 #: osm_watch: note 5564820 1
-#: last_checked: 2026-11-08 (traffic)
+#: last_checked: 2026-12-07 (traffic)
 #: check_frequency: 30d (traffic)
+#: next_check: 2027-05-24
 Rue Racine: Sperrung (Fahrbahn und Bürgersteig)	2::inwork 4334,21540 4307,21506
 # 
 # REMOVED (nur noch der temp-blockings-Eintrag ist aktiv) --- #: next_check_id: SCHWARZERWEG-2026
@@ -4814,7 +4821,7 @@ Frank-Schweitzer-Str.: unterhalb des Marzahner Knotens gesperrt	2::inwork 19414,
 #: osm_watch: way id="4612427" version="23"
 #: source_id: planb2026:13.41545231,52.51320684,25.03.2024, ("Sicherung gemäß Vz.-plan", bis 31.12.2027)
 #: also_indoor: traffic (G,W)
-#: last_checked: 2026-12-03
+#: last_checked: 2026-12-07
 #: check_frequency: 45d
 #: next_check: 2027-12-31 (planb)
 # ACTIVATE_LATER --- #: next_check: 2028-07-31 (entwicklungsstadt)
@@ -4876,6 +4883,7 @@ Magnus-Hirschfeld-Ufer: Sperrung in Höhe Kanzlergarten	2::inwork 7856,12746 7772
 #: by: https://www.tagesspiegel.de/berlin/monatelang-ohne-ersichtlichen-grund-gesperrt-aktivisten-offnen-eigenmachtig-neuen-radweg-an-der-a100-15272876.html
 #: by: https://www.entwicklungsstadt.de/erste-fotos-so-sieht-der-neue-radweg-an-der-a100-sonnenallee-aus/
 #: by: https://www.entwicklungsstadt.de/nach-monatelanger-verzoegerung-a100-radweg-vor-vollstaendiger-oeffnung/ (Öffnung am 9.12.2026?)
+#: osm_watch: note 5666819 1
 #: note: manchmal ist der Bauzaun auf einer Seite offen, aber auf der anderen Seite weiterhin zu
 #: note: manchmal auf einer Seite offen und auf der anderen Seite nicht geprüft, gesehen 2024-09-30 (Mo) 17:53 (nordöstliche Seite), 2024-11-19 (Di) 08:03 (nordöstliche Seite), 2024-12-18 (Mi) (nordöstliche Seite), 2025-01-27 (Mo) 12:18 (Dieselstr., NW, SW, SO, aber nicht NO), 2025-01-29 (Mi) 14:23 (Kiefholzstr. NO), 2025-02-10 (Mo) 12:31 (Kiefholzstr NW und NO), 2025-04-05 (Sa) 11:45 (Kiefholzstr.), 2025-04-12 (Sa) 10:18 (Kiefholzstr. NO)
 #: note: manchmal aber sogar auf beiden Seiten offen, gesehen: 2024-08-17 (Sa) 11:00 (nordöstlicher Abschnitt), 2024-10-14 (Mo) 12:17 (mindestens nordöstlicher Abschnitt)
@@ -5321,7 +5329,7 @@ Am Osthafen: abgesperrt, vielleicht dauerhaft	2::inwork 14480,10157 14487,10199
 #: by: https://stralauer-one.com/ (Kernsanierung bis 2026) (Zertifikat mittlerweile ungültig) (wieder gültiges Zertifikat)
 #: by: https://www.studiocaspar.com/projekt/stralauer-one/ (Bauzeit bis 2026)
 #: osm_watch: note 4853760 1
-#: last_checked: 2026-11-30 vvv
+#: last_checked: 2026-12-07 vvv
 #: check_frequency: 180d vvv
 #: next_check: 2026-12-31 vvv
 Eierkühlhaus/Stralauer One (Straßenseite): wegen Hochbauarbeiten gesperrt	2::inwork 13338,10801 13433,10759

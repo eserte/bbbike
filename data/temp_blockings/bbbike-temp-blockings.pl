@@ -39506,12 +39506,14 @@ EOF
 	2::inwork 7016,655 7021,557 7055,498 7063,444 7083,415 7107,397 7135,350 7216,250 7234,237
 EOF
      },
-     { from  => 1668624940, # 2022-11-16 19:55
-       until => 1668690000, # 2022-11-17 14:00
-       text  => 'Havelchaussee und Kronprinzessinenweg: Sperrung der Straßen wegen einer "forstlichen Maßnahme zur Seuchenabwehr", am 17.11.2022 von 8 bis 14 Uhr',
+     { from  => 1796669538, # 1668624940, # 2022-11-16 19:55
+       until => $isodate2epoch->("2026-12-08 12:30:00"), # 1668690000, # 2022-11-17 14:00
+#      text  => 'Havelchaussee und Kronprinzessinenweg: Sperrung der Straßen wegen einer "forstlichen Maßnahme zur Seuchenabwehr", am 17.11.2022 von 8 bis 14 Uhr',
+       text  => 'Havelchaussee und Kronprinzessinenweg: Sperrung der Straßen wegen einer "forstlichen Maßnahme zur Seuchenabwehr", am 08.12.2027 von 9:00 bis 12:30 Uhr',
        type  => 'gesperrt',
-       source_id => 'https://viz.berlin.de/2022/11/verkehrsvorschau-171122/',
        data  => <<EOF,
+#: by: https://viz.berlin.de/2022/11/verkehrsvorschau-171122/ # November 2022
+#: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261207
 	2::temp -3296,3686 -2218,5133 -927,6888 -913,6905
 	2::temp -3296,3686 -3490,4212 -3605,4536 -3729,4687 -3807,4794 -3889,4967 -3962,5129 -4072,5227 -4046,5505 -4003,5621 -3944,6034 -3880,6142 -3723,6254 -3606,6407 -3598,6572 -3589,6721 -3530,6781 -3483,6789 -3382,6821 -3355,6874 -3496,7677 -3531,7825 -3536,7856 -3561,7964 -3567,8031 -3615,8496 -3578,8578 -3389,8624 -3283,8739 -3073,9061 -3140,9294 -3213,9425 -3347,9541 -3426,9684 -3412,9755 -3178,9953 -3025,10116 -2774,10345
 	2::temp -927,6888 -1006,6911
@@ -39594,7 +39596,7 @@ EOF
 #: osm_watch: way id="1144627217" version="6"
 #: also_indoor: traffic (re-W,re-G[in basemap],ex-T,H)
 #: add_fragezeichen: Wann wird die Einbahnstraßenregelung aufgehoben?
-#: last_checked: 2026-11-08 (traffic)
+#: last_checked: 2026-12-07 (traffic)
 #: check_frequency: 30d (traffic)
 # REMOVED --- #: check_frequency: 90d
 #: next_check: 2027-03-31 (VIZ-Verkehrsmeldung + planb)
@@ -45902,7 +45904,7 @@ EOF
 #: XXX 2. BA soll bis Ende IV. Quartal 2026 abgeschlossen sein
 #: XXX mittlerweile ist der 3. BA zwischen Charlottenstraße und Friedrichstraße geplant
 #: XXX Im Endzustand: für den Kfz-Verkehr Einbahnstraßenregelung zwischen Markgrafenstr. und Jerusalemer Str. (offen Richtung Westen), offen für Radfahrer
-#: last_checked: 2026-12-03 vvv
+#: last_checked: 2026-12-07 vvv
 #: check_frequency: 30d (bleibt die neue Sperrung erstmal stabil?) vvv
 #: next_check: 2026-12-31 (Ende des 2. BA) vvv
 # REMOVED --- #: next_check: 2027-07-01 (VIZ-Verkehrsmeldung) vvv
@@ -46784,7 +46786,7 @@ EOF
 #: osm_watch: way id="105827213" version="13"
 #: osm_watch: way id="1328520022" version="2"
 #: osm_watch: note 4244536 6
-#: last_checked: 2026-11-08 (finowkanal.info)
+#: last_checked: 2026-12-07 (finowkanal.info)
 #: check_frequency: 30d
 #: next_check: 2026-12-31 (https://www.openstreetmap.org/changeset/182437146: laut Bauleiter)
 	2::inwork 24769,48739 24781,48768 24766,48828
@@ -47244,11 +47246,11 @@ EOF
        until => undef, # $isodate2epoch->("2026-07-15 23:59:59"), # 1730908800, # 2024-11-06 17:00
 #      text  => 'Westfälische Str.: Bauarbeiten, Fahrbahn zwischen Brandenburgische Str. und Konstanzer Str. gesperrt, auch Radfahrer Richtung Westen sind betroffen, vom 30.09.2024 07:00 bis 06.11.2024 17:00',
 #      text  => 'Westfälische Str.: Bauarbeiten, Fahrbahn zwischen Brandenburgische Str. und Konstanzer Str. gesperrt, auch Radfahrer Richtung Westen sind betroffen, geplant bis Ende Oktober 2026, evtl. werden die Bauarbeiten verlängert',
-       text  => 'Westfälische Str.: Bauarbeiten, Fahrbahn zwischen Brandenburgische Str. und Konstanzer Str. gesperrt, auch Radfahrer Richtung Westen sind betroffen, geplant bis Januar 2027, evtl. werden die Bauarbeiten verlängert',
+       text  => 'Westfälische Str.: Bauarbeiten, Fahrbahn zwischen Brandenburgische Str. und Konstanzer Str. gesperrt, auch Radfahrer Richtung Westen sind betroffen, geplant bis 26.04.2027, evtl. werden die Bauarbeiten verlängert',
        type  => 'handicap',
        data  => <<EOF,
 #: source_id: viz2021:13.31115,52.491561,30.09.2024,07:00 (bis 06.11.2024) (inaktiv)
-#: source_id: LMS-BR:409870/72 viz2021:13.30936,52.49204, vizapi2026:525/2026 (bis 15.07.2026) (bis 27.10.2026) (bis 07.01.2027)
+#: source_id: LMS-BR:409870/72 viz2021:13.30936,52.49204, vizapi2026:525/2026 (bis 15.07.2026) (bis 27.10.2026) (bis 07.01.2027) (bis 26.04.2027)
 #: source_id: planb2026:13.31217065,52.49129226,22.01.2024, ("Intervallsperrung" (???), bis 27.10.2026) (bis 07.01.2027)
 #: by[nocache]: https://x.com/VIZ_Berlin/status/1840620338042085619
 #: by: https://pbs.twimg.com/media/GYfo8hGWQAATDdF?format=jpg&name=large
@@ -47257,7 +47259,7 @@ EOF
 #: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreihl62k3nqtl35itj6bdgwcobwdwms23ftrpxlughecy4tywowdopu (auch der nördliche Bürgersteig scheint gesperrt zu sein)
 #: also_indoor: traffic (G,T,H,W)
 #: last_checked: 2026-09-11
-#: next_check: 2027-01-07 (VIZ-Verkehrsmeldung + planb)
+#: next_check: 2027-04-26 (VIZ-Verkehrsmeldung)
 	q4::inwork; 4246,9406 4193,9404 4011,9474
 EOF
      },
@@ -49850,7 +49852,7 @@ EOF
 #: also_indoor: traffic (ex-G,T,no-H,no-W)
 #: source_id: planb2026:13.3422831,52.44531015,19.05.2025,07:00 ("Vollsperrung beider Fahrbahnen", bis 30.09.2026) (vorfristig inaktiv) (bis 02.07.2027)
 #: add_fragezeichen: Sind die Bauarbeiten mittlerweile beendet? vvv
-#: last_checked: 2026-11-17 (traffic) vvv
+#: last_checked: 2026-12-07 (traffic) vvv
 #: check_frequency: 21d (traffic) vvv
 #: next_check: 2027-08-02 (planb) vvv
 # REMOVED --- #: note: hier Halteverbotsschilder bis 4.11.2025
@@ -49871,7 +49873,7 @@ EOF
 #: next_check_id: ALTESGASWERKMARIENDORF-2025
 #: XXX: Bis zum Tor kommt man erstmal auf einem engen Gehweg, dann über Gras, aber das Haupttor ist verschlossen. Etwas weiter östlich gibt es ein kleines Tor, welches ggfs. geöffnet werden kann (mittlerweile aber wohl nicht mehr)
 #: XXX: Mittlerweile beginnen die Bauarbeiten ab Höhe DHL-Zustellbasis (inkl. Sperrung der Gehwege)
-#: also_indoor: traffic (G,no-T[unklar],ex-W,no-H)
+#: also_indoor: traffic (ex-G,no-T[unklar],ex-W,no-H)
 #: source_id: planb2026:13.37131034,52.43657223,13.08.2025, (Lankwitzer Str. "Sicherung gemäß Vz.-plan", bis 27.11.2026) (inaktiv)
 #: osm_watch: way id="1376570531" version="7"
 #: osm_watch: way id="48848041" version="31"
@@ -50723,7 +50725,7 @@ EOF
 #: also_indoor: url https://www.finowkanal.info/wasserwelt/schleusensanierung/einschraenkungen-im-baustellenbereich/
 #: note: laut umap-Karte Eröffnung Ende 2025 (Stand März 2026); bei osm nur die Schleusenüberfahrt als gesperrt gekennzeichnet
 #: osm_watch: way id="996266699" version="2"
-#: last_checked: 2026-11-08 (finowkanal.info)
+#: last_checked: 2026-12-07 (finowkanal.info)
 	2::inwork 32161,48811 32138,48820 32115,48816 31984,48916
 EOF
      },
@@ -50986,7 +50988,7 @@ EOF
        text  => 'Fußgängerbrücken Pulvermühle IV, VII und VIII: wegen Brückenschäden gesperrt, voraussichtlich bis Mai 2026',
        type  => 'gesperrt',
        data  => <<'EOF',
-#: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/brueckenbau/bruecken-pulvermuehle-iv-vii-und-viii/ (geplante Bauzeit: Juni 2025 bis August 2025) (mittlerweile: Mitte August bis Mitte Dezember 2025) (mittlerweile: Oktober 2025 bis April 2026) (mittlerweile bis Mai 2026)
+#: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/brueckenbau/bruecken-pulvermuehle-iv-vii-und-viii/ (geplante Bauzeit: Juni 2025 bis August 2025) (mittlerweile: Mitte August bis Mitte Dezember 2025) (mittlerweile: Oktober 2025 bis April 2026) (mittlerweile bis Mai 2026) (Seite wurde ungefähr im Dez 2026 entfernt)
 #: by: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2025/pressemitteilung.1582442.php (Sperrung von IV und VIII ab Juli 2025)
 #: by: https://www.tagesspiegel.de/berlin/bezirke/spandau/gleich-sechs-neue-brucken-spandau-kann-endlich-wieder-rubermachen-15666133.html
 #: by: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2026/pressemitteilung.1678319.php
@@ -52254,6 +52256,7 @@ EOF
 #: source_id: planb2026:13.45429623,52.56206157,20.10.2025,06:00 ("Vollsperrung beider Fahrbahnen", bis 21.08.2026) (inaktiv)
 #: source_id: planb2026:13.45430719,52.56206198,03.08.2026,06:00 ("Sperrung einer Fahrtrichtung", Verlängerung der Sperrung bis Große Seestr., 03.08.2026 bis 13.11.2026) (inaktiv) (bis 31.12.2026) (vorfristig inaktiv) (bis 31.12.2026)
 #: source_id: planb2026:13.44895137,52.55991772,09.11.2026,06:00 ("Sicherung gemäß Vz.-plan", ab Amalienstr., bis 04.12.2026) (inaktiv)
+#: source_id: vizapi2026:1325/2026 (Einbahnstraße im nordöstlichen Abschnitt, nur Kfz-Verkehr, 02.12.2026 bis 31.12.2026)
 # REMOVED (s.u.) --- Amalienstr.: Einbahnstraßenregelung	q4::inwork; 13342,17180 13581,16968
 Amalienstr.: Anbindung Gustav-Adolf-Str. gesperrt	q3::inwork 13342,17180 13581,16968
 # REMOVED (nicht mehr) --- Wigandstaler Str.: Einfahrt verboten	q3::inwork; 12910,17123 13037,16957
@@ -52974,7 +52977,7 @@ EOF
 #: by: https://www.morgenpost.de/bezirke/reinickendorf/article410918440/citC3A9-foch-die-wasserbetriebe-raeumen-das-chaos-der-franzosen-auf.html
 #: source_id: planb2026:13.31938198,52.60248883,13.10.2025, ("Sicherung gemäß Vz.-plan", bis 30.09.2026) (vorfristig inaktiv) (bis 26.04.2027)
 #: also_indoor: traffic (G[later],T[later],no-H,no-W)
-#: last_checked: 2026-11-08 (traffic) vvv
+#: last_checked: 2026-12-07 (traffic) vvv
 #: check_frequency: 30d (traffic) vvv
 #: next_check: 2027-04-26 (planb) vvv
 	q4::inwork 4655,21939 4527,21843
@@ -53710,7 +53713,7 @@ EOF
 #: note: offen, seen: 2026-11-14 Sat 11:20 + 2026-12-06 Sun 13:07
 #: osm_watch: way id="612109178" version="4"
 #: osm_watch: node id="13175710335" version="1"
-#: osm_watch: note 5632420 1
+#: osm_watch: note 5632420 2
 	2::inwork 14245,7059 14261,7164 14323,7403
 # REMOVED --- #: osm_watch[closed]: note 5220896 3
 # REMOVED --- # REMOVED --- #: priority: #A vvv --- #: next_check: 2026-03-25 vvv
@@ -53822,7 +53825,7 @@ Oberseestr. (mittlerer Abschnitt): Abschnitt der Straße gesperrt	q4::inwork 1644
 #: note: vermutete Sperrung
 Oberseestr. (westlicher Abschnitt)	q4::inwork 16369,16003 16322,16049 16208,16087
 Käthestr.: Abschnitt der Straße gesperrt	q4::inwork 16369,16003 16349,15935 16351,15914
-#: also_indoor: traffic (no-G,T,no-H,no-W)
+#: also_indoor: traffic (G[later],T,H[later],no-W)
 #: next_check: 2026-12-17 (planb)
 Oberseestr. (östlicher Abschnitt jenseits Degnerstr.): Fahrbahn gesperrt	q4::inwork 16537,15827 16615,15737
 #: next_check ^^^
@@ -54238,7 +54241,7 @@ EOF
 #: next_check_id: AUGUSTEVIKTORIAALLEE-2026
 #: also_indoor: traffic (ex-G[nur Engelmannweg],T[mittlerweile mit Engelmannweg],H[mittlerweile ein Abschnitt der Allee],no-A,ex-W)
 #: by: https://www.berlin.de/ba-reinickendorf/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/strassenbau/artikel.82473.php (Knotenpunkt Auguste-Viktoria-Allee/Antonienstraße, also weter westlich, ist das die gleiche Baumaßnahme? 2. Quartal 2026 bis 4. Quartal 2026)
-#: last_checked: 2026-11-08 (traffic) vvv
+#: last_checked: 2026-12-07 (traffic) vvv
 #: check_frequency: 30d (traffic) vvv
 # REMOVED (hier nicht mehr) --- General-Barby-Str.: Sperrung vor der Auguste-Viktoria-Allee, lange Umwege notwendig	q4::inwork 4461,18475 4414,18243
 #: source_id: planb2026:13.31899723,52.56867159,05.05.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 30.09.2026) (bis 02.10.2026) (inaktiv)
@@ -54246,6 +54249,7 @@ EOF
 # REMOVED (nicht mehr gelistet) --- Engelmannweg: Sperrung der Fahrbahn	q4::inwork 4492,18013 4462,17892
 #: source_id: planb2026:13.31743849,52.57080305,07.07.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 29.08.2026) (inaktiv)
 #: source_id: planb2026:13.31733013,52.57081771,10.08.2026,07:00 ("keine Fahrbahn-Einschränkung", bis 29.01.2027)
+#: also_indoor: traffic (no-G,T[zwischen Woyna und Barby],no-W,no-H)
 Auguste-Viktoria-Allee: Fahrbahn gesperrt	q4::inwork; 4291,18264 4414,18243
 Auguste-Viktoria-Allee: Fahrbahn gesperrt, Radweg offen, aber evtl. Engstellen möglich	q3::inwork; 4414,18243 4291,18264
 #: source_id: planb2026:13.31965427,52.57051353,17.07.2025,07:00 ("Vollsperrung beider Fahrbahnen", bis 16.11.2026) (ersetzt und inaktiv)
@@ -54260,8 +54264,13 @@ Auguste-Viktoria-Allee: Einbahnstraßenregelung	q4::inwork; 4414,18243 4531,18217
 # REMOVED (hier nicht (mehr?)) --- Auguste-Viktoria-Allee: mögliche Sperrung der Fahrbahn	q4::inwork 3876,18348 3909,18342 4009,18322
 # REMOVED (hier nicht mehr?) --- Auguste-Viktoria-Allee: mögliche Sperrung der Fahrbahn	q4::inwork; 4009,18322 4094,18307 4182,18288 4291,18264
 # REMOVED (hier nicht mehr?) --- Auguste-Viktoria-Allee: mögliche Sperrung der Fahrbahn, Radweg existiert, aber vielleicht Einschränkungen?	q3::inwork; 4291,18264 4182,18288 4094,18307 4009,18322
-#: also_indoor: traffic (G,T,W[nur Teil der Hechelstr.],H)
+#: check_frequency ^^^
+#: last_checked ^^^
+# 
+#: also_indoor: traffic (G[nur nördl. Hechel],T[nur westl. Zobeltitz],W[westl/südl Abschnitt],ex-H)
 #: source_id: planb2026:-
+#: last_checked: 2026-12-07 (traffic) vvv
+#: check_frequency: 30d (traffic) vvv
 Zobeltitzstr./Hechelstr.	q4::inwork 4644,17978 4739,17960 4862,17934
 Hechelstr./Zobeltitzstr.	q4::inwork 4786,18168 4739,17960 4683,17669
 #: check_frequency ^^^
@@ -55081,7 +55090,7 @@ EOF
        data  => <<'EOF',
 #: next_check_id: PARKWEGJOHANNISTHALERGUTSCHMIDT-2026
 #: by: https://www.berlin.de/ba-neukoelln/aktuelles/pressemitteilungen/2026/pressemitteilung.1672156.php (Bauarbeiten südlich Severingstr. bis Sommer 2027)
-#: osm_watch: note 5370059 1
+#: osm_watch: note 5370059 2
 #: last_checked: 2026-12-06
 #: check_frequency: 120d (Winterfrequenz)
 # ACTIVATE_LATER (im Frühjahr) --- #: check_frequency: 90d
@@ -55326,12 +55335,12 @@ EOF
 EOF
      },
      { from  => 1785038400, # 2026-07-26 06:00
-       until => $isodate2epoch->("2026-12-31 20:00:00"), # 1793473200, # 2026-10-31 20:00
+       until => $isodate2epoch->("2027-05-31 20:00:00"), # $isodate2epoch->("2026-12-31 20:00:00"), # 1793473200, # 2026-10-31 20:00
 #      text  => 'Wernitz, Dorfstraße: Bauarbeiten, Sperrung, evtl. ist auch der Radverkehr betroffen, vom 27.07.2026 06:00 Uhr bis 31.10.2026 20:00 Uhr',
-       text  => 'Wernitz, Dorfstraße: Bauarbeiten, Sperrung, evtl. ist auch der Radverkehr betroffen, vom 27.07.2026 06:00 Uhr bis Ende Dezember 2026',
+       text  => 'Wernitz, Dorfstraße: Bauarbeiten, Sperrung, evtl. ist auch der Radverkehr betroffen, vom 27.07.2026 06:00 Uhr bis Ende Mai 2027',
        type  => 'handicap',
        data  => <<'EOF',
-#: source_id: 266320006 (bis 31.10.2026) (bis 31.12.2026)
+#: source_id: 266320006 (bis 31.10.2026) (bis 31.12.2026) (bis 31.05.2027)
 	q4::inwork -22227,16510 -22458,16473 -23014,16290 -23588,16023 -23724,16032
 EOF
      },
@@ -55348,7 +55357,7 @@ EOF
 #: source_id: vizapi2026:1107/2026 (bis 30.06.2027)
 #: also_indoor: traffic (re-G,T,H,re-W)
 #: add_fragezeichen: Besteht die Sperrung des Geh- und Radwegs im Kapweg weiterhin?
-#: last_checked: 2026-11-08 (traffic)
+#: last_checked: 2026-12-07 (traffic)
 #: check_frequency: 30d (traffic)
 # REMOVED --- #: next_check: 2026-08-19 (VIZ-Verkehrsmeldung)
 #: next_check: 2027-06-30 (vizapi2026)
@@ -55515,7 +55524,7 @@ EOF
 #: note: wegen der Kürze der Baustelle: q4 -> q3
 #: note: Laut Baustellenschild der Wasserbetriebe Bauarbeiten bis Oktober 2027 (!)
 #: XXX Sind die Bauarbeiten beendet?
-#: last_checked: 2026-12-05
+#: last_checked: 2026-12-07
 #: check_frequency: 30d
 # REMOVED --- #: next_check: 2026-12-11 (planb)
 # REMOVED --- #: next_check: 2027-10-31 (Wasserbetriebe, evtl. Gesamtmaßnahme)
@@ -56314,7 +56323,7 @@ EOF
 #: note: der Bürgersteig ist nicht nur eng, sondern teilweise auch unangenehm zu fahren: Charlottenburger Platten, gepflasterte Ausfahrten, unzureichende abgesenkte Bordsteine
 #: traffic_note: Etwas Ausweichverkehr via Engeldamm - illegale Überfahrt zum Mariannenplatz - Wrangelstr., evtl. wird es mit der Zeit mehr werden.
 #: source_id: LMS-BR:420723/72 viz2021:13.42828,52.50735,31.08.2026,04:00 vizapi2026:853/2026 (bis 26.10.2026) (bis 21.12.2026)
-#: last_checked: 2026-12-01 vvv
+#: last_checked: 2026-12-07 vvv
 #: check_frequency: 30d vvv
 #: next_check: 2026-12-21 (VIZ-Verkehrsmeldung) vvv
 Köpenicker Str.: getrennter Rad- und Gehweg	q2::inwork; 12124,11280 12314,11152 12416,11084 12509,11025 12521,11016 12532,11008 12683,10896 12879,10750 12985,10665
@@ -57092,6 +57101,7 @@ EOF
 #: by: https://www.tagesspiegel.de/berlin/bezirke/steglitz-zehlendorf/wir-eltern-sind-entsetzt-uber-die-komplette-situation-sperrung-am-berliner-bierpinsel-sorgt-jetzt-fur-verstopfte-seitenstrassen-16358243.html
 #: by: https://bvv-steglitz-zehlendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9950 (Anfrage)
 #: by: https://bvv-steglitz-zehlendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9970 (Anfrage)
+#: by: https://www.entwicklungsstadt.de/schlossstrasse-entscheidung-ueber-bierpinsel-sicherung-rueckt-naeher/
 #: source_id: planb2026:-
 #: source_id[inactive]: bvg2024:282#HIM_FREETEXT_363348 (zwischenzeitlich 2x inaktiv)
 #: source_id[inactive]: bvg2024:m48#HIM_FREETEXT_369411 (Umleitung) (mittlerweile nur kein Halt Kieler Straße) (wieder aktiv - inaktiv - aktiv - inaktiv)
@@ -57257,8 +57267,8 @@ EOF
 #: by: https://www.berlin.de/ba-mitte/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/planung-entwurf-neubau/klimaangepasster-aufenthalt-und-erholungsort-genter-strasse-1680391.php
 #: by: https://weddingweiser.de/gruene-gullys-auf-der-genter-strasse/
 #: source_id: planb2026:13.35628787,52.54565524,26.10.2026, ("Sicherung gemäß Vz.-plan", bis 31.12.2026)
-#: osm_watch: way id="1185289805" version="6"
-#: last_checked: 2026-10-21
+#: osm_watch: way id="1185289805" version="7"
+#: last_checked: 2026-12-07 (osm)
 #: next_check: 2026-12-31 (planb)
 # ACTIVATE_LATER --- #: next_check: 2027-04-30 (BA-Pressemitteilung)
 Genter Str.: Umgestaltung	q4::inwork 7064,15515 7012,15571
@@ -57765,7 +57775,7 @@ EOF
 #: source_id: LMS-BR:425168/72 viz2021:13.448076,52.512543,12.10.2026,00:00 (bis 16.10.2026) (bis 20.10.2026) (bis 30.10.2026) (bis 20.11.2026) (bis 04.12.2026) (bis 18.12.2026)
 #: also_indoor: traffic (ex-G,ex-T,H,ex-W)
 #: note: manchmal (außerhalb der Arbeitszeiten und am Wochenende?) mit weggeschobenen Barrieren im Zuge der Gubener Str. (seen 2026-10-18 Sun 09:45, 2026-10-27 Tue 17:25, 2026-10-31 Sat 13:00) oder auch Am Comeniusplatz (seen 2026-10-28 Wed 17:44, 2026-11-01 Sun 09:43)
-#: last_checked: 2026-12-05 vvv
+#: last_checked: 2026-12-07 vvv
 #: check_frequency: 10d vvv
 #: next_check: 2026-12-18 (VIZ-Verkehrsmeldung) vvv
 Gubener Str./Am Comeniusplatz: Bauarbeiten, Sperrung im Einmündungsbereich	q3::inwork 13467,11778 13406,11896 13352,12003
@@ -57849,11 +57859,13 @@ EOF
 #: also_indoor: traffic (no-G,T,no-H,no-W)
 #: by: https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1720145.php (verkehrsberuhigende Maßnahmen in der Lohmühlenstraße, bis 30. November 2026)
 #: by: https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/tiefbau/aktuelle-bauvorhaben-des-strassen-und-gruenflaechenamts-118918.php?date=20261203 (bis 30.03.2027)
+#: by: https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1748350.php (bis Ende März 2027)
+#: by: https://www.entwicklungsstadt.de/lohmuehlenstrasse-in-alt-treptow-bauarbeiten-fuer-verkehrsberuhigung-dauern-laenger/
 #: add_fragezeichen: Besteht die Einbahnstraßenregelung noch immer?
 #: last_checked: 2026-11-22
 #: check_frequency: 30d
 # REMOVED --- #: next_check: 2026-12-11 (Halteverbotsschilder)
-#: next_check: 2027-03-30 (BA-Seite)
+#: next_check: 2027-03-30 (BA-Seite + entwicklungsstadt)
 	q4::inwork; 13190,9750 13251,9829
 EOF
      },
@@ -57873,7 +57885,7 @@ EOF
 EOF
      },
      { from  => 1794092400, # 2026-11-08 00:00
-       until => 1798498800, # 2026-12-29 00:00
+       until => $isodate2epoch->("2026-12-28 23:59:59"), # 1798498800, # 2026-12-29 00:00
        text  => 'Düppelstr.: Bauarbeiten, Sperrung an der Kreuzung Kieler Str., vom 9.11.2026 bis 28.12.2026',
        type  => 'handicap',
        data  => <<'EOF',
@@ -57883,8 +57895,8 @@ EOF
 #: by: https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreidf6e33pii4quagcqow27uhkxcvnj23li26rtngplpcqqb7jx4ksa (keine Ausnahme für den Radverkehr zu sehen)
 #: source_id: bvg2024:170#HIM_FREETEXT_372505 (09.11.2026 bis 08.12.2026)
 #: source_id: planb2026:13.32602539,52.45791691,09.11.2026, ("Sicherung gemäß Vz.-plan", bis 28.12.2026)
-#: source_id: LMS-BR:427852/72 viz2021:13.32488,52.45825,09.11.2026,07:00 vizapi2026:1200/2026 ("Vollsperrung für den Kfz-Verkehr", 09.11.2026 bis 07.12.2026) (bei vizapi2026 bis 08.12.2026)
-#: next_check: 2026-12-08 (vizapi2026: früheres Ende? + BVG)
+#: source_id: LMS-BR:427852/72 viz2021:13.32488,52.45825,09.11.2026,07:00 vizapi2026:1200/2026 ("Vollsperrung für den Kfz-Verkehr", 09.11.2026 bis 07.12.2026) (bei vizapi2026 bis 08.12.2026) (bis 28.12.2026)
+#: next_check: 2026-12-28 (VIZ-Verkehrsmeldung + planb)
 Düppelstr.	q4::inwork 5141,5744 5114,5705
 EOF
      },
@@ -58263,6 +58275,19 @@ EOF
 #: check_frequency: 4d (traffic)
 #: next_check: 2027-03-30 (planb: Ende)
 Fritz-Elsas-Str.: Sperrung	q4::inwork 6575,8469 6458,8472
+EOF
+     },
+     { from  => $isodate2epoch->("2026-12-07 00:00:00"),
+       until => $isodate2epoch->("2027-05-14 17:00:00"),
+       text  => 'Borsigwalder Weg: Bauarbeiten, Sperrung, vermutlich ist auch der Radverkehr betroffen, vom 08.12.2026 bis 14.05.2027',
+       type  => 'handicap',
+       data  => <<'EOF',
+#: source_id: planb2026:13.29816025,52.58494094,07.12.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 14.05.2027)
+#: source_id: vizapi2026:1322/2026 (Vollsperrung für den Kfz- und Radverkehr, 08.12.2026 bis 14.05.2027)
+#: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261207
+#: also_indoor: traffic (none)
+# REMOVED --- #: next_check: 2026-12-07 (planb)
+Borsigwalder Weg	q4::inwork 3021,19780 3075,19850 3089,19869 3125,19918
 EOF
      },
     );
