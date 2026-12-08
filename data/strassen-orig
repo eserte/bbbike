@@ -19845,6 +19845,7 @@ Hevellerweg	N -4512,10663 -4534,10588
 Höhenweg (Wilhelmstadt)	N -4555,10488 -4550,10536 -4500,10556 -4414,10614 -4346,10762
 Ramlerstr.	N 9309,15700 9369,15705 9474,15714 9646,15737 9666,15739 9844,15755
 Ramlerstr. [entlang der Swinemünder Brücke]	N 9666,15739 9644,15780
+#: next_check_id: BEBAUUNGSPLAN-1-125
 #: by: https://weddingweiser.de/hines-plant-kaufland-abzureissen/
 #: by: https://architektur-urbanistik.berlin/index.php?threads/brunnenstrasse-105.1103/#post-16459
 #: by: https://www.hines.com/properties/fountain-berlin-berlin
@@ -19859,8 +19860,10 @@ Ramlerstr. [entlang der Swinemünder Brücke]	N 9666,15739 9644,15780
 #: by: https://www.entwicklungsstadt.de/hochhaus-plaene-am-bahnhof-gesundbrunnen-was-kommt-auf-die-nachbarschaft-zu/
 #: by: https://www.entwicklungsstadt.de/neues-quartier-fountain-am-gesundbrunnen-was-der-siegerentwurf-von-max-dudler-vorsieht/
 #: by: https://www.berlin.de/ba-mitte/aktuelles/pressemitteilungen/2026/pressemitteilung.1746994.php (Bebauungsplan "Swinemünder Brücke" 1-125)
+#: by: https://be.beteiligung.diplanung.de/verfahren/1-125/public/detail
+#: by: https://be.beteiligung.diplanung.de/file/1-125/d27a79dd-394f-4e5f-b28e-421cb7b417aa (Vorentwurf: Fuß- und Radweg entlang der Nordseite des Geländes bis zum Nordstrang des Bärbel-Bohley-Rings; unter der Swinemünder Brücke und westlich/östlich davon gibt es eine Parkanlage, wo hoffentlich dieser Weg fortgeführt wird; die Zuwegung zur Ramlerstr. wird wohl beibehalten; an der Südseite des Geländes wird höchstens eine Sackgasse entstehen)
 #: XXX Falls das Einkaufszentrum abgerissen wird: bleibt die Zufahrtsstraße? Bleibt die Zugangsmöglichkeit vom Bärbel-Bohley-Ring?
-#: last_checked: 2026-07-08
+#: last_checked: 2026-12-07 (Bebauungsplan, Vorentwurf)
 #: check_frequency: 360d
 #: osm.highway: service
 (Zufahrtsstraße am Einkaufszentrum)	N 9291,15740 9363,15738 9596,15780 9592,15800 9571,15838 9478,15826 9328,15806 9267,15790
@@ -20223,7 +20226,7 @@ Kleine Markusstr.	N 12059,12172 11958,12195 11937,12127
 #: by: https://berliner-abendblatt.de/berlin-news/strasse-wird-nach-schauspielerin-inge-meysel-benannt-id226034
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2023_40_3909_3968_online.pdf (Benennung: Inge-Meysel-Straße)
 #: XXX Benennung nach Inge Meysel; laut DPAG 12/2023: Inge-Meysel-Str., PLZ=10243 vvv
-#: last_checked: 2026-12-07 vvv
+#: last_checked: 2026-12-08 vvv
 #: check_frequency: 90d vvv
 (Zufahrt Str. d. Pariser Kommune)	N 12577,11804 12617,11888 12648,11953
 (Zufahrt Franz-Mehring-Platz)	N 12648,11953 12691,12042 12735,12131

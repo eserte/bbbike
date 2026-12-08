@@ -2396,7 +2396,15 @@ Busspur ist immer gültig	RW5; 9028,12307 9141,12320
 	RW4; 9141,12320 9303,12343
 Busspur ist immer gültig	RW5; 9303,12343 9358,12351 9429,12359
 	RW4; 9429,12359 9475,12365 9613,12381 9664,12387 9713,12392 9771,12400 9780,12401
+#: next_check_id: UDL-2026
+#: last_checked: 2026-12-08 vvv
+#: next_check: 2027-08-13 vvv
+#: valid: 20261126-20270813
+provisorische Radspur	RW4; 9780,12401 9858,12410
+#: valid: !20261126-20270813
 Busspur ist immer gültig	RW5; 9780,12401 9858,12410
+#: next_check ^^^
+#: last_checked ^^^
 	RW4; 9858,12410 9934,12420
 # REMOVED --- #: by: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2021/pressemitteilung.1123035.php (Oktober 2021 - Sommer 2022) --- #: by: https://www.berlin.de/sen/uvk/verkehr/verkehrsplanung/strassen-und-kfz-verkehr/projekte-in-planung/boulevard-unter-den-linden/ --- #: by: https://www.berliner-woche.de/mitte/c-verkehr/boulevard-unter-den-linden-soll-autofrei-werden_a321794 --- #: by: https://www.berliner-zeitung.de/mensch-metropole/unter-den-linden-wird-zur-baustelle-in-mitte-geht-eine-aera-zu-ende-li.190324?pid=true --- #: by: https://berliner-abendblatt.de/2022/01/12/unter-den-linden-arbeiten-haben-begonnen/ --- #: by: https://www.berliner-woche.de/mitte/c-bauen/boulevard-unter-den-linden-erneut-nur-einspurig_a333677 --- #: by: https://nitter.cz/VIZ_Berlin/status/1592130421860757505#m (in den kommenden Wochen die letzten Arbeiten; 3,25m breiter Radfahrstreifen) --- #: source_id: viz2021:13.383439,52.516688,09.12.2021,08:00 (Fahrbahnsanierung bis 23.1.2022) (mittlerweile bis 11.2.2022) (mittlerweile bis 13.3.2022) (mittlerweile bis 7.4.2022) (und wieder 13.3.2022) (inaktiv) --- #: source_id: viz2021:13.383439,52.516688,11.03.2022,08:00 (bis 7.4.2022) (mittlerweile bis 1.4.2022) (inaktiv) --- #: source_id: viz2021:13.390983,52.517262,21.04.2022,06:00 (bis 20.5.2022) (inaktiv) --- #: XXX noch nicht ausgeschildert, evtl. werden einige Busspur-Abschnitte noch ummarkiert vvv --- #: last_checked: 2023-09-09 (mapillary) vvv --- #: check_frequency: 14d vvv
 	RW4; 9934,12420 9984,12426 10024,12431 10063,12438
@@ -2418,7 +2426,7 @@ Busspur ist immer gültig	RW5; 10431,12709 10359,12634 10300,12587
 Busspur ist immer gültig	RW5; 10152,12491 10063,12438
 	RW4; 10063,12438 10024,12431 9984,12426
 #: next_check_id: UDL-2026
-#: last_checked: 2026-12-01 vvv
+#: last_checked: 2026-12-08 vvv
 #: next_check: 2027-08-13 vvv
 #: valid: 20261126-20270813 vvv
 provisorische Radwegführung über den Gehweg, teilweise Mosaikpflaster	RW2; 9984,12426 9934,12420 9858,12410 9780,12401 9771,12400 9713,12392 9664,12387 9613,12381
@@ -2490,7 +2498,7 @@ Busspur ist immer gültig	RW5; 10376,11879 10391,11898 10423,11936 10460,11979 10
 #: source_id: viz2021:13.40582,52.51402,19.08.2024,07:42 (bis 25.11.2024) (bereits am nächsten Tag inaktiv)
 #: source_id: planb2026:13.40538641,52.51376419,05.11.2024, ("Sicherung gemäß Vz.-plan", bis 31.12.2029)
 #: XXX Mühlendammbrücke: geplanter Neubau --- wird es zu Einschränkungen für den Radverkehr kommen? Was ist mit dem Uferweg? Wie wird sich der geplante Umleitungsverkehr für Lkw in der Rathausstraße auswirken?
-#: last_checked: 2026-12-03 vvv
+#: last_checked: 2026-12-08 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2029-12-31 (planb + ex-VIZ-Verkehrsmeldung) vvv
 #: historical_note: früher: Busspur gilt Mo-Fr 7-19 Uhr, dann: Busspur ist immer gültig,	RW5;
@@ -2522,7 +2530,7 @@ Busspur gilt Mo-Fr 9-16 Uhr	RW5; 10512,12039 10478,11999 10460,11979 10423,11936
 Busspur gilt Mo-Fr 6-20 Uhr	RW5; 10423,11936 10391,11898 10376,11879
 #: next_check_id: GERTRAUDENBRUECKE-2025
 #: XXX früher: Busspur gilt Mo-Fr 6-20 Uhr	RW5;
-#: last_checked: 2026-11-16
+#: last_checked: 2026-12-08
 #: check_frequency: 90d
 provisorische Radspur	RW4; 10376,11879 10349,11847 10314,11804 10299,11786
 # REMOVED --- #: XXX temporäre Radwegführung --- #: last_checked: 2023-01-05 --- #: check_frequency: 30d --- temporäre Führung als Bürgersteigradweg	RW1; 10873,12577 10951,12637 --- # wieder herstellen:	RW4; 10873,12577 10951,12637
@@ -9573,7 +9581,7 @@ Poller	RW4; 9247,4915 9239,4980 9206,5193
 	RW6;RW6 8735,9737 8710,9725 8729,9670 8596,9595 8565,9657
 # 
 #: by: http://www.tagesspiegel.de/downloads/19754816/1/liste-rad-infrastruktur.pdf
-#: XXX laut fahrrat/2016-07-28 "Ausführung im Jahr 2017 geplant."
+#: note laut fahrrat/2016-07-28 "Ausführung im Jahr 2017 geplant."
 #: by: http://www.berlin.de/ba-tempelhof-schoeneberg/politik-und-verwaltung/gremien-und-ansprechpartner/fahrrat/2016-11-24_prot-fahrratsitzung4.pdf ("Entwurfsplanung liegt vor" + "Schwierigkeiten")
 #: by: http://www.berlin.de/ba-tempelhof-schoeneberg/politik-und-verwaltung/gremien-und-ansprechpersonen/fahrrat/2017-03-16-prot-fahrratsitzung.pdf
 #: by: http://www.berlin.de/ba-tempelhof-schoeneberg/politik-und-verwaltung/gremien-und-ansprechpersonen/fahrrat/2017-06-13-prot-fahrratsitzung.pdf (Verzögerungen)
@@ -9586,7 +9594,7 @@ Poller	RW4; 9247,4915 9239,4980 9206,5193
 #: by: https://www.berlin.de/ba-tempelhof-schoeneberg/politik-und-verwaltung/gremien-und-ansprechpersonen/fahrrat/200507_protokoll-1-fahrrat-2020.pdf (Markierung nach Leitungsbauarbeiten)
 #: by: https://www.berliner-woche.de/tempelhof-schoeneberg/c-verkehr/bezirksamt-listet-alle-2020-kommenden-radverkehrsanlagen-auf_a274738 (bis Ende 2021; hier: "900m" --- ist vielleicht auch ein Teil von Alt-Tempelhof gemeint?)
 #: by: https://www.berlin.de/ba-tempelhof-schoeneberg/politik-und-verwaltung/gremien-und-ansprechpersonen/fahrrat/200623_protokoll-2-fahrrat-18-06-2020.pdf
-#: by: https://www.infravelo.de/projekt/schoeneberger-strasse/ (früherer Eintrag) (bis 4. Quartal 2021, 700m Schutzstreifen (was nicht ganz reichen würde...)) (mittlerweile: 3. Quartal 2021 - 4. Quartal 2022) (3. Quartal 2021 - 2. Quartal 2023) (mittlerweile ab 1. Quartal 2023) (3. Quartal 2023 - 4. Quartal 2023) (2. Quartal 2024 - 4. Quartal 2024) (1. Quartal 2025 - 4. Quartal 2025) (3. Quartal 2025 - 4. Quartal 2026) (4. Quartal 2025 - 4. Quartal 2026) (2. Quartal 2026 - 4. Quartal 2026) (2. Quartal 2026 - 1. Quartal 2027)
+#: by: https://www.infravelo.de/projekt/schoeneberger-strasse/ (früherer Eintrag) (bis 4. Quartal 2021, 700m Schutzstreifen (was nicht ganz reichen würde...)) (mittlerweile: 3. Quartal 2021 - 4. Quartal 2022) (3. Quartal 2021 - 2. Quartal 2023) (mittlerweile ab 1. Quartal 2023) (3. Quartal 2023 - 4. Quartal 2023) (2. Quartal 2024 - 4. Quartal 2024) (1. Quartal 2025 - 4. Quartal 2025) (3. Quartal 2025 - 4. Quartal 2026) (4. Quartal 2025 - 4. Quartal 2026) (2. Quartal 2026 - 4. Quartal 2026) (2. Quartal 2026 - 1. Quartal 2027) (2. Quartal 2026 - 2. Quartal 2027)
 #: by[removed]: http://www.infravelo.de/projekt/schoeneberger-strasse-2/ (wurde wieder entfernt)
 #: by: https://www.berlin.de/ba-tempelhof-schoeneberg/politik-und-verwaltung/gremien-und-ansprechpersonen/fahrrat/protokoll_fahrrat_vom_18.02.2021.pdf
 #: by: https://www.berliner-woche.de/tempelhof/c-verkehr/adfc-fordert-dauerhaften-radweg-an-der-schoeneberger-strasse_a317109
@@ -9617,7 +9625,7 @@ Poller	RW4; 9247,4915 9239,4980 9206,5193
 #: osm_watch: way id="354645904" version="15"
 #: last_checked: 2026-10-14 vvv
 #: check_frequency: 90d vvv
-#: next_check: 2027-03-31 (infravelo) vvv
+#: next_check: 2027-06-30 (infravelo) vvv
 	RW3; 8739,6701 8653,6781
 #: note: wieder aufgehoben: provisorische Radspur	RW3;
 	RW0; 8653,6781 8496,6919
@@ -10142,4 +10150,7 @@ Gehweg für Radfahrer frei	RW1; 6388,7999 6443,7971
 	RW6;RW6 14180,3334 14227,3438
 # 
 	RW6;RW6 21677,11017 21817,11076
+# 
+#: historical_note: seit Anfang Dezember 2026
+Rad-Piktogramme auf der Fahrbahn	RW0;RW0 14011,10812 14170,10675
 # 
