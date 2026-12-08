@@ -134,7 +134,12 @@ sub {
     my $res = sub {
 EOF
     }->();
-    defined $res ? $res : '';
+    if (defined $res) {
+	$res =~ s{[\n\t]}{ }g; # protect from special bbd characters
+	$res;
+    } else {
+	'';
+    }
 };
 EOF
     if ($opt{debug}) { warn "geojson-name-code expanded: $code" }
