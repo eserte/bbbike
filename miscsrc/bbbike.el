@@ -724,10 +724,7 @@
 	(description "")
 	source-id)
     (cond
-     ((string-match "\t\\([A-Za-z0-9_/.-]+\\)\t\\(INUSE\\|WAS_INUSE\\)?$" sel) (setq source-id (substring sel (match-beginning 1) (match-end 1))))
-     ((string-match (concat "\\(" bbbike-lmsbr-short-regexp " " bbbike-viz2021-regexp "\\|" bbbike-lmsbr-short-regexp "\\|" bbbike-viz2021-regexp "\\|" bbbike-lsbrb-regexp "\\|" bbbike-adac-regexp "\\)") sel) (setq source-id (substring sel (match-beginning 1) (match-end 1))))
-     ((string-match "https://www.bvg.de/de/verbindungen/stoerungsmeldungen/\\(.*\\)" sel) (setq source-id (concat "bvg2021:" (substring sel (match-beginning 1) (match-end 1)))))
-     ((string-match "from=\\([0-3][0-9]\\.[01][0-9]\\.[0-9][0-9][0-9][0-9]\\)? .* to=\\([0-3][0-9]\\.[01][0-9]\\.[0-9][0-9][0-9][0-9]\\)?.*lms_id=\\([^ ]+\\)? id=\\(vizapi2026:[^ ]+\\)?" sel)
+     ((string-match "from=\\([0-3][0-9]\\.[01][0-9]\\.[0-9][0-9][0-9][0-9]\\)? .* to=\\([0-3][0-9]\\.[01][0-9]\\.[0-9][0-9][0-9][0-9]\\)?.*lms_id=\\([^ ]+\\)? id=\\(\\(?:vizapi2026b?:[^ \t]+\\)?\\)" sel)
       (let ((from   (condition-case nil (substring sel (match-beginning 1) (match-end 1)) (error "")))
 	    (to     (condition-case nil (substring sel (match-beginning 2) (match-end 2)) (error "")))
 	    (lms-id (condition-case nil (substring sel (match-beginning 3) (match-end 3)) (error "")))
@@ -745,6 +742,9 @@
 					    (if (not (string= to "")) (concat "bis " to) "")
 					    ")"
 					    )))))))
+     ((string-match "\t\\([A-Za-z0-9_/.-]+\\)\t\\(INUSE\\|WAS_INUSE\\)?$" sel) (setq source-id (substring sel (match-beginning 1) (match-end 1))))
+     ((string-match (concat "\\(" bbbike-lmsbr-short-regexp " " bbbike-viz2021-regexp "\\|" bbbike-lmsbr-short-regexp "\\|" bbbike-viz2021-regexp "\\|" bbbike-lsbrb-regexp "\\|" bbbike-adac-regexp "\\)") sel) (setq source-id (substring sel (match-beginning 1) (match-end 1))))
+     ((string-match "https://www.bvg.de/de/verbindungen/stoerungsmeldungen/\\(.*\\)" sel) (setq source-id (concat "bvg2021:" (substring sel (match-beginning 1) (match-end 1)))))
      )
     (if (not source-id)
 	(error "No X selection or X selection does not contain a source-id"))
