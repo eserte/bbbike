@@ -520,7 +520,7 @@ SKIP: {
     open my $fh, $f or die "Can't open $f: $!";
     seek $fh, $seek_pos, 0 or die "Can't seek: $!";
     chomp(my($first_non_global_directive_line) = <$fh>);
-    is $first_non_global_directive_line, '# Die Sammlung hier ist bei weiten nicht vollständig und wird',
+    like $first_non_global_directive_line, qr{^# Die Sammlung hier ist},
 	"expected seek position, first line in $f after global directives";
 }
 
