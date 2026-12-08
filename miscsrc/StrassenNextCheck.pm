@@ -14,7 +14,7 @@ package StrassenNextCheck;
 
 use strict;
 use vars qw($VERSION);
-$VERSION = '0.12';
+$VERSION = '0.13';
 
 use Strassen::Core;
 use vars qw(@ISA);
@@ -93,7 +93,11 @@ sub process_nextcheck_record {
 	    my $explicit_check_frequency_days = _get_check_frequency_days($dir);
 	    my $check_frequency_days = $explicit_check_frequency_days || $args{check_frequency_days};
 	    my($y,$m,$d) = split /-/, $last_checked_date;
-	    ($y,$m,$d) = Add_Delta_Days($y,$m,$d, $check_frequency_days);
+	    ($y,$m,$d) = eval { Add_Delta_Days($y,$m,$d, $check_frequency_days) };
+	    if ($@) {
+		no warnings 'uninitialized';
+		die "Add_Delta_Days($y,$m,$d, $check_frequency_days) failed ($@) for effective check frequency days '$check_frequency_days' and last_checked '$dir->{last_checked}[0]' in "  . $self->file;
+	    };
 	    my $date = sprintf "%04d-%02d-%02d", $y,$m,$d;
 	    if (!$next_check_info || $next_check_info->{date} gt $date) {
 		my $label = "last checked: $last_checked_date";
