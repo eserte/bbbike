@@ -15,7 +15,7 @@ package VMZTool;
 use v5.10.0; # named captures, defined-or
 use strict;
 use warnings;
-our $VERSION = '0.19';
+our $VERSION = '0.20';
 
 use File::Basename qw(basename);
 use HTML::FormatText 2;
@@ -116,6 +116,7 @@ sub shorten_id {
     return "LMS-BR:$1/$2"   if $id =~ m{^LMS-BR[_/]r_LMS-BR[_/](\d+)_LMS-BR[_/](\d+)$};
     return "AdbNO:$1"       if $id =~ m{^AdbNO[_/]r_AdbNO[_/](\d+)_AdB-NO$};
     return "vizapi2026:$id" if $id =~ m{^\d{1,6}/20\d\d$}; # looks like id from https://api.viz.berlin.de/daten/meldungen_berlin.json
+    return "vizapi2026b:$id" if $id =~ m{^traffxobjekte\.\d+$}; # https://api.viz.berlin.de/daten/meldungen_berlin.json since 2026-12-08
     return "viz2025:$id";
 }
 
