@@ -28,7 +28,7 @@ use Getopt::Long;
 use Hash::Util;
 
 if (defined &Hash::Util::hash_seed) {
-    if (Hash::Util::hash_seed() !~ /^\0+$/) {
+    if (Hash::Util::hash_seed() !~ /^(0|\0+)$/) { # until 5.17.6 just 0, since then binary zeroes
 	die "Need to disable hash randomization by setting the environment variable PERL_HASH_SEED=0\n";
     }
     if (($ENV{PERL_PERTURB_KEYS}||'') ne 'NO') {
