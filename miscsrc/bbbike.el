@@ -9,7 +9,8 @@
 ;;
 ;; to your .emacs file
 
-(setq bbbike-el-file-name load-file-name)
+(if load-file-name
+    (setq bbbike-el-file-name load-file-name))
 
 (defvar bbbike-view-url-prefer-cached nil "If set to t then prefer showing the cached version in bbbike-view-url. Use bbbike-toggle-view-url to toggle the value.")
 
