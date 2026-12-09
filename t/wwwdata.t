@@ -53,6 +53,15 @@ check_cgi_testing;
 
 plan 'no_plan'; # possible variable number of files in data, especially in -long mode
 
+local $TODO;
+if ($] < 5.010) {
+    if (!-d bbbike_root . '/tmp/old-bbbike-data/3.16') {
+	# The problem is that "make .modified old-bbbike-data"
+	# failed due to some build scripts requiring perl 5.10.
+	$TODO = "Known to fail without old-bbbike-data directories (accepted for old perl $])";
+    }
+}			
+
 my $htmldir   = $ENV{BBBIKE_TEST_HTMLDIR} || 'http://localhost/bbbike';
 my $long_test = $ENV{BBBIKE_LONG_TESTS};
 my %test_ua;
@@ -462,7 +471,7 @@ EOF
 
 		if ($file eq 'data/strassen') {
 		    if ($bbbike_version eq '3.16') { # Simulate old BBBike application
-			local $TODO;
+			local $TODO = $TODO;
 			$TODO = "Works only with modperl and plack" if $ENV{BBBIKE_TEST_SKIP_MODPERL} && $ENV{BBBIKE_TEST_SKIP_PLACK};
 
 			my $count_NH = 0;
