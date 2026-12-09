@@ -576,7 +576,8 @@ sub ci {
     my %default_env =
 	(
 	 # build config
-	 USE_MODPERL                => 1,
+	 USE_APACHE                 => 1, # includes mod_perl; otherwise webserving is done by starman
+	 USE_PLACK_PROXY	    => 1, # if apache is also installed, then starman will run on port 8080
 	 USE_SYSTEM_PERL            => 1,
 	 USE_ESERTE_OBS		    => $use_eserte_obs,
 	 USE_BBBIKE_PPA             => $use_bbbike_ppa,
@@ -1498,7 +1499,7 @@ Run bbbike_choose for other cities using OSM data:
 
 =head2 TESTS (like in github actions)
 
-Run test suite like in github actions, with settings C<USE_MODPERL=1> and
+Run test suite like in github actions, with settings C<USE_PLACK_PROXY=1> and
 C<USE_SYSTEM_PERL=1>:
 
     ./miscsrc/docker-bbbike ci --jobs 4
@@ -1517,9 +1518,9 @@ Including Mapserver tests:
 
     ./miscsrc/docker-bbbike ci --jobs 4 --env BBBIKE_TEST_SKIP_MAPSERVER=0
 
-Use another perl version, and don't use mod_perl, but starman instead:
+Use another perl version, and don't use apache, but starman instead:
 
-    ./miscsrc/docker-bbbike ci --jobs 4 --env BBBIKE_TEST_SKIP_MODPERL=1 --env USE_MODPERL=0 --perl-ver 5.20.3
+    ./miscsrc/docker-bbbike ci --jobs 4 --env BBBIKE_TEST_SKIP_MODPERL=1 --env USE_APACHE=0 --perl-ver 5.20.3
 
 Don't use the current source from github, rather copy the current
 source directory into the docker container:

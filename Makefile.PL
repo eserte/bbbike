@@ -465,10 +465,11 @@ sub build_prereq {
 							Image::Magick # needs exact matching imagemagick library version
 						    )$}x;
 	    }
-	    if (($ENV{BBBIKE_CI}||'') eq 'true' && $ENV{USE_MODPERL}) {
-		# Don't install exclusive Plack dependencies for a modperl testing environment
-		next if $_->[REQTABLE_REQ] == REQ_BBBIKE_PSGI;
-	    }
+	    ## the following is not true anymore: CI runs both apache + starman
+	    #if (($ENV{BBBIKE_CI}||'') eq 'true' && $ENV{USE_MODPERL}) {
+	    #	# Don't install exclusive Plack dependencies for a modperl testing environment
+	    #	next if $_->[REQTABLE_REQ] == REQ_BBBIKE_PSGI;
+	    #}
 	    $prereq{$_->[REQTABLE_MODNAME]} = $_->[REQTABLE_VERSION];
 	    push @prereq, $_;
 	}

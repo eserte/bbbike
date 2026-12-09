@@ -453,7 +453,7 @@ install_old_perl_dependencies() {
 }
 
 install_webserver_dependencies() {
-    if [ "$USE_MODPERL" = "1" ]
+    if [ "$USE_APACHE" = "1" ]
     then
 	# install mod_perl
 	# probably valid also for all newer debians and ubuntus after jessie
@@ -483,7 +483,9 @@ install_webserver_dependencies() {
 	    cpanm --quiet --notest mod_perl2 --configure-args="MP_APXS=/usr/bin/apxs2 MP_AP_DESTDIR=$PERLBREW_ROOT/perls/$PERLBREW_PERL/"
 	    sudo sh -c "echo LoadModule perl_module $PERLBREW_ROOT/perls/$PERLBREW_PERL/usr/lib/apache2/modules/mod_perl.so > /etc/apache2/mods-enabled/perl.load"
 	fi
-    else
+    fi
+    if [ "$USE_APACHE" != "1" -o "$USE_PLACK_PROXY" = "1" ]
+    then
 	if [ "$USE_SYSTEM_PERL" = "1" ]
 	then
 	    sudo apt-get install -y $apt_quiet --no-install-recommends starman libcgi-emulate-psgi-perl libcgi-compile-perl libplack-middleware-rewrite-perl libplack-middleware-deflater-perl
@@ -603,10 +605,15 @@ fix_cgis() {
 }
 
 init_webserver_config() {
-    if [ "$USE_MODPERL" = "1" ]
+    if [ "$USE_APACHE" = "1" ]
     then
 	chmod 755 $HOME
-	(cd cgi && make httpd.conf)
+	make_vars=
+	if [ "$USE_PLACK_PROXY" = "1" ]
+	then
+	    make_vars+=" USE_PLACK_PROXY=1"
+	fi
+	(cd cgi && make httpd.conf$make_vars)
 	if [ ! -e /etc/apache2/sites-available/bbbike.conf -a ! -h /etc/apache2/sites-available/bbbike.conf ]
 	then
 	    sudo ln -s $CI_BUILD_DIR/cgi/httpd.conf /etc/apache2/sites-available/bbbike.conf
@@ -617,17 +624,34 @@ init_webserver_config() {
 	    sudo a2enmod remoteip
 	fi
 	sudo a2enmod headers cgi
+	if [ "$USE_PLACK_PROXY" = "1" ]
+	then
+	    sudo a2enmod proxy proxy_http
+	fi
     fi
 }
 
 start_webserver() {
-    if [ "$USE_MODPERL" = "1" ]
+    if [ "$USE_APACHE" = "1" ]
     then
 	sudo service apache2 restart
 	sudo chmod 755 /var/log/apache2
 	sudo chmod 644 /var/log/apache2/*.log
-    else
-	sudo -E $(which plackup) --server=Starman --user=$(id -u) --group=$(id -g) --env=test --port=80 cgi/bbbike.psgi &
+    fi
+    if [ "$USE_APACHE" = "0" -o "$USE_PLACK_PROXY" = "1" ]
+    then
+	if [ "$USE_APACHE" = "0" ]
+	then
+	    maybe_sudo="sudo -E "
+	    starman_port=80
+	else
+	    maybe_sudo=
+	    starman_port=5000
+	    # see also bbbike-starman.service unit which is defining the same
+	    export BBBIKE_URL_LAYOUT=cgi-bin
+	fi
+	export BBBIKE_USE_NEW_DATA_DOWNLOAD=1
+	${maybe_sudo}$(which plackup) --server=Starman --user=$(id -u) --group=$(id -g) --env=test --listen=0.0.0.0:$starman_port cgi/bbbike.psgi &
     fi
 }
 
@@ -645,6 +669,7 @@ start_xserver() {
 
 init_data() {
     (cd data && perl -I.. -MBBBikeBuildUtil=run_pmake -e 'run_pmake' -- -j4 live-deployment-targets)
+    (cd data && perl -I.. -MBBBikeBuildUtil=run_pmake -e 'run_pmake' --     .modified old-bbbike-data)
 }
 
 # XXX firefox @ ubuntu is installed in a snap, which
@@ -700,7 +725,8 @@ USED CONFIG
 CODENAME:                   $CODENAME
 USE_SYSTEM_PERL:            $USE_SYSTEM_PERL
 USE_BBBIKE_PPA:             $USE_BBBIKE_PPA
-USE_MODPERL:                $USE_MODPERL
+USE_APACHE:                 $USE_APACHE
+USE_PLACK_PROXY:            $USE_PLACK_PROXY
 CPAN_INSTALLER:             $CPAN_INSTALLER
 PERL_CPANM_OPT:             $PERL_CPANM_OPT
 BBBIKE_LONG_TESTS:          $BBBIKE_LONG_TESTS

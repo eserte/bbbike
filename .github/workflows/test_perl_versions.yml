@@ -50,7 +50,7 @@ jobs:
           set -e
           sudo apt-get install -y libipc-run-perl
           ./miscsrc/docker-bbbike test --dist perl --distver ${{ matrix.perl_version }} --src local --jobs 8 \
-            --env BBBIKE_TEST_SKIP_MODPERL=1 --env USE_MODPERL=0 --env USE_SYSTEM_PERL=0 \
+            --env BBBIKE_TEST_SKIP_MODPERL=1 --env USE_APACHE=0 --env USE_SYSTEM_PERL=0 \
             --env BBBIKE_TEST_SKIP_MAPSERVER=${{ matrix.bbbike_test_skip_mapserver }} \
             --env BBBIKE_TEST_SKIP_BBBIKE_DE=${BBBIKE_TEST_SKIP_BBBIKE_DE:-0} \
             --env BBBIKE_TEST_SKIP_BBBIKE_ORG=${BBBIKE_TEST_SKIP_BBBIKE_ORG:-0} \

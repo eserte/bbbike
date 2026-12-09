@@ -26,21 +26,21 @@ jobs:
          - os:                       'ubuntu-22.04'
            add_name:                 '+ gui tests'
            bbbike_test_gui:          1
-           use_modperl:              0
+           use_apache:               0
            use_bbbike_ppa:           0
            use_eserte_obs:           1
            bbbike_test_skip_modperl: 1
          - os:                       'ubuntu-22.04'
-           add_name:                 '+ mod_perl'
+           add_name:                 '+ apache+modperl'
            bbbike_test_gui:          0
-           use_modperl:              1
+           use_apache:               1
            use_bbbike_ppa:           0
            use_eserte_obs:           1
            bbbike_test_skip_modperl: 0
          - os:                       'ubuntu-24.04'
            add_name:                 '+ gui tests'
            bbbike_test_gui:          1
-           use_modperl:              0
+           use_apache:               0
            use_bbbike_ppa:           0
            use_eserte_obs:           1
            bbbike_test_skip_modperl: 1
@@ -70,7 +70,7 @@ jobs:
     - name: Build and test
       env:
         USE_SYSTEM_PERL:          1
-        USE_MODPERL:              ${{ matrix.use_modperl }}
+        USE_APACHE:               ${{ matrix.use_apache }}
         USE_ESERTE_OBS:           ${{ matrix.use_eserte_obs }}
         USE_BBBIKE_PPA:           ${{ matrix.use_bbbike_ppa }}
         BBBIKE_TEST_SKIP_MODPERL: ${{ matrix.bbbike_test_skip_modperl }}
@@ -118,47 +118,57 @@ jobs:
           - dist:                       debian
             distver:                    stretch
             bbbike_test_skip_mapserver: 0
+            use_plack_proxy:            1
             use_bbbike_ppa:             0
             use_eserte_obs:             0
           - dist:                       debian
             distver:                    buster
             bbbike_test_skip_mapserver: 0
+            use_plack_proxy:            1
             use_bbbike_ppa:             0
             use_eserte_obs:             0
 # XXX temporarily disabled because of repo problems
 #          - dist:                       debian
 #            distver:                    bullseye
 #            bbbike_test_skip_mapserver: 0
+#            use_plack_proxy:            1
 #            use_bbbike_ppa:             0
 #            use_eserte_obs:             0
           - dist:                       debian
             distver:                    bookworm
             bbbike_test_skip_mapserver: 0
+            use_plack_proxy:            1
             use_bbbike_ppa:             0
             use_eserte_obs:             0
           - dist:                       debian
             distver:                    trixie
             bbbike_test_skip_mapserver: 1
+            use_plack_proxy:            1
             use_bbbike_ppa:             0
             use_eserte_obs:             1
           - dist:                       ubuntu
             distver:                    bionic
             bbbike_test_skip_mapserver: 0
+            use_plack_proxy:            1
             use_bbbike_ppa:             0
             use_eserte_obs:             0
           - dist:                       ubuntu
             distver:                    trusty
             bbbike_test_skip_mapserver: 0
+            # incomplete Plack::* deb packages, so use just apache+modperl
+            use_plack_proxy:            0
             use_bbbike_ppa:             0
             use_eserte_obs:             0
           - dist:                       ubuntu
             distver:                    focal
             bbbike_test_skip_mapserver: 0
+            use_plack_proxy:            1
             use_bbbike_ppa:             0
             use_eserte_obs:             0
           - dist:                       ubuntu
             distver:                    resolute
             bbbike_test_skip_mapserver: 0
+            use_plack_proxy:            1
             use_bbbike_ppa:             0
             use_eserte_obs:             1
     env:
@@ -180,6 +190,7 @@ jobs:
         sudo apt-get install -y libipc-run-perl
         ./miscsrc/docker-bbbike test --dist ${{ matrix.dist }} --distver ${{ matrix.distver }} --src local --jobs 8 \
             --env BBBIKE_TEST_SKIP_MAPSERVER=${{ matrix.bbbike_test_skip_mapserver }} \
+            --env USE_PLACK_PROXY=${{ matrix.use_plack_proxy }} \
             --env USE_ESERTE_OBS=${{ matrix.use_eserte_obs }} \
             --env USE_BBBIKE_PPA=${{ matrix.use_bbbike_ppa }} \
             --env BBBIKE_TEST_GUI=1 \
