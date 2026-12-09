@@ -61,7 +61,7 @@ sub wait_for_js {
 }
 
 sub click_xpath { $firefox->find(shift)->click }
-sub body_text { $firefox->script('return document.body.innerText;') // '' }
+sub body_text { $firefox->script('return document.body.innerText;') || '' }
 sub element_text {
     my ($id) = @_;
     return $firefox->script('var e=document.getElementById(' . _js_quote($id) . '); return e ? e.innerText : "";');
