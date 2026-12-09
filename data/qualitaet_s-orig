@@ -445,7 +445,7 @@ Lohmühlenbrücke: Asphalt	Q0 12868,9359 12897,9365
 #: XXX Baumaßnahme: 9.9 (Realisierung nach 2011)
 #: osm_watch: way id="4686083" version="34"
 #: osm_watch: way id="1129427793" version="7"
-#: last_checked: 2026-11-22
+#: last_checked: 2026-12-09
 #: check_frequency: 360d
 Kiefholzstr.: Kopfsteinpflaster	Q2 13602,9581 13450,9714 13251,9829
 # 
@@ -706,7 +706,7 @@ Swinemünder Str.: Kopfsteinpflaster	Q2 10226,14568 10311,14391
 #: XXX Stand Mitte Mai 2024: Bauarbeiten sind absehbar; provisorische Ampel an der Swinemünder Str./Gleimstr. vorbereitet; außerdem wird es wohl eine Einbahnstraßenregelung Richtung Norden geben
 #: last_checked: 2026-12-05
 #: check_frequency: 120d
-#: next_check: 2027-03-31 (ex-infravelo; BA: Projektzeitraum)
+#: next_check: 2027-12-31 (BA: Projektzeitraum bis 2027)
 Swinemünder Str.: Kopfsteinpflaster auf der Fahrbahn, Radweg OK	Q1 9732,15581 9646,15737 9623,15777
 # 
 Fürstenberger Str.: Asphalt	Q0 10311,14613 10468,14636
@@ -1325,7 +1325,7 @@ Görlitzer Str.: Kopfsteinpflaster; Schwellen an der Kreuzung Cuvrystr.	Q2; 12905
 Landjägerstr.: Asphalt	Q0 22495,4523 22458,4565
 #: next_check_id: ALTSTADTKOEPENICK-2024
 #: XXX nach den Bauarbeiten wird vermutlich der provisorische Asphalt entfernt; dann wieder "Kopfsteinpflaster, Q2" vvv
-#: last_checked: 2026-10-18 vvv
+#: last_checked: 2026-12-06 (mapillary) vvv
 #: next_check: 2027-03-31 vvv
 Alter Markt: Asphalt	Q0 22458,4565 22446,4581 22426,4609 22395,4678 22390,4702
 Lüdersstr.: Asphalt	Q0 22390,4702 22388,4737 22377,4836
@@ -1538,7 +1538,7 @@ Wuhlewanderweg: Asphalt, einige Wurzelschäden	Q0- 22027,6608 22097,6414 22146,63
 #: by: http://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2016/pressemitteilung.494722.php
 #: by: https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=4258 (fehlerhafter Schlussbericht)
 #: by: https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=12098 (Einwohneranfrage)
-#: last_checked: 2026-09-17 vvv
+#: last_checked: 2026-12-06 (mapillary) vvv
 #: check_frequency: 90d vvv
 #: osm_watch: way id="317233618" version="14"
 Wuhlewanderweg: guter Verbundsteinbelag	Q0 22246,6133 22204,6016 22162,5919 22122,5884 22097,5879 22084,5877
@@ -5886,7 +5886,7 @@ Am Maria-Jankowski-Park: Verbundsteinpflaster	Q1 22090,5402 22006,5460
 #: by: https://www.berliner-woche.de/koepenick/c-verkehr/platz-des-23-april-soll-mit-neuen-wegen-aufgewertet-werden_a333485 (vom 27. Februar 2022: Bauarbeiten 2023 und 2024)
 #: XXX Ändert sind bei den Bauarbeiten etwas am Belag? Wird es während der Bauarbeiten zu Sperrungen kommen?
 #: osm_watch: way id="45478588" version="17"
-#: last_checked: 2026-10-18
+#: last_checked: 2026-12-06 (mapillary)
 #: check_frequency: 60d
 # REMOVED --- #: next_check: 2023-04-01
 (Lindenstr. - Bahnhofstr.): Mosaikpflaster	Q1 22023,5160 22035,5217 22055,5279 22057,5305 22056,5350
@@ -7043,7 +7043,7 @@ Kochstr. (Mariendorf): betoniert	Q0 8962,4590 8972,4505
 (Reulestr. - Kochstr.): Verbundsteinpflaster und Gehwegplatten	Q1 8858,4579 8962,4590
 Tejastr.: Asphalt mit Schäden	Q1 7825,4672 7897,4585
 #: note: Richtung Norden geht es mit Kopfsteinpflaster weiter
-(Zufahrt zu Hellweg): Asphalt	Q0 7825,4672 7762,4750
+(Zufahrt zu Netto): Asphalt	Q0 7825,4672 7762,4750
 Reutlinger Str.: Asphalt mit Schäden	Q1- 7597,4499 7673,4223
 Maulbronner Ufer: Asphalt mit einigen Schäden	Q1+ 7673,4223 7585,4154 7539,4127 7484,4109
 #: historical_note: früher: Asphalt mit einigen Schäden, Q1+, jetzt neu gemacht
@@ -12113,7 +12113,7 @@ Advokatensteig: Asphalt mit einigen Wurzelschäden	Q1 22162,452 22221,465 22251,5
 (Am Seegraben - Schützenstr.): Asphalt	Q0 19996,-740 19978,-712
 (Wilhelm-Hoff-Str. - James-Franck-Str.): Asphalt	Q0 18828,3196 18822,3188 18724,3091 18716,3082 18707,3074 18613,2983 18601,2971
 #: by: https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=7692 (Antrag für eine Sanierung) (Zwischenbericht)
-#: last_checked: 2026-10-27 (mapillary)
+#: last_checked: 2026-12-06 (mapillary)
 #: check_frequency: 360d
 Adlergestell: Radweg wechselnd mäßiger Beton und Verbundsteinpflaster	Q1 21242,2048 21388,1895
 Adlergestell: Beton	Q0- 21388,1895 21515,1785 21800,1644 21856,1573
@@ -14427,9 +14427,11 @@ Wallenbergstr.: Kopfsteinpflaster	Q2- 4453,8490 4457,8383 4473,8351
 (Weg entlang der A100, westliche Seite): Asphalt	Q0 14410,7986 14430,7891 14434,7707 14388,7549 14357,7468 14329,7448 14305,7415
 (Weg entlang der A100, westliche Seite): Asphalt	Q0 14245,7059 14261,7164 14323,7403
 (Betriebsweg Kiefholzstr. - Beermannstr.): Asphalt	Q0 14139,8980 14173,9018 14136,9126 14130,9161 14120,9234 14103,9316 14131,9358 14124,9364
-(Betriebsweg Kiefholzstr. - Görlitzer Bahndamm): Asphalt	Q0 14120,9234 14081,9268
+(Betriebsweg Kiefholzstr. - Görlitzer Bahndamm): Asphalt	Q0 14120,9234 14081,9268 14073,9273
+(Betriebsweg Kiefholzstr. - Görlitzer Bahndamm): wassergebundene Decke	Q1 14073,9273 13970,9349
 (Betriebsweg Beermannstr. - Görlitzer Bahndamm): Asphalt	Q0 14103,9316 14088,9294 14081,9268
 (Neuköllnische Allee - Grenzallee): Asphalt	Q0 14291,7033 14252,6988 14248,6954 14227,6901 14245,6880
+(Betriebsweg Beermannstr. - Am Treptower Park): Asphalt	Q0 14124,9364 14126,9375 14114,9384 14149,9546
 # 
 (zu den Depotgebäuden): Asphalt	Q0 24700,5633 24716,5613 24734,5592 24733,5553
 (Fürstenwalder Damm - Müggelseedamm): Waldweg, etwas Split	Q1- 24716,5613 24695,5592 24699,5430 24678,5215 24676,5049 24681,4943
@@ -17026,10 +17028,12 @@ Dielingsgrund: gutes Verbundsteinpflaster	Q1 10590,525 10783,587
 #: by: http://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2016/pressemitteilung.519985.php
 #: by: http://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2016/pressemitteilung.522382.php
 #: by: https://www.berliner-woche.de/lichtenrade/c-bauen/grundeigentuemer-kritisieren-die-bvv_a234142 (auch erwähnt hier: Schwedter Str.)
-#: XXX siehe auch Finanzplan Berlin 2019-2023, S. 232 im pdf)
+#: note: siehe auch Finanzplan Berlin 2019-2023, S. 232 im pdf)
+#: note: siehe auch Investitionsprogramm 2024 bis 2028, S. 121 im pdf: Neubau des Dielingsgrundes von Zeißpfad bis Bernauer Straße (nur Kosten unter "Rest ab 2028")
+#: note: im Investitionsprogramm 2025 bis 2029 nicht mehr aufgeführt
 #: osm_watch: way id="156350665" version="15"
 #: last_checked: 2026-06-13
-#: check_frequency: 180d
+#: check_frequency: 360d
 Dielingsgrund: glattes Kopfsteinpflaster, etwas wellig	Q2+ 10777,605 10880,633 11083,639
 #: by: ^^^
 # 

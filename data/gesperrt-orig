@@ -109,7 +109,7 @@ Wilhelplatz	1 -7064,584 -7081,483 -7122,439 -7180,378
 #: XXX außerdem Anlage von Radwegen, allerdings nicht benutzungspflichtig
 #: osm_watch: way id="152264786" version="26"
 #: osm_watch: way id="1430487470" version="2"
-#: last_checked: 2026-11-20
+#: last_checked: 2026-12-07 (architektur-urbanistik)
 #: check_frequency: 180d
 # REMOVED --- #: next_check: 2021-12-31
 Ella-Barowsky-Str.	1 7499,7880 7268,8008 7193,7950
@@ -127,7 +127,7 @@ Alter Markt	1 22470,4691 22395,4678
 Futranplatz	1 22388,4737 22451,4749
 #: next_check_id: ALTSTADTKOEPENICK-2024
 #: XXX Einbahnstraßenregelung temporär aufgehoben
-#: last_checked: 2026-10-18
+#: last_checked: 2026-12-06 (mapillary)
 #: check_frequency: 120d
 # REMOVED --- #: next_check: 2026-08-24 (VIZ-Verkehrsmeldung zur Kirchstr.)
 #: next_check: 2027-02-03 (planb)
@@ -279,7 +279,7 @@ Petersburger Platz	1 13470,12990 13559,12779
 #: by: https://www.berlin.de/ba-charlottenburg-wilmersdorf/politik/gremien/fahr-rat/protokoll-2-sitzung.pdf
 #: by: https://www.berlin.de/ba-charlottenburg-wilmersdorf/verwaltung/aemter/ordnungsamt/strassenverkehr-parken/5-protokoll-fahr-rat.pdf
 #: osm_watch: way id="4490214" version="21"
-#: last_checked: 2026-10-06
+#: last_checked: 2026-12-06 (mapillary)
 #: check_frequency: 90d
 Dernburgstr.	1 2493,10675 2378,10677 2310,10732 2233,11049
 # 
@@ -1068,7 +1068,7 @@ Lindenstr. (Straßenbahntrasse)	1s:q3::igndisp 21605,5687 21623,5661 21706,5541 2
 #: source_id: viz2021:13.566839,52.455334,11.03.2024,21:00 (nur Kfz-Verkehr, bis 12.03.2024) (inaktiv)
 #: source_id: LMS-BR:263717/72 viz2021:13.56657,52.45535, (bis 31.12.2027)
 #: osm_watch: way id="428260957" version="8"
-#: last_checked: 2026-10-20 (mapillary) vvv
+#: last_checked: 2026-12-06 (mapillary) vvv
 #: check_frequency: 180d vvv
 #: next_check: 2027-12-31 (VIZ-Verkehrsmeldung) vvv
 Lindenstr./Pyramidenbrücke: Übergang wegen Bauarbeiten gesperrt	2::igndisp 21600,5683 21605,5687
@@ -1655,7 +1655,7 @@ Südring, Virchow-Klinikum	1 6073,14892 6106,14890
 #: also_indoor: webcam https://0204i26j48.bautvplus.de/cam1/image.jpg
 #: XXX wegen Bauarbeiten komplett gesperrt --- vermutlich wird die Straße dauerhaft zurückgebaut
 #: XXX früherer Eintrag: Südring, Virchow-Klinikum	1 6106,14890 6118,14889 6158,14851
-#: last_checked: 2026-10-19 (webcam) vvv
+#: last_checked: 2026-12-09 (webcam) vvv
 #: check_frequency: 360d vvv
 #: next_check: 2028-12-31 (entwicklungsstadt) vvv
 Südring, Virchow-Klinikum	2::inwork 6106,14890 6118,14889 6158,14851 6180,14806 6210,14808 6252,14812
@@ -1851,6 +1851,10 @@ Camphausenstr.	1 365,1842 360,1860 368,1868 380,1866 386,1849
 Koppenstr. [Nebenstraße]	1s:q4 12471,11969 12538,12110 12518,12120
 # 
 Elsenstr.: Mittelstreifen	3nocross 14089,9610 14181,9729 14196,9749
+# 
+#: note: Überquerung nur von Süden aus möglich
+Am Treptower Park/A100-Betriebsweg	3 14203,9715 14149,9546 14114,9384
+Am Treptower Park	3 14203,9715 14149,9546 14169,9525
 # 
 #: section ^^^
 ######################################################################
@@ -4287,9 +4291,10 @@ Ludwig-Prandtl-Str.: wann wird die Straße geöffnet?	2::inwork 20078,-1029 20346,
 # 
 #: source_id: planb2026:13.44173022,52.55043528,04.05.2026,06:00 ("Sperrung einer Fahrtrichtung", bis 28.02.2027)
 #: source_id: planb2026:13.44051962,52.55079254,28.10.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 28.02.2027)
+#: also_indoor: traffic (no-G,T,no-H,no-W)
 #: note: Einbahnstraßenregelung nur in einem Abschnitt, deshalb q4->q3
-#: last_checked: 2026-08-12
-#: check_frequency: 120d
+#: last_checked: 2026-12-09 (traffic)
+#: check_frequency: 14d
 #: next_check: 2027-02-28
 #: valid: -20270228
 Streustr.: Bauarbeiten, Einbahnstraßenregelung	1s:q3::inwork 12890,16121 12675,16214
@@ -4333,6 +4338,7 @@ Streustr.: Bauarbeiten, Einbahnstraßenregelung	1s:q3::inwork 12890,16121 12675,1
 #: by: https://www.entwicklungsstadt.de/goerlitzer-bruecken-neue-details-zur-sanierung-und-moeglichen-wiedereroeffnung/
 #: by: https://www.entwicklungsstadt.de/goerlitzer-bruecken-bleiben-dicht-bringt-ein-runder-tisch-die-wende/
 #: by: https://www.morgenpost.de/bezirke/friedrichshain-kreuzberg/article413842478/goerlitzer-bahnbruecken-seit-monaten-gesperrt-initiative-macht-druck-auf-politik.html
+#: by: https://www.tagesspiegel.de/berlin/bezirke/treptow-koepenick/anwohner-fordern-mehr-transparenz-die-gorlitzer-brucken-waren-nie-einsturzgefahrdet-16382638.html
 #: osm_watch: note 5278957 5
 #: osm_watch: way id="24042478" version="22"
 #: alias: Görlitzer Bahnbrücken
@@ -4405,11 +4411,11 @@ Petersburger Str.: Überquerung in Höhe Straßmannstr. nicht möglich	3nocross::inw
 Dunckerbrücke: Neubau	2::inwork 11689,15639 11654,15572
 # 
 #: next_check_id: LANDSBERGER-2026
-#: source_id: planb2026:13.45772567,52.52890379,15.04.2024, (bis 31.12.2026)
+#: source_id: planb2026:13.45772567,52.52890379,15.04.2024, (bis 31.12.2026) (bis 30.04.2027)
 #: last_checked: 2026-09-06
 #: check_frequency: 120d
-#: next_check: 2026-12-31 (planb)
-# REMOVED --- #: next_check: 2028-06-30 (VIZ)
+#: next_check: 2027-04-30 (planb)
+# ACTIVATE_LATER --- #: next_check: 2028-06-30 (VIZ)
 Landsberger Allee/Anton-Saefkow-Platz: Überqueren wegen Bauarbeiten nicht möglich	3nocross::inwork 14771,14048 14871,14087 14954,14119
 # 
 #: by: https://www.zeuthen.de/Baumassnahme-im-2-Bauabschnitt-Strasse-Zeuthener-Winkel-706639.html (ab 13.4.2026)
@@ -4856,7 +4862,7 @@ Am Alten Flugplatz: Straße gesperrt	2::inwork 19697,8776 19754,8809 19778,8823 1
 #: osm_watch[closed]: note 4126450 4
 #: osm_watch: note 4719416 2
 #: XXX bei osm nun teilweise als wieder offen gekennzeichnet, aber das ist wohl ein StreetComplete-Unfall
-#: last_checked: 2026-10-21
+#: last_checked: 2026-12-09 (webcam)
 #: check_frequency: 360d
 #: next_check: 2028-12-31
 # REMOVED (Süd/Westseite ist weiterhin frei für Radfahrer/Fußgänger) --- Nordufer/Sylter Str.: Sperrung, angeblich auch für Fußgänger und Radfahrer	? 6334,14756 6213,14777 5984,14819 5848,14977
@@ -4874,6 +4880,14 @@ Virchow-Klinikum: Zufahrt gesperrt	2::inwork 6213,14777 6210,14808
 Magnus-Hirschfeld-Ufer: Sperrung in Höhe Kanzlergarten	2::inwork 7856,12746 7772,12694 7521,12581 7447,12520
 # 
 #: next_check_id: BAB100-2022
+#: osm_watch: note 5229170 4
+#: osm_watch: way id="1579458896" version="1"
+#: by: https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/aemter/stadtentwicklungsamt/stadtplanung/2026-06-08-protokoll-ag-mobilitaet.pdf (Erwähnung)
+#: last_checked: 2026-12-09
+#: check_frequency: 45d
+Betriebsweg Kiefholzstr. - Görlitzer Bahndamm/Park: noch gesperrt	2::inwork 14073,9273 13970,9349
+# 
+#: next_check_id: BAB100-2022
 #: by: https://checkpoint.tagesspiegel.de/langmeldung/u0Q2caSUXqlMpEwIClbJq (Eröffnung im Frühjahr 2026?)
 #: by: https://www.berliner-zeitung.de/mensch-metropole/stau-hotspot-elsenbruecke-in-treptow-gruene-attackieren-cdu-und-praesentieren-radikalen-a100-plan-li.10009556 (sukzessive Eröffnung ab Dez 2025?)
 #: by: https://fragdenstaat.de/anfrage/umweltinformationen-zur-eroeffnung-des-rad-und-fusswegs-am-16-bauabschnitt-der-a100-in-berlin/#nachricht-1066335
@@ -4883,22 +4897,15 @@ Magnus-Hirschfeld-Ufer: Sperrung in Höhe Kanzlergarten	2::inwork 7856,12746 7772
 #: by: https://www.tagesspiegel.de/berlin/monatelang-ohne-ersichtlichen-grund-gesperrt-aktivisten-offnen-eigenmachtig-neuen-radweg-an-der-a100-15272876.html
 #: by: https://www.entwicklungsstadt.de/erste-fotos-so-sieht-der-neue-radweg-an-der-a100-sonnenallee-aus/
 #: by: https://www.entwicklungsstadt.de/nach-monatelanger-verzoegerung-a100-radweg-vor-vollstaendiger-oeffnung/ (Öffnung am 9.12.2026?)
-#: osm_watch: note 5666819 1
 #: note: manchmal ist der Bauzaun auf einer Seite offen, aber auf der anderen Seite weiterhin zu
 #: note: manchmal auf einer Seite offen und auf der anderen Seite nicht geprüft, gesehen 2024-09-30 (Mo) 17:53 (nordöstliche Seite), 2024-11-19 (Di) 08:03 (nordöstliche Seite), 2024-12-18 (Mi) (nordöstliche Seite), 2025-01-27 (Mo) 12:18 (Dieselstr., NW, SW, SO, aber nicht NO), 2025-01-29 (Mi) 14:23 (Kiefholzstr. NO), 2025-02-10 (Mo) 12:31 (Kiefholzstr NW und NO), 2025-04-05 (Sa) 11:45 (Kiefholzstr.), 2025-04-12 (Sa) 10:18 (Kiefholzstr. NO)
 #: note: manchmal aber sogar auf beiden Seiten offen, gesehen: 2024-08-17 (Sa) 11:00 (nordöstlicher Abschnitt), 2024-10-14 (Mo) 12:17 (mindestens nordöstlicher Abschnitt)
 #: note: Bauzaun wieder geschlossen: 2024-10-23 (Mi) 18:12 (nordöstliche Seite), 2024-10-28 (Mo) abends (Sonnenallee), 2024-11-02 (Sa) abends (alles an der Kiefholzstr.), 2024-12-27 (Fr) mittags (nordöstliche Seite), 2025-01-16 (Do) mittags (alles an der Kiefholzstr.), 2025-02-21 (Fr) mittags (alles an der Kiefholzstr.)
 #: note: an der Dieselstraße alle vier Bauzäune offen, gesehen: 2024-12-05 (Do) mittags, 2025-03-19 (Mi) mittags
 #: note: an der Kiefholzstr. alle zwei Bauzäune offen, gesehen: 2025-03-19 (Mi) mittags, 2025-04-09 (Mi) mittags, 2025-05-13 (Di) mittags
-#: last_checked: 2026-12-06 vvv
-#: check_frequency: 21d vvv
-#: next_check: 2026-12-09 (entwicklungsstadt) vvv
-#: osm_watch: way id="852517037" version="6"
-(Betriebsweg Kiefholzstr. - Beermannstr.): gesperrt, Durchfahrt wegen Bauzauns bzw. festen Tors nicht möglich	2::inwork 14139,8980 14173,9018 14136,9126 14130,9161 14120,9234 14103,9316 14131,9358 14124,9364
-#: osm_watch: way id="1455838852" version="3"
-(Betriebsweg Kiefholzstr. - Görlitzer Bahndamm): gesperrt	2::inwork 14120,9234 14081,9268
-#: osm_watch: way id="1455838853" version="3"
-(Betriebsweg Beermannstr. - Görlitzer Bahndamm): gesperrt	2::inwork 14103,9316 14088,9294 14081,9268
+#: last_checked: 2026-12-09 vvv
+#: check_frequency: 30d vvv
+# REMOVED --- #: next_check: 2026-12-09 (entwicklungsstadt) vvv
 #: osm_watch: way id="1199465845" version="5"
 Weg entlang der A100, westliche Seite: gesperrt, Durchfahrt wegen festen Toren nicht möglich	2::inwork 14261,8851 14264,8829 14274,8816 14278,8796 14287,8688 14258,8438 14267,8339 14301,8244 14373,8081 14375,8057
 # REMOVED (deleted) --- #: osm_watch: way id="1199465847" version="2"
@@ -4906,7 +4913,7 @@ Weg entlang der A100, westliche Seite: gesperrt, Durchfahrt wegen festen Toren n
 #: osm_watch: note 4793178 8
 Weg entlang der A100, westliche Seite: gesperrt, Durchfahrt wegen festen Toren nicht möglich	2::inwork 14375,8057 14406,8003 14410,7986 14430,7891 14434,7707 14388,7549 14357,7468 14329,7448 14305,7415
 # REMOVED (-> temp blockings) --- #: osm_watch: way id="612109178" version="4" --- Weg entlang der A100, westliche Seite: gesperrt, Durchfahrt wegen festen Toren nicht möglich	2::inwork 14245,7059 14261,7164 14323,7403
-#: next_check ^^^
+# REMOVED --- #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
 # 
@@ -5316,7 +5323,7 @@ Umleitungsstrecke: Radweg nur in eine Richtung	1::igndisp 5900,11913 5925,11943 
 #: by: mapillary
 #: by: http://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/S18-22806.pdf (Sperrung des Spreeuferwegs zwischen 2020 und 2028)
 #: by: https://www.tagesspiegel.de/berlin/bezirke/friedrichshain-kreuzberg/uferweg-an-der-spree-hat-lucken-1-kilometer-umweg-in-berlin-weil-100-meter-fehlen-16198753.html
-#: last_checked: 2026-12-06 vvv
+#: last_checked: 2026-12-09 vvv
 #: next_check: 2028-01-01 (pardok) vvv
 Unterführung unter der Elsenbrücke: gesperrt, teilweise existiert der Steg nicht mehr	2::inwork 14373,10046 14432,10059 14509,9997 14464,9927
 # REMOVED (Treppe ist frei, und dann noch 35m Uferweg) --- Treppe zum Uferweg: Zugang nicht möglich	2::inwork 14373,10046 14383,10036 14405,10027
@@ -5352,7 +5359,7 @@ Eierkühlhaus/Stralauer One (Uferseite): wegen Hochbauarbeiten gesperrt	2::inwork
 #: by: https://www.architektur-urbanistik.berlin/index.php?threads/agromex-fanny-zobel-stra%C3%9Fe.5/page-8#post-27408
 #: confirmed_by: srt
 # REMOVED (mehr als zwei Jahre kaputt) --- #: also_indoor: webcam https://portal1548.webcam-profi.de/ (Februar+Juli 2023 + Juli 2024 + Mai 2025: 401) vvv
-#: last_checked: 2026-08-14 vvv
+#: last_checked: 2026-12-09 vvv
 #: check_frequency: 120d vvv
 #: next_check: 2030-12-31 (entwicklungsstadt) vvv
 Uferweg: wegen Bauarbeiten gesperrt	2::inwork 13980,10221 14126,10176 14202,10152

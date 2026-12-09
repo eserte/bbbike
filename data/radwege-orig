@@ -386,7 +386,7 @@ asphaltiert	RW2; 13850,10612 13865,10606 13919,10583
 # REMOVED --- #: next_check_id: STRALAUER-2019 --- #: note: laut rbb bis 30.9.2022, allerdings ist hier von "ab Ehrenbergstr." die Rede --- #: note: mittlerweile ist die provisorische Radspur bis etwa 80m vor Bödikerstr. verlängert --- #: XXX hier wird ein asphaltierter Bürgersteigradweg entstehen --- #: last_checked: 2022-11-07 --- #: check_frequency: 7d --- #: next_check: 2022-12-16
 #: next_check_id: STRALAUER-2019
 #: XXX wird hier noch ein Radwegschild aufgestellt? vvv
-#: last_checked: 2026-12-07 vvv
+#: last_checked: 2026-12-09 vvv
 #: check_frequency: 30d vvv
 # REMOVED --- #: next_check: 2022-12-27
 #: historical_note: früher: Gehweg für Radfahrer frei, einige Schäden im Asphalt, RW1;
@@ -1477,7 +1477,7 @@ Busspur ist nicht für Radfahrer freigegeben	RW2; 14196,9749 14181,9729 14089,961
 #: XXX wann kommt die nächste Verkehrsumstellung? --- lese ich die SenMVKU-Seite richtig: erst ab dem 01.07.2026?
 #: note: während der Sperrung vom 9.-11.2.2024 war zumindest am Sa die östliche Radspur für Radfahrer in beiden Richtungen frei
 #: priority: #A
-#: last_checked: 2026-12-06 vvv
+#: last_checked: 2026-12-09 vvv
 #: check_frequency: 180d vvv
 # REMOVED (kein Endedatum mehr) --- #: next_check: 2028-12-31 (VIZ-Verkehrsmeldung) vvv
 geschützte Radspur	RW4; 14405,10027 14501,10169 14558,10264
@@ -3434,11 +3434,11 @@ Verbundsteinpflaster	RW1; 14558,10264 14578,10321
 #: source_id: LMS-BR:327915/72 viz2021:13.46554,52.49875, (bis 11.02.2026) (bis 31.07.2026) (bis 31.10.2026) (bis 19.01.2027)
 #: historical_note: zwischenzeitlich während der Bauarbeiten 2022 - 2026: Radspur aufgehoben, teilweise Tempo 20 und Radfahrüberholverbot, RW0;
 #: historical_note: zwischenzeitlich (nach Eröffnung der A100) für einige Wochen Radfahrverbot, siehe auch temp_blockings
-#: last_checked: 2026-12-06 vvv
+#: last_checked: 2026-12-09 vvv
 #: check_frequency: 21d vvv
 #: next_check: 2027-01-29 (planb) vvv
 Radspur noch nicht wiederhergestellt	RW0; 14578,10321 14608,10409
-# ACTIVATE_LATER --- wiederherstellen:	RW3; 14578,10321 14608,10409
+# ACTIVATE_LATER (wiederherstellen) ---	RW3; 14578,10321 14608,10409
 #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
@@ -3890,7 +3890,7 @@ neu asphaltiert	RW1; 6989,15323 6833,15215
 abschnittsweise neu asphaltiert	RW1; 6833,15215 6715,15152
 #: XXX Bauarbeiten, hier wird auch asphaltiert
 #: osm_watch: note 5275733 5
-#: last_checked: 2026-11-20 (osm note)
+#: last_checked: 2026-12-06 (mapillary)
 alte Gehwegplatten	RW1; 6715,15152 6626,15104
 alte Gehwegplatten	RW1; 6626,15104 6561,15041 6528,15000 6504,14969 6445,14893 6334,14756
 Verbundsteinpflaster	RW1; 6334,14756 6445,14893 6504,14969 6528,15000 6561,15041 6626,15104
@@ -4550,7 +4550,7 @@ Schild "Schritt fahren"	RW6; 9901,18522 10006,18502 10013,18545 9994,18595 9916,
 #: confirmed_by: srt
 	RW2; 17886,5587 17808,5669 17782,5698
 #: next_check_id: SCHOENEWEIDE-2026
-#: last_checked: 2026-11-04
+#: last_checked: 2026-12-06 (mapillary)
 #: next_check: 2027-05-21 (planb + VIZ-Verkehrsmeldung)
 #: historical_note: bis zu den Bauarbeiten Okt 2026: RW2;
 	RW5; 17782,5698 17728,5756
@@ -4653,7 +4653,7 @@ Gehweg für Radfahrer frei	RW1; 21365,5832 21303,5826
 # REMOVED (hier nicht, siehe https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2021/pressemitteilung.1124786.php ) --- Gehweg für Radfahrer frei	RW1; 21569,5730 21600,5694 21605,5687 21623,5661 21706,5541 21789,5427
 Gehweg für Radfahrer frei	RW1; 21789,5427 21706,5541 21623,5661
 #: next_check_id: PYRAMIDENBRUECKE-2022
-#: last_checked: 2026-10-20 (mapillary)
+#: last_checked: 2026-12-06 (mapillary)
 #: check_frequency: 180d
 #: next_check: 2027-12-31 (VIZ-Verkehrsmeldung)
 #: XXX nach den Bauarbeiten wieder aktivieren: Gehweg für Radfahrer frei	RW1; 21623,5661 21605,5687 21600,5694 21569,5730 21522,5771

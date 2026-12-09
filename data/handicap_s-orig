@@ -329,7 +329,7 @@ Röblingstr.: Sperrung der Fahrbahn (Einbahnstraßenregelung), linker Gehweg für R
 #: source_id: planb2026:13.45361302,52.4854625,06.07.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 30.06.2028) (vorfristig inaktiv) (bis 30.06.2028)x
 #: source_id: planb2026:13.45606815,52.48428848,02.06.2025, ("Fahrbahneinengung", bis 30.04.2027)
 #: note: Länge der Einbahnstraßenregelung etwa 150m
-#: last_checked: 2026-12-06
+#: last_checked: 2026-12-09
 #: check_frequency: 90d
 #: next_check: 2027-04-30 (planb)
 # REMOVED --- #: next_check: 2028-06-30 (ex-planb, Halteverbotsschilder)
@@ -364,7 +364,7 @@ Güldenhofer Ufer: Bauarbeiten, Fahrbahn gesperrt	q4::inwork 16630,6800 16677,689
 #: XXX der Original-Eintrag muss nach Ablauf wieder aktiviert werden
 #: XXX laut osm "Baustellenzufahrt Elsenbrücke"; könnte aber auch mit dem Bauvorhaben "Molecules" zu tun haben (wahrscheinlicher?)
 #: osm_watch: way id="1008972168" version="10"
-#: last_checked: 2026-11-14
+#: last_checked: 2026-12-09
 #: check_frequency: 120d
 #: next_check: 2029-06-30 (agromex website)
 (Hoffmannstr. - Uferweg an den Treptowers): Baustraße, enger Gehweg ist noch offen	q4::inwork 14077,10016 14116,10149
@@ -389,11 +389,11 @@ Güldenhofer Ufer: Bauarbeiten, Fahrbahn gesperrt	q4::inwork 16630,6800 16677,689
 #: source_id: planb2026:13.54992368,52.43804574,03.08.2026,06:00 ("Vollsperrung beider Fahrbahnen", Arndtstr. und Nipkowstr., bis 25.09.2026) (inaktiv)
 #: source_id: planb2026:13.54988628,52.43806477,07.09.2026,06:00 ("Vollsperrung beider Fahrbahnen", nur Arndtstr., bis 08.01.2027)
 #: add_fragezeichen: Bestehen die Sperrungen weiterhin? vvv
-#: last_checked: 2026-12-06 (traffic) vvv
-#: check_frequency: 4d (traffic) vvv
+#: last_checked: 2026-12-09 (traffic) vvv
+#: check_frequency: 7d (traffic) vvv
 # REMOVED --- #: next_check: 2026-11-30 (Baustellenschild) vvv
 # REMOVED (see below) --- #: valid: -20261130 vvv
-#: valid: -20261231 vvv
+#: valid: -20270108 vvv
 #: also_indoor: traffic (re-G,T,ex-H[later],no-W)
 Arndtstr. (Adlershof): Bauarbeiten der Wasserbetriebe, Sperrung der Fahrbahn	q4::inwork 20592,3633 20449,3799
 # REMOVED (mittlerweile wohl eine Sperrung, keine Einbahnstraße mehr) --- Arndtstr. (Adlershof): Bauarbeiten der Wasserbetriebe, Einbahnstraßenregelung	q4::inwork; 20592,3633 20449,3799
@@ -1118,7 +1118,7 @@ Friedrich-Krause-Ufer: Bauarbeiten, Engstelle, ggfs. Umwege	q2::inwork 7314,1459
 #: osm_watch: way id="1392961223" version="7"
 #: osm_watch: note 5390781 2
 #: also_indoor: traffic (T[basemap],re-G[later],re-W,re-H)
-#: last_checked: 2026-12-03 (traffic)
+#: last_checked: 2026-12-06 (mapillary)
 #: check_frequency: 14d (traffic)
 #: next_check: 2026-12-18 (VIZ-Verkehrsmeldung)
 # REMOVED --- #: next_check: 2026-11-30 (pardok)
@@ -4729,7 +4729,7 @@ Mariannenplatz: einige Fußgänger, insbesondere vor dem Bethanienhaus	q2 11804,10
 #: source_id: bvg2024:160#HIM_FREETEXT_369877 (zwischenzeitlich entfernt)
 #: source_id: LMS-BR:426521/72 viz2021:13.5122,52.45492,26.10.2026,06:00 vizapi2026:1143/2026 (bis 21.05.2027)
 #: note: am 28.10.2026 war die Baustelleneinrichtung noch in vollen Gange, die Platzfläche war noch befahrbar; am 04.11.2026 gab es hier eine Baustelleneinrichtung. aber noch relativ viel Platz für den Fußgängerverkehr
-#: last_checked: 2026-11-18 vvv
+#: last_checked: 2026-12-06 (mapillary) vvv
 #: check_frequency: 60d vvv
 #: next_check: 2027-09-30 (VIZ: bis 3. Quartal 2027) vvv
 # ACTIVATE_LATER: #: next_check: 2027-05-21 (VIZ-Verkehrsmeldung + planb) vvv
@@ -6285,6 +6285,8 @@ Koppenstr. [Nebenstraße]: möglicher Parkplatz-/Lieferverkehr	q1; 12518,12120 125
 # 
 #: note: jedes Hindernis besteht aus einem überlappenden Paar mit Durchfahrtmöglichkeit in der Mitte
 Gottfried-Funeck-Weg: vier Bodenschwellen, einige Fußgänger	q1 22416,14148 22172,14287 22061,14471 22026,14501
+# 
+(Betriebsweg Beermannstr. - Am Treptower Park): Kurven, einige Fußgänger	q2 14124,9364 14126,9375 14114,9384
 # 
 ######################### User Contributions #################################
 #: section: User Contributions vvv

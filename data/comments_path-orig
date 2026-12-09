@@ -541,7 +541,7 @@ Abzweig - Salvador-Allende-Str.: auf den linken Gehweg bis zur Ampel Friedrichsh
 #: by: https://bvv-treptow-koepenick.berlin.de/pi-r/vo020_r.asp?VOLFDNR=7375 (zum ehemaligen Radweg zwischen Sterndamm und Hasselwerderstr.)
 #: by: https://bvv-treptow-koepenick.berlin.de/pi-r/___tmp/tmp/45081036/kzP9fmiU5UtBUyWLCdQGm6kKi8JtTjAdbYQ2DWJ9/VbWCAyZU/59-Anlagen/04/B0382SB.pdf (Umgestaltung?)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26599.pdf (Erwähnung der fahrradfreundlichen Umgestaltung, hier und an der Fennstr.)
-#: last_checked: 2026-11-04
+#: last_checked: 2026-12-06 (mapillary)
 #: check_frequency: 180d
 Michael-Brückner-Str. - Sterndamm: an der Ampel Sterndamm besteht vom Radweg aus keine Möglichkeit zum Linksabbiegen, deshalb bereits an der Ampel Hasselwerderstr. auf den linken Gehweg wechseln	PI; 17960,5511 17886,5587 17845,5546 17765,5469 17754,5460
 Rixdorfer Str. - KGA An der Südostallee: wegen einer Leitplanke zwischen Radweg und Fahrbahn bereits 40 Meter vorher auf die Fahrbahn wechseln	CP; 17160,6239 17056,6133 17070,6115
@@ -800,7 +800,9 @@ Dorotheenstr./Friedrichstr.: ggfs. Fußgängerampel auf der linken Seite zum Überq
 # 
 # REMOVED (wurde aufgehoben) --- #: next_check_id: MOLKENMARKT-2021 --- #: by[nocache]: https://x.com/VIZ_Berlin/status/1800825235014656406 --- #: by: https://pbs.twimg.com/media/GP3QyH8WcAAE_N5?format=jpg&name=large (Umstellung möglich) --- #: last_checked: 2024-06-13 (webcam) --- #: next_check: 2024-06-13 --- Molkenmarkt - Spandauer Str.: für die Weiterfahrt in die Spandauer Str. die Radspur in Mittellage benutzen	PI; 10697,12303 10703,12313 10714,12355 10710,12377 10685,12422 10644,12469
 # 
-Ferdinand-Schultze-Str. - Rhinstr.: nicht ausgeschildert, mittleren Weg zwischen Hellweg und Feuerwache benutzen	CP2; 17377,15588 17433,15606
+#: by: https://www.entwicklungsstadt.de/ferdinand-schultze-strasse-was-aus-dem-ehemaligen-hellweg-werden-darf/
+#: historical_note: Hellweg hat Ende 2025 geschlossen
+Ferdinand-Schultze-Str. - Rhinstr.: nicht ausgeschildert, mittleren Weg zwischen ehemaligen Hellweg-Baumarkt und Feuerwache benutzen	CP2; 17377,15588 17433,15606
 # 
 Schierker Str. - Karl-Marx-Str.: ggfs. zum Linksabbiegen die Fußgängerampel links benutzen	CP; 13003,7316 13034,7319 13030,7346
 # 
@@ -833,32 +835,12 @@ Weg befindet sich links hinter dem Zebrastreifen	CP; 22735,5328 22726,5328 22632
 #: note: ansonsten muss man noch 30m nach Norden fahren und kann dann wenden
 Ferdinand-Schultze-Str. -> Landsberger Allee [Nebenfahrbahn]: Mittelstreifen, ggfs. schon an der Ampel auf die linke Seite wechseln	PI; 17848,14523 17824,14572 17656,14549
 # 
+Am Treptower Park - A100-Betriebsweg: bereits an der Ampel vor der Bahnbrücke auf die linke Seite wechseln (Zweirichtungsradweg)	PI; 14257,9432 14169,9525 14149,9546 14114,9384
+# 
 ######################################################################
 # Vorübergehende Einschränkungen
 # 
 #: temporary vvv
 # 
-#: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mxq7oqtsew25
-#: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreihgeue5hlsuat4q372konqyvouxuuepzkyckpnti5vedhkq5t2aiy
-#: by: https://www.entwicklungsstadt.de/verkehrschaos-in-koepenick-baustelle-legt-busverkehr-lahm-massive-staus/
-#: by: https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1735689.php (Verlängerung bis 4.12.2026)
-#: by: https://www.entwicklungsstadt.de/neue-staus-in-koepenick-friedrichshagener-strasse-wird-gesperrt/
-#: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261110
-#: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mzz76rgn7c2h (bis 5.12.2026)
-#: by: https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1744347.php (bis 9. Dezember 2026)
-#: by: https://www.entwicklungsstadt.de/wegen-personalmangel-salvador-allende-strasse-bleibt-laenger-baustelle/
-#: by: https://www.entwicklungsstadt.de/salvador-allende-strasse-in-koepenick-baustelle-verzoegert-sich/
-#: source_id: LMS-BR:425225/72 viz2021:13.59334,52.45162,13.10.2026,07:00 vizapi2026:1057/2026 (bis 10.11.2026) (bis 11.12.2026) (bis 09.12.2026)
-#: source_id: planb2026:13.59212371,52.45130951,12.10.2026, ("Fahrstreifen-Reduzierung", bis 10.11.2026) (vorfristig inaktiv) (bis 11.12.2026)
-#: source_id: vizapi2026:1218/2026 (Sperrung für Kfz-Verkehr (Friedrichshagener Str.), 11.11.2026 bis 11.12.2026) (vorfristig inaktiv) (bis 11.12.2026)
-#: source_id: LMS-BR:428075/72 viz2021:13.59334,52.45162, (Friedrichshagener Str., bis 11.12.2026) (vorfristig inaktiv)
-#: source_id: LMS-BR:429672/72 viz2021:13.593159,52.45162,27.11.2026,08:00 (Friedrichshagener Str., bis 11.12.2026)
-#: XXX unklar, ob nach der Umstellung der Baustelle (11.11.2026) diese Einschränkungen noch weiterhin bestehen
-#: next_check: 2026-12-09 (BA-Pressemitteilung + VIZ-Verkehrsmeldung) vvv
-#: valid: -20261211 vvv
-Bellevuestr. -> Fürstenwalder Damm: entweder schon die erste Fußgängerampel zum Überqueren benutzen oder langen Umweg bis Friedrichshagener Str. wählen	CP; 23384,5541 23402,5483 23492,5488
-Salvador-Allende-Brücke -> Friedrichshagener Str.: entweder schon die erste Fußgängerampel zum Überqueren benutzen oder langen Umweg bis Fürstenwalder Damm wählen	CP; 23420,5159 23404,5325 23293,5289
-#: valid ^^^
-#: next_check ^^^
 # 
 #: temporary ^^^

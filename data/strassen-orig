@@ -2217,7 +2217,9 @@ Im Marienpark	N 8178,3591 8167,3641 8163,3660 8173,3672 8327,3706 8346,3633
 (Mariendorfer-Hafen-Weg - Im Marienpark)	NN 8016,3651 8035,3657 8046,3626 8070,3563
 (Mariendorfer-Hafen-Weg - Im Marienpark)	N 8046,3626 8074,3635 8163,3660
 Tejastr.	N 7825,4672 7897,4585
-(Zufahrt zu Hellweg)	N 7825,4672 7762,4750
+#: historical_note: bis 2021 war das die Zufahrt zu Hellweg
+#: osm.highway: service
+(Zufahrt zu Netto)	N 7825,4672 7762,4750
 Kaiserstr. (Mariendorf)	H 8394,4261 8511,4336 8581,4342 8775,4365 8838,4372 8881,4360 8989,4366 9087,4378 9192,4389 9310,4407
 Riegerzeile	N 8775,4365 8788,4278
 Cantorsteig	N 9192,4389 9172,4521
@@ -12220,7 +12222,7 @@ Straße am Wald	N 21475,7500 21341,7487 21153,7393 21050,7341 21019,7340
 #: XXX Bleibt diese Übergangsmöglichkeit?
 #: source_id: LMS-BR:399511/72 viz2021:13.565907,52.455989,20.02.2026,07:00 (bis 26.06.2026) (bis 07.08.2026) (bis 06.08.2026) (inaktiv)
 #: source_id: planb2026:13.56632053,52.45558914,28.04.2025, ("Sicherung gemäß Vz.-plan", bis 30.06.2027)
-#: last_checked: 2026-10-20 (mapillary)
+#: last_checked: 2026-12-06 (mapillary)
 #: check_frequency: 90d
 #: next_check: 2028-06-30 (planb)
 (Übergang Höhe Haupteingang Stadion an der Alten Försterei)	NN 21519,5767 21522,5771
@@ -14270,9 +14272,11 @@ Mergenthalerring	N 14229,8278 14256,8501 14262,8564 14276,8729 14252,8829 14261,
 #: note: eigentlich eine Service-Straße, aber vermutlich werden hier nur sehr selten Fahrzeuge langfahren
 (Betriebsweg Kiefholzstr. - Beermannstr.)	NN 14139,8980 14173,9018 14136,9126 14130,9161 14120,9234 14103,9316 14131,9358 14124,9364
 #: note: eigentlich eine Service-Straße, aber vermutlich werden hier nur sehr selten Fahrzeuge langfahren
-(Betriebsweg Kiefholzstr. - Görlitzer Bahndamm)	NN 14120,9234 14081,9268
+(Betriebsweg Kiefholzstr. - Görlitzer Bahndamm)	NN 14120,9234 14081,9268 14073,9273
+(Betriebsweg Kiefholzstr. - Görlitzer Bahndamm)	NN 14073,9273 13970,9349
 #: note: eigentlich eine Service-Straße, aber vermutlich werden hier nur sehr selten Fahrzeuge langfahren
 (Betriebsweg Beermannstr. - Görlitzer Bahndamm)	NN 14103,9316 14088,9294 14081,9268
+(Betriebsweg Beermannstr. - Am Treptower Park)	NN 14124,9364 14126,9375 14114,9384 14149,9546
 # 
 #: osm.highway: service
 (Neuköllnische Wiesen, Wiesenallee)	N 14771,8142 14903,7997 14962,7934
@@ -21300,10 +21304,14 @@ Wiedenbrücker Weg	N 4141,1282 4220,1175 4207,1113
 Soester Str.	N 4146,1128 4057,866 4003,831 3951,798
 Blücherstr. (Lichterfelde)	N 4271,1081 4155,794 4069,734 4018,699
 Boninstr. (Lichterfelde)	N 3945,1034 3892,999 3840,964
+#: by: https://www.obi.de/corporate/presse/pm_freigabe_uebernahme
+#: XXX alle Hellweg-Referenzen (auch in qualitaet_s etc.) anpassen!
+#: next_check: 2027-03-01 vvv
 #: osm.highway: service
 (Hellweg-Parkplatz)	N 8243,9766 8239,9754 8247,9699 8213,9662 8201,9647 8192,9619
 #: osm.highway: service
 (Hellweg-Parkplatz)	N 8243,9766 8181,9707 8213,9662
+#: next_check ^^^
 (zur Yorckstraßenbrücke 11)	NN 8395,9538 8423,9529
 (zur Yorckstraßenbrücke 17)	NN 8423,9529 8453,9519
 (Yorckstraßenbrücke 17)	NN 8453,9519 8454,9528 8457,9556 8458,9566
@@ -21407,15 +21415,15 @@ Am Kaniswall	N 32823,-149 32817,4 32872,128
 # 
 #: next_check_id: PYRAMIDENBRUECKE-2022
 #: osm_watch: way id="1277899794" version="4"
-#: last_checked: 2026-10-20 (mapillary)
+#: last_checked: 2026-12-06 (mapillary)
 #: check_frequency: 180d
 (südliche Behelfsbrücke an der Pyramidenbrücke)	NN 21519,5767 21545,5738 21553,5698 21581,5670 21630,5600 21649,5617
 #: osm_watch: way id="1156287321" version="3"
-#: last_checked: 2026-10-20 (mapillary)
+#: last_checked: 2026-12-06 (mapillary)
 #: check_frequency: 180d
 (nördliche Behelfsbrücke an der Pyramidenbrücke)	NN 21618,5699 21591,5728 21522,5771
 #: osm_watch: way id="1138047106" version="6"
-#: last_checked: 2026-10-20 (mapillary)
+#: last_checked: 2026-12-06 (mapillary)
 #: check_frequency: 180d
 (Umfahrung Baustelle Pyramidenbrücke)	NN 21651,5730 21669,5700 21623,5661
 # 
