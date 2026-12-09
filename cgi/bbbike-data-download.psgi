@@ -83,7 +83,7 @@ my $app = sub {
 
     my $std_new_response = sub {
 	my $status = shift;
-	my $headers = shift // {};
+	my $headers = shift || {};
 	$headers->{'X-Tag'} = 'rm.data.download';
 	if (defined $bbbike_data_version) {
 	    $headers->{'X-BBBike-Data-Version'} = $bbbike_data_version;
