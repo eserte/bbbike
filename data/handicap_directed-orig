@@ -415,6 +415,10 @@ Nordmannzeile -> Vorarlberger Damm: Bordsteine	DH:kerb_down:kerb_up 7284,7459 73
 #: note: falls man auf der Fahrbahn gefahren ist, fällt 1x kerb_down weg
 Vorarlberger Damm -> Nordmannzeile: Bordsteine	DH:kerb_down:kerb_up 7296,7443 7300,7449 7284,7459
 # 
+#: historical_note: seit etwa Herbst 2026
+Fontanestr. -> An der Wuhlheide: Umweg zur Fußgängerfurt	DH:len=50 18240,6845 18225,7004 18010,7137
+An der Wuhlheide -> Fontanestr.: Fußgängerfurt benutzen	DH:h=q3,25 18404,6946 18225,7004 18240,6845
+# 
 ######################################################################
 # Vorübergehende Einschränkungen
 #
@@ -538,7 +542,7 @@ Landsberger Allee	DH:t=60 19015,14901 18831,14823 18553,14678
 # REMOVED --- #: source_id ^^^
 # 
 #: next_check_id: MARGGRAFFBRUECKE-2023
-#: last_checked: 2026-12-03 (wna-berlin) vvv
+#: last_checked: 2026-12-06 (mapillary) vvv
 #: check_frequency: 90d vvv
 # REMOVED --- #: next_check: 2025-09-11 (Umstellung der Verkehrsführung (auf die andere Brückenhälfte)) vvv
 #: next_check: 2027-06-30 (VIZ-Verkehrsmeldung) vvv

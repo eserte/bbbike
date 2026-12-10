@@ -90,11 +90,11 @@ Hansastr./Feldtmannstr.: provisorische Ampel	X::inwork 16460,17214
 #: note: Indizien: vorbereitete Baustellenampeln, vorbereitete Ersatzbushaltestellen (evtl. gültig ab 11.6.2026), vorbereitete Umleitungstafeln -> laut planb wird es wohl eine Einbahnstraßenregelung geben, auch in Hildegard-Jadamowitz-Str. und Marchlewskistr., Richtung? auch für den Radverkehr?
 #: note: unterschiedliche Halteverbote: teilweise erst ab 13.08.2026 (Hildegard-Jadamowitz-Str.), teilweise schon ab 03.08.2026. Vorbereitete Einfahrt-verboten-Tafeln für die Fredersdorfer Str. an der Marchlewskistr. In der Marchlewskistr. und Hildegard-Jadamowitz-Str. wurde Richtung Norden und Westen ab Wedekindstr. eine Busspur (!) markiert
 #: note: Richtung Norden möglicherweise provisorische Radspur an der Baustelle vorbei, Richtung Süden wird der Radverkehr über den Hochbord geleitet
-#: source_id: planb2026:13.43879761,52.51259219,03.08.2026, ("Sperrung einer Fahrtrichtung", 03.08.2026 bis 14.10.2026) (vorfristig inaktiv) (bis 21.12.2026)
+#: source_id: planb2026:13.43879761,52.51259219,03.08.2026, ("Sperrung einer Fahrtrichtung", 03.08.2026 bis 14.10.2026) (vorfristig inaktiv) (bis 21.12.2026) (vorfristig inaktiv)
 #: source_id: LMS-BR:419361/72 viz2021:13.43972,52.51393,13.08.2026,07:00 vizapi2026:830/2026 (bis 15.10.2026) (bis 20.10.2026) (bis 21.12.2026)
 #: last_checked: 2026-12-08
 #: check_frequency: 21d
-#: next_check: 2026-12-21 (VIZ-Verkehrsmeldung + planb)
+#: next_check: 2026-12-21 (VIZ-Verkehrsmeldung + ex-planb)
 #: valid: -20261221
 Straße der Pariser Kommune/Hildegard-Jadamowitz-Str.	X::inwork 12854,12287
 # REMOVED --- Straße der Pariser Kommune: vermutete (Hoch?)Bauarbeiten, evtl. mit (Teil)Sperrung der Straße?	? 12822,12067 12833,12154 12854,12287
@@ -719,7 +719,7 @@ Schönhauser Allee/Kollwitzstr.: provisorische Ampel	F::inwork 10908,13978
 #: note: mittlerweile nur eine Ampel zwischen Weserstr. und Wiesenstr., etwa 45m nordöstlich der Weserstr.; Anforderungsampel
 #: note: Halteverbotsschilder bis 30.09.2025
 #: note: während der Sperrung Nov/Dez 2025 ausgeschaltet
-#: last_checked: 2026-12-02
+#: last_checked: 2026-12-10
 #: check_frequency: 120d
 #: next_check: 2027-12-31 (planb)
 Gürtelstr./Weserstr.	F::inwork 15016,11431
@@ -938,15 +938,15 @@ Köpenicker Str./Irmastr.	F::inwork 21040,7872
 #: source_id: LMS-BR:398036/72 viz2021:13.440587,52.591508,04.02.2026,10:30 (bis 30.03.2026) (inaktiv)
 #: source_id: planb2026:13.44132325,52.59124561,19.10.2026, ("Gegenverkehrsanlage (LZA)", bis 11.12.2026)
 #: source_id: bvg2024:150#HIM_FREETEXT_368988 (Haltestellenverlegung ab 20.10.2026)
-#: source_id: LMS-BR:425980/72 viz2021:13.440325,52.591585,20.10.2026,08:00 vizapi2026:1104/2026 (bis 11.12.2026)
+#: source_id: LMS-BR:425980/72 viz2021:13.440325,52.591585,20.10.2026,08:00 vizapi2026:1104/2026 (bis 11.12.2026) (bis 18.12.2026)
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261019 (Baustellenampel auf Höhe der A114 bis Mitte Dez 2026)
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mybu5iyqg22o
 #: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreianicmftuacupzy5xjktk6ung6ab3iawdmffdxn67m6xhvfmrapty (auch Sperrung des südlichen Maronensperlingwegs)
 # REMOVED --- #: note: laut Bushaltestellenaushang vermutlich erst ab 20.10.2026?
 #: note: Gilt nur auf der Fahrbahn, nicht auf dem Radweg Richtung Westen.
 #: last_checked: 2026-11-22 (mapillary) vvv
-#: next_check: 2026-12-11 (VIZ-Verkehrsmeldung) vvv
-#: valid: 20261020-20261211 vvv
+#: next_check: 2026-12-18 (VIZ-Verkehrsmeldung) vvv
+#: valid: 20261020-20261218 vvv
 Bahnhofstr.: (Blankenburg): Gegenverkehrsregelung	X::inwork::alternating 12672,20720
 Bahnhofstr.: (Blankenburg): Gegenverkehrsregelung	X::inwork::alternating 12723,20691
 #: valid ^^^
@@ -980,7 +980,7 @@ Bahnhofstr./Briesingstr.: provisorische Ampel	?::inwork 10310,-2136
 #: source_id: planb2026:13.46625734,52.50861358,12.12.2025, ("geänderte Führung im Knotenpunkt", bis 31.12.2028)
 #: note: provisorische Fußgängerampel, außerdem Signalisierung für Autofahrer Richtung Südosten wegen möglicher rangierender Straßenbahnen
 #: note: Anforderungsampel
-#: last_checked: 2026-11-22
+#: last_checked: 2026-12-10
 #: check_frequency: 360d
 #: next_check: 2028-12-31 (planb)
 	F::inwork 14566,11594

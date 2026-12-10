@@ -2602,7 +2602,7 @@ neu asphaltiert	RW1; 17527,7812 17611,7690 17681,7589 17769,7465
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25986.pdf (bleibt es bei einem Radfahrstreifen? Fertigstellung offen)
 #: by: https://www.entwicklungsstadt.de/dauersperrung-richtung-ostkreuz-warum-hier-seit-2018-nichts-passiert/
 #: XXX bei vmz/rbb fälschlicherweise nicht mehr gelistet
-#: last_checked: 2026-11-18 vvv
+#: last_checked: 2026-12-06 (mapillary) vvv
 #: check_frequency: 60d vvv
 #: next_check: 2027-12-31 (infravelo) vvv
 recht welliger Asphalt	RW1; 18010,7137 17847,7356 17769,7465
@@ -3488,7 +3488,7 @@ relativ schmale Radspuren	RW3; 15153,11691 15106,11598
 relativ schmale Radspuren	RW3; 15106,11598 15055,11505 15016,11431
 #: next_check_id: NEUEBAHNHOF-2025
 #: source_id: LMS-BR:371988/72 viz2021:13.47033,52.50617,11.06.2025,07:00 (bis 31.03.2027)
-#: last_checked: 2026-12-02
+#: last_checked: 2026-12-10
 #: next_check: 2027-12-31
 #: valid: !20250611-20271231
 relativ schmale Radspuren	RW3; 15016,11431 14945,11300 14918,11249
@@ -3499,7 +3499,7 @@ Tempo 20 und Radfahrüberholverbot	RW0; 15016,11431 14945,11300 14918,11249
 #: note: Querparker, lange Fahrzeuge ragen in die schmalen Radspuren rein vvv
 #: next_check_id: NEUEBAHNHOF-2025
 #: source_id: LMS-BR:371988/72 viz2021:13.47033,52.50617,11.06.2025,07:00 (bis 31.03.2027)
-#: last_checked: 2026-12-02
+#: last_checked: 2026-12-10
 #: next_check: 2027-12-31
 #: valid: !20250611-20271231
 relativ schmale Radspuren	RW3; 14945,11300 15016,11431
@@ -7784,10 +7784,10 @@ Verbundsteinpflasterradweg	RW1; 16628,10442 16699,10611
 #: XXX Bauarbeiten, kompletter Bürgersteig ist abgesperrt, früher: die letzten Meter sind benutzungspflichtig	RW1;
 #: osm_watch: way id="1163982841" version="5"
 #: osm_watch: way id="408367258" version="5"
-#: source_id: planb2026:13.57928174,52.45848464,01.03.2023, ("Sicherung gemäß Vz.-plan", bis 31.08.2026) (vorfristig inaktiv) (bis 01.03.2027)
+#: source_id: planb2026:13.57928174,52.45848464,01.03.2023, ("Sicherung gemäß Vz.-plan", bis 31.08.2026) (vorfristig inaktiv) (bis 01.03.2027) (vorfristig inaktiv)
 #: last_checked: 2026-10-18
 #: check_frequency: 150d
-#: next_check: 2027-03-01 (planb)
+#: next_check: 2027-03-01 (ex-planb)
 	RW0; 22365,6149 22467,6135
 # 
 	RW6;RW6 21473,10369 21542,10398 21549,10404 21539,10435
@@ -8171,8 +8171,26 @@ Fahrradschleuse	RW3; 12714,8249 12753,8187
 #: priority ^^^
 #: XXX ^^^
 Grünbeschichtung	RW4; 12823,8028 12834,8005 12846,7981 12865,7923 12892,7850 12898,7832 12916,7775
-Grünbeschichtung	RW3; 12916,7775 12972,7602 12987,7560 13015,7471 13018,7441 13029,7353
-Grünbeschichtung	RW4; 13029,7353 13030,7346 13034,7319 13043,7234 13051,7157
+Grünbeschichtung	RW3; 12916,7775 12972,7602 12987,7560 13015,7471
+#: next_check_id: KARLMARXSTR-2026
+#: XXX Fahrbahnverengung wegen Bauarbeiten vvv
+#: source_id: LMS-BR:314813/72 viz2021:13.44163,52.46973, vizapi2026b:traffxobjekte.379696 (bis 20.04.2027)
+#: last_checked: 2026-12-06 vvv
+#: check_frequency: 90d vvv
+#: next_check: 2027-04-20 vvv
+#: valid: -20270420 vvv
+Radfahrüberholverbot, 20km/h	RW0; 13015,7471 13018,7441 13029,7353
+Radfahrüberholverbot, 20km/h	RW0; 13029,7353 13030,7346 13034,7319 13043,7234
+#: valid ^^^
+#: valid: !-20270420 vvv
+Grünbeschichtung	RW3; 13015,7471 13018,7441 13029,7353
+Grünbeschichtung	RW4; 13029,7353 13030,7346 13034,7319 13043,7234
+#: valid ^^^
+#: next_check ^^^
+#: check_frequency ^^^
+#: last_checked ^^^
+#: XXX ^^^
+Grünbeschichtung	RW4; 13043,7234 13051,7157
 Grünbeschichtung	RW3; 13051,7157 13058,7112 13068,7043
 Grünbeschichtung	RW4; 13068,7043 13072,7013 13085,6925
 Grünbeschichtung	RW3; 13085,6925 13117,6716 13121,6689 13141,6651 13200,6550
@@ -8188,8 +8206,24 @@ Fahrradschleuse, Grünbeschichtung	RW4; 13072,7013 13068,7043
 Grünbeschichtung	RW4; 13068,7043 13058,7112
 Fahrradschleuse, Grünbeschichtung	RW4; 13058,7112 13051,7157
 Grünbeschichtung	RW4; 13051,7157 13043,7234
+#: next_check_id: KARLMARXSTR-2026
+#: XXX Fahrbahnverengung wegen Bauarbeiten vvv
+#: source_id: LMS-BR:314813/72 viz2021:13.44163,52.46973, vizapi2026b:traffxobjekte.379696 (bis 20.04.2027)
+#: last_checked: 2026-12-06 vvv
+#: check_frequency: 90d vvv
+#: next_check: 2027-04-20 vvv
+#: valid: -20270420 vvv
+Radfahrüberholverbot, 20km/h	RW0; 13043,7234 13034,7319
+Radfahrüberholverbot, 20km/h	RW0; 13034,7319 13030,7346 13029,7353 13018,7441 13015,7471
+#: valid ^^^
+#: valid: !-20270420 vvv
 Grünbeschichtung	RW3; 13043,7234 13034,7319
 Grünbeschichtung	RW4; 13034,7319 13030,7346 13029,7353 13018,7441 13015,7471
+#: valid ^^^
+#: next_check ^^^
+#: check_frequency ^^^
+#: last_checked ^^^
+#: XXX ^^^
 Grünbeschichtung	RW3; 13015,7471 12987,7560 12972,7602 12916,7775
 Grünbeschichtung	RW4; 12916,7775 12898,7832 12892,7850 12865,7923 12846,7981 12834,8005 12823,8028
 # REMOVED --- #: XXX Radspur wird grün markiert (vermutlich mehr als nur dieses Teilstück; laut infravelo 2000m --- vielleicht Lahnstr. bis Briesestr.?) vvv
@@ -9518,12 +9552,12 @@ Leitboys	RW4; 9254,6542 9249,6642
 #: source_id: viz2021:13.385351,52.448083,27.06.2024,10:00 (bis 17.07.2024, Gesamtbaumaßnahme bis Ende Juli 2024) (inaktiv)
 #: source_id: LMS-BR:347435/72 viz2021:13.38458,52.45267,23.09.2024,17:00 viz2021:13.38458,52.45267, (bis 01.11.2024) (bis 31.12.2025) (bis 26.06.2026) (inaktiv)
 #: source_id: LMS-BR:415838/72 viz2021:13.38457,52.45276, vizapi2026:675/2026 (bis 15.10.2026) (bis 11.12.2026) (vorfristig inaktiv)
-#: source_id: planb2026:13.38429327,52.45349575,02.02.2022, ("Sicherung gemäß Vz.-plan", bis 11.12.2026)
+#: source_id: planb2026:13.38429327,52.45349575,02.02.2022, ("Sicherung gemäß Vz.-plan", bis 11.12.2026) (vorfristig inaktiv)
 #: XXX Wird es hier auch eine permanente Radspur geben?
 #: priority: #B
 #: last_checked: 2026-11-04 vvv
 #: check_frequency: 120d vvv
-#: next_check: 2026-12-11 (ex-VIZ-Verkehrsmeldung + planb) vvv
+#: next_check: 2026-12-11 (ex-VIZ-Verkehrsmeldung + ex-planb) vvv
 #: osm_watch: way id="4526218" version="33"
 #: historical_note: früher (bis 2026?) provisorischer Radweg (ohne Benutzungspflicht) auf dem Bürgersteig
 provisorische Radspur	RW4; 9206,5193 9196,5272 9188,5333 9176,5413
@@ -10153,4 +10187,7 @@ Gehweg für Radfahrer frei	RW1; 6388,7999 6443,7971
 # 
 #: historical_note: seit Anfang Dezember 2026
 Rad-Piktogramme auf der Fahrbahn	RW0;RW0 14011,10812 14170,10675
+# 
+#: historical_note: vermutlich seit Herbst/Winter 2026
+Gehweg für Radfahrer frei, Verbundsteinpflaster	RW1;RW1 15382,5687 15584,5946 15628,6009 15723,6151
 # 

@@ -771,15 +771,14 @@ gemeinsamer Rad- und Gehweg	RW1;RW1 30495,7350 30529,7009 30557,6731 30602,6366 
 Asphalt, teilweise mit Unebenenheiten	RW8;RW2 40278,-3816 40449,-3826 40506,-3829 40762,-3650 41014,-3494 41095,-3344 41149,-3324 41180,-3302 41244,-3173
 Asphalt	RW8;RW2 40278,-3816 40270,-3790 39341,-1057
 # 
-#: next_check_id: FANGSCHLEUSE-2026
-#: osm_watch[closed]: note 5279679 1
-#: osm_watch[closed]: note 5598206 2
-#: osm_watch: note 5665356 1
-#: osm_watch: way id="860489420" version="21"
 #: historical_note: früher (bis 2026?) Asphalt, RW8;RW2
-#: XXX entsteht hier wieder ein Radweg?
-#: next_check: 2026-12-31 (mögliche Fertigstellung der Überführung; gibt's dann wieder einen Radweg?)
-	RW0;RW0 39341,-1057 39264,-832 39265,180 39244,292 39213,374 39284,437 39339,627 39281,799 39265,846
+#: historical_note: zwischenzeitlich ohne Radweg (neu gebaut?)
+Asphalt	RW8;RW2 39341,-1057 39264,-832 39265,180
+#: next_check_id: FANGSCHLEUSE-2026
+#: osm_watch: note 5653715 2
+#: XXX muss noch gebaut werden
+#: last_checked: 2026-12-08 (youtube)
+Asphalt	RW0;RW0 39265,180 39244,292 39213,374 39284,437 39339,627 39281,799 39265,846
 # 
 Verbundsteinpflaster	RW8;RW2 39265,846 39250,1024 39311,1219 39321,1349 39302,1422
 Asphalt	RW8;RW2 39302,1422 39280,1505
