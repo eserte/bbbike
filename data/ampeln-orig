@@ -135,7 +135,7 @@ Allee der Kosmonauten/Herzbergstr.: Gegenverkehrsregelung	X::inwork::alternating
 #: next_check_id: ALLEEDERKOSMONAUTEN-2026
 #: last_checked: 2026-11-11
 #: check_frequency: 60d
-#: next_check: 2026-12-12 (VIZ-Verkehrsmeldung)
+#: next_check: 2027-03-01 (planb)
 # REMOVED --- #: valid: -20260907
 Allee der Kosmonauten/Meeraner Str.	X::inwork 18382,13492
 # REMOVED --- #: last_checked: 2026-09-08
@@ -220,13 +220,13 @@ Siemensstr./Borstellstr.	X::inwork 6219,4336
 #: by: https://www.entwicklungsstadt.de/kreuzberg-gneisenaustrasse-u-bahn-sanierung-startet/
 #: by: https://www.bvg.de/de/unternehmen/herzensprojekte/u-gneisenaustrasse
 #: by: https://www.nbb-netzgesellschaft.de/presse/pressemitteilungen/drei-fuer-zukunftssichere-technik-unter-der-gneisenaustrass/
-#: source_id: LMS-BR:405089/72 viz2021:13.40555,52.4895,17.04.2026,10:00 (bis 31.12.2026) (mittlerweile bis Mehringdamm)
-#: source_id: LMS-BR:425973/72 viz2021:13.39854,52.49281, (Sperrung der Schleichermacherstr., bis 31.12.2026)
+#: source_id: LMS-BR:405089/72 viz2021:13.40555,52.4895,17.04.2026,10:00 (bis 31.12.2026) (mittlerweile bis Mehringdamm) (bis 31.07.2027)
+#: source_id: LMS-BR:425973/72 viz2021:13.39854,52.49281, (Sperrung der Schleichermacherstr., bis 31.12.2026) (bis 31.07.2027)
 #: osm_watch: way id="4619369" version="20"
 #: note: eigentlich knapp östlich der Kreuzung; baustellenbedingt muss auch der Radverkehr im Zuge der Schleiermacherstr. die Ampel benutzen
 #: last_checked: 2026-10-20
 #: check_frequency: 60d
-#: next_check: 2026-12-31
+#: next_check: 2027-07-31 (VIZ-Verkehrsmeldung)
 Gneisenaustr./Schleiermacherstr.: provisorische Fußgängerampel	F::inwork 10032,9456
 # 
 #: next_check_id: NORDHAFENBRUECKE-2026
@@ -4780,7 +4780,7 @@ Parkhausausfahrt auf der westlichen Seite	X 11256,12647
 #: next_check_id: CHAUSSEE-2026
 #: osm_watch: node id="26748289" version="10"
 #: XXX möglicherweise im Zusammenhang mit den neuen Bauarbeiten in der Chausseestr.
-#: last_checked: 2026-10-14 (mapillary)
+#: last_checked: 2026-10-19 (mapillary)
 #: check_frequency: 60d
 #: next_check: 2028-05-11 (VIZ-Verkehrsmeldung)
 #: valid: -20280511

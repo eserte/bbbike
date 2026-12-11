@@ -460,8 +460,9 @@ Stellingdamm: schlechtes Kopfsteinpflaster auf der Fahrbahn, Gehweg mit unebenem
 Stellingdamm: Asphalt mit Schäden	Q1; 22857,6155 23011,6181
 Stellingdamm: Asphalt	Q0; 23011,6181 22857,6155
 Stellingdamm: Asphalt	Q0 23011,6181 23131,6237 23222,6276
-Planufer: Kopfsteinpflaster, OK	Q1- 11543,10015 11507,10004 11485,10029
-Planufer: Kopfsteinpflaster, OK	Q1- 11177,9935 11160,9932 10929,9897 10914,9887
+Planufer: Kopfsteinpflaster	Q2+ 11543,10015 11507,10004 11485,10029
+#: historical_note: Abschleifung war im Nov/Dez 2026, davor war es aber auch schon mit Q1- getaggt
+Planufer: abgeschliffenes Kopfsteinpflaster	Q1- 11177,9935 11160,9932 10929,9897 10914,9887
 Admiralstr.: Kopfsteinpflaster	Q2+ 11177,9935 11199,9993 11244,10111
 Admiralstr.: Verbundsteinpflaster	Q1 11244,10111 11274,10184
 Fränkelufer: Kopfsteinpflaster	Q2 11464,10102 11310,10021 11199,9993
@@ -542,7 +543,7 @@ Revaler Str.: Kopfsteinpflaster	Q2 14442,11101 14357,11148 14286,11186 14211,112
 #: next_check_id: REVALER-2024
 #: note: asphaltierter Radweg
 # XXX wegen Bauarbeiten ist der Radweg größtenteils nicht nutzbar, früher: Revaler Str.: Asphalt	Q0; 13588,11490 13565,11492 13473,11456
-#: last_checked: 2026-12-01
+#: last_checked: 2026-12-11
 #: check_frequency: 90d
 #: next_check: 2028-04-30 (planb)
 # REMOVED --- #: next_check: 2027-12-31 (entwicklungsstadt)
@@ -3603,7 +3604,7 @@ Hiroshimasteg: unebene Holzbohlen	Q1 7252,11188 7248,11143
 #: XXX bleibt der Asphalt?
 #: historical_note: früher (bis Ende August 2026): Gehwegplatten, Q0-
 #: note: Richtung Nordwesten eigentlich nur für den Linienverkehr frei (Verbotsschild überdeckt das Fußgängerschild), aber in der Gegenrichtung ist Gehweg, Radfahrer frei weiterhin sichtbar
-#: last_checked: 2026-12-01
+#: last_checked: 2026-12-11
 #: next_check: 2026-12-31
 Melchiorstr. - Mariannenplatz: Asphalt	Q0 11917,11186 11944,11152
 (Weg am Humboldthain): Betonpflaster mit breiten Fugen	Q2 9255,15816 9092,15789
@@ -34546,7 +34547,8 @@ Einmündungsbereich asphaltiert	Q0 14008,1835
 Einmündungsbereich asphaltiert	Q0 14124,1857
 Kreuzungsbereich asphaltiert	Q0 17021,867
 Einmündungsbereich mit Kopfsteinpflaster	Q2- 17134,908
-Kreuzungsbereich mit Kopfsteinpflaster	Q2 11177,9935
+#: historical_note: bis zum Abschleifen im Nov/Dez 2026 Q2
+Kreuzungsbereich mit Kopfsteinpflaster	Q1- 11177,9935
 Einmündungsbereich asphaltiert	Q0 7250,4401
 Einmündungsbereich asphaltiert	Q0 7382,4503
 Einmündungsbereich mit Kopfsteinpflaster	Q2 9295,9047
