@@ -24,7 +24,7 @@ BEGIN {
 
 use strict;
 use vars qw($VERSION);
-$VERSION = 2.30;
+$VERSION = 2.31;
 
 use File::Glob qw(bsd_glob);
 
@@ -549,15 +549,19 @@ EOF
 		  } bsd_glob "$ENV{HOME}/.bbbike/geocoded_images_*.bbd")
 		 ]
 		],
-		## edit helpers - fragezeichen
-		layer_checkbutton([$do_compound->('fragezeichen-outdoor')],
-				  'str', "$bbbike_rootdir/tmp/fragezeichen-outdoor.bbd",
-				  below_above_cb => sub {
-				      $main::edit_normal_mode ? (below => $str_layer_level) : (above => $str_layer_level)
-				  },
+		layer_checkbutton([$do_compound->('webcams', $images{camera})],
+				  'str', "$bbbike_rootdir/misc/webcams.bbd",
+				  above => $str_layer_level,
 				 ),
+		## edit helpers - fragezeichen
 		[Cascade => $do_compound->('Other fragezeichen'), -menuitems =>
 		 [
+		  layer_checkbutton([$do_compound->('fragezeichen-outdoor')],
+				    'str', "$bbbike_rootdir/tmp/fragezeichen-outdoor.bbd",
+				    below_above_cb => sub {
+				        $main::edit_normal_mode ? (below => $str_layer_level) : (above => $str_layer_level)
+				    },
+				   ),
 		  layer_checkbutton([$do_compound->('fragezeichen-outdoor-categorized')],
 				    'str', "$bbbike_rootdir/tmp/fragezeichen-outdoor-categorized.bbd",
 				    below_above_cb => sub {
