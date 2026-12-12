@@ -825,9 +825,9 @@ Ruhlebener Str. -> Tiefwerderweg: Mittelstreifen	3::igndisp -2937,13399 -2967,13
 Tiefwerderweg -> Ruhlebener Str.: Mittelstreifen	3::igndisp -2974,13188 -2967,13417 -2977,13424
 Baumgartensteg -> Ruhlebener Str.: Mittelstreifen	3::igndisp -2882,13474 -2937,13399 -2725,13287
 Ruhlebener Str. -> Baumgartensteg: Mittelstreifen	3::igndisp -2967,13417 -2937,13399 -2882,13474
-Mittelstreifen	3nocross::ignrte 18492,6893 18404,6946 18225,7004 18010,7137
+Mittelstreifen	3nocross::ignrte 18492,6893 18404,6946 18225,7004 18055,7109 18010,7137
 An der Wuhlheide -> Fontanestr.: Mittelstreifen	3::igndisp 18404,6946 18225,7004 18240,6845
-Fontanestr. -> An der Wuhlheide: Mittelstreifen	3::igndisp 18240,6845 18225,7004 18010,7137
+Fontanestr. -> An der Wuhlheide: Mittelstreifen	3::igndisp 18240,6845 18225,7004 18055,7109
 Mittelstreifen	3nocross::ignrte 6304,16447 6201,16538 6098,16630
 M¸llerstr. -> Sansibarstr.: Mittelstreifen	3::igndisp 6304,16447 6201,16538 6106,16433
 M¸llerstr. -> Ofener Str.: Mittelstreifen	3::igndisp 6098,16630 6201,16538 6256,16601
@@ -1652,8 +1652,8 @@ zur Pablo-Neruda-Bibliothek -> Frankfurter Allee: Mittelstreifen	3::igndisp 1400
 Schloﬂplatz - Rathausbr¸cke	3 10199,12251 10285,12306 10357,12356
 Europaplatz	1 7989,13302 7938,13302
 Am Kupfergraben	1 9754,12775 9815,12705 9870,12657
-Am Treptower Park	1 14745,8912 14614,9052 14558,9111 14475,9199 14443,9233 14382,9299 14257,9432 14169,9525
-Am Treptower Park	1 15166,8489 15079,8575 15070,8584 15002,8651 14934,8717 14898,8753 14852,8799 14842,8809 14808,8845 14745,8912
+Am Treptower Park	1 14750,8917 14617,9061 14570,9112 14472,9215 14449,9238 14388,9304 14264,9439 14175,9545
+Am Treptower Park	1 15166,8489 15079,8575 15070,8584 15010,8647 14938,8721 14904,8757 14858,8804 14847,8815 14814,8850 14750,8917
 Czeminskistr.	1 7600,8921 7563,8871
 Berlinickestr.	1 5080,5498 5016,5401
 Sembritzkistr.: nur f¸r Radfahrer	3 7157,5418 7199,5479 7245,5568
@@ -2634,9 +2634,9 @@ Ernst-Bloch-Str. -> Bansiner Str.: Mittelstreifen	3::igndisp 22954,12843 22933,1
 (Straﬂenbahnwendeschleife Schˆneweide): nur f¸r BVG und Radfahrer	2 17754,5460 17619,5594 17597,5614
 Straﬂenbahntrasse	3nocross::ignrte 17754,5460 17736,5441 17695,5394
 Sterndamm -> Ecksteinweg: Straﬂenbahntrasse	3::igndisp 17754,5460 17736,5441 17762,5408
-Sterndamm -> Bushaltestelle und Str.nbahnwendeschleife Schˆneweide: Straﬂenbahntrasse	3::igndisp 17695,5394 17736,5441 17592,5552
-Bushaltestelle und Str.nbahnwendeschleife Schˆneweide -> Sterndamm: Straﬂenbahntrasse	3::igndisp 17592,5552 17736,5441 17754,5460
-Bushaltestelle und Str.nbahnwendeschleife Schˆneweide -> Ecksteinweg: Straﬂenbahntrasse	3::igndisp 17592,5552 17736,5441 17762,5408
+Sterndamm -> Bushaltestelle und Str.nbahnwendeschleife Schˆneweide: Straﬂenbahntrasse	3::igndisp 17695,5394 17736,5441 17709,5449
+Bushaltestelle und Str.nbahnwendeschleife Schˆneweide -> Sterndamm: Straﬂenbahntrasse	3::igndisp 17709,5449 17736,5441 17754,5460
+Bushaltestelle und Str.nbahnwendeschleife Schˆneweide -> Ecksteinweg: Straﬂenbahntrasse	3::igndisp 17709,5449 17736,5441 17762,5408
 Gluckstr. (Zepernick)	1 19960,27783 20044,27979
 Richardplatz: Poller	3 13392,7648 13417,7654 13424,7680
 Richardplatz: Poller	3 13424,7680 13417,7654 13392,7648

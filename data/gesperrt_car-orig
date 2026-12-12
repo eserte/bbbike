@@ -593,7 +593,7 @@ Bayernring	1 8616,8605 8454,8574 8380,8545
 # REMOVED --- Georg-Hermann-Allee (Potsdam): (teilweise) Einbahnstraße	1 -13429,1069 -13424,1290 -13422,1383 -13420,1478 -13418,1576 -13418,1668
 Ruhlebener Str.: Mittelstreifen	3nocross -3002,13442 -2977,13424 -2967,13417 -2937,13399 -2725,13287
 #: historical_note: früher Brückenauffahrt, seit Herbst 2026 breiter Mittelstreifen
-An der Wuhlheide: Mittelstreifen	3nocross 18492,6893 18404,6946 18225,7004 18010,7137
+An der Wuhlheide: Mittelstreifen	3nocross 18492,6893 18404,6946 18225,7004 18055,7109 18010,7137
 #: note: Fußgängerfurt existiert auf der südöstlichen Seite der Kreuzung
 Müllerstr.: Mittelstreifen	3nocross 6304,16447 6201,16538 6098,16630
 B110 nach Swinoujscie: kein Grenzübergang für Autos	2 62279,166179 62213,166173
@@ -1118,9 +1118,9 @@ Europaplatz	1 7989,13302 7938,13302
 #: note: die Regelung für Radfahrer ist nicht ganz eindeutig --- teilweise gibt es explizit "Radfahrer frei"-Schilder, z.B. beim Abbiegen, teilweise fehlen sie
 Am Kupfergraben	1 9754,12775 9815,12705 9870,12657
 #: note: Radfahrer benutzen den asphaltierten Parkstreifen, der entgegen der Einbahnstraßenrichtung freigegeben ist
-Am Treptower Park	1 14745,8912 14614,9052 14558,9111 14475,9199 14443,9233 14382,9299 14257,9432 14169,9525
-Am Treptower Park	1 15166,8489 15079,8575 15070,8584 15002,8651 14934,8717 14898,8753 14852,8799 14842,8809 14808,8845 14745,8912
-# REMOVED (spätestens seit 2025 ist das Linksabbiegen wieder erlaubt) --- Am Treptower Park - Elsenstr.	3 14169,9525 14149,9546 14089,9610 14060,9574 14020,9524 13973,9465
+Am Treptower Park	1 14750,8917 14617,9061 14570,9112 14472,9215 14449,9238 14388,9304 14264,9439 14175,9545
+Am Treptower Park	1 15166,8489 15079,8575 15070,8584 15010,8647 14938,8721 14904,8757 14858,8804 14847,8815 14814,8850 14750,8917
+# REMOVED (spätestens seit 2025 ist das Linksabbiegen wieder erlaubt) --- Am Treptower Park - Elsenstr.	3 14175,9545 14149,9546 14089,9610 14060,9574 14020,9524 13973,9465
 Czeminskistr.	1 7600,8921 7563,8871
 Berlinickestr.	1 5080,5498 5016,5401
 Sembritzkistr.: nur für Radfahrer	3 * 7199,5479 *

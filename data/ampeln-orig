@@ -135,7 +135,8 @@ Allee der Kosmonauten/Herzbergstr.: Gegenverkehrsregelung	X::inwork::alternating
 #: next_check_id: ALLEEDERKOSMONAUTEN-2026
 #: last_checked: 2026-11-11
 #: check_frequency: 60d
-#: next_check: 2027-03-01 (planb)
+#: next_check: 2026-12-12 (ex-VIZ-Verkehrsmeldung)
+# MAYBE ACTIVATE_LATER --- #: next_check: 2027-03-01 (planb)
 # REMOVED --- #: valid: -20260907
 Allee der Kosmonauten/Meeraner Str.	X::inwork 18382,13492
 # REMOVED --- #: last_checked: 2026-09-08
@@ -611,7 +612,7 @@ Mecklenburgische Str./Rudolf-Mosse-Str.: provisorische Ampel	F::inwork 3619,7587
 #: source_id: bvg2024:166#HIM_FREETEXT_375546 (Verlegung der Haltestelle Mosischstraße ab 24.11.2026)
 #: source_id: LMS-BR:429373/72 viz2021:13.48581,52.46649,24.11.2026,07:00 vizapi2026:1277/2026 (24.11.2026 bis 18.02.2027)
 #: note: siehe auch temp blocking-Eintrag
-#: last_checked: 2026-09-09
+#: last_checked: 2026-12-12
 #: next_check: 2027-02-18 (VIZ-Verkehrsmeldung)
 # ACTIVATE_LATER --- #: next_check: 2027-02-18 (planb)
 #: valid: 20260601-20270218
@@ -936,7 +937,7 @@ Köpenicker Str./Irmastr.	F::inwork 21040,7872
 # REMOVED --- #: next_check_id: BAHNHOF-2021 --- #: by: https://viz.berlin.de/2021/02/blankenbg-bahnhofstr/ --- #: by: https://viz.berlin.de/2022/05/bahnhofstr/ (keine Gegenverkehrsregelung mehr) --- #: add_fragezeichen: Gibt es noch immer eine Gegenverkehrsregelung? --- #: source_id: 2147347174 (bis 19.7.2021) --- #: source_id: viz2021:13.440334,52.59161,06.05.2021,09:00 (bis 30.9.2021, Gesamtmaßnahme bis Anfang 2022) (mittlerweile inaktiv) --- #: source_id: viz2021:13.44047,52.591526,07.02.2022,04:30 (bis 28.2.2022) (mittlerweile bis 20.5.2022) (mittlerweile bis 21.5.2022) (inaktiv) --- #: source_id: viz2021:13.440454,52.591541,07.11.2022,04:30 (bis 18.11.2022) --- 
 # 
 #: source_id: LMS-BR:398036/72 viz2021:13.440587,52.591508,04.02.2026,10:30 (bis 30.03.2026) (inaktiv)
-#: source_id: planb2026:13.44132325,52.59124561,19.10.2026, ("Gegenverkehrsanlage (LZA)", bis 11.12.2026)
+#: source_id: planb2026:13.44132325,52.59124561,19.10.2026, ("Gegenverkehrsanlage (LZA)", bis 11.12.2026) (inaktiv)
 #: source_id: bvg2024:150#HIM_FREETEXT_368988 (Haltestellenverlegung ab 20.10.2026)
 #: source_id: LMS-BR:425980/72 viz2021:13.440325,52.591585,20.10.2026,08:00 vizapi2026:1104/2026 (bis 11.12.2026) (bis 18.12.2026)
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261019 (Baustellenampel auf Höhe der A114 bis Mitte Dez 2026)
@@ -1185,7 +1186,7 @@ Bahnhofstr./Briesingstr.: provisorische Ampel	?::inwork 10310,-2136
 	X 13033,8628
 	X 13333,9017
 	X 13849,9310
-	X 14089,9610
+	X 14095,9624
 	X 14196,9749
 #: XXX_prog diese Ampel ist auch für den Radverkehr in Puschkinallee (Geradeausfahrer) relevant
 	F 14250,9756
@@ -3234,7 +3235,7 @@ Etwa 40 Meter nördlich in der Straße der Pariser Kommune eine weitere Fußgängera
 	F 18626,8114
 	X 18807,9746
 #: XXX_prog gilt nicht in Fahrtrichtung Nordwest
-	X 14614,9052
+	X 14617,9061
 	X 5350,7554
 	X 5770,9055
 	X 5176,9398
@@ -3560,12 +3561,12 @@ S-Bahn und Regionalbahn	B 21562,12088
 # REMOVED --- #: next_check_id: AMTREPTOWERPARK-2020 --- #: next_check_id: BAB100-2022 --- #: XXX wird vermutlich zur Eröffnung der A100 eingeschaltet --- #: XXX evtl. als zwei Ampeln eintragen, falls die Ampelphasen für Radfahrer ungünstig sind --- #: last_checked: 2025-08-25 --- #: check_frequency: 120d --- #: next_check: 2025-08-27 (rbb)
 #: note: Richtung Südosten zwei Ampeln, nicht synchron geschaltet
 #: note: eine Anforderung für Radfahrer Richtung Südosten
-	X 14169,9525
+	X 14175,9545
 #: note: eigentlich eine nur-Radfahrer-Ampel, Anforderung, nur Richtung Norden
-	F 14149,9546
+	F 14157,9565
 #: note: gilt nicht für Radfahrer Richtung Nordwesten
 #: note: Anforderung für querende Radfahrer
-	X 14257,9432
+	X 14264,9439
 # REMOVED (abgebaut) --- #: next_check_id: AMTREPTOWERPARK-2020 --- #: XXX provisorische Ampel, vermutlich damit nach Südosten fahrende Radfahrer wieder auf die andere Straße kommen? Nicht relevant für Radfahrer, die auf der Nebenstraße fahren. --- #: note: selten ausgeschaltet (gesehen 2022-08-24 Wed 13:10, 2024-05-12 Sun 16:40, 2024-05-16 Thu 18:50) --- #: last_checked: 2024-12-18 --- #: check_frequency: 120d ---	X::inwork 14382,9299
 # 
 Industriebahn	B0 -2410,13746
@@ -4162,7 +4163,7 @@ Parkhausausfahrt auf der westlichen Seite	X 11256,12647
 	F 20788,4008
 #: XXX_prog: gilt nicht in Fahrtrichtung Nordwest
 #: note: Anforderungsampel
-	F 14842,8809
+	F 14847,8815
 #: note: Anforderungsampel
 	F -3011,1761
 	F -2671,1988

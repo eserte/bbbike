@@ -165,8 +165,8 @@ Mo, 26.10.1998
 12150,8764    Karl-Marx-Str./Reuterstr.          NW->SO 50  21:18:47  21:18:17
 12478,8829    Weichselstr./Sonnenallee           S->N   50  21:19:58  21:20:10
 13849,9310    Kiefholzstr./Elsenstr.             O->W   70  21:29:03  21:29:18
-14089,9610    Elsenstr./Am Treptower P (Auto)    S->N   60  21:30:58  21:31:12
-14089,9610    Elsenstr./Am Treptower P (Rad)     S->N                 +5s
+14095,9624    Elsenstr./Am Treptower P (Auto)    S->N   60  21:30:58  21:31:12
+14095,9624    Elsenstr./Am Treptower P (Rad)     S->N                 +5s
 14196,9749    Elsenstr./Puschkinallee (Auto)     S->N   60  21:31:07  21:31:20
 14196,9749    Elsenstr./Puschkinallee (Rad)      S->N                 +5s
 14558,10264   Treptowers/Stralauer A (Auto)      S->N   60  21:34:10  21:34:35
@@ -271,7 +271,7 @@ Do, 29.10.1998
 13033,8628    Wildenbruchstr./Weserstr.          SW->NO     20:06:59
 13333,9017    Wildenbruchstr./Harzer Str.        SW->NO     20:08:44
 13614,9333    Wildenbruchstr./Karl-Kunger-Str.   SW->NO     20:09:38
-14089,9610    Elsenstr./Am Treptower Park        S->N   85  20:11:44  20:11:57
+14095,9624    Elsenstr./Am Treptower Park        S->N   85  20:11:44  20:11:57
 14558,10264   Stralauer Str./Markgrafendamm      S->N       20:15:20  20:14:40
 14988,11130   Kynaststr./Marktstr.               S->N       20:18:54
 
@@ -661,7 +661,7 @@ Mi, 07.04.1999
 10209,8661    Columbiadamm/Golßener Str.         W->O       22:48:26  22:48:06
 11632,8302    Columbiadamm/Fontanestr.           W->O   40  22:53:02  22:53:19
 12195,8436    Flughafenstr./Reuterstr. (Neuköll  W->O   40  22:55:00  22:55:20
-14089,9610    Elsenstr./Am Treptower Park        SW->NO 60  23:07:19  23:07:30
+14095,9624    Elsenstr./Am Treptower Park        SW->NO 60  23:07:19  23:07:30
 14196,9749    Elsenstr./Puschkinallee (Auto)     SW->NO 60  23:08:25  23:08:44 
 14196,9749    Elsenstr./Puschkinallee (Rad)      SW->NO 60  23:08:23  23:08:39
 14558,10264   Stralauer Allee/An den Tre (Auto)  SW->NO 60  23:10:30  23:10:53
@@ -747,7 +747,7 @@ Sa, 10.04.1999
 14988,11130   Kynaststr./Marktstr./Hirschberger  NO->SW 80? 09:10:09  09:09:04
 14318,9688    Puschkinallee/Parkweg              N->S       09:14:55  09:15:10
 14196,9749    Elsenstr./An den Treptowers/Pusch  SO->NW     09:15:21
-14089,9610    Elsenstr./Am Treptower Park        NO->SW     09:15:55
+14095,9624    Elsenstr./Am Treptower Park        NO->SW     09:15:55
 13849,9310    Kiefholzstr./Elsenstr.             NO->SW     09:17:11
 13614,9333    Wildenbruchstr./Karl-Kunger-Str.   SO->NW     09:18:13
 13333,9017    Wildenbruchstr./Harzer Str.        NO->SW 70  09:19:03  09:18:23
@@ -784,7 +784,7 @@ So, 11.04.1999
 15261,10738   Hauptstr./Karlshorster Str.        W->O   70? 14:50:58? 14:50:18
 14641,10552   Markgrafendamm/Persiusstr.         N->S       14:52:31
 14196,9749    Elsenstr./An den Treptowers/Pusch  NO->SW 90? 14:56:22  14:55:22
-14089,9610    Elsenstr./Am Treptower Park        NO->SW     14:56:12  14:55:30
+14095,9624    Elsenstr./Am Treptower Park        NO->SW     14:56:12  14:55:30
 13849,9310    Kiefholzstr./Elsenstr.             NO->SW               14:57:56
 13614,9333    Wildenbruchstr./Karl-Kunger-Str.   SO->NW     14:59:42  14:58:58
 13333,9017    Wildenbruchstr./Harzer Str.        NO->SW               14:59:52
@@ -866,7 +866,7 @@ Do, 22.04.1999
 12920,8487    Sonnenallee/Erkstr./Wildenbruchst  W->NO  50  23:54:45  23:54:05
 13333,9017    Wildenbruchstr./Harzer Str.        SW->NO 50  23:55:25  23:55:45
 13849,9310    Kiefholzstr./Elsenstr.                    AUS
-14089,9610    Elsenstr./Am Treptower Park        SW->NO 60  23:59:20  23:59:32
+14095,9624    Elsenstr./Am Treptower Park        SW->NO 60  23:59:20  23:59:32
 14196,9749    Elsenstr./Puschkinallee            SW->NO 60  00:00:28  00:00:46
 14318,9688    Puschkinallee/Parkweg                     AUS
 14558,10264   Stralauer Allee/An den Treptowers  SW->N  60  00:02:33  00:02:58
@@ -907,8 +907,8 @@ So, 25.04.1999
 # ----------------------------------------------------------------------------
 Mo, 26.04.1999
 14196,9749    Elsenstr./Puschkinallee            S->N   70  10:23:02  10:23:19
-14089,9610    Elsenstr./Am Treptower Park (Auto) S->N                 10:24:33
-14089,9610    Elsenstr./Am Treptower Park  (Rad) S->N       10:25:08
+14095,9624    Elsenstr./Am Treptower Park (Auto) S->N                 10:24:33
+14095,9624    Elsenstr./Am Treptower Park  (Rad) S->N       10:25:08
 13849,9310    Kiefholzstr./Elsenstr.             S->N       10:26:34  10:25:54
 13614,9333    Wildenbruchstr./Karl-Kunger-Str.   O->W       10:27:35
 13333,9017    Wildenbruchstr./Harzer Str.        NO->SW     10:28:25
@@ -2521,9 +2521,9 @@ Sa, 14.04.2012
 #WPT: 257	14-APR-12 17:43:34	52.4903055555556	13.4559444444444	buoy_white_red
 13981,9474    Elsenstr./Beermannstr.             SW->NO               17:43:34
 #WPT: 258	14-APR-12 17:43:44	52.4906944444444	13.4565	buoy_white_red
-14089,9610    Elsenstr./Am Treptower Park        SW->NO               17:43:44
+14095,9624    Elsenstr./Am Treptower Park        SW->NO               17:43:44
 #WPT: 259	14-APR-12 17:44:41	52.4915277777778	13.4577222222222	buoy_white_green
-14089,9610    Elsenstr./Am Treptower Park        SW->NO     17:44:41
+14095,9624    Elsenstr./Am Treptower Park        SW->NO     17:44:41
 #WPT: 260	14-APR-12 17:44:49	52.4917777777778	13.4580833333333	buoy_white_green
 14196,9749    Elsenstr./Puschkinallee            SW->NO     17:44:49
 #WPT: 261	14-APR-12 17:45:11	52.4926388888889	13.4593055555556	buoy_white_red

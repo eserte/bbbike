@@ -107,6 +107,7 @@ Uferweg - Kiehnwerderallee: Waldweg	X 16657,8443 16490,8432
 #: mud: 2025-12-18: keine Beeinträchtigungen	h=q0
 #: mud: 2026-07-25: keine Beeinträchtigungen	h=q0
 #: mud: 2026-10-18: einige Pfützen	h=q1,wet
+#: mud: 2026-12-12: einige Pfützen	h=q1,wet
 Hönower Weg: asphaltiert, aber mit einigen Wellen	X 17383,9719 17111,9813 16984,9857 16925,9852 16900,9861
 # 
 # REMOVED (Weg wurde neu gemacht und ist nun asphaltiert) --- #: mud: 2020-03-06: eine "Seenlandschaft" --- Rüdersdorfer Str. - Am Wriezener Bahnhof: unbefestigt, mit vielen großen Kuhlen	X 13173,11788 13089,11708
@@ -696,6 +697,9 @@ Elbeweg: unbefestigter Weg, holprig	X 16934,7570 16949,7484 17061,7323 17116,724
 #: mud: 2025-05-07: trocken, keine Beeinträchtigungen	h=q0
 (Hoher Wallgraben - Lehndorffstr.): unbefestigter Weg	X 18101,8044 18186,8081 18222,8103 18276,8136
 # 
+#: mud: 2026-12-12: etwas feuchtere Oberfläche, einige matschige Stellen	h=q2,wet
+(Hoher Wallgraben - Hegemeisterweg): Waldweg	X 18101,8044 18119,7996 18287,7815
+# 
 #: mud: 2021-03-15: einige matschige Stellen und Pfützen
 #: mud: 2022-01-24: feuchte Oberfläche	h=q1-,wet
 #: mud: 2022-07-22: trocken, keine Beeinträchtigungen	h=q0
@@ -719,6 +723,9 @@ Treskowallee - Traberweg: fester Sandweg	X 18442,7882 18356,7944 18260,8041 1822
 #: mud: 2025-04-07: trocken, keine Beeinträchtigungen	h=q0
 #: mud: 2025-05-07: trocken, keine Beeinträchtigungen	h=q0
 Treskowallee - Traberweg: fester Sandweg mit Schotter	X 18222,8103 18130,8386 18116,8424
+# 
+#: mud: 2026-12-12: etwas feuchtere Oberfläche, eine umfahrbare Pfütze	h=q1,wet
+(Trautenauer Str. - Liepnitzstr.): Parkweg	X 17838,8611 17873,8578 17912,8515 18037,8420
 # 
 #: mud: 2021-04-15: trocken	h=q0
 #: mud: 2021-06-11: trocken	h=q0

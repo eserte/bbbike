@@ -553,7 +553,7 @@ Bayernring/Tempelhofer Damm - Flughafengelände: Privatgrundstück / Betreten un
 Flughafengelände: Betriebsstraße / Weiterfahrt nur für Berechtigte	CP2; 9606,8676 9763,8667
 Flughafengelände: Nur für Berechtigte	CP2; 9589,8519 9550,8483
 # 
-Am Treptower Park - Elsenstr.: hinter dem ehemaligen CineStar	CS 14149,9546 14203,9715 14181,9729
+Am Treptower Park - Elsenstr.: hinter dem ehemaligen CineStar	CS 14157,9565 14203,9715 14181,9729
 # 
 #: section ^^^
 # 
@@ -1026,6 +1026,9 @@ Kreisverkehr	Roundabout 50147,-60148
 Kreisverkehr	Roundabout 50347,-60273
 #: by ^^^
 # 
+#: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~10-12-2026-l167_od-neuruppin_grundhafter-ausbau
+Kreisverkehr	Roundabout -30550,57216
+# 
 #: ignore ^^^
 #: section ^^^
 #
@@ -1118,7 +1121,8 @@ Bus 234	busroute_N -8116,6167 -8206,6072 -8262,5901 -8370,5670 -8442,5530 -8487,
 Bus 234	busroute_N -8634,4921 -8450,4919 -8415,4918 -8293,4915 -8098,4899 -7797,4850 -7643,4846 -7582,4850 -7529,4853 -7519,4843
 Bus 334	busroute_N -7330,7878 -7070,7984 -6986,8074 -6869,8150 -6669,8207 -6460,8223 -5658,8184 -5240,8122 -5136,8147 -4841,8235 -4682,8292 -4578,8336 -4509,8385 -4494,8428 -4504,8457 -4543,8536
 Bus 334	busroute_N -5454,6896 -5349,6836 -5123,6701 -5064,6853
-Bus 697	busroute_N -6482,5711 -6398,5661 -6319,5606
+# REMOVED (seit 13.12.2026 nicht mehr, Führung nach Alt-Kladow, s.u.) --- Bus 697	busroute_N -6482,5711 -6398,5661 -6319,5606
+Bus 697	busroute_N -7170,4962 -7080,4896 -7038,4885 -6947,4861 -6919,4870 -6863,4889 -6827,4864
 Bus 184, Bus 248	busroute_N 7949,7607 8188,7610 8263,7611
 Bus 184	busroute_N 8263,7611 8267,7572 8302,7508 8376,7440 8386,7430 8429,7403 8479,7389 8548,7384 8600,7381 8715,7384 8806,7382 8886,7377 8971,7359 9051,7340 9107,7297 9242,7286
 Bus 106	busroute_N 8061,5949 7967,5951 7832,5955 7735,5960 7682,5963 7638,5967 7618,5960 7606,5939 7615,5938 7682,5963
@@ -1769,7 +1773,7 @@ Waldpromenade: nicht ausgeschildert	CS 23473,8114 23376,8186 23261,8274 23149,83
 # 
 (Friedrichstr. - Enckestr.): ausgeschildert Friedrichstrasse 23 23A 23B; entlang taz-Gebäude und Besselpark	CP2; 9537,10837 9666,10848
 # 
-#: last_checked: 2026-12-09
+#: last_checked: 2026-12-12
 #: check_frequency: 90d
 Mergenthalerring: Straße nicht ausgeschildert, Richtung "Elbekies" fahren	CP2; 14261,8851 14252,8829
 # 
@@ -2153,7 +2157,7 @@ Grünow - Alexanderhof: nicht Alexanderhof	CP2; 42911,101207 43003,101043
 # 
 #: next_check_id: RUMMELSBURGERBUCHT-2021
 #: XXX Wann wird die Straße ausgeschildert?
-#: last_checked: 2026-11-22
+#: last_checked: 2026-12-12
 #: check_frequency: 30d
 Paul-und-Paula-Promenade: nicht ausgeschildert	CS 14886,10748 14909,10732 14984,10677
 # REMOVED (ausgeschildert) --- #: note: nur ein kleines provisorisches Papierschild an der Kreuzung Ulrich-Plenzdorf-Str. hängt an der Hauswand --- Ingrid-Reschke-Str.: nicht ausgeschildert	CS 15163,10758 15151,10699

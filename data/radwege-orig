@@ -386,7 +386,7 @@ asphaltiert	RW2; 13850,10612 13865,10606 13919,10583
 # REMOVED --- #: next_check_id: STRALAUER-2019 --- #: note: laut rbb bis 30.9.2022, allerdings ist hier von "ab Ehrenbergstr." die Rede --- #: note: mittlerweile ist die provisorische Radspur bis etwa 80m vor Bödikerstr. verlängert --- #: XXX hier wird ein asphaltierter Bürgersteigradweg entstehen --- #: last_checked: 2022-11-07 --- #: check_frequency: 7d --- #: next_check: 2022-12-16
 #: next_check_id: STRALAUER-2019
 #: XXX wird hier noch ein Radwegschild aufgestellt? vvv
-#: last_checked: 2026-12-09 vvv
+#: last_checked: 2026-12-12 vvv
 #: check_frequency: 30d vvv
 # REMOVED --- #: next_check: 2022-12-27
 #: historical_note: früher: Gehweg für Radfahrer frei, einige Schäden im Asphalt, RW1;
@@ -1320,8 +1320,8 @@ Verbundsteinpflaster, für Radfahrer freigegebene Busspur gilt Mo-Fr 6-9 Uhr und 
 	RW2; 13316,6320 13307,6359 13294,6386 13261,6456 13236,6489 13248,6452 13275,6382 13289,6355 13316,6320
 	RW2;RW1 13316,6320 13355,6235
 	RW1;RW1 13355,6235 13430,6086
-	RW4; 14089,9610 14181,9729 14196,9749
-Busspur ist nicht für Radfahrer freigegeben	RW2; 14196,9749 14181,9729 14089,9610
+	RW4; 14095,9624 14181,9729 14196,9749
+Busspur ist nicht für Radfahrer freigegeben	RW2; 14196,9749 14181,9729 14095,9624
 	RW4; 14196,9749 14244,9812 14289,9870
 #: historical_note: während der 1+1-Führung auf der provisorischen Elsenbrücke: geschützte Radspur
 #: note: im Bereich der Bushaltestelle wird der Radweg auf dem Gehweg geführt
@@ -1477,7 +1477,7 @@ Busspur ist nicht für Radfahrer freigegeben	RW2; 14196,9749 14181,9729 14089,961
 #: XXX wann kommt die nächste Verkehrsumstellung? --- lese ich die SenMVKU-Seite richtig: erst ab dem 01.07.2026?
 #: note: während der Sperrung vom 9.-11.2.2024 war zumindest am Sa die östliche Radspur für Radfahrer in beiden Richtungen frei
 #: priority: #A
-#: last_checked: 2026-12-09 vvv
+#: last_checked: 2026-12-12 vvv
 #: check_frequency: 180d vvv
 # REMOVED (kein Endedatum mehr) --- #: next_check: 2028-12-31 (VIZ-Verkehrsmeldung) vvv
 geschützte Radspur	RW4; 14405,10027 14501,10169 14558,10264
@@ -2093,35 +2093,35 @@ Verbundsteinpflaster	RW1; 15166,8489 15378,8668 15558,8820 15591,8848
 die ersten 50 Meter mit abgesperrtem Radweg	RW0; 15591,8848 15558,8820 15378,8668
 # 
 #: note: Treptower Park Richtung Südosten
-#: historical_note: während der Bauarbeiten: Asphalt, provisorische Wegführung	RW8; 14089,9610 14149,9546 14169,9525 14257,9432
+#: historical_note: während der Bauarbeiten: Asphalt, provisorische Wegführung	RW8; 14095,9624 14157,9565 14175,9545 14264,9439
 #: historical_note: früher: Verbundsteinpflaster
-Asphalt, relativ breit	RW2; 14089,9610 14149,9546
+Asphalt, relativ breit	RW2; 14095,9624 14157,9565
 #: historical_note: früher: Verbundsteinpflaster
 #: note: Zweirichtungsradweg
-Asphalt, relativ breit	RW2; 14149,9546 14169,9525
+Asphalt, relativ breit	RW2; 14157,9565 14175,9545
 #: historical_note: früher: alter, schadhafter Asphalt
 #: note: Zweirichtungsradweg
-Asphalt, relativ breit	RW2; 14169,9525 14257,9432
+Asphalt, relativ breit	RW2; 14175,9545 14264,9439
 # 
 #: historical_note: früher (bis Sommer 2025): RW1;
-alter, schadhafter Asphalt	RW2; 14257,9432 14382,9299
-alter, schadhafter Asphalt	RW1; 14382,9299 14443,9233 14475,9199 14558,9111 14614,9052 14745,8912
+alter, schadhafter Asphalt	RW2; 14264,9439 14388,9304
+alter, schadhafter Asphalt	RW1; 14388,9304 14449,9238 14472,9215 14570,9112 14617,9061 14750,8917
 #: historical_note: früher (bis November 2026): alter, schadhafter Asphalt, RW1; vvv
-	RW3; 14745,8912 14808,8845
-alter, etwas ausgebesserter Asphalt	RW1; 14808,8845 14842,8809 14852,8799
-	RW3; 14852,8799 14898,8753
-alter, etwas ausgebesserter Asphalt	RW1; 14898,8753 14934,8717
-	RW3; 14934,8717 15002,8651
+	RW3; 14750,8917 14814,8850
+alter, etwas ausgebesserter Asphalt	RW1; 14814,8850 14847,8815 14858,8804
+	RW3; 14858,8804 14904,8757
+alter, etwas ausgebesserter Asphalt	RW1; 14904,8757 14938,8721
+	RW3; 14938,8721 15010,8647
 #: historical_note ^^^
 #: historical_note: früher (bis Dezember 2025): Verbundsteinpflaster, RW1;
-	RW4; 15002,8651 15070,8584 15079,8575 15166,8489
+	RW4; 15010,8647 15070,8584 15079,8575 15166,8489
 #: note: Treptower Park Richtung Nordwesten
-Asphalt	RW2; 15166,8489 15079,8575 15070,8584 15002,8651
-Asphalt, parkende Autos	RW10; 15002,8651 14934,8717 14898,8753 14852,8799 14842,8809 14808,8845 14745,8912 14614,9052
-Kleinsteinpflaster	RW10; 14614,9052 14558,9111
-Asphalt, parkende Autos	RW10; 14558,9111 14475,9199 14443,9233 14382,9299 14257,9432
-neuer Asphalt	RW2; 14257,9432 14169,9525
-Asphalt, relativ breit	RW2; 14169,9525 14149,9546 14089,9610
+Asphalt	RW2; 15166,8489 15079,8575 15070,8584 15010,8647
+Asphalt, parkende Autos	RW10; 15010,8647 14938,8721 14904,8757 14858,8804 14847,8815 14814,8850 14750,8917 14617,9061
+Kleinsteinpflaster	RW10; 14617,9061 14570,9112
+Asphalt, parkende Autos	RW10; 14570,9112 14472,9215 14449,9238 14388,9304 14264,9439
+neuer Asphalt	RW2; 14264,9439 14175,9545
+Asphalt, relativ breit	RW2; 14175,9545 14157,9565 14095,9624
 # 
 	RW1;RW1 13535,10184 13579,10146 13711,10022 13782,9954 13795,9941
 asphaltiert	RW1; -7309,-1387 -7415,-1470 -7821,-1890
@@ -2602,7 +2602,7 @@ neu asphaltiert	RW1; 17527,7812 17611,7690 17681,7589 17769,7465
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25986.pdf (bleibt es bei einem Radfahrstreifen? Fertigstellung offen)
 #: by: https://www.entwicklungsstadt.de/dauersperrung-richtung-ostkreuz-warum-hier-seit-2018-nichts-passiert/
 #: XXX bei vmz/rbb fälschlicherweise nicht mehr gelistet
-#: last_checked: 2026-12-06 (mapillary) vvv
+#: last_checked: 2026-12-12 vvv
 #: check_frequency: 60d vvv
 #: next_check: 2027-12-31 (infravelo) vvv
 recht welliger Asphalt	RW1; 18010,7137 17847,7356 17769,7465
@@ -2621,14 +2621,14 @@ neu asphaltiert	RW1; 17769,7465 17681,7589
 Verbundsteinpflaster	RW1; 17769,7465 17847,7356 18010,7137
 # REMOVED (bestätigt) --- #: XXX Benutzungspflicht wird aufgehoben --- #: by: http://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=4770 --- #: by: http://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/bezirksverordnetenversammlung/online/___tmp/tmp/45081036541309630/541309630/00099460/60-Anlagen/04/B0670SB.pdf
 	RW1;RW1 17990,7115 17934,7029
-alter Asphalt, kein Unterstreifen gegen parkende Autos	RW1; 18010,7137 18225,7004 18404,6946 18492,6893 18771,6699 18948,6578 19245,6379 19276,6359 19405,6276 19578,6165 19594,6155 19759,6049 19957,5941
+alter Asphalt, kein Unterstreifen gegen parkende Autos	RW1; 18010,7137 18055,7109 18225,7004 18404,6946 18492,6893 18771,6699 18948,6578 19245,6379 19276,6359 19405,6276 19578,6165 19594,6155 19759,6049 19957,5941
 #: by: http://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=5430
 #: by: http://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/bezirksverordnetenversammlung/online/___tmp/tmp/45081036305920032/305920032/00115953/53-Anlagen/04/B1328SB.pdf
 #: by: osm ("lane" Richtung Westen)
 #: confirmed_by: srt
 	RW3; 19957,5941 19759,6049 19594,6155 19578,6165 19405,6276 19276,6359 19245,6379 18948,6578 18771,6699 18492,6893 18404,6946 18225,7004
-#: note: Radspur wird auf der Nebenfahrbahn geführt
-die letzten 50 Meter sind benutzungspflichtiger Radweg	RW4; 18225,7004 18010,7137
+Radspur wird auf der Nebenfahrbahn geführt	RW4; 18225,7004 18055,7109
+Verbundsteinpflaster	RW2; 18055,7109 18010,7137
 #: historical_note: früher: Asphalt mit einigen Brüchen
 neuer Asphalt	RW1; 9321,8607 9364,8640 9395,8726
 	RW3;RW3 13821,9340 13849,9310
@@ -2823,8 +2823,8 @@ Verbundsteinpflaster	RW2; 4324,8899 4327,8991 4325,9082 4325,9159 4339,9224 4377
 #: note: Busspur ist nicht für Radfahrer freigegeben
 asphaltiert	RW1; 13795,9941 13860,9861
 #: historical_note: früher (bis 2025, vermutlich bis zur Eröffnung der A100): RW1;
-asphaltiert	RW2; 13860,9861 14031,9673 14089,9610
-teils asphaltiert, teils provisorisch	RW1; 14089,9610 14031,9673
+asphaltiert	RW2; 13860,9861 14031,9673 14095,9624
+teils asphaltiert, teils provisorisch	RW1; 14095,9624 14031,9673
 	RW1;RW1 15144,10905 15205,11080 15245,11162 15251,11175 15322,11335
 	RW1; 15322,11335 15356,11338
 	RW6;RW6 3117,11852 2953,11830 2728,11805 2547,11788
@@ -3434,7 +3434,7 @@ Verbundsteinpflaster	RW1; 14558,10264 14578,10321
 #: source_id: LMS-BR:327915/72 viz2021:13.46554,52.49875, (bis 11.02.2026) (bis 31.07.2026) (bis 31.10.2026) (bis 19.01.2027)
 #: historical_note: zwischenzeitlich während der Bauarbeiten 2022 - 2026: Radspur aufgehoben, teilweise Tempo 20 und Radfahrüberholverbot, RW0;
 #: historical_note: zwischenzeitlich (nach Eröffnung der A100) für einige Wochen Radfahrverbot, siehe auch temp_blockings
-#: last_checked: 2026-12-09 vvv
+#: last_checked: 2026-12-12 vvv
 #: check_frequency: 21d vvv
 #: next_check: 2027-01-29 (planb) vvv
 Radspur noch nicht wiederhergestellt	RW0; 14578,10321 14608,10409
@@ -3469,13 +3469,13 @@ Verbundsteinpflaster	RW1; 14578,10321 14558,10264
 	RW1; 14196,9749 14101,9794 13999,9842
 #: note: früher (vor 2020?) Mo-Fr 6-20 Uhr und Sa 8-14 Uhr
 Busspur ist immer gültig, Be/Entladen Mo-Fr 9-14 Uhr frei	RW5; 13892,9365 13923,9405 13981,9474 14020,9524 14060,9574
-asphaltiert, relativ breit	RW2; 14060,9574 14089,9610
+asphaltiert, relativ breit	RW2; 14060,9574 14095,9624
 # REMOVED --- #: next_check_id: AMTREPTOWERPARK-2020 --- #: source_id: viz2021:13.45767,52.49173,17.12.2024,19:21 (bis 20.01.2025) (am nächsten Tag bereits inaktiv) --- #: source_id: viz2021:13.45767,52.49173,28.03.2025,13:00 (bis 10.04.2025)
 #: historical_note: früher, zwischenzeitlicher Eintrag bis Mitte Mai 2025: provisorischer Radweg auf dem Hochbord, endet einige Meter vor der Ampel Beermannstr., Baken vor der Abfahrt, RW2;
 #: historical_note: ganz früher sowie bis Mitte Juni 2025: Radwegauffahrt existiert, aber dahinter gibt es keine Markierungen mehr, RW0;
 #: historical_note: bis Ende November 2027 wieder: provisorischer Radweg auf dem Hochbord, endet einige Meter vor der Ampel Beermannstr., Baken vor der Abfahrt, RW2;
 # REMOVED --- #: last_checked: 2025-11-27
-Radwegauffahrt existiert, aber dahinter gibt es keine Markierungen mehr	RW0; 14089,9610 14060,9574 14020,9524
+Radwegauffahrt existiert, aber dahinter gibt es keine Markierungen mehr	RW0; 14095,9624 14060,9574 14020,9524
 	RW6;RW6 15142,9931 15210,10080
 	RW6;RW6 14879,9961 14921,10047
 # 
@@ -7718,11 +7718,11 @@ Verbundsteinpflaster	RW1;RW1 17194,3343 17274,3267 17454,3096 17525,3029 17569,2
 #: by: https://api.fixmyberlin.de/api/projects/439
 #: by: https://www.berliner-woche.de/bezirk-lichtenberg/c-verkehr/bezirk-investiert-in-markierungen-sanierung-und-geschuetzte-fahrstreifen_a326888 (Bauarbeiten ab Mitte 2022)
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/pressemitteilungen/2022/pressemitteilung.1210277.php (Erwähnung)
-#: by: https://www.berlin.de/ba-lichtenberg/aktuelles/buergerbeteiligung/praesentation-zur-sitzung-vom-09-05-2022.pdf
+#: by: https://www.berlin.de/ba-lichtenberg/aktuelles/buergerbeteiligung/praesentation-zur-sitzung-vom-09-05-2022.pdf (keine Finanzierung des nördlichen Abschnitts möglich)
 #: source_id: viz2021:13.504732,52.563446,11.07.2023,07:00 (Erneuerung Radweg, bis 12.09.2023) (bis 20.09.2023) (inaktiv)
 #: XXX Asphaltierung des Radwegs --- wird auch dieser Abschnitt asphaltiert? (noch keine Bauarbeiten) vvv
 #: last_checked: 2026-06-21 vvv
-#: check_frequency: 120d vvv
+#: check_frequency: 180d vvv
 # REMOVED --- #: next_check: 2023-12-31 vvv
 Beton, teilweise Verbundsteinpflaster, an Einmündungen als Radspur geführt	RW2; 16718,18204 16861,18009 16905,17949 16945,17900 16981,17855
 # REMOVED --- #: next_check ^^^
@@ -9315,6 +9315,7 @@ geschützter Radstreifen	RW4; 8430,10710 8527,10621 8644,10408 8661,10377 8724,10
 #: by: https://www.tagesspiegel.de/berlin/rein-politisch-motiviert-deutsche-umwelthilfe-hat-interne-akten-zum-radweg-an-der-kantstrasse-erstritten-16139475.html
 #: by: https://www.tagesspiegel.de/berlin/radweg-streit-in-der-berliner-kantstrasse-aktivisten-ubermalen-lieferzonen-markierungen-16191706.html
 #: by: https://www.entwicklungsstadt.de/radweg-in-charlottenburg-soll-verschwinden-duh-zieht-erneut-vor-gericht/
+#: by: https://www.tagesspiegel.de/berlin/bezirke/charlottenburg-wilmersdorf/linksbundnis-will-plan-der-berliner-verkehrssenatorin-durchkreuzen-kantstrassen-radwege-sollen-bleiben--doch-jetzt-verblassen-sie-von-selbst-16385272.html
 #: source_id: LMS-BR:379465/72 viz2021:13.30931,52.50658,11.08.2025,07:00 viz2021:13.30931,52.50658, (Bauarbeiten Höhe Krumme Str., bis 28.11.2025) (inaktiv)
 #: source_id: planb2026:13.31467663,52.50621667,01.10.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 06.11.2026) (inaktiv)
 #: note: mittlerweile hat die Disziplin nachgelassen und es wird teilweise auf der Radspur geparkt, gesehen Richtung Westen Höhe Uhlandstr. am 2024-11-28
@@ -9322,7 +9323,7 @@ geschützter Radstreifen	RW4; 8430,10710 8527,10621 8644,10408 8661,10377 8724,10
 #: note: zwischen Uhlandstr. und Savignyplatz vermutlich nur temporär (Bauarbeiten) Busspur, Radfahrer frei
 #: note: im Bereich Savignyplatz Bauarbeiten, Richtung Osten möglicherweise keine Radspur
 #: note: zwischen Krumme Str. und Wilmersdorfer Str. Richtung Westen praktisch keine Radspur mehr
-#: last_checked: 2026-10-06 vvv
+#: last_checked: 2026-12-12 (Tsp) vvv
 #: check_frequency: 60d vvv
 # REMOVED --- #: next_check: 2026-09-01 (Tsp+entwicklungsstadt: Rückbau?) vvv
 #: note: Kantstr., Richtung Osten
