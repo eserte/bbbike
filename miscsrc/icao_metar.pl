@@ -23,7 +23,7 @@ use LWP::UserAgent;
 use Time::Local qw(timegm);
 
 #my $metar_url = "http://weather.noaa.gov/cgi-bin/mgetmetar.pl?cccc=";
-my $metar_url_cb = sub { "http://tgftp.nws.noaa.gov/data/observations/metar/stations/$_[0].TXT" };
+my $metar_url_cb = sub { "https://tgftp.nws.noaa.gov/data/observations/metar/stations/$_[0].TXT" };
 
 sub usage () {
     die <<EOF;
