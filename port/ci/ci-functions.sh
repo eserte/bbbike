@@ -650,6 +650,7 @@ start_webserver() {
 	    # see also bbbike-starman.service unit which is defining the same
 	    export BBBIKE_URL_LAYOUT=cgi-bin
 	fi
+	# This is default anyway
 	export BBBIKE_USE_NEW_DATA_DOWNLOAD=1
 	${maybe_sudo}$(which plackup) --server=Starman --user=$(id -u) --group=$(id -g) --env=test --listen=0.0.0.0:$starman_port cgi/bbbike.psgi &
     fi

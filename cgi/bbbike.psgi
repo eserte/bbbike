@@ -26,7 +26,7 @@ use lib $root;
 use BBBikeDataDownloadCompatPlack ();
 
 use constant USE_FORK_NOEXEC => $ENV{USE_FORK_NOEXEC};
-use constant USE_NEW_DATA_DOWNLOAD => $ENV{BBBIKE_USE_NEW_DATA_DOWNLOAD};
+use constant USE_NEW_DATA_DOWNLOAD => (defined $ENV{BBBIKE_USE_NEW_DATA_DOWNLOAD} ? $ENV{BBBIKE_USE_NEW_DATA_DOWNLOAD} : 1);
 use constant USE_CGI_BIN_LAYOUT => ($ENV{BBBIKE_URL_LAYOUT}||'') eq 'cgi-bin';
 BEGIN {
     if (USE_FORK_NOEXEC) {
