@@ -7,9 +7,14 @@
 # This package is free software; you can redistribute it and/or
 # modify it under the same terms as Perl itself.
 #
-# Mail: slaven@rezic.de
-# WWW:  http://www.rezic.de/eserte/
+# WWW:  https://github.com/eserte/bbbike
 #
+
+# This is a weaker alternative to cgi/bbbike-data-download.psgi: it
+# can handle only
+# * NH -> N rewrital
+# * pseudo deliver non-existent files (e.g. label)
+# It does NOT handle old-bbbike-data directories.
 
 package BBBikeDataDownloadCompatPlack;
 
