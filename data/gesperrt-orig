@@ -4226,7 +4226,7 @@ Landsberger Allee [Nebenfahrbahn]: wegen Tiefbauarbeiten gesperrt	2::inwork 1752
 #: source_id: planb2026:13.4389493,52.51163164,20.04.2026,06:00 ("Fahrstreifen-Verschwenkung", bis 31.03.2028)
 #: source_id: planb2026:13.4421069,52.5107065,24.08.2026,10:30 ("Fahrbahneinengung", bis 30.09.2026) (inaktiv)
 #: note: Manchmal kann es zu Sperrung der Fahrbahn kommen, wie z.B. am 2024-05-07 im nördlichen Strang, vermutlich für eine Kranaufstellung.
-#: last_checked: 2026-12-05 vvv
+#: last_checked: 2026-12-14 vvv
 #: check_frequency: 60d vvv
 #: next_check: 2028-03-31 (entwicklungsstadt, planb) vvv
 #: osm_watch: way id="1054783030" version="11"
@@ -4357,7 +4357,7 @@ Görlitzer Brücken: Sperrung	2::inwork 13940,9376 13476,9720 13282,9828 13207,986
 #: osm_watch: way id="345088393" version="7"
 #: osm_watch: way id="125513277" version="8"
 #: XXX laut osm note wieder offen -> bestätigt, allerdings stehen die Bauzäune noch da und könnten wieder für eine Sperrung sorgen
-#: last_checked: 2026-12-08
+#: last_checked: 2026-12-14
 # REMOVED --- #: check_frequency: 120d
 #: check_frequency: 30d
 # REMOVED --- #: next_check: 2026-05-01 (Tsp: Neubau der Brücke ab Mai 2025)
@@ -4395,7 +4395,7 @@ Knoten am ehemaligen Flughafen Tegel: Sperrung	2::inwork 2880,15884 2828,15903
 #: osm_watch: way id="182614432" version="30"
 #: last_checked: 2026-12-02 vvv
 #: check_frequency: 30d vvv
-#: next_check: 2026-12-15 (SenUVK-Seite) vvv
+#: next_check: 2026-12-18 (SenUVK-Seite) vvv
 #: note: eine Überquerung etwa 80m weiter nördlich ist möglich
 Petersburger Str.: Überquerung in Höhe Straßmannstr. nicht möglich	3nocross::inwork 13481,13128 13530,13014 13579,12904
 # REMOVED --- Petersburger Str.: Überquerung in Höhe Kochhannstr. nicht möglich	3nocross::inwork 13481,13128 13434,13234 13383,13349
@@ -4984,15 +4984,16 @@ An der Streuobstwiese: kann noch durch Bauzäune abgesperrt sein	2::inwork 12628,
 # REMOVED (bis zum Knick offen) --- #: next_check_id: MARIENUFER-2023 --- #: osm_watch: way id="1272560911" version="2" --- #: last_checked: 2025-07-19 --- #: check_frequency: 90d --- #: next_check: 2026-12-31 (entwicklungsstadt) --- # REMOVED (hier nicht mehr) --- An der Villa Bolle: Hochbauarbeiten, gesperrt	2::inwork 22668,3125 --- An der Villa Bolle: Hochbauarbeiten, gesperrt	2::inwork 22470,3109
 # 
 #: next_check_id: MARIENUFER-2023
-#: last_checked: 2026-06-17 vvv
-#: check_frequency: 120d vvv
-#: next_check: 2026-12-31 (entwicklungsstadt) vvv
+#: by: https://www.deutsches-architekturforum.de/thread/10487-projektthread-treptow-k%C3%B6penick/?postID=808825#post808825
+#: last_checked: 2026-12-14 (daf) vvv
+#: check_frequency: 180d vvv
+# REMOVED --- #: next_check: 2026-12-31 (entwicklungsstadt) vvv
 #: osm_watch: way id="1069273104" version="7"
 Helmut-Rupprecht-Str.: noch gesperrt	2::inwork 22470,3109 22476,3035 22485,2937
 #: osm_watch: way id="1069273103" version="19"
 #: osm_watch: node id="11816929582" version="3"
 Jeanne-Baret-Str.: noch gesperrt	2::inwork 22485,2937 22737,2956
-#: next_check ^^^
+# REMOVED --- #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
 # 
@@ -5541,7 +5542,7 @@ Gleisdreieckpark: Querverbindung unter Hochbahnviadukt wegen Bauarbeiten gesperr
 #: by: https://www.entwicklungsstadt.de/molkenmarkt-in-berlin-bauplaene-millionenbudget-und-zeitplan-bis-2034/
 #: by: https://www.entwicklungsstadt.de/molkenmarkt-in-berlin-534-mio-euro-fuer-planung-und-noch-keine-einzige-wohnung/
 #: XXX evtl. wird hier wieder ein Gehweg entstehen, aber ohne Überquerungsmöglichkeit an der künftigen Straße "Molkenmarkt"; im B-Plan 1-14-1 weiterhin als "Fußgängerbereich" enthalten
-#: last_checked: 2026-12-08
+#: last_checked: 2026-12-14
 #: check_frequency: 180d
 # REMOVED --- #: check_frequency: 90d
 (Molkenmarkt - Parochialstr.): wegen Bauarbeiten komplett eingezäunt und gesperrt	2::inwork 10746,12364 10831,12371
@@ -5550,7 +5551,7 @@ Gleisdreieckpark: Querverbindung unter Hochbahnviadukt wegen Bauarbeiten gesperr
 # 
 #: next_check_id: MOLKENMARKT-2021
 # REMOVED (wird nicht mehr aktualisiert) --- #: also_indoor: webcam https://molkenmarkt02.hi-res-cam.com/
-#: last_checked: 2026-12-08
+#: last_checked: 2026-12-14
 #: check_frequency: 60d
 Jüdenstr.: zwischen Grunerstr. und Parochialstr. komplett gesperrt	2::inwork 10783,12502 10807,12451 10831,12371
 # 

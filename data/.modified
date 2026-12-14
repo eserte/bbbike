@@ -1,7 +1,7 @@
 data/Berlin.coords.data	1792087625	14e4880b92f77da5c7f87766239941cc
 data/Potsdam.coords.data	1788354560	2763f3033bb7d277bce096ea30532de9
 data/README	1341866559	0d18a9ac732d73b610254babca3bd203
-data/ampeln	1797079310	9056664fb402d5eabd5b5311d29bcaa6
+data/ampeln	1797272368	40f68d8f349f5042883fc308a2819b5f
 data/ampelschaltung	1797079370	6b7b22f775fad2f22beb999fd9b493f6
 data/berlin	1763491260	c82e2b5c21a829db362f31a9906619b1
 data/berlin_ortsteile	1783528122	fd4853fa9198a16ed1e4ff11e68b9aa7
@@ -22,7 +22,7 @@ data/faehren	1786544463	7e22c246fcc2f7bd9d23c4cbc5bac717
 data/flaechen	1797079310	76fb436970e3a8ee26fbbc1e9412f03e
 data/fragezeichen	1797010728	943040051e1c2a1eadca8819af5c9e12
 data/gesperrt	1797079286	af3f6a2aa260ed2effd0932b888e300c
-data/gesperrt_car	1797079316	f86d4b838c2be80037b5952acd5d6d2c
+data/gesperrt_car	1797279119	f86d4b838c2be80037b5952acd5d6d2c
 data/gesperrt_r	1350413901	d41d8cd98f00b204e9800998ecf8427e
 data/gesperrt_s	1350154942	d41d8cd98f00b204e9800998ecf8427e
 data/gesperrt_u	1350150812	d41d8cd98f00b204e9800998ecf8427e
@@ -30,7 +30,7 @@ data/green	1797079315	3e9999fa7e5ebf310d47139ec722f53a
 data/grenzuebergaenge	1528048543	e864e5c4dc30457e632c3f36fde9976b
 data/handicap_directed	1797077461	924c3703d90503d1be7e0cd2c24ccb09
 data/handicap_l	1794600580	1540a6fb73fd8a5395d7fc0456ac1277
-data/handicap_s	1797079314	76d1d6a0fbb3c60ee948b11a3d29ec01
+data/handicap_s	1797275827	9a9ed62c1c0240ffbc28c431e1011cdf
 data/hoehe	1796365914	f9e0c86c9710575cbd1a8af9bce3c2f6
 data/housenumbers	1497194760	f568e4d24443b3e94aa6c7161eccf880
 data/inaccessible_landstrassen	1796839515	8e174d347f18b94855ac9de2284fb7ab
@@ -103,7 +103,7 @@ data/sehenswuerdigkeit_img/wasserturm_ostkreuz.gif	1341866559	1b50d237d87b079b18
 data/sehenswuerdigkeit_img/wasserturm_ostkreuz.png	1341866559	f6386130b31f227bc9a5bf497ac59c9d
 data/strassen	1797162036	eebc90dbd33145085466997d916ecc25
 data/strassen_bab	1797079309	565eff0faeb7f785c6b49728d0567192
-data/temp_blockings/bbbike-temp-blockings-optimized.pl	1797191787	c05a5752d6a73bee33c42e8adedaaaed
+data/temp_blockings/bbbike-temp-blockings-optimized.pl	1797279222	b37341b408f21fcc0b1959e3ea597c30
 data/ubahn	1728493047	efb2a5a7e9752f49e31dad91b7497917
 data/ubahnhof	1756274061	e2f3ff1fafba29799d70ab980c19d46a
 data/ubahnhof_bg	1792386158	4f27f206134d3aeead17a0e0190e27d5
