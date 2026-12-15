@@ -1294,7 +1294,7 @@ Paul-Junius-Str.: Kopfsteinpflaster	Q2 15098,12849 15096,12974
 #: XXX laut osm-Note passiert die Asphaltierung (+ Ausweisung als Fahrradstraße) bis Mai 2025
 #: XXX außerdem: Einrichtung einer Fahrradstraße zwischen Frankfurter Allee und Revaler Str.
 #: historical_note: bis 2025 noch mit Q2 kategorisiert, ist aber schlechter geworden (Q2-)
-#: last_checked: 2026-11-28
+#: last_checked: 2026-12-15
 #: check_frequency: 60d
 #: next_check: 2027-02-28 (planb)
 Gärtnerstr. (Friedrichshain): Kopfsteinpflaster	Q2- 14211,11552 14247,11681 14272,11775 14306,11889
@@ -12636,7 +12636,7 @@ Am Cleantech Business Park: Asphalt	Q0 19428,16692 19459,16767 19449,16797 19408
 #: source_id[inactive]: bvg2024:240#HIM_FREETEXT_370275 (Umleitung ab 30.10.2026)
 #: source_id: vizapi2026:1158/2026 (Kraneinsatz 30.10.2026 bis 31.10.2026, hier: Sperrung für Kfz-Verkehr)
 #: XXX im Schatten der kleinen Baustelle an der Simon-Dach-Str. gab es Ausbesserungsarbeiten, so dass zwischen Warschauer Str. und Simon-Dach-Str. abschnittsweise neuer Asphalt aufgetragen wurden, im restlichen Abschnitt bis zur Gärtnerstr. sind die Schadstellen nur markiert
-#: last_checked: 2026-12-08
+#: last_checked: 2026-12-15
 #: check_frequency: 45d
 # REMOVED --- #: next_check: 2026-10-30 (planb + BVG: wird es auch für den Radverkehr eine Sperrung geben?)
 Grünberger Str.: etwas loser Asphalt	Q0-; 13352,12003 13515,11969 13696,11920 14006,11843 14127,11811 14272,11775
@@ -25030,7 +25030,7 @@ Dihlmannstr.: neu asphaltierter Radweg	Q0; 651,15091 755,15123 851,15155 971,151
 #: by: https://www.tagesspiegel.de/berlin/bezirke/fahrrad-baustellen-in-berlin-spandau-wir-bauen-einen-radweg-aus-cashewkernen-13011658.html (irgendwann 2025)
 #: by: https://bvv-spandau.berlin.de/pi-r/vo020_r.asp?VOLFDNR=13329 (Baubeginn Herbst 2026)
 #: by: https://www.berlin.de/ba-spandau/aktuelles/pressemitteilungen/2026/pressemitteilung.1744699.php (abgeschlossen)
-#: by: https://www.infravelo.de/projekt/dihlmannstrasse/ (in Bau, evtl. die Renaturierung?) (3. Quartal 2026 - 4. Quartal 2027)
+#: by: https://www.infravelo.de/projekt/dihlmannstrasse/ (in Bau, evtl. die Renaturierung?) (3. Quartal 2026 - 4. Quartal 2027) (3. Quartal 2026 - 4. Quartal 2026) (abgeschlossen)
 #: XXX möglicherweise Sanierung (Asphaltierung?)
 #: osm_watch: note 5653394 1
 #: osm_watch: way id="127725309" version="5"
@@ -32537,6 +32537,7 @@ Gehrenseestr.: guter Asphalt	Q0 18487,16741 18324,16625
 #: by: https://be.beteiligung.diplanung.de/file/11-157-detlevstrasse/b2910af3-b463-4139-94c1-af192bf48209 (verkehrsberuhigter Bereich in der Detlevstr. zwischen Oswaldstr. und Bennostr.)
 #: by: https://www.entwicklungsstadt.de/gehrenseestrasse-in-lichtenberg-ehemaliges-betonwerk-wird-zum-neuen-logistikstandort/
 #: by: https://www.entwicklungsstadt.de/hohenschoenhausen-400-wohnungen-im-wald-an-der-detlevstrasse-geplant/ (Bauzeit: Oktober 2027 - Oktober 2029)
+#: by: https://www.entwicklungsstadt.de/detlevstrasse-in-alt-hohenschoenhausen-so-sehen-die-plaene-fuer-400-wohnungen-aus/
 #: last_checked: 2026-09-06 vvv
 # REMOVED --- #: check_frequency: 360d vvv
 #: next_check: 2027-10-31 (Baustart (entwicklungsstadt)) vvv
@@ -32932,7 +32933,7 @@ Kölpiner Str.: Beton	Q1 22069,18401 22114,18244 22213,18193
 Döllner Str.: fester Sandweg mit Löchern	Q2 22313,18595 22071,18593
 #: corrected_by: osm, srt (Beton, Q0- -> ... (ab Frühjahr 2022))
 (Radweg an der Straßenbahn): Asphalt	Q0+ 21871,18244 21843,18198 21804,18125 21726,17974 21698,17920 21639,17803 21576,17678 21559,17617 21555,17546 21539,17442
-#: by: https://www.infravelo.de/projekt/verbindung-zwischen-mehrower-allee-und-wuhletalstrasse/ (4. Quartal 2025 - 3. Quartal 2026) (4. Quartal 2025 - 4. Quartal 2026)
+#: by: https://www.infravelo.de/projekt/verbindung-zwischen-mehrower-allee-und-wuhletalstrasse/ (4. Quartal 2025 - 3. Quartal 2026) (4. Quartal 2025 - 4. Quartal 2026) (abgeschlossen)
 #: by: https://www.berlin.de/ba-marzahn-hellersdorf/_assets/tiefbau-und-landschaftsplanungsamt/fahr-rat/protokoll-des-fahrrat_2025-10-09_1.pdf (Erwähnung eines Zweirichtungsradwegs parallel zur Tram (Linien 165, M8, M17) --- allerdings gibt es so eine Kombination gar nicht?! Könnte vielleicht auch die Strecke nach Ahrensfelde entlang der M8 sein. Realisierung 2026)
 #: by: https://marzahn-hellersdorf.com/radverkehr-in-marzahn-hellersdorf-stellen-unbesetzt-fahrradstrassen-kaum-vorhanden/ (aktuell in Bau?)
 #: by: https://www.berlin.de/ba-marzahn-hellersdorf/_assets/tiefbau-und-landschaftsplanungsamt/fahr-rat/protokoll-des-fahrrat_2026-02-25.pdf (Abschluss in den Sommerferien?)
@@ -32944,9 +32945,10 @@ Döllner Str.: fester Sandweg mit Löchern	Q2 22313,18595 22071,18593
 #: osm_watch: way id="600785151" version="5"
 #: osm_watch: way id="673529517" version="7"
 #: XXX: wird asphaltiert und auf 4m verbreitert; während der Bauarbeiten kann man die parallele Wohngebietsstraße benutzen
+#: add_fragezeichen: Wurden die Arbeiten am Radweg abgeschlossen? Ist der Weg nun asphaltiert?
 #: last_checked: 2026-08-05
 #: check_frequency: 120d
-#: next_check: 2026-12-31 (infravelo)
+#: next_check: 2026-12-15 (infravelo: abgeschlossen)
 (Radweg an der Straßenbahn): Beton	Q0- 21539,17442 21510,17329 21484,17205 21484,17189 21470,17117 21453,17041 21441,16973 21417,16896
 # REMOVED (anscheinend realisiert) --- #: corrected_by: srt (was Q3) --- #: XXX: wird der Radweg hier verbessert? --- #: by: http://www.berlin.de/ba-marzahn-hellersdorf/bvv-online/vo020.asp?VOLFDNR=4797&options=4
 (Radweg an der Straßenbahn): asphaltiert	Q0 21417,16896 21377,16822 21323,16716 21321,16696 21283,16619 21254,16567 21235,16531 21210,16481 21192,16466 21179,16455 21067,16327 21036,16286 21035,16280 21000,16238

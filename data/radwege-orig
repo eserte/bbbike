@@ -1858,14 +1858,14 @@ Verbundsteinpflaster, Bord	RW2; 5255,14757 5043,14671
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=11651 (Anfrage)
 #: by: https://www.entwicklungsstadt.de/strassenumbau-xxl-in-friedrichshain-so-sieht-es-aktuell-an-der-petersburger-strasse-aus/
 #: source_id: viz2021:13.450139,52.522818,16.09.2024,08:00 (bis 30.09.2027) (inaktiv)
-#: source_id: LMS-BR:346568/72 viz2021:13.447594,52.526157, viz2021:13.447594,52.526157,16.09.2024,08:00 (bis 30.09.2027) (bis 31.12.2025) (bis 01.06.2026) (bis 23.12.2027)
+#: source_id: LMS-BR:346568/72 viz2021:13.447594,52.526157, viz2021:13.447594,52.526157,16.09.2024,08:00 (bis 30.09.2027) (bis 31.12.2025) (bis 01.06.2026) (bis 23.12.2027) (bis 31.03.2027)
 #: historical_note: war als Popup-Radweg abschnittsweise mit Baken abgesichert
 #: osm_watch: way id="1133993735" version="9"
 #: osm_watch: way id="203884042" version="28"
 #: last_checked: 2026-12-02 vvv
 #: check_frequency: 30d vvv
 # REMOVED --- #: check_frequency: 120d
-#: next_check: 2027-12-23 (VIZ-Verkehrsmeldung) vvv
+#: next_check: 2027-03-31 (VIZ-Verkehrsmeldung) vvv
 provisorische Radspur	RW4; 13330,13468 13375,13367 13383,13349 13434,13234
 alter Asphalt, schmal	RW1; 13434,13234 13481,13128 13530,13014 13579,12904 13622,12806 13685,12664 13695,12643
 #: next_check ^^^
@@ -1886,7 +1886,7 @@ alter Asphalt, schmal	RW1; 13434,13234 13481,13128 13530,13014 13579,12904 13622
 #: last_checked: 2026-12-02 vvv
 #: check_frequency: 30d vvv
 # REMOVED --- #: check_frequency: 120d
-#: next_check: 2027-12-23 (VIZ-Verkehrsmeldung) vvv
+#: next_check: 2027-03-31 (VIZ-Verkehrsmeldung) vvv
 provisorische Radwegführung	RW2; 13695,12643 13685,12664
 provisorische Radspur	RW4; 13685,12664 13622,12806 13579,12904 13530,13014 13481,13128
 #: historical_note: bis etwa Oktober 2026 wurde der Radverkehr über eine provisorische Radspur auf der westlichen Fahrbahn geführt
@@ -4958,11 +4958,12 @@ Verbundsteinpflaster	RW2; -4647,12269 -4903,12055
 #: by: https://www.tagesspiegel.de/berlin/bezirke/spandau/mit-dem-fahrrad-durch-berlin-spandau-auf-diesen-sechs-strecken-werden-neue-radwege-geplant-15697183.html
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26599.pdf (Erwähnung, Länge 160m, Strecke ist aber 203m lang)
 #: by: https://www.tagesspiegel.de/berlin/bezirke/spandau/besserer-radverkehr-am-stadtrand-neue-angebote-neue-strecken-neue-ideen--das-fahrrad-update-fur-spandau-16105167.html
-#: by: https://www.infravelo.de/projekt/wilhelmstrasse/ (3. Quartal 2026 - 4. Quartal 2026)
+#: by: https://www.infravelo.de/projekt/wilhelmstrasse/ (3. Quartal 2026 - 4. Quartal 2026) (abgeschlossen)
 #: XXX Gehwegplatten sollen durch Asphalt ersetzt werden, Verbreiterung auf 2,5m
+#: add_fragezeichen: Wurde der Radweg zwischen Wilhelmstraße und Melanchthonplatz asphaltiert?
 #: last_checked: 2026-09-02
 #: check_frequency: 120d
-#: next_check: 2026-12-31 (infravelo)
+#: next_check: 2026-12-15 (infravelo:  abgeschlossen)
 # REMOVED --- #: next_check: 2027-12-31 (pardok)
 	RW1; -4351,12460 -4304,12562 -4239,12626
 	RW1; -4239,12626 -4180,12690 -4119,12763 -4063,12842 -4008,12916 -3967,12976 -3923,13060
@@ -7406,9 +7407,11 @@ Verbundsteinpflaster	RW1;RW1 20625,275 20656,164 20668,121 20684,105
 #: by: https://www.entwicklungsstadt.de/von-der-us-botschaft-zum-bundestagsbuero-ein-haus-im-wandel-in-der-neustaedtischen-kirchstrasse/
 #: by: https://www.entwicklungsstadt.de/bundestagsbueros-in-mitte-historische-fassade-nach-sanierung-wieder-sichtbar/
 #: source_id: viz2021:13.385484,52.518162,12.08.2024,07:00 (Leitungsarbeiten, Sperrung für Kfz-Verkehr, bis 23.08.2024) (inaktiv)
+#: source_id: planb2026:13.38582143,52.51678137,04.05.2026, ("Sicherung gemäß Vz.-plan", bis 23.03.2027)
 #: last_checked: 2026-12-05 vvv
 #: check_frequency: 90d vvv
-#: next_check: 2027-12-31 (entwicklungsstadt) vvv
+#: next_check: 2027-03-23 (planb) vvv
+# REMOVED --- #: next_check: 2027-12-31 (entwicklungsstadt) vvv
 #: XXX früher RW3, zurzeit ein Abschnitt wegen Bauarbeiten aufgehoben (teilweise steht die Baustelleneinrichtung auf der ehem. Radspur)
 	RW0; 9131,12438 9121,12514
 #: XXX früher RW3, zurzeit durch Gelbmarkierung (Kreuze) ungültig gemacht
@@ -8641,7 +8644,7 @@ Verbundsteinpflaster	RW1;RW1 3909,19002 3810,19133 3546,19477
 #: source_id: adac:334221108 (bis 30.06.2026) (!) (neue ID -> inaktiv)
 #: source_id: LMS-BR:372746/72 viz2021:13.49387,52.43233, (Sperrung Seidelbastweg, bis 30.06.2026) (inaktiv)
 #: source_id: viz2021:13.49537,52.43164, (Ampelanlage außer Betrieb, kein Endedatum) (inaktiv)
-#: source_id: LMS-BR:362451/72 viz2021:13.485714,52.424228, (bis 12.05.2026) (bis 31.12.2026)
+#: source_id: LMS-BR:362451/72 viz2021:13.485714,52.424228, vizapi2026b:traffxobjekte.431619 (bis 12.05.2026) (bis 31.12.2026) (laut vizapi2026b bis 01.11.2027)
 #: source_id: LMS-BR:376771/72 viz2021:13.48561,52.42415, (bis 30.06.2026) (bis 28.08.2026) (bis 30.09.2026) (bis 31.12.2026)
 #: by[nocache]: https://x.com/VIZ_Berlin/status/1892218755624718652 (nur Kfz-Verkehr erwähnt)
 #: by: https://viz.berlin.de/aktuelle-meldungen/stubenrauchstrasse-in-rudow-nach-rohrbruch-gesperrt/ ("mehrere Monate", auf dem Bild scheint die Absperrung über die gesamte Fahrbahnbreite zu gehen, etwa 90m vor der Kanalstraße)
@@ -8655,7 +8658,7 @@ Verbundsteinpflaster	RW1;RW1 3909,19002 3810,19133 3546,19477
 #: XXX Bauarbeiten der Wasserbetriebe, provisorische Verkehrsführung, laut Baustellenschild bis Oktober 2026 vvv
 #: last_checked: 2026-11-12 (mapillary) vvv
 #: check_frequency: 90d vvv
-#: next_check: 2026-12-31 (VIZ-Verkehrsmeldung) vvv
+#: next_check: 2027-11-01 (VIZ-Verkehrsmeldung) vvv
 #: note: Stubenrauchstr. Richtung Nordosten
 provisorische Radspur	RW4; 16135,2135 16182,2200
 Fahrbahn Richtung NO nur für Radfahrer und Anliegerverkehr	RW10; 16182,2200 16242,2279 16306,2364 16382,2464 16461,2569 16475,2586 16547,2680 16573,2715 16635,2796 16677,2856 16703,2888

@@ -898,6 +898,8 @@ Harzburger Str. (Pankow), Klaustaler Str...	1s:q4 11442,18736 11419,18801 11463,
 # REMOVED (hier nicht) --- Faucherweg	1 -1299,14797 -1282,14789 -1251,14772 -1207,14781
 Faucherweg	1 -1207,14781 -1145,14819 -898,14894
 Römerweg	1s:q3 19236,9710 19450,9728 19459,9842
+#: next_check_id: MICHAELKIRCHPLATZ-2026
+#: XXX Einbahnstraßenregelung für den Radverkehr nach der Umgestaltung überprüfen
 Michaelkirchplatz	1 11451,11378 11458,11394 11491,11396 11514,11372 11507,11355
 #: by: Ulrike Orlowski vvv
 Berenhorststr.	1 4816,17712 4862,17934
@@ -4645,7 +4647,7 @@ Marx-Engels-Forum: Umbauarbeiten, Sperrungen	2::inwork 10409,12597 10438,12671 1
 # 
 #: next_check_id: STUBENRAUCH-2025
 #: last_checked: 2026-11-04 vvv
-#: next_check: 2026-12-31 (VIZ-Verkehrsmeldung) vvv
+#: next_check: 2027-11-01 (VIZ-Verkehrsmeldung) vvv
 Stubenrauchstr./Windenweg: Überfahrt bauzeitlich gesperrt (mit Barriere)	3nocross 16242,2279 16306,2364 16382,2464
 #: historical_note: am Anfang kurze unechte Einbahnstraße und Einfahrt verboten
 Glockenblumenweg: Einbahnstraße	1s:q2:inwork 16461,2569 16260,2717
@@ -4823,6 +4825,7 @@ Frank-Schweitzer-Str.: unterhalb des Marzahner Knotens gesperrt	2::inwork 19414,
 #: by: https://entwicklungsstadt.de/marinehaus-berlin-mitte-sanierung-hat-begonnen/ (Hauptbaumaßnahmen bis 2027)
 #: by: https://www.stadtmuseum.de/museum/marinehaus
 #: by: https://www.entwicklungsstadt.de/marinehaus-in-mitte-aus-einem-lost-place-wird-ein-neues-kulturzentrum/ (geplante bauliche Fertigstellung: Juli 2028)
+#: by: https://www.entwicklungsstadt.de/maerkisches-museum-im-umbau-was-sich-fuer-besucher-kuenftig-aendern-soll/
 #: historical_note: früher: Bauarbeiten, Einbahnstraßenregelung, q3::inwork;
 #: osm_watch: note 4211143 4
 #: osm_watch: way id="4612427" version="23"

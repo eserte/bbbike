@@ -708,7 +708,6 @@ Technologiepark KW - Funkerberg: Qualität der Verbindung?	? 24452,-10414 24518,-
 Promenade (Jüterbog): Qualität des südlichen Abschnitts?	? -10165,-45794 -10193,-46048
 Seilerstr. (Gramzow): Qualität?	? 49787,90264 49854,90252 49851,90216 49968,90211 50031,90234
 Perugiaplatz (Potsdam): genaue Lage? Qualität?	? -13211,2566 -13205,2542 -13197,2517
-Bernhard-Lichtenberg-Str. (Ahrensfelde): Straße wird verlängert	?::inwork 22596,19767 22572,19716 22540,19649 22497,19618 22460,19595 22406,19501 22366,19467
 # added from landstrassen
 zur Fähre Liepnitzsee (Wegbeschaffenheit?)	? 17636,38832 17671,38736 17650,38659 17464,38558 17358,38415 17391,38405
 Birkenhain (Borkheide) (Fahrradstraße?)	? -25293,-19426 -26249,-20121
@@ -736,9 +735,12 @@ Schloßstr. (Einbahnstraße?)	? -14821,106013 -15004,105813 -15070,105705
 Tiergartenstr. (Einbahnstraße?)	? -15004,105813 -14862,105712 -14570,105702 -14288,105530 -14242,105542
 Friedrich-Wilhelm-Str. (Einbahnstraße?)	? -14242,105542 -14166,105632 -14061,105763 -13977,105850 -13932,106157
 Marienstr. (Einbahnstraße?)	? -14166,105632 -13960,105679
+# added from radwege
+(Wurde der Radweg zwischen Wilhelmstraße und Melanchthonplatz asphaltiert?)	? -4351,12460 -4304,12562 -4239,12626
 # added from qualitaet_s
 Tessenowstr.: Asphalt mit Schlaglöchern (Ist der Asphalt nach den Bauarbeiten besser? Wurden die Schlaglöcher beseitigt?)	? 6141,19649 6033,19611 5929,19574
 Ernst-Liesegang-Ufer: unbefestigte Baustraße (Wurde der Weg neu asphaltiert?)	? -6366,5215 -6280,5176 -6037,5371 -5932,5556 -5924,5602
+(Radweg an der Straßenbahn): Beton (Wurden die Arbeiten am Radweg abgeschlossen? Ist der Weg nun asphaltiert?)	? 21539,17442 21510,17329 21484,17205 21484,17189 21470,17117 21453,17041 21441,16973 21417,16896
 # added from qualitaet_l
 Heinersdorf: schlechtes Kopfsteinpflaster, sandiger Rand evtl. OK (ist hier mittlerweile asphaltiert?)	? 5633,-2011 5292,-2221 5132,-2299
 Werder - Golm: relativ glatter Feldweg mit einigen Schlaglöchern (welche Nummer des F-Wegs?)	? -21131,-2004 -20954,-1991 -20933,-1960 -20719,-1956 -20528,-1962
@@ -812,6 +814,7 @@ F3.4 (Havelland) (kompletter Verlauf fehlt!)	? -23341,-4967
 F3.5 (Havelland) (kompletter Verlauf fehlt!)	? -23341,-4967
 F3.6 (Havelland) (kompletter Verlauf fehlt!)	? -21112,-3787
 # added from fragezeichen
+Niederstr.: vermutete Asphaltierungsarbeiten (Wurde die Niederstraße vollständig asphaltiert?)	? 7769,19736 7857,19693
 Elsflether Weg: Zebrastreifen soll entstehen (Ist der neue Zebrastreifen fertig?)	? -4040,13593 -4011,13656 -3992,13593
 # added from bbbike-temp-blockings-optimized
 Uferweg am Teltowkanal: zwischen Königsberger Str. und Wismarer Str. Leitungsarbeiten, Sperrung geplant bis November 2026 [ab Wismarer Str. gesperrt] (Besteht die Sperrung des Uferwegs weiterhin?)	? 3698,1450 3821,1725 3980,2102
@@ -829,4 +832,5 @@ Oberseestr., Käthestr.: Bauarbeiten, Fahrbahnsperrung, Ende der Bauarbeiten unbe
 Paul-Schmidt-Str.: Bauarbeiten zwischen Arnulfstr. und Gerdsmeyerweg, Sperrung, evtl. ist auch der Radverkehr betroffen, geplant bis Ende 2027 (Gibt es hier eine Sperrung oder Einbahnstraßenregelung? Gilt diese auch für den Radverkehr?)	? 8165,5447 8059,5457 8038,5514
 Uferweg am Hohenzollernkanal: mögliche Sperrung mittels Bauzäunen im Bereich der KGA Plötzensee (wegen erheblicher Wurzelschäden), Ende der Sperrung unbekannt (Besteht die Sperrung des Uferwegs weiterhin?)	? 4284,15739 4459,15723 4664,15491 4754,15388 4777,15398
 Am Wiesenrain: offiziell Einbahnstraßenregelung vor dem S-Bhf. Hirschgarten, offen Richtung Westem, Ende der Bauarbeiten unbekannt [Am Wiesenrain: Einbahnstraßenregelung] (Besteht die Einbahnstraßenregelung in der Straße "Am Wiesenrain" noch immer?)	? 23931,5992 24122,6007
+Steffenstr.: Bauarbeiten, Fahrbahn gesperrt, Gehweg noch offen (Wurden die Bauarbeiten beendet?)	? 15536,14956 15568,14901 15580,14880
 Rönnestr.: geplante Sperrung, evtl. ist auch der Radverkehr betroffen, 28.09.2026 bis 09.02.2027 (Stand 07.11.2026: noch keine Sperrung) (Ist die Rönnestr. mittlerweile gesperrt?)	? 3041,10732 2774,10663 2698,10645 2673,10670
