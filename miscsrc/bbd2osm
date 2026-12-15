@@ -34,7 +34,7 @@ use Strassen::Strasse;
 use VectorUtil qw(get_polygon_center);
 
 use vars qw($VERSION);
-$VERSION = '1.11';
+$VERSION = '1.12';
 
 # Monkeypatch for performance reasons
 # See http://rt.cpan.org/Ticket/Display.html?id=39619
@@ -43,6 +43,8 @@ if (!defined &Tie::IxHash::SCALAR) {
 	scalar @{ $_[0]->[1] };
     };
 }
+
+use constant MAX_V_LENGTH => 1024;
 
 sub usage () {
     die <<EOF;
@@ -801,7 +803,7 @@ sub handle_fixme_like {
     my @node_ids = get_node_ids($r);
 
     my $name = $r->[Strassen::NAME] || 'FIXME';
-    _xmlify($name);
+    _xmlify_v($name);
 
     print $wayfh qq{<way id="$next_way_id" visible="true">\n};
     for my $node_id (@node_ids) {
@@ -1545,6 +1547,31 @@ sub _xmlify {
     $_[0] =~ s{"}{&#34;}g;
     $_[0] =~ s{<}{&#60;}g;
     $_[0] =~ s{>}{&#62;}g;
+}
+
+sub _xmlify_v {
+    return if !defined $_[0];
+    _xmlify $_[0];
+    if ($optimize_for == OPTIMIZE_FOR_MAPNIK) {
+	require bytes;
+	if (bytes::length($_[0]) > MAX_V_LENGTH) {
+	    require Encode;
+	    my $bytes = Encode::encode('UTF-8', $_[0]);
+
+	    my $first = substr($bytes, 0, MAX_V_LENGTH/2-2);
+	    # handle incomplete utf-8 sequences
+	    $first = Encode::decode('UTF-8', $first, Encode::FB_QUIET());
+	    # handle incomple XML entities
+	    $first =~ s/&[^;]*\z//;
+
+	    my $last = substr($bytes, -(MAX_V_LENGTH/2-1));
+	    $last = Encode::decode('UTF-8', $last, Encode::FB_QUIET());
+	    $last =~ s/\A&[^;]*;//;
+
+	    warn "Value '$_[0]' too large for mapnik/osm2pgsql, shorten it...\n" if $debug;
+	    $_[0] = "$first...$last";
+	}
+    }
 }
 
 sub dump_quality {

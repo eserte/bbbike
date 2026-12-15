@@ -67,5 +67,20 @@ for my $def (
 		ok $doc->findnodes('/osm/way/tag[@k="FIXME" and @v="Fragezeichen1"]'), 'found a fragezeichen entry in test data';
 	    };
 	}
+	if (grep { $_ eq '--optimize-for=mapnik-bbbike' } @opts) {
+	    xpath_checks $osm_string, 1, sub {
+		my $doc = shift;
+		my @errors;
+		for my $tag_v ($doc->findnodes('//@v')) {
+		    $tag_v = $tag_v->nodeValue;
+		    require bytes;
+		    if (bytes::length($tag_v) > 1024) {
+			push @errors, $tag_v;
+			last if @errors > 10;
+		    }
+		}
+		is_deeply \@errors, [], 'No too long v values when optimizing for mapnik';
+	    }
+	};
 }
 __END__
