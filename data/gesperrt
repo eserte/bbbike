@@ -1967,9 +1967,13 @@ Am Walde/Oskarstr. -> Treskowallee: Straßenbahntrasse	3::igndisp 18056,7664 1826
 Bundesallee	3nocross::ignrte 5463,9961 5461,9923 5467,9866
 Bundesallee	1::igndisp 5467,9866 5461,9923 5463,9961
 Bundesallee	1::igndisp 5463,9961 5464,9934 5467,9866
-Linksabbiegen nicht möglich	3nocross::ignrte 19644,15320 19619,15262 19604,15227 19577,15166 19516,14993 19452,14807 19425,14655
-Märkische Allee -> Parkpl. Le Prom: Linksabbiegen nicht möglich	3::igndisp 19644,15320 19619,15262 19784,15191
-Parkpl. Le Prom -> Märkische Allee: Linksabbiegen nicht möglich	3::igndisp 19784,15191 19619,15262 19604,15227
+Linksabbiegen nicht möglich	3nocross::ignrte 19681,15405 19664,15366 19644,15320 19619,15262 19604,15227 19577,15166 19516,14993 19452,14807 19425,14655
+Märkische Allee -> Parkpl. Le Prom: Linksabbiegen nicht möglich	3::igndisp 19681,15405 19664,15366 19687,15337
+Parkpl. Le Prom -> Märkische Allee: Linksabbiegen nicht möglich	3::igndisp 19687,15337 19664,15366 19644,15320
+Märkische Allee -> Landsberger Allee: Linksabbiegen nicht möglich	3::igndisp 19619,15262 19644,15320 19512,15092
+Landsberger Allee -> Märkische Allee: Linksabbiegen nicht möglich	3::igndisp 19512,15092 19644,15320 19664,15366
+Märkische Allee -> Parkpl. Le Prom: Linksabbiegen nicht möglich	3::igndisp 19644,15320 19619,15262 19657,15246
+Parkpl. Le Prom -> Märkische Allee: Linksabbiegen nicht möglich	3::igndisp 19657,15246 19619,15262 19604,15227
 unbequem passierbarer Mittelstreifen	3nocross::ignrte 9865,10227 9858,10199 9837,10117
 Brachvogelstr. -> Zossener Str.: unbequem passierbarer Mittelstreifen	3::igndisp 9884,10192 9858,10199 9837,10117
 Waterloo-Ufer -> Brachvogelstr.: unbequem passierbarer Mittelstreifen	3::igndisp 9825,10206 9858,10199 9884,10192
@@ -3670,8 +3674,6 @@ Erpetal - S-Bhf. Hirschgarten: Baustraße, gesperrt für öffentlichen Verkehr	2::i
 (Georg-Knorr-Str. - Frank-Schweitzer-Str.): massive Sperrung	2::inwork 19173,14932 19171,14938 19157,14979
 (Georg-Knorr-Str. - Landsberger Allee): Bauzäune, gesperrt	2::inwork 19150,15009 19152,14999 19133,14987 19156,14987 19157,14979 19163,14981 19171,14984 19175,14968
 (Landsberger Allee - Frank-Schweitzer-Str.): Rampe und Treppe gesperrt	2::inwork 19157,14948 19162,14931 19121,14916 19173,14932 19195,14931
-(Landsberger Allee - Frank-Schweitzer-Str.): wird zurückgebaut	2::inwork 19330,15006 19400,15027
-Frank-Schweitzer-Str.: unterhalb des Marzahner Knotens gesperrt	2::inwork 19414,15132 19424,15068 19400,15027 19339,14930
 (Römerweg - Weg entlang der Bahnstrecke): Hochbauarbeiten, Weg gesperrt	2::inwork 18452,9755 18421,9764 18436,9842 18445,9887
 Am Köllnischen Park: Bauarbeiten, Fahrbahn und Gehwege gesperrt	2::inwork 11185,11883 11160,12071
 Am Alten Flugplatz: Straße gesperrt	2::inwork 19697,8776 19754,8809 19778,8823 19815,8844 19891,8887 19949,8920 19972,8935
@@ -4273,7 +4275,7 @@ Bornholmer Str., linker Gehweg	1::igndisp 10197,16528 10118,16561
 Platz der Vereinten Nationen, linker Gehweg	1::igndisp 11984,13081 11962,13089 11952,13095
 Reinickendorfer Str., linker Gehweg	1::igndisp 7966,15571 7962,15533 7975,15484
 Bismarckstr., linke Seite	1::igndisp 6048,4952 6017,4908 5984,4851
-Altentreptower Str., linker Gehweg	1::igndisp 21401,12155 21310,12150 21294,12167 21276,12241 21199,12258
+Altentreptower Str., linker Gehweg	1::igndisp 21401,12155 21307,12132
 Altentreptower Str., linker Gehweg	1::igndisp 21573,12140 21401,12155
 Wilhelmsruher Damm, linker Geh/Radweg bis zur Fußgängerampel	1::igndisp 5524,21034 5599,21025
 Frankfurter Allee, linker Radweg bis zur Ampel	1::igndisp 15670,12022 15717,12010
@@ -4329,3 +4331,4 @@ Thüringerallee -> Theodor-Heuss-Platz: linker Gehweg	1::igndisp 1499,11281 1522,
 Storkwinkel -> Rathenauplatz: linker Gehweg	1::igndisp 2415,9765 2431,9784
 Titlisweg -> Mariendorfer Damm: linker Geh- oder Radweg	1::igndisp 9934,2307 9935,2245
 Luisenplatz: linker Gehweg	1::igndisp 3291,12721 3261,12670
+Märkische Allee - Parkplatz Le Prom: linker Bürgersteig	1::igndisp 19687,15337 19681,15405

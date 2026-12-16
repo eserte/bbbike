@@ -419,6 +419,9 @@ Vorarlberger Damm -> Nordmannzeile: Bordsteine	DH:kerb_down:kerb_up 7296,7443 73
 Fontanestr. -> An der Wuhlheide: Umweg zur Fußgängerfurt	DH:len=35 18240,6845 18225,7004 18055,7109
 An der Wuhlheide -> Fontanestr.: Fußgängerfurt benutzen	DH:h=q3,15 18404,6946 18225,7004 18240,6845
 # 
+Landsberger Allee -> Alte Rhinstr.: hoher Bordstein	DH:kerb_down 18365,14607 18183,14573 18225,14398
+Alte Rhinstr. -> Landsberger Allee: hoher Bordstein	DH:kerb_up 18225,14398 18183,14573 18057,14549
+# 
 ######################################################################
 # Vorübergehende Einschränkungen
 #
@@ -491,15 +494,15 @@ An der Wuhlheide -> Fontanestr.: Fußgängerfurt benutzen	DH:h=q3,15 18404,6946 18
 #: note: man bekommt nach genau 60s grün
 #: osm_watch: way id="1136164744" version="3"
 #: osm_watch: way id="868066954" version="10"
-#: last_checked: 2026-09-06 vvv
+#: last_checked: 2026-12-16 vvv
 #: check_frequency: 120d vvv
-#: next_check: 2026-12-31 vvv
+# REMOVED --- #: next_check: 2026-12-31 vvv
 # REMOVED --- #: valid: 20240618- vvv
 Landsberger Allee	DH:t=60 19205,14980 19196,14976 19200,14963
 #: osm_watch: node id="11992227603" version="1"
 Landsberger Allee	DH:t=60 19015,14901 18831,14823 18553,14678
 # REMOVED --- #: valid: ^^^
-#: next_check ^^^
+# REMOVED --- #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
 # 
@@ -773,11 +776,11 @@ Krahmerstr. - Stockweg: Verbindung gesperrt, Umweg über 100m südlich gelegene Üb
 #: by: https://www.berlin.de/ba-steglitz-zehlendorf/aktuelles/pressemitteilungen/2025/pressemitteilung.1614884.php (17.11.2025 bis September 2026)
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3m5uy6otmjs2v
 #: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreid7c6nz4ocq4ym77hrvbmr5wph3fuip2nlgs7n3uxoinmvbamwpbq@jpeg
-#: source_id: LMS-BR:390463/72 viz2021:13.31636,52.44039,18.11.2025,07:00 vizapi2026:515/2025 (bis 28.09.2026) (bis 30.10.2026) (bis 15.12.2026) (bis 31.12.2026)
+#: source_id: LMS-BR:390463/72 viz2021:13.31636,52.44039,18.11.2025,07:00 vizapi2026:515/2025 (bis 28.09.2026) (bis 30.10.2026) (bis 15.12.2026) (bis 31.12.2026) (bis 01.02.2027)
 #: source_id: planb2026:13.31622592,52.44039446,04.11.2025, ("Sicherung gemäß Vz.-plan", bis 28.09.2026) (bis 30.10.2026) (bis 31.12.2026)
 #: last_checked: 2025-12-06 (mapillary)
-#: next_check: 2026-12-31 (VIZ-Verkehrsmeldung + planb)
-#: valid: 20251117-20261231
+#: next_check: 2027-02-01 (VIZ-Verkehrsmeldung)
+#: valid: 20251117-20270201
 Dürerstr. - Hindenburgdamm: voraussichtlich keine Abbiegemöglichkeit, linken Bürgersteig benutzen	DH:h=q4,160 4476,3820 4570,3884 4551,4042
 # 
 # REMOVED --- #: next_check_id: FRANKFURTERALLEE-2025
@@ -916,13 +919,13 @@ Hundsteinweg -> Mariendorfer Damm: Umweg an der Körtingstr.	DH:len=65 9675,3150 
 # 
 #: next_check_id: HERZBERGADK-2026
 #: source_id: planb2026:13.51171522,52.52481845,26.10.2026, ("Gegenverkehrsanlage (LZA)", bis 18.12.2026)
-#: last_checked: 2026-11-11 vvv
-#: next_check: 2026-12-18 vvv
-#: valid: -20261218 vvv
+#: last_checked: 2026-12-16 vvv
+# REMOVED --- #: next_check: 2026-12-18 vvv
+# REMOVED --- #: valid: -20261218 vvv
 Allee der Kosmonauten -> Herzbergstr.: Umweg	DH:len=50:h=q3,25 17766,13437 17688,13430 17479,13434
 Herzbergstr. -> Allee der Kosmonauten: Umweg	DH:len=50:h=q3,25 17479,13434 17688,13430 17766,13437
-#: valid ^^^
-#: next_check ^^^
+# REMOVED --- #: valid ^^^
+# REMOVED --- #: next_check ^^^
 #: last_checked ^^^
 # 
 #: temporary ^^^

@@ -157,7 +157,7 @@ Gubener Str.: Engstelle an der Warschauer Str.	q3::inwork 13568,11560 13603,1153
 # REMOVED (fertig) --- #: next_check_id: NIEMANN-2023 --- #: by: https://nitter.cz/VIZ_Berlin/status/1673932919125995523#m --- #: by: https://nitter.cz/pic/orig/enc/bWVkaWEvRnpzQkhnQVhzQUFlekE3LmpwZw== --- #: XXX Bauarbeiten dauern möglicherweise bis November 2023 (Halteverbotsschilder) --- #: XXX alten handicap-Eintrag in der Niemannstr. wieder aktivieren bzw. valid-Direktive anpassen --- #: source_id: viz2021:13.460598,52.507475,28.06.2023,07:00 (bis 10.11.2023) (bis 29.12.2023) --- #: also_indoor: traffic (G[falsch],H[falsch],B,W) vvv --- #: last_checked: 2023-11-24 vvv --- #: check_frequency: 14d vvv --- #: next_check: 2023-12-29 vvv --- #: valid: -20231229 vvv --- Seumestr.: Bauarbeiten vor der Kreuzung Simplonstr., Abschnitte der Fahrbahn gesperrt, Bordsteine	q3::inwork 14305,11514 14254,11377 --- Niemannstr.: Bauarbeiten vor der Kreuzung Simplonstr., Abschnitte der Fahrbahn gesperrt, Bordsteine	q3::inwork 14254,11377 14211,11229 --- Haasestr.: Bauarbeiten vor der Kreuzung Simplonstr., Abschnitte der Fahrbahn gesperrt, Bordsteine	q3::inwork 14286,11186 14328,11320 --- #: valid ^^^ --- #: next_check ^^^ --- #: check_frequency ^^^ --- #: last_checked ^^^ --- #: also_indoor ^^^
 # REMOVED --- #: also_indoor: traffic (G,W) --- #: last_checked: 2023-05-11 --- #: check_frequency: 7d --- Modersohnstr.: einige Meter der Fahrbahn Richtung Süden wegen Bauarbeiten gesperrt	q2::inwork; 14181,11434 14134,11272
 # REMOVED (fertig) --- #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=11888 (Anfrage) --- #: note: zwischenzeitlich war an der Frankfurter Allee eine Fahrgasse frei (zumindest für Radfahrer benutzbar), mittlerweile wieder über die gesamte Fahrbahnbreite abgesperrt --- #: also_indoor: traffic (none) --- #: last_checked: 2025-06-08 --- #: check_frequency: 10d --- Kinzigstr.: Bauarbeiten an der Einmündung Frankfurter Allee, Fahrbahn gesperrt	q3::inwork 14621,12168 14589,11975
-# REMOVED (hier mittlerweile offen) --- Kinzigstr.: Bauarbeiten nördlich und südlich des Kreuzungsbereichs Scharnweberstr., Fahrbahn gesperrt	q3::inwork 14589,11975 14475,11778 --- Schwarnweberstr.: Einbahnstraßenregelung	q3::inwork; 14589,11975 14675,11964 --- #: check_frequency ^^^ --- #: last_checked ^^^
+# REMOVED (hier mittlerweile offen) --- Kinzigstr.: Bauarbeiten nördlich und südlich des Kreuzungsbereichs Scharnweberstr., Fahrbahn gesperrt	q3::inwork 14589,11975 14481,11784 --- Schwarnweberstr.: Einbahnstraßenregelung	q3::inwork; 14589,11975 14675,11964 --- #: check_frequency ^^^ --- #: last_checked ^^^
 # REMOVED --- #: by: https://www.bvg.de/dam/jcr:a54bebf7-9fd9-4844-acb7-3ef6680854ac/BVG_NAVI_0223_barrierefrei.pdf (20.2.2023 - 23.4.2023) --- #: by: https://viz.berlin.de/2023/02/verkehrsvorschau-200223/ (bis 24.4.2023) --- #: source_id: bvg2021:16#BVG316317_0 --- #: source_id: bvg2021:16#BVG318556_0 (bis 29.4.4023) --- #: note: siehe auch https://www.openstreetmap.org/note/3474648 --- #: XXX evtl. ist auch die Travestr. betroffen --- #: last_checked: 2023-04-18 --- #: next_check: 2023-04-24 --- #: valid: -20230429 --- Müggelstr./Travestr.: Gleisbauarbeiten	q4::inwork 14965,11924 14901,11808 14836,11842
 # REMOVED --- #: by: https://nitter.cz/VIZ_Berlin/status/1660486892675301376#m (bis 26.05.2023) --- #: by: https://nitter.cz/pic/orig/enc/bWVkaWEvRndlcWpYQ1gwQUFOOUg4LmpwZw== --- #: next_check: 2023-05-26 --- #: valid: -20230526 --- Kynaststr.: Fahrbahn hinter der Marktstr./Boxhagener Str. gesperrt	q3::inwork; 14988,11130 14950,11049
 # REMOVED --- #: next_check_id: FRANKFURTER-2021 --- #: last_checked: 2022-04-03 --- # REMOVED --- #: check_frequency: 7d --- #: next_check: 2022-04-30 --- Jessnerstr.: Bauarbeiten an der Kreuzung Frankfurter Allee, schmalen Gehweg nutzen	q2::inwork 15077,11910 15117,12106
@@ -582,10 +582,10 @@ Littenstr.: Fahrbahn wegen Bauarbeiten gesperrt	q4::inwork 11139,12243 11155,121
 #: note: nur ein kurzer Abschnitt ist gesperrt
 #: source_id: planb2026:13.38976332,52.5093633,26.06.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 14.08.2026) (bis 01.10.2026) (inaktiv) (bis 08.01.2027)
 #: source_id: planb2026:13.38976332,52.5093633,26.09.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 30.10.2026) (siehe oben, vorfristig inaktiv)
-#: source_id: planb2026:13.38965765,52.50934715,23.11.2026, ("Vollsperrung beider Fahrbahnen", bis 18.12.2026)
+#: source_id: planb2026:13.38965765,52.50934715,23.11.2026, ("Vollsperrung beider Fahrbahnen", bis 18.12.2026) (bis 30.04.2027)
 #: last_checked: 2026-12-08
 #: check_frequency: 14d
-#: next_check: 2026-12-18 (planb: Ende, früherer Eintrag)
+#: next_check: 2027-01-08 (planb: Ende, früherer Eintrag)
 Krausenstr.: Sperrung der Fahrbahn	q3::inwork 9456,11513 9331,11497
 # REMOVED (vorfristig frei gewesen) --- #: last_checked: 2026-10-27 --- #: check_frequency: 21d --- #: next_check: 2027-01-08 (planb) --- Krausenstr.: Bauarbeiten an der Friedrichstr., Sperrung der Fahrbahn	q3::inwork 9456,11513 9331,11497
 # 
@@ -1060,14 +1060,6 @@ Baerwaldstr.: Bauarbeiten, Fahrbahn gesperrt, Engstellen am Hochbordradweg	q2::i
 # 
 ### Köpenick ###
 # 
-#: next_check_id: WESTUMFAHRUNGBAHNHOF-2023
-#: next_check_id: HAEMMERLING-2022
-#: osm_watch: way id="24695200" version="20"
-#: last_checked: 2026-06-17
-# REMOVED (reactivate later) --- #: check_frequency: 120d
-#: next_check: 2026-12-14 (Ende der Sperrung)
-Hämmerlingstr. - Alte Försterei: Engstelle wegen Bauarbeiten	q3::inwork 22000,6245 21958,6248
-# 
 # REMOVED (Bauarbeiten weitgehende fertig) --- #: next_check_id: WUHLHEIDE-2021 --- #: last_checked: 2022-03-06 --- #: check_frequency: 45d --- Am Bahnhof Wuhlheide: Bauarbeiten, Engstellen	q3-::inwork 20640,7122 20654,7124 20629,7189 20575,7226
 # REMOVED --- #: XXX laut bahninfo-forum wird die Baustelle mittlerweile bis März 2020 gehen (genauer: 6.3.2020), laut fritz bis 5.3.2020 --- #: by: https://www.berliner-woche.de/koepenick/c-verkehr/reparaturarbeiten-dauern-bis-maerz-2020_a245005 (bis Mitte März 2020) --- #: by: https://www.berliner-woche.de/koepenick/c-verkehr/ab-7-maerz-faehrt-die-tram-wieder_a251845 --- #: by: https://www.berliner-woche.de/koepenick/c-verkehr/bauarbeiten-in-der-bahnhofstrasse_a252970 --- #: by: https://www.bahninfo-forum.de/read.php?9,642252,658082#msg-658082 (letzte Deckschickt wird aufgetragen) --- #: by: https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2020/pressemitteilung.900893.php (Verlängerung bis 9. März 2020) --- #: source_id: 2147344732 (bis 06. März 2020) --- #: priority: #B --- #: last_checked: 2020-02-22 (mittlerweile aber Fahrbahn fast fertig) --- #: check_frequency: 3d --- #: next_check: 2020-03-06 --- #: valid: -20200306 --- Seelenbinderstr.: Fahrbahn wegen Bauarbeiten gesperrt, enger gemeinsamer Geh- und Radweg	q3::inwork 22292,5774 22513,5747
 # REMOVED (vermutlich (hoffentlich) ist der neue Geh/Radweg breit genug) --- #: next_check_id: SALVADORALLENDEBRUECKE-2017 --- #: last_checked: 2020-06-14 vvv --- #: check_frequency: 60d vvv --- #: next_check: 2021-12-31 vvv --- Salvador-Allende-Brücke: Engstelle, Zweirichtungsradweg mit Gehweg	q2::inwork 23404,5325 23420,5159 --- Salvador-Allende-Brücke: Engstelle, Zweirichtungsradweg mit Gehweg	q2::inwork 23433,5037 23444,4942 23451,4877 --- #: next_check ^^^ --- #: check_frequency ^^^ --- #: last_checked ^^^
@@ -1446,7 +1438,7 @@ Ontarioseestr.: Abschnitt der Fahrbahn gesperrt	q3-::inwork 18552,10135 18585,10
 #: XXX wird es noch eine offizielle Verbindung zwischen Hauptstr. und Radweg bzw. Gustav-Tempel-Str. geben?
 #: XXX mittlerweile gibt es auch eine unbefestigte Verbindung, ist aber bei Regenwetter ziemlich matschig
 #: note: Gehwegarbeiten auf der Hauptstr. hinter Karlshorster Str. bis Ende August 2025, vielleicht für eine erneuerte Anbindung?
-#: last_checked: 2026-12-02
+#: last_checked: 2026-12-16
 Gustav-Tempel-Str.: kurzes Stück Bürgersteig oder unbefestigte Verbindung	q3 15261,10738 15245,10719
 # REMOVED (hier nicht mehr) --- Gustav-Tempel-Str.: Bauarbeiten, Absperrungen, ggfs. auf Bürgersteig ausweichen	q3::inwork 15245,10719 15236,10684
 # 
@@ -3224,10 +3216,13 @@ Chiemseestr.: enge Straße	q1 22204,1496 22334,1553
 (Dämeritzstr. - Dämeritzsee): Radfahren verboten	q4 32512,2621 32558,2562
 (Lindenstr. - Bahnhofstr.): gemeinsamer Rad- und Gehweg	q1 22023,5160 22035,5217 22055,5279 22057,5305 22056,5350
 (Am Generalshof - Uferweg): einige Fußgänger	q1 22140,5392 22197,5328 22209,5305
-(Uferweg): einige Fußgänger	q1 22230,5309 22209,5305 22133,5283 22095,5239 22059,5172 22085,5111
-(Uferweg): einige Fußgänger	q1; 22078,5093 22085,5111
-#: XXX_prog BS (ansonsten q1)
-(Uferweg): einige Fußgänger, Bordstein	q3; 22085,5111 22078,5093
+(Uferweg): Fußgänger	q1 22230,5309 22209,5305 22133,5283 22095,5239 22059,5172
+#: note: explizites Gehwegschild an der Lindenstr. vvv
+(Uferweg): Fußgänger	q3 22059,5172 22085,5111
+(Uferweg): Fußgänger	q3; 22078,5093 22085,5111
+#: XXX_prog BS (ansonsten trotzdem q3)
+(Uferweg): Fußgänger, Bordstein	q3; 22085,5111 22078,5093
+#: note ^^^
 (Lindenstr. - Uferweg): einige Fußgänger	q1 21979,5251 22035,5217 22059,5172
 Waldpromenade: eng	q2 23792,7861 23710,7940 23668,7967
 Waldpromenade: eng	q2 23579,8037 23473,8114
@@ -4710,7 +4705,7 @@ Mariannenplatz: einige Fußgänger, insbesondere vor dem Bethanienhaus	q2 11804,10
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3myqwy4ysg72p
 #: by: https://www.entwicklungsstadt.de/bahnhof-schoeneweide-rueckbau-des-fussgaengertunnels-beginnt/
 #: source_id: LMS-BR:425838/72 viz2021:13.50984,52.45636, vizapi2026:1101/2026 (bis 21.05.2027, bei vizapi2026 vom 19.10.2026 bis 26.10.2026)
-#: source_id: planb2026:13.51310176,52.4542095,19.10.2026, ("Sicherung gemäß Vz.-plan", bis 21.05.2027) (vorfristig inaktiv)
+#: source_id: planb2026:13.51310176,52.4542095,19.10.2026, ("Sicherung gemäß Vz.-plan", bis 21.05.2027) (vorfristig inaktiv) (bis 21.05.2027)
 #: source_id: bvg2024:160#HIM_FREETEXT_369877 (zwischenzeitlich entfernt)
 #: source_id: LMS-BR:426521/72 viz2021:13.5122,52.45492,26.10.2026,06:00 vizapi2026:1143/2026 (bis 21.05.2027)
 #: note: am 28.10.2026 war die Baustelleneinrichtung noch in vollen Gange, die Platzfläche war noch befahrbar; am 04.11.2026 gab es hier eine Baustelleneinrichtung. aber noch relativ viel Platz für den Fußgängerverkehr
@@ -4943,7 +4938,7 @@ Pappelweg: eng	q4+ 17842,20065 18042,20612 18061,20715
 Siegfried-Hirschmann-Park: einige Fußgänger	q2 14676,11572 14714,11549 14723,11532
 Siegfried-Hirschmann-Park: einige Fußgänger	q4+ 14723,11532 14745,11487
 #: note: Servicezufahrt
-Siegfried-Hirschmann-Park: einige Fußgänger	q2 14830,11551 14808,11520 14779,11505
+Siegfried-Hirschmann-Park: einige Fußgänger	q2 14832,11554 14808,11520 14779,11505
 Siegfried-Hirschmann-Park: einige Fußgänger	q4+ 14779,11505 14745,11487
 #: note: Servicezufahrt
 Siegfried-Hirschmann-Park: einige Fußgänger	q2 14745,11487 14684,11456
@@ -5388,7 +5383,7 @@ Osthafen: einige Fußgänger, Engstelle mit Kette	q2 13835,10577 13805,10528
 #: note ^^^
 (ehem. Osthafen - Stralauer Allee/Elsenbrücke): schmale Rampe	q4+ 14517,10249 14518,10264 14558,10264
 #: note: rechtliche Lage unklar, asphaltierter Verkehrsbereich, außerhalb des ausgeschilderten Grünanlagen-Bereichs
-Wismarplatz: einige Fußgänger	q1 14475,11778 14461,11738
+Wismarplatz: einige Fußgänger	q1 14481,11784 14461,11738
 Bahndamm: einige Fußgänger	q1 13970,9349 13940,9376 13476,9720 13282,9828 13207,9868 13146,9903 13141,9911
 zur Eisenbahnbrücke: einige Fußgänger	q2 13207,9868 13259,9870 13302,9894
 #: note: Grünanlage, expizites Radfahren-verboten-Zusatzschild
@@ -5453,9 +5448,22 @@ Hansastr.: einige Fußgänger	q3 15236,16241 15254,16243
 #: XXX_prog BS (am Wendehammer, ansonsten entfernen)
 (Roßmäßlerstr - Richard-Kolkwitz-Weg): Bordstein	q4 19487,10205 19487,10218
 # REMOVED --- (Am Dörferweg - Barnimer Dörferweg): provisorische Auffahrt	q3 20951,18961 20948,18968
-#: note: Grünanlage, keine Zusatzschilder
-Bruno-Baum-Grünzug: Grünanlage, Fußgänger	q3 20260,15434 20245,15394 20004,15251 19870,15172 19811,15126 19740,15086 19703,15043 19631,14926 19595,14881 19539,14749 19528,14673 19523,14644 19519,14559
+# 
+#: next_check_id: KNOTENMARZAHN-2022
+#: note: Grünanlage, keine Zusatzschilder, allerdings ist hier die offizielle Umleitungsstrecke für den Marzahner Knoten: q3 -> q1 vvv
+#: XXX wie sieht es nach den Bauarbeiten aus? vvv
+#: next_check: 2029-12-31 (entwicklungsstadt) vvv
+Bruno-Baum-Grünzug: Grünanlage, Fußgänger	q1 19870,15172 19811,15126 19740,15086 19703,15043 19631,14926
+(Bruno-Baum-Grünzug - Paul-Schwenk-Str.): Grünanlage, einige Fußgänger, schmal	q2 19631,14926 19646,14917
+#: next_check ^^^
+#: XXX ^^^
+#: note ^^^
+#: note: Grünanlage, keine Zusatzschilder vvv
+Bruno-Baum-Grünzug: Grünanlage, Fußgänger	q3 19631,14926 19595,14881 19539,14749 19528,14673 19523,14644 19519,14559
+Bruno-Baum-Grünzug: Grünanlage, Fußgänger	q3 20260,15434 20245,15394 20004,15251 19870,15172
 (Bruno-Baum-Grünzug - Martha-Arendsee-Str.): Grünanlage, Fußgänger	q3 19528,14673 19543,14663
+#: note ^^^
+# 
 (Neuköllnische Wiesen, Wiesenallee): Bodenschwelle, einige Fußgänger	q2 14771,8142 14903,7997
 (Neuköllnische Wiesen, Wiesenallee): einige Fußgänger	q2 14903,7997 14962,7934
 (Neuköllnische Wiesen, Wiesenallee): schmal, einige Fußgänger	q3 14962,7934 14990,7904
@@ -6272,6 +6280,9 @@ Koppenstr. [Nebenstraße]: möglicher Parkplatz-/Lieferverkehr	q1; 12518,12120 125
 Gottfried-Funeck-Weg: vier Bodenschwellen, einige Fußgänger	q1 22416,14148 22172,14287 22061,14471 22026,14501
 # 
 (Betriebsweg Beermannstr. - Am Treptower Park): Kurven, einige Fußgänger	q2 14128,9360 14131,9371 14114,9384
+# 
+#: XXX_prog: BS, ansonsten entfernen
+Wuhlheide, An der Alten Försterei - Hämmerlingstr.: Bordstein	q3 21958,6248 21962,6258
 # 
 ######################### User Contributions #################################
 #: section: User Contributions vvv

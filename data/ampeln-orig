@@ -124,19 +124,18 @@ Straße der Pariser Kommune/Hildegard-Jadamowitz-Str.	X::inwork 12854,12287
 # REMOVED --- #: valid: -20260904
 # REMOVED --- Schorfheidestr./Drebkauer Str.: Gegenverkehrsregelung	X::inwork::alternating 6317,20751
 # 
-#: next_check_id: HERZBERGADK-2026
-#: source_id: planb2026:13.51171522,52.52481845,26.10.2026, ("Gegenverkehrsanlage (LZA)", bis 18.12.2026)
-#: note: siehe auch handicap_directed-Eintrag wegen des Umwegs
-#: last_checked: 2026-11-11
-#: next_check: 2026-12-18
-#: valid: -20261218
-Allee der Kosmonauten/Herzbergstr.: Gegenverkehrsregelung	X::inwork::alternating 17688,13430
+# REMOVED (ausgeschaltet, trotz laufender Bauarbeiten mit Engstelle) --- #: next_check_id: HERZBERGADK-2026
+# REMOVED --- #: source_id: planb2026:13.51171522,52.52481845,26.10.2026, ("Gegenverkehrsanlage (LZA)", bis 18.12.2026)
+# REMOVED --- #: note: siehe auch handicap_directed-Eintrag wegen des Umwegs
+# REMOVED --- #: last_checked: 2026-11-11
+# REMOVED --- #: next_check: 2026-12-18
+# REMOVED --- #: valid: -20261218
+# REMOVED --- Allee der Kosmonauten/Herzbergstr.: Gegenverkehrsregelung	X::inwork::alternating 17688,13430
 # 
 #: next_check_id: ALLEEDERKOSMONAUTEN-2026
-#: last_checked: 2026-11-11
+#: last_checked: 2026-12-16
 #: check_frequency: 60d
-#: next_check: 2026-12-12 (ex-VIZ-Verkehrsmeldung)
-# MAYBE ACTIVATE_LATER --- #: next_check: 2027-03-01 (planb)
+#: next_check: 2027-03-01 (planb)
 # REMOVED --- #: valid: -20260907
 Allee der Kosmonauten/Meeraner Str.	X::inwork 18382,13492
 # REMOVED --- #: last_checked: 2026-09-08
@@ -145,11 +144,11 @@ Allee der Kosmonauten/Meeraner Str.	X::inwork 18382,13492
 # REMOVED --- Allee der Kosmonauten/Krankenhauszufahrt	X::inwork::alternating 17779,13457
 # 
 #: next_check_id: FELD-2026
-#: source_id: LMS-BR:417487/72 viz2021:13.38351,52.53674,29.07.2026,07:00 vizapi2026:760/2026 (bis 16.10.2026) (bis 18.12.2026)
+#: source_id: LMS-BR:417487/72 viz2021:13.38351,52.53674,29.07.2026,07:00 vizapi2026:760/2026 (bis 16.10.2026) (bis 18.12.2026) (vorfristig inaktiv)
 #: source_id: planb2026:13.38382088,52.53641823,28.07.2026, ("Gegenverkehrsanlage (LZA)", bis 18.12.2026)
 #: note: Richtung Süden wird der Radverkehr mit Benutzungspflicht über den Bürgersteig (Charlottenburger Platten) geführt (etwa 120m)
 #: last_checked: 2026-12-01 (mapillary)
-#: next_check: 2026-12-18 (planb + VIZ-Verkehrsmeldung)
+#: next_check: 2026-12-18 (planb + ex-VIZ-Verkehrsmeldung)
 #: valid: -20261218
 Gärtnerstr./Feldstr.: Gegenverkehrsregelung	X::inwork::alternating 8953,14528
 # 
@@ -164,14 +163,16 @@ Gärtnerstr./Feldstr.: Gegenverkehrsregelung	X::inwork::alternating 8953,14528
 #: source_id[inactive]: bvg2024:240#HIM_FREETEXT_347631
 #: source_id[inactive]: bvg2024:194#HIM_FREETEXT_347630
 #: source_id: bvg2024:194#HIM_FREETEXT_348289 (zwischenzeitlich 4x entfernt)
-#: source_id: LMS-BR:415149/72 viz2021:13.4754,52.50199, vizapi2026:687/2026 (bis 16.12.2026)
+#: source_id: LMS-BR:415149/72 viz2021:13.4754,52.50199, vizapi2026:687/2026 (bis 16.12.2026) (bis 21.12.2026)
 #: source_id: planb2026:13.47841638,52.50180555,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 16.12.2026) (vorfristig inaktiv)
-#: source_id: planb2026:13.47959962,52.50191162,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 16.12.2026)
+#: source_id: planb2026:13.47959962,52.50191162,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 16.12.2026) (ersetzt & inaktiv)
+#: source_id: planb2026:13.47807993,52.50181097,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 15.01.2027)
 #: by: https://fahrinfo.vbb.de/him-uploads/1783411426440_Kartenausschnitt_N_ldnerplatz.jpg
 #: note: Länge der Gegenverkehrsregelung: 150m
-#: last_checked: 2026-11-22
-#: next_check: 2026-12-16 (VIZ-Verkehrsmeldung, planb)
-#: valid: -20261216
+#: last_checked: 2026-12-16
+#: next_check: 2026-12-21 (VIZ-Verkehrsmeldung)
+# MAYBE ACTIVATE_LATER: #: next_check: 2027-01-15 (planb)
+#: valid: -20270115
 Nöldnerstr.: Gegenverkehrsregelung	X::inwork::alternating 15433,10765
 # 
 #  REMOVED --- #: source_id: LMS-BR:402270/72 viz2021:13.19778,52.54712, vizapi2026:225/2026 (bis 19.06.2026) (bis 14.08.2026) (bis 30.10.2026)
@@ -397,7 +398,7 @@ Stubenrauchstr./Ehrenpreisweg: provisorische Ampelanlage, kann ausgeschaltet sei
 # 
 #: next_check_id: ALTSTADTKOEPENICK-2024
 #: source_id: planb2026:13.57796009,52.44411182,22.12.2024, ("Sicherung gemäß Vz.-plan", bis 16.06.2027)
-#: last_checked: 2026-12-06 (mapillary)
+#: last_checked: 2026-12-16
 #: check_frequency: 180d
 #: next_check: 2027-05-09 (Ausschreibungsunterlagen)
 Müggelheimer Str./Straßenbahnhaltestelle	F::inwork 22216,4496
@@ -412,8 +413,8 @@ Müggelheimer Str./Straßenbahnhaltestelle	F::inwork 22216,4496
 #: note: Zurzeit (April 2026) kann man als Radfahrer Richtung Südwesten weiterhin den Hochbordradweg oder optional die Fahrbahn mit Ampel benutzen
 #: last_checked: 2026-12-03 (traffic)
 #: check_frequency: 30d (traffic)
-#: next_check: 2026-12-18 (VIZ-Verkehrsmeldung)
-#: valid: -20261218
+#: next_check: 2027-01-15 (planb)
+#: valid: -20270115
 Paulsborner Str./Caspar-Theyß-Str.: Gegenverkehrsregelung	X::inwork::alternating 2953,9371
 # 
 # REMOVED --- #: source_id: viz2021:13.455034,52.559326,08.05.2025,07:00 (bis 27.06.2025) (inaktiv)
@@ -741,9 +742,9 @@ Gürtelstr./Weserstr.	F::inwork 15016,11431
 # 
 #: next_check_id: KNOTENMARZAHN-2022
 # REMOVED (ja) --- #: XXX gibt es die Ampeln wieder?
-#: last_checked: 2026-09-15 (luftbildsuche) vvv
+#: last_checked: 2026-12-16 vvv
 #: check_frequency: 120d vvv
-#: next_check: 2026-12-31 vvv
+# REMOVED --- #: next_check: 2026-12-31 vvv
 # REMOVED --- #: valid: 20240618- vvv
 #: XXX_prog gilt nicht für stadtauswärts fahrende Radfahrer auf dem Bürgersteig
 #: osm_watch: node id="11992227603" version="1"
@@ -758,7 +759,7 @@ Gürtelstr./Weserstr.	F::inwork 15016,11431
 #: XXX_prog gilt nicht für auf dem Bürgersteig fahrende Radfahrer
 	X::inwork 19309,15023
 # REMOVED --- #: valid ^^^
-#: next_check ^^^
+# REMOVED --- #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
 # 
@@ -797,33 +798,9 @@ Gürtelstr./Weserstr.	F::inwork 15016,11431
 # REMOVED --- B179/Fichtestr.	X::inwork 26138,-12596
 # 
 # REMOVED --- #: source_id: viz2021:13.181825,52.422784,09.02.2022,11:00 (bis 12.7.2022) (nicht verlängert) (bis 28.9.2022) (nicht verlängert) --- #: source_id: viz2021:13.183144,52.423471,27.10.2022,10:00 (bis 23.11.2022) --- #: note: laut rbb bis 28.10.2022 --- #: next_check: 2022-11-23 --- #: valid: -20221123 --- Kronprinzessinnenweg: Gegenverkehrsregelung	X::inwork::alternating -4368,1731
-# REMOVED (vermutlich wegen der Sperrung nicht mehr) --- #: next_check_id: HAEMMERLING-2022 --- #: by: https://www.bahninfo-forum.de/read.php?9,726467,730605#msg-730605 (19.4.2022 - 30.11.2022) --- #: source_id: viz2021:13.572881,52.460427,06.05.2022,08:00 (Gegenverkehrsregelung mit Baustellenampel, bis 10.11.2022) (mittlerweile inaktiv, bereits Ende Juli 2022) (wieder aktiviert, bis 30.9.2022) (bis 10.10.2022) (inaktiv) (bis 23.10.2022) (bis 25.10.2022) (bis 10.11.2022) (bis 30.11.2022) (bis 16.12.2022) (bis 31.1.2023) --- #: by: https://nitter.net/VIZ_Berlin/status/1522508674073350144#m --- #: by: https://nitter.net/pic/media%2FFSEIxVsWQAASuEu.jpg%3Fname%3Dorig --- #: last_checked: 2023-01-15 vvv --- #: next_check: 2023-01-31 vvv --- #: valid: -20230131 vvv --- Hämmerlingstr.: Gegenverkehrsregelung	X::inwork::alternating 21984,6317 --- Hämmerlingstr.: Gegenverkehrsregelung	X::inwork::alternating 22000,6245 --- #: valid ^^^ --- #: next_check ^^^ --- #: last_checked ^^^
+# REMOVED (vermutlich wegen der Sperrung nicht mehr) --- #: next_check_id: HAEMMERLING-2022 --- #: by: https://www.bahninfo-forum.de/read.php?9,726467,730605#msg-730605 (19.4.2022 - 30.11.2022) --- #: source_id: viz2021:13.572881,52.460427,06.05.2022,08:00 (Gegenverkehrsregelung mit Baustellenampel, bis 10.11.2022) (mittlerweile inaktiv, bereits Ende Juli 2022) (wieder aktiviert, bis 30.9.2022) (bis 10.10.2022) (inaktiv) (bis 23.10.2022) (bis 25.10.2022) (bis 10.11.2022) (bis 30.11.2022) (bis 16.12.2022) (bis 31.1.2023) --- #: by: https://nitter.net/VIZ_Berlin/status/1522508674073350144#m --- #: by: https://nitter.net/pic/media%2FFSEIxVsWQAASuEu.jpg%3Fname%3Dorig --- #: last_checked: 2023-01-15 vvv --- #: next_check: 2023-01-31 vvv --- #: valid: -20230131 vvv --- Hämmerlingstr.: Gegenverkehrsregelung	X::inwork::alternating 21984,6317 --- Hämmerlingstr.: Gegenverkehrsregelung	X::inwork::alternating 22006,6237 --- #: valid ^^^ --- #: next_check ^^^ --- #: last_checked ^^^
 # REMOVED --- #: by: https://berliner-abendblatt.de/2022/04/27/das-sind-die-aktuellen-staufallen-in-berlin/ (bis Anfang Juni 2022) --- #: source_id: viz2021:13.450705,52.480066,28.04.2022,09:00 (hier: bis 4.7.2022) (mittlerweile bis 30.9.2022) (bis 31.10.2022) (bis 30.11.2022) (bis 18.11.2022) --- #: source_id: viz2021:13.45071,52.48007,28.04.2022,09:00 (zusätzlicher Eintrag) (entfernt) --- #: by: https://nitter.net/VIZ_Berlin/status/1519602332090179585#m (hier: bis Anfang Juni 2022) --- #: by: https://nitter.net/pic/media%2FFRWA3_cWYAAYbnf.jpg%3Fname%3Dorig (südlich der Kreuzung) --- #: last_checked: 2022-11-07 --- #: next_check: 2022-11-18 --- #: valid: -20221118 --- Treptower Str./Werrastr.: Gegenverkehrsregelung	X::inwork::alternating 13650,8320
 # REMOVED (ausgeschaltet) --- #: next_check_id: RBAHNHOFKOEPENICK-2022 --- #: last_checked: 2023-10-28 --- #: check_frequency: 7d --- #: next_check:  2023-10-11 --- # REMOVED --- #: valid: -20231009 --- Parrisiusstr./Borgmannstr.: provisorische Ampel	X::inwork 22531,5871
-# 
-#: next_check_id: RBAHNHOFKOEPENICK-2022
-#: next_check_id: HAEMMERLING-2022
-#: source_id: viz2021:13.572881,52.460427,14.09.2023,12:00 (bis 27.09.2024) (inaktiv) vvv
-#: source_id: viz2021:13.572745,52.460763,16.02.2024,06:00 (bis 11.03.2024) (inaktiv)
-#: source_id: viz2021:13.572881,52.460427,14.11.2023,14:00 (bis 27.09.2024) (inaktiv)
-#: source_id: viz2021:13.57339,52.45923,11.03.2024,00:00 (bis 27.09.2024) (inaktiv) (bis 04.10.2024) (inaktiv)
-#: source_id: viz2021:13.572881,52.460427,11.03.2024,12:00 (bis 27.09.2024) (bis 20.12.2024) (bis 20.12.2024 + weitere Arbeiten) (bis 31.12.2025 + weitere Arbeiten) (inaktiv)
-#: source_id: LMS-BR:397125/72 viz2021:13.572811,52.460558, (bis 06.01.2027)
-# REMOVED --- #: note: Länge der Gegenverkehrsregelung: östlicher Abschnitt ca. 50m, nördlicher Abschnitt ca. 40m
-#: last_checked: 2026-10-18 vvv
-# REMOVED --- #: check_frequency: 120d vvv
-#: next_check: 2026-12-14 (Ende der Sperrung) vvv
-# REMOVED --- #: next_check: 2027-12-31 (DB) vvv
-#: valid: -20271231 vvv
-Hämmerlingstr./Am Bahndamm: Gegenverkehrsregelung	X::inwork::alternating 21984,6317
-#: note: hier möglicherweise während Sperrungen der Bahnbrücke inaktiv (aber dann auch irrelevant)
-Hämmerlingstr./südlich Bahnbrücke: Gegenverkehrsregelung	X::inwork::alternating  22000,6245
-# REMOVED (wurde wieder entfernt) --- #: note: Fußgängerampel befindet sich etwas westlich der Einmündung --- #: last_checked: 2023-03-26 --- #: check_frequency: 120d --- Am Bahndamm/Forumszufahrt	F::inwork 22296,6170
-#: valid ^^^
-#: next_check ^^^
-# REMOVED --- #: check_frequency ^^^
-#: last_checked ^^^
-#: source_id ^^^
 # 
 #: note: anstelle des Zebrastreifens, also eigentlich nordöstlich des eingetragenen Punktes
 #: note: wurde am 2026-07-13 bei der VIZ als "temporär außer Betrieb" gemeldet, am 2026-07-29 nicht eingeschaltet gewesen
@@ -846,7 +823,7 @@ Kaulsdorfer Str./Feuersteiner Str.	F::inwork 21708,7981
 #: note: anstelle des Zebrastreifens, also eigentlich nördlich des eingetragenen Punktes
 #: note: Anforderungsampel, man bekommt zügig grün
 #: source_id: viz2021:13.56016,52.48441,01.07.2025,18:32 (Ampelanlage außer Betrieb (also existiert sie noch)) (inaktiv)
-#: last_checked: 2026-09-05
+#: last_checked: 2026-12-16
 #: check_frequency: 120d
 Köpenicker Str./Dubickstr.	F::inwork 21079,8931
 #: note: anstelle des Zebrastreifens, also eigentlich nördlich des eingetragenen Punktes
@@ -2113,6 +2090,7 @@ Etwa 40 Meter nördlich in der Straße der Pariser Kommune eine weitere Fußgängera
 	X 18631,10167
 #: note: die Radwegampel Richtung Norden zeigt früher Grün als die Autoampel
 	X 21124,11462
+#: note: Blumeberger Damm Richtung Norden: Rechtsabbiegerampel auch für Radfahrer; Altentreptower Str.: Rechtssignalisierung nur für den Autoverkehr
 	X 21199,12258
 	X 23993,14797
 	X 22967,12647

@@ -1050,7 +1050,7 @@ teilweise mit Leitboys geschützt	RW4; 14523,12183 14582,12174 14621,12168 14709,
 #: source_id: viz2021:13.468303,52.514356,27.02.2023,10:00 (bis 21.04.2023) (bis 5.5.2023) (bis 8.5.2023) (bis 9.6.2023) (inaktiv)
 #: source_id: viz2021:13.472849,52.513853,13.06.2023,06:00 (Leitungsbaustelle, bis 28.07.2023) (bis 31.08.2023) (bis 15.09.2023) (inaktiv)
 #: XXX wird hier auch eine Radspur entstehen?
-#: last_checked: 2026-11-28
+#: last_checked: 2026-12-16
 #: check_frequency: 90d
 # REMOVED --- #: next_check: 2023-02-24
 	RW2; 14994,12121 15110,12107 15361,12071
@@ -2602,7 +2602,7 @@ neu asphaltiert	RW1; 17527,7812 17611,7690 17681,7589 17769,7465
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25986.pdf (bleibt es bei einem Radfahrstreifen? Fertigstellung offen)
 #: by: https://www.entwicklungsstadt.de/dauersperrung-richtung-ostkreuz-warum-hier-seit-2018-nichts-passiert/
 #: XXX bei vmz/rbb fälschlicherweise nicht mehr gelistet
-#: last_checked: 2026-12-12 vvv
+#: last_checked: 2026-12-16 vvv
 #: check_frequency: 60d vvv
 #: next_check: 2027-12-31 (infravelo) vvv
 recht welliger Asphalt	RW1; 18010,7137 17847,7356 17769,7465
@@ -6185,7 +6185,7 @@ neues Verbundsteinpflaster	RW2; 22739,16203 22696,16208 22631,16215 22495,16165 
 Gehweg für Radfahrer frei, eng	RW1; 19512,15092 19364,15045 19309,15023 19254,15000 19205,14980 19196,14976 19175,14968
 # REMOVED (temporär nicht verfügbar?) --- Gehweg für Radfahrer frei, eng	RW1; 19175,14968 19015,14901
 #: next_check_id: KNOTENMARZAHN-2022
-#: last_checked: 2026-09-06 vvv
+#: last_checked: 2026-12-16 vvv
 #: check_frequency: 120d vvv
 #: next_check: 2026-12-31 vvv
 Gehweg für Radfahrer frei	RW8; 19200,14963 19157,14948 19015,14901 18831,14823
@@ -7787,10 +7787,10 @@ Verbundsteinpflasterradweg	RW1; 16628,10442 16699,10611
 #: XXX Bauarbeiten, kompletter Bürgersteig ist abgesperrt, früher: die letzten Meter sind benutzungspflichtig	RW1;
 #: osm_watch: way id="1163982841" version="5"
 #: osm_watch: way id="408367258" version="5"
-#: source_id: planb2026:13.57928174,52.45848464,01.03.2023, ("Sicherung gemäß Vz.-plan", bis 31.08.2026) (vorfristig inaktiv) (bis 01.03.2027) (vorfristig inaktiv)
+#: source_id: planb2026:13.57928174,52.45848464,01.03.2023, ("Sicherung gemäß Vz.-plan", bis 31.08.2026) (vorfristig inaktiv) (bis 01.03.2027) (vorfristig inaktiv) (bis 01.03.2027)
 #: last_checked: 2026-10-18
 #: check_frequency: 150d
-#: next_check: 2027-03-01 (ex-planb)
+#: next_check: 2027-03-01 (planb)
 	RW0; 22365,6149 22467,6135
 # 
 	RW6;RW6 21473,10369 21542,10398 21549,10404 21539,10435
@@ -10194,4 +10194,7 @@ Rad-Piktogramme auf der Fahrbahn	RW0;RW0 14011,10812 14170,10675
 # 
 #: historical_note: vermutlich seit Herbst/Winter 2026
 Gehweg für Radfahrer frei, Verbundsteinpflaster	RW1;RW1 15382,5687 15584,5946 15628,6009 15723,6151
+# 
+	RW3; 21199,12258 21271,12235
+am Ende Poller	RW3; 21271,12235 21199,12258
 # 

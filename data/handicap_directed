@@ -223,6 +223,8 @@ Nordmannzeile -> Vorarlberger Damm: Bordsteine	DH:kerb_down:kerb_up 7284,7459 73
 Vorarlberger Damm -> Nordmannzeile: Bordsteine	DH:kerb_down:kerb_up 7296,7443 7300,7449 7284,7459
 Fontanestr. -> An der Wuhlheide: Umweg zur Fußgängerfurt	DH:len=35 18240,6845 18225,7004 18055,7109
 An der Wuhlheide -> Fontanestr.: Fußgängerfurt benutzen	DH:h=q3,15 18404,6946 18225,7004 18240,6845
+Landsberger Allee -> Alte Rhinstr.: hoher Bordstein	DH:kerb_down 18365,14607 18183,14573 18225,14398
+Alte Rhinstr. -> Landsberger Allee: hoher Bordstein	DH:kerb_up 18225,14398 18183,14573 18057,14549
 Landsberger Allee	DH:t=60 19205,14980 19196,14976 19200,14963
 Landsberger Allee	DH:t=60 19015,14901 18831,14823 18553,14678
 Marggraffbrücke: Radfahrer Richtung Nordwesten müssen auf den gegenüberliegenden Radweg wechseln	DH:t=20:len=30 16747,6813 16720,6845

@@ -75,10 +75,8 @@ Platz der Vereinten Nationen, linker Gehweg	q3; 11952,13095 11962,13089 11984,13
 Reinickendorfer Str., linker Gehweg	q3; 7975,15484 7962,15533 7966,15571
 #: XXX_prog südlicher Punkt wegen 3nocross-Berechnungsproblemen versetzt
 Bismarckstr., linke Seite	q0; 5984,4851 6017,4908 6048,4952
-#: note: aus dem Wuhlgartenweg ist das Wechseln auf den linken Gehweg wegen eines Geländers nicht möglich
-#: note: einige Kurven, deshalb q3
-Altentreptower Str., linker Gehweg	q3; 21199,12258 21276,12241 21294,12167 21310,12150 21401,12155
-Altentreptower Str., linker Gehweg	q2; 21401,12155 21573,12140
+Altentreptower Str., linker Gehweg	q3; 21307,12132 21401,12155
+Altentreptower Str., linker Gehweg	q3; 21401,12155 21573,12140
 Wilhelmsruher Damm, linker Geh/Radweg bis zur Fußgängerampel	q3; 5599,21025 5524,21034
 Frankfurter Allee, linker Radweg bis zur Ampel	q1; 15717,12010 15670,12022
 # 
@@ -174,4 +172,6 @@ Storkwinkel -> Rathenauplatz: linker Gehweg	q4+; 2431,9784 2415,9765
 Titlisweg -> Mariendorfer Damm: linker Geh- oder Radweg	q4+;  9935,2245 9934,2307
 # 
 Luisenplatz: linker Gehweg	q4+; 3261,12670 3291,12721
+# 
+Märkische Allee - Parkplatz Le Prom: linker Bürgersteig	q2; 19681,15405 19687,15337
 # 

@@ -44,7 +44,6 @@ Johanniterstr.: Bauarbeiten, Fahrbahn gesperrt, Gehweg für Radfahrer frei	q3::in
 Baerwaldstr.: Bauarbeiten, Fahrbahn gesperrt, Gehweg für Radfahrer frei	q2::inwork; 10198,9405 10290,9604 10306,9640
 Baerwaldstr.: Bauarbeiten, Fahrbahn gesperrt, Gehweg für Radfahrer frei	q2::inwork; 10306,9640 10361,9755 10405,9795
 Baerwaldstr.: Bauarbeiten, Fahrbahn gesperrt, Engstellen am Hochbordradweg	q2::inwork; 10357,9807 10361,9755 10306,9640 10290,9604 10198,9405
-Hämmerlingstr. - Alte Försterei: Engstelle wegen Bauarbeiten	q3::inwork 22000,6245 21958,6248
 Stienitzseestr.: Hochbauarbeiten, Sperrung der Fahrbahn	q4::inwork 26228,5041 26236,4926
 Friedrich-Krause-Ufer: Bauarbeiten, Engstelle, ggfs. Umwege	q2::inwork 7314,14599 7368,14573
 (Jean-Monnet-Str. - Europaplatz Nord): Engstellen durch Baustelleneinrichtungen	q2::inwork 7995,13537 7963,13489
@@ -937,9 +936,10 @@ Chiemseestr.: enge Straße	q1 22204,1496 22334,1553
 (Dämeritzstr. - Dämeritzsee): Radfahren verboten	q4 32512,2621 32558,2562
 (Lindenstr. - Bahnhofstr.): gemeinsamer Rad- und Gehweg	q1 22023,5160 22035,5217 22055,5279 22057,5305 22056,5350
 (Am Generalshof - Uferweg): einige Fußgänger	q1 22140,5392 22197,5328 22209,5305
-(Uferweg): einige Fußgänger	q1 22230,5309 22209,5305 22133,5283 22095,5239 22059,5172 22085,5111
-(Uferweg): einige Fußgänger	q1; 22078,5093 22085,5111
-(Uferweg): einige Fußgänger, Bordstein	q3; 22085,5111 22078,5093
+(Uferweg): Fußgänger	q1 22230,5309 22209,5305 22133,5283 22095,5239 22059,5172
+(Uferweg): Fußgänger	q3 22059,5172 22085,5111
+(Uferweg): Fußgänger	q3; 22078,5093 22085,5111
+(Uferweg): Fußgänger, Bordstein	q3; 22085,5111 22078,5093
 (Lindenstr. - Uferweg): einige Fußgänger	q1 21979,5251 22035,5217 22059,5172
 Waldpromenade: eng	q2 23792,7861 23710,7940 23668,7967
 Waldpromenade: eng	q2 23579,8037 23473,8114
@@ -2102,7 +2102,7 @@ Färberstr. [Wohngebiet]: enge Straße, einige Fußgänger auf der Fahrbahn, Bordste
 Pappelweg: eng	q4 17842,20065 18042,20612 18061,20715
 Siegfried-Hirschmann-Park: einige Fußgänger	q2 14676,11572 14714,11549 14723,11532
 Siegfried-Hirschmann-Park: einige Fußgänger	q4 14723,11532 14745,11487
-Siegfried-Hirschmann-Park: einige Fußgänger	q2 14830,11551 14808,11520 14779,11505
+Siegfried-Hirschmann-Park: einige Fußgänger	q2 14832,11554 14808,11520 14779,11505
 Siegfried-Hirschmann-Park: einige Fußgänger	q4 14779,11505 14745,11487
 Siegfried-Hirschmann-Park: einige Fußgänger	q2 14745,11487 14684,11456
 Tuchollaplatz: Bordstein	q3; 15626,10915 15616,10920
@@ -2407,7 +2407,7 @@ Osthafen: einige Fußgänger	q1 13531,10673 13558,10704
 Osthafen: einige Fußgänger, Überquerung einer Schiene notwendig	q3 14207,10338 14226,10387
 Osthafen: einige Fußgänger, Engstelle mit Kette	q2 13835,10577 13805,10528
 (ehem. Osthafen - Stralauer Allee/Elsenbrücke): schmale Rampe	q4 14517,10249 14518,10264 14558,10264
-Wismarplatz: einige Fußgänger	q1 14475,11778 14461,11738
+Wismarplatz: einige Fußgänger	q1 14481,11784 14461,11738
 Bahndamm: einige Fußgänger	q1 13970,9349 13940,9376 13476,9720 13282,9828 13207,9868 13146,9903 13141,9911
 zur Eisenbahnbrücke: einige Fußgänger	q2 13207,9868 13259,9870 13302,9894
 Blankensteinpark: Fußgänger, Radfahren nicht erlaubt	q4 14130,12926 14146,12921 14289,12876
@@ -2447,7 +2447,10 @@ Hansastr.: einige Fußgänger	q3 15236,16241 15254,16243
 (Richard-Kolkwitz-Weg - Kötztinger Str.): Fußgänger, stellenweise eng	q3 19401,10295 19398,10257 19396,10227 19434,10223 19487,10218 19513,10224
 (Richard-Kolkwitz-Weg - Kötztinger Str.): Fußgänger, stellenweise eng, Bordstein	q4 19513,10224 19560,10218
 (Roßmäßlerstr - Richard-Kolkwitz-Weg): Bordstein	q4 19487,10205 19487,10218
-Bruno-Baum-Grünzug: Grünanlage, Fußgänger	q3 20260,15434 20245,15394 20004,15251 19870,15172 19811,15126 19740,15086 19703,15043 19631,14926 19595,14881 19539,14749 19528,14673 19523,14644 19519,14559
+Bruno-Baum-Grünzug: Grünanlage, Fußgänger	q1 19870,15172 19811,15126 19740,15086 19703,15043 19631,14926
+(Bruno-Baum-Grünzug - Paul-Schwenk-Str.): Grünanlage, einige Fußgänger, schmal	q2 19631,14926 19646,14917
+Bruno-Baum-Grünzug: Grünanlage, Fußgänger	q3 19631,14926 19595,14881 19539,14749 19528,14673 19523,14644 19519,14559
+Bruno-Baum-Grünzug: Grünanlage, Fußgänger	q3 20260,15434 20245,15394 20004,15251 19870,15172
 (Bruno-Baum-Grünzug - Martha-Arendsee-Str.): Grünanlage, Fußgänger	q3 19528,14673 19543,14663
 (Neuköllnische Wiesen, Wiesenallee): Bodenschwelle, einige Fußgänger	q2 14771,8142 14903,7997
 (Neuköllnische Wiesen, Wiesenallee): einige Fußgänger	q2 14903,7997 14962,7934
@@ -2854,6 +2857,7 @@ Koppenstr. [Nebenstraße]: möglicher Parkplatz-/Lieferverkehr	q1; 12518,12120 125
 (Am Treptower Park - Elsenstr.): einige Fußgänger	q1 14157,9565 14203,9715 14181,9729
 Gottfried-Funeck-Weg: vier Bodenschwellen, einige Fußgänger	q1 22416,14148 22172,14287 22061,14471 22026,14501
 (Betriebsweg Beermannstr. - Am Treptower Park): Kurven, einige Fußgänger	q2 14128,9360 14131,9371 14114,9384
+Wuhlheide, An der Alten Försterei - Hämmerlingstr.: Bordstein	q3 21958,6248 21962,6258
 (Bleicheroder Str. - Pasewalker Str.): Fußgänger	q2 11845,19121 11884,19169 11895,19183 11908,19255 11912,19279
 (Bleicheroder Str. - Pasewalker Str.): Drängelgitter an der Straßenbahnquerung	q4 11912,19279 11929,19281
 Ebersstr.: Gehweg entlang des Schulhofs, Radfahren verboten, ggfs. schieben	q4 7242,8586 7270,8616 7288,8635
@@ -3865,8 +3869,8 @@ Bornholmer Str., linker Gehweg	q3::igndisp; 10118,16561 10197,16528
 Platz der Vereinten Nationen, linker Gehweg	q3::igndisp; 11952,13095 11962,13089 11984,13081
 Reinickendorfer Str., linker Gehweg	q3::igndisp; 7975,15484 7962,15533 7966,15571
 Bismarckstr., linke Seite	q0::igndisp; 5984,4851 6017,4908 6048,4952
-Altentreptower Str., linker Gehweg	q3::igndisp; 21199,12258 21276,12241 21294,12167 21310,12150 21401,12155
-Altentreptower Str., linker Gehweg	q2::igndisp; 21401,12155 21573,12140
+Altentreptower Str., linker Gehweg	q3::igndisp; 21307,12132 21401,12155
+Altentreptower Str., linker Gehweg	q3::igndisp; 21401,12155 21573,12140
 Wilhelmsruher Damm, linker Geh/Radweg bis zur Fußgängerampel	q3::igndisp; 5599,21025 5524,21034
 Frankfurter Allee, linker Radweg bis zur Ampel	q1::igndisp; 15717,12010 15670,12022
 Invalidenstr., linker Gehweg	q4::igndisp; 8183,13482 8290,13538 8332,13548
@@ -3921,3 +3925,4 @@ Thüringerallee -> Theodor-Heuss-Platz: linker Gehweg	q4::igndisp; 1522,11254 149
 Storkwinkel -> Rathenauplatz: linker Gehweg	q4::igndisp; 2431,9784 2415,9765
 Titlisweg -> Mariendorfer Damm: linker Geh- oder Radweg	q4::igndisp; 9935,2245 9934,2307
 Luisenplatz: linker Gehweg	q4::igndisp; 3261,12670 3291,12721
+Märkische Allee - Parkplatz Le Prom: linker Bürgersteig	q2::igndisp; 19681,15405 19687,15337

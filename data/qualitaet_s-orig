@@ -127,7 +127,7 @@ Weserstr.: Kopfsteinpflaster, schmale Verbundsteinpflaster-Radwege in teilweise 
 #: source_id: planb2026:13.45164896,52.47816322,10.08.2026,07:00 ("Gehwegvollsperrung", bis 15.11.2026) (bis 18.11.2026) (inaktiv)
 #: historical_note: früher auch: "schmale Verbundsteinpflaster-Radwege in teilweise schlechter Qualität" und Q2+, aber zurzeit sind die Radwege wegen Bauarbeiten nicht benutzbar
 Weserstr.: Kopfsteinpflaster	Q2; 13724,8090 13566,8212
-Jessnerstr.: Asphalt mit Aufpflasterungen	Q0- 15077,11910 14986,11760 14946,11697 14849,11539
+Jessnerstr.: Asphalt mit Aufpflasterungen	Q0- 15077,11910 14986,11760 14946,11697 14851,11542
 #: note: 2021 neu gemacht
 Stuttgarter Str.: Asphalt	Q0 13663,8011 13633,8036 13554,8101 13510,8138
 Stuttgarter Str.: Asphalt	Q0 13510,8138 13331,8283
@@ -511,13 +511,13 @@ Delbrückstr.: schlechtes Kopfsteinpflaster	Q3 16861,10923 16961,10893
 Delbrückstr.: mäßiges bis schlechtes Kopfsteinpflaster	Q3+ 16961,10893 17085,10855 17123,10844
 Sophienstr.: Asphalt	Q0 16918,11176 16874,11188
 Sophienstr.: Kopfsteinpflaster	Q2- 16874,11188 16785,11212 16653,11251 16570,11278 16465,11313 16367,11341
-Müggelstr.: Asphalt	Q0 14764,11591 14837,11706
-Weserstr. (Friedrichshain): Kopfsteinpflaster	Q2 15016,11431 14949,11474 14849,11539
-Weserstr. (Friedrichshain): Asphalt	Q0 14849,11539 14830,11551 14764,11591 14710,11626
-Weserstr. (Friedrichshain): Kopfsteinpflaster	Q2 14710,11626 14651,11666 14622,11685 14550,11732 14475,11778 14416,11815
-Finowstr.: Kopfsteinpflaster	Q2 14622,11685 14710,11824 14783,11949 14836,12045
+Müggelstr.: Asphalt	Q0 14767,11595 14837,11706
+Weserstr. (Friedrichshain): Kopfsteinpflaster	Q2 15016,11431 14950,11475 14851,11542
+Weserstr. (Friedrichshain): Asphalt	Q0 14851,11542 14832,11554 14767,11595 14713,11629
+Weserstr. (Friedrichshain): Kopfsteinpflaster	Q2 14713,11629 14655,11670 14627,11692 14557,11739 14481,11784 14416,11815
+Finowstr.: Kopfsteinpflaster	Q2 14627,11692 14710,11824 14783,11949 14836,12045
 Finowstr.: Kopfsteinpflaster	Q2- 14836,12045 14854,12137
-Glatzer Str.: Kopfsteinpflaster	Q2 14570,11589 14651,11666
+Glatzer Str.: Kopfsteinpflaster	Q2 14570,11589 14655,11670
 Wiesenweg (Lichtenberg): Kopfsteinpflaster	Q2 15476,11341 15403,11384 15303,11412 15220,11440 15162,11458
 # REMOVED (gezimmerter Fußgängerdurchgang) --- #: next_check_id: WIESENWEG-2018 --- #: XXX temporär während der Baustelle, danach wieder Asphalt --- #: last_checked: 2018-10-03 --- #: check_frequency: 30d --- Wiesenweg (Lichtenberg): sandig	Q3 15162,11458 15126,11474
 Wiesenweg (Lichtenberg): Asphalt	Q0 15162,11458 15126,11474 15055,11505
@@ -786,7 +786,7 @@ Wuhlheide: fester Waldweg	Q2 20870,7122 20682,7262 20653,7289
 Wuhlheide: Waldweg	Q2 21365,5832 21406,5864
 Wuhlheide: unebener Asphalt	Q1- 21406,5864 21561,5955
 Wuhlheide: Waldweg	Q2+ 21561,5955 21653,6037 21737,6068
-Wuhlheide: Waldweg, Feinschotter	Q1- 21737,6068 21832,6129 21869,6190 21958,6248 22000,6245
+Wuhlheide: Waldweg, Feinschotter	Q1- 21737,6068 21832,6129 21869,6190 21958,6248 21962,6258
 (Verlängerte Köpenicker Str./Straße E - Waldweg an der S-Bahn): Waldweg	Q2 21219,7111 21213,7103 21219,7034 21216,6980 21194,6891
 (An der Alten Försterei - Rudolf-Rühl-Allee): Asphalt	Q0 21406,5864 21374,5886 21243,6046
 #: alias: Kastanienallee (Wuhlheide)
@@ -944,8 +944,8 @@ Petersburger Platz: Kopfsteinpflaster	Q2 13559,12779 13470,12990
 Pettenkoferstr Str.: Asphalt	Q0 15110,12107 15104,12216
 Pettenkoferstr Str.: Asphalt, einige Aufpflasterungen	Q0- 15104,12216 15058,12329 15046,12355 15005,12443 14996,12462 14935,12596 14858,12765 14836,12826
 # REMOVED (2012-09-16 neu asphaltiert) --- Marktstr., Fahrbahn Richtung Osten: Kopfsteinpflaster	Q2-; 15279,10862 15144,10905
-Gryphiusstr.: Kopfsteinpflaster	Q2 14369,11287 14395,11356 14434,11465 14496,11620 14513,11657 14550,11732
-Jungstr.: Kopfsteinpflaster	Q2 14550,11732 14626,11869 14675,11964
+Gryphiusstr.: Kopfsteinpflaster	Q2 14369,11287 14395,11356 14434,11465 14496,11620 14513,11657 14557,11739
+Jungstr.: Kopfsteinpflaster	Q2 14557,11739 14626,11869 14675,11964
 Oberhofer Platz: Kopfsteinpflaster	Q2 5406,2110 5376,2097 5393,2053 5431,1956 5452,1940 5474,1940 5491,1955 5489,1981
 Kieler Str.: mäßiges Kleinsteinpflaster	Q2 5141,5744 5030,5800
 Düppelstr.: Asphalt	Q0 5141,5744 5114,5705
@@ -1304,7 +1304,7 @@ Wismarplatz: Kopfsteinpflaster	Q2 14395,11753 14416,11815
 Mainzer Str.: Asphalt	Q0 14306,11889 14354,12012 14427,12197
 Colbestr.: Asphalt	Q0 14416,11815 14468,11992
 Colbestr.: Asphalt, einige Schlaglöcher	Q0- 14468,11992 14523,12183
-Kinzigstr.: Asphalt	Q0 14589,11975 14475,11778
+Kinzigstr.: Asphalt	Q0 14589,11975 14481,11784
 Waldeyerstr.: Kopfsteinpflaster	Q2 15058,12329 15003,12241
 #: by: Carsten (kcdr): vvv
 #: corrected_by: srt (neue Wurzelhebungen)
@@ -1326,7 +1326,7 @@ Görlitzer Str.: Kopfsteinpflaster; Schwellen an der Kreuzung Cuvrystr.	Q2; 12905
 Landjägerstr.: Asphalt	Q0 22495,4523 22458,4565
 #: next_check_id: ALTSTADTKOEPENICK-2024
 #: XXX nach den Bauarbeiten wird vermutlich der provisorische Asphalt entfernt; dann wieder "Kopfsteinpflaster, Q2" vvv
-#: last_checked: 2026-12-06 (mapillary) vvv
+#: last_checked: 2026-12-16 vvv
 #: next_check: 2027-03-31 vvv
 Alter Markt: Asphalt	Q0 22458,4565 22446,4581 22426,4609 22395,4678 22390,4702
 Lüdersstr.: Asphalt	Q0 22390,4702 22388,4737 22377,4836
@@ -1530,7 +1530,8 @@ Wuhlewanderweg: Asphalt, einige Wurzelschäden	Q0- 21629,7921 21616,7863 21565,77
 Wuhlewanderweg: Asphalt, einige Wurzelschäden	Q1 21620,7647 21609,7579 21611,7548 21567,7284 21569,7252
 Wuhlewanderweg: Asphalt, einige Wurzelschäden	Q0- 21569,7252 21590,7211 21896,6937
 # REMOVED (nein, gesperrter Abschnitt nur kurz ) --- #: next_check_id: KAULSDORFER-2023 --- #: XXX evtl. wird der Asphalt nach der Sperrung besser sein? --- #: last_checked: 2024-01-27 --- #: check_frequency: 90d --- #: next_check: 2024-02-29
-Wuhlewanderweg: Asphalt, einige Wurzelschäden	Q1+ 21896,6937 21976,6848 22050,6619
+#: historical_note: im Dez 2026 von Q1+ auf Q2+ degradiert
+Wuhlewanderweg: Asphalt, teils erhebliche Wurzelschäden	Q2+ 21896,6937 21976,6848 22050,6619
 Wuhlewanderweg: Asphalt, einige Wurzelschäden	Q0- 22027,6608 22097,6414 22146,6338 22214,6271 22236,6233 22237,6211 22238,6195
 # REMOVED (nein, hier passiert vorerst nichts, siehe 2. URL) --- #: XXX eventuell passiert hier noch was bzgl. Neupflasterung? --- #: by: http://www.berlin.de/ba-treptow-koepenick/bvv-online/vo020.asp?VOLFDNR=4258&options=4 (Neupflasterung) --- #: by: http://www.berlin.de/imperia/md/content/batreptowkoepenick/verwaltungbzbm/mdv_vii_12.pdf?start&ts=1347456072&file=mdv_vii_12.pdf --- #: next_check: 2012-09-01
 #: by: http://www.berlin.de/imperia/md/content/batreptowkoepenick/bvv/mdv_vii_30.pdf?start&ts=1397460445&file=mdv_vii_30.pdf (Sanierung 2015)
@@ -1539,7 +1540,7 @@ Wuhlewanderweg: Asphalt, einige Wurzelschäden	Q0- 22027,6608 22097,6414 22146,63
 #: by: http://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2016/pressemitteilung.494722.php
 #: by: https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=4258 (fehlerhafter Schlussbericht)
 #: by: https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=12098 (Einwohneranfrage)
-#: last_checked: 2026-12-06 (mapillary) vvv
+#: last_checked: 2026-12-16 vvv
 #: check_frequency: 90d vvv
 #: osm_watch: way id="317233618" version="14"
 Wuhlewanderweg: guter Verbundsteinbelag	Q0 22246,6133 22204,6016 22162,5919 22122,5884 22097,5879 22084,5877
@@ -1548,7 +1549,7 @@ Wuhlewanderweg: Verbundsteine	Q1 22084,5877 22070,5876 21938,5866 21862,5857 217
 #: check_frequency ^^^
 #: last_checked ^^^
 Hämmerlingstr.: Kleinsteinpflaster	Q2+ 21683,6946 21705,6931
-Hämmerlingstr.: Asphalt	Q0 21705,6931 21774,6880 21833,6810 21861,6719 21913,6554 21984,6317 22000,6245 22033,6144 22075,5996 22083,5899 22084,5877 22089,5782 22094,5672 22100,5579
+Hämmerlingstr.: Asphalt	Q0 21705,6931 21774,6880 21833,6810 21861,6719 21913,6554 21984,6317 21960,6279 21962,6258 22006,6237 22033,6144 22075,5996 22083,5899 22084,5877 22089,5782 22094,5672 22100,5579
 Dorfstr.: schlechtes Kopfsteinpflaster, teilweise gut befahrbare Banketten	Q2- 30357,3555 30319,3511 30281,3479 30201,3375 30188,3301 29998,3170 29902,3104 29921,3079 29959,3031
 Dorfstr.: schlechtes Kopfsteinpflaster, teilweise gut befahrbare Banketten	Q2- 29921,3079 29998,3170
 Dorfstr. (Rahnsdorf): unbefestigter Weg	Q2 30319,3511 30293,3520 30267,3520 30240,3503
@@ -2505,7 +2506,7 @@ Landsberger Allee: neu asphaltierter Radweg	Q0; 18831,14823 18553,14678
 #: source_id: 2147342864 (inaktiv)
 #: source_id: 2147345560 (Radwegarbeiten) (inaktiv)
 #: check_frequency: 360d vvv
-#: last_checked: 2026-10-07 vvv
+#: last_checked: 2026-12-16 vvv
 Landsberger Allee: Beton-Radwege nur mit mäßiger Qualität (Bordsteinkanten!)	Q1; 20260,15434 20532,15564 20580,15586 20733,15657
 Landsberger Allee: Beton-Radwege, mit einigen leichten Schäden	Q0-; 20733,15657 20866,15673 21009,15658 21068,15646 21119,15635 21239,15633
 #: last_checked ^^^
@@ -3605,7 +3606,7 @@ Hiroshimasteg: unebene Holzbohlen	Q1 7252,11188 7248,11143
 #: historical_note: früher (bis Ende August 2026): Gehwegplatten, Q0-
 #: note: Richtung Nordwesten eigentlich nur für den Linienverkehr frei (Verbotsschild überdeckt das Fußgängerschild), aber in der Gegenrichtung ist Gehweg, Radfahrer frei weiterhin sichtbar
 #: last_checked: 2026-12-14
-#: next_check: 2026-12-31
+#: next_check: 2026-12-17 (VIZ-Verkehrsmeldung)
 Melchiorstr. - Mariannenplatz: Asphalt	Q0 11917,11186 11944,11152
 (Weg am Humboldthain): Betonpflaster mit breiten Fugen	Q2 9255,15816 9092,15789
 (Weg am Humboldthain): Betonpflaster mit breiten Fugen	Q2+ 9092,15789 8934,15740
@@ -5887,7 +5888,7 @@ Am Maria-Jankowski-Park: Verbundsteinpflaster	Q1 22090,5402 22006,5460
 #: by: https://www.berliner-woche.de/koepenick/c-verkehr/platz-des-23-april-soll-mit-neuen-wegen-aufgewertet-werden_a333485 (vom 27. Februar 2022: Bauarbeiten 2023 und 2024)
 #: XXX Ändert sind bei den Bauarbeiten etwas am Belag? Wird es während der Bauarbeiten zu Sperrungen kommen?
 #: osm_watch: way id="45478588" version="17"
-#: last_checked: 2026-12-06 (mapillary)
+#: last_checked: 2026-12-16
 #: check_frequency: 60d
 # REMOVED --- #: next_check: 2023-04-01
 (Lindenstr. - Bahnhofstr.): Mosaikpflaster	Q1 22023,5160 22035,5217 22055,5279 22057,5305 22056,5350
@@ -8842,6 +8843,7 @@ Straßenbahntrasse zum Alexanderplatz: Radwege auf Gehweg/Betonplatten	Q0- 11139,
 (Landschaftspark Herzberge): Beton	Q1 17507,12781 17637,12785 17638,12813 17659,12823 17662,12918 17679,12933 17674,13022
 (Landschaftspark Herzberge): Beton	Q1 17491,13125 17498,13015 17499,12998 17507,12781
 (Landschaftspark Herzberge): Beton	Q1 17499,12998 17314,12990
+(Landschaftspark Herzberge): unbefestigter Weg	Q2 17300,13118 17257,13117
 Hiltrudstr.: welliger Asphalt, einige Schäden	Q1- 21261,13922 21272,14036 21287,14163 21302,14282 21329,14488
 Hiltrudstr.: Verbundsteinpflaster und Beton	Q1 21329,14488 21334,14544
 Hirseweg: Asphalt	Q0 20743,13184 20836,13170 20918,13161 21003,13152 21113,13138 21214,13126 21253,13120
@@ -10513,7 +10515,7 @@ Wilhelmsruher Damm - Tornower Weg: Verbundsteinpflaster/Gehwegplatten	Q0- 6560,2
 (Tornower Weg - Wilhelmsruher Damm): neu asphaltiert	Q0 6565,21004 6560,21055
 Lampesteig: Asphalt	Q0 7534,18588 7520,18701
 (John-Sieg-Str. - Wilhelm-Guddorf-Str.): wassergebundene Decke	Q1 15417,11819 15373,11777
-# REMOVED (entfernt) --- (Weserstr. - Boxhagener Str.): Verbundsteinpflaster/Beton, einige Stellen schon aufgebrochen	Q2 14949,11474 14838,11410 --- (Weserstr. - Boxhagener Str.): Verbundsteinpflaster	Q1+ 14838,11410 14792,11391 14752,11369
+# REMOVED (entfernt) --- (Weserstr. - Boxhagener Str.): Verbundsteinpflaster/Beton, einige Stellen schon aufgebrochen	Q2 14950,11475 14838,11410 --- (Weserstr. - Boxhagener Str.): Verbundsteinpflaster	Q1+ 14838,11410 14792,11391 14752,11369
 Caroline-Herschel-Platz: gepflastert	Q1 14752,11369 14737,11347
 (Adlergestell - Wassersportallee): Beton, kann verschmutzt sein	Q0- 21856,1573 21899,1526 22082,1327
 (Adlergestell - Wassersportallee): Verbundsteinpflaster	Q1+ 22082,1327 22150,1203
@@ -11593,6 +11595,7 @@ Helene-Weigel-Platz [zum Springpfuhlpark]: Gehwegplatten/Beton	Q0 19602,13575 19
 (Bruno-Baum-Grünzug): neue Betonplatten	Q0- 19528,14673 19539,14749 19595,14881 19631,14926 19703,15043 19740,15086 19811,15126 19870,15172 20004,15251
 (Bruno-Baum-Grünzug): wassergebundene Decke mit Schotter	Q2+ 20004,15251 20245,15394 20260,15434
 (Bruno-Baum-Grünzug - Martha-Arendsee-Str.): neue Betonplatten	Q0- 19528,14673 19543,14663
+(Bruno-Baum-Grünzug - Paul-Schwenk-Str.): neue Betonplatten	Q0- 19631,14926 19646,14917
 (Geißenweide - Blenheimstr./Bärensteinstr.): Beton	Q0 21122,14713 21128,14799
 (Geißenweide - Blenheimstr./Bärensteinstr.): Asphalt	Q0 21128,14799 21143,14803 21211,15009 21261,15153 21260,15209
 (Geißenweide - Blenheimstr./Bärensteinstr.): Gehwegplatten	Q0 21260,15209 21262,15271
@@ -11648,7 +11651,9 @@ Wischbergweg: unbefestigt, teilweise holprig	Q2 13898,18597 13900,18642
 Mehrower Allee [Wohngebiet]: Asphalt	Q0 20588,16992 20657,16959 20770,16901
 Mehrower Allee [Wohngebiet]: Asphalt	Q0 20657,16959 20682,17010
 (Weg im Hochzeitspark): Verbundsteinpflaster	Q1+ 20557,16485 20553,16403 20583,16317
-(Parkplatz Le Prom): Asphalt	Q0 19987,15280 19953,15286 19838,15222 19784,15191 19619,15262
+(Parkplatz Le Prom): Asphalt	Q0 19987,15280 19953,15286 19838,15222 19784,15191 19657,15246 19619,15262
+#: by: mapillary
+(Parkplatz Le Prom): Asphalt	Q0 19657,15246 19687,15337
 (Parkplatz Le Prom): Asphalt	Q0 19838,15222 19830,15239 19775,15276
 (Marzahner Promenade - Parkplatz Le Prom): Verbundsteinpflaster/Gehwegplatten	Q1+ 19768,15361 19759,15336 19782,15309 19775,15276
 (Parkplatz Le Prom - Landsberger Allee): Verbundsteinpflaster/Gehwegplatten	Q1 19838,15222 19852,15201
@@ -12642,7 +12647,7 @@ Am Cleantech Business Park: Asphalt	Q0 19428,16692 19459,16767 19449,16797 19408
 Grünberger Str.: etwas loser Asphalt	Q0-; 13352,12003 13515,11969 13696,11920 14006,11843 14127,11811 14272,11775
 Grünberger Str.: Asphalt mit einigen Schäden	Q0-; 14006,11843 13696,11920
 #: note: in der Nähe der Straßenbahnschienen aber keine Schäden mehr
-Holteistr.: Asphalt mit Schäden	Q0-; 14710,11626 14676,11572 14639,11512
+Holteistr.: Asphalt mit Schäden	Q0-; 14713,11629 14676,11572 14639,11512
 #: historical_note: früher (bis Mitte Dez 2024) Asphalt mit Schäden, Q0-
 Holteistr.: Asphalt	Q0 14639,11512 14575,11407
 Weichselstr.: Radspur mit unebenen Asphalt	Q1+; 14836,11842 14802,11784 14798,11777
@@ -13204,7 +13209,7 @@ Weichselstr.: Asphalt	Q0 14926,12129 14888,11934
 Färberstr. [Wohngebiet]: Beton/Asphalt	Q0 21622,4884 21591,4902 21631,4991 21643,5020 21665,5035
 Albert-Einstein-Str.: Asphalt	Q0 19091,2443 19094,2495 19204,2603 19329,2715 19396,2777 19440,2817 19534,2905 19592,2965 19695,3072
 Siegfried-Hirschmann-Park: Betonpflaster	Q1+ 14676,11572 14714,11549 14723,11532 14745,11487
-Siegfried-Hirschmann-Park: Betonpflaster	Q1+ 14830,11551 14808,11520 14779,11505 14745,11487 14684,11456
+Siegfried-Hirschmann-Park: Betonpflaster	Q1+ 14832,11554 14808,11520 14779,11505 14745,11487 14684,11456
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2024/pressemitteilung.1515855.php (Sanierung 2024)
 #: historical_note: früher (bis 2024): Asphalt mit einigen Schäden und Schlaglöchern, Q0-
 Lobeckstr.: Asphalt	Q0 10585,10766 10489,10575 10484,10567 10433,10456 10363,10303
@@ -33933,7 +33938,7 @@ Einmündungsbereich asphaltiert	Q0 14531,11142
 Kreuzungsbereich mit Kopfsteinpflaster	Q2 14468,11203
 Kreuzungsbereich mit Kopfsteinpflaster	Q2 10585,10766
 Kreuzungsbereich mit Kleinsteinpflaster	Q1- 14946,11697
-Kreuzungsbereich mit Kleinsteinpflaster	Q1- 14849,11539
+Kreuzungsbereich mit Kleinsteinpflaster	Q1- 14851,11542
 #: XXX_prog nur die Einfahrtsituation darstellen!
 Aufpflasterung bei der Einfahrt in die Kirchstr.	Q2 31983,3518
 #: XXX_prog nur die Einfahrtsituation darstellen!
@@ -34347,9 +34352,9 @@ Kreuzungsbereich asphaltiert	Q0 3871,18144
 Kreuzungsbereich mit Kopfsteinpflaster	Q2 11290,10972
 Einmündungsbereich mit etwas schlechteren Kopfsteinpflaster	Q2- 15303,11412
 Einmündungsbereich mit Kopfsteinpflaster	Q2 15220,11440
-Einmündungsbereich mit Kleinsteinpflaster	Q1- 14764,11591
+Einmündungsbereich mit Kleinsteinpflaster	Q1- 14767,11595
 Einmündungsbereich mit Kopfsteinpflaster	Q2+ 15102,11120
-Einmündungsbereich mit Kopfsteinpflaster	Q2 14475,11778
+Einmündungsbereich mit Kopfsteinpflaster	Q2 14481,11784
 Kreuzungsbereich mit Kopfsteinpflaster	Q2 13384,8354
 Kreuzungsbereich mit Kopfsteinpflaster	Q2 11450,15173
 Kreuzungsbereich mit Kleinsteinpflaster	Q1- 2786,7721

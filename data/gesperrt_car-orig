@@ -115,7 +115,7 @@ Nußbaumallee - Ahornallee: temporäre Einbahnstraßenregelung für Kfz	1 1732,12224
 Bhf. Blankenfelde: neue Unterführung ist noch nicht für den Kfz-Verkehr fertig	2::inwork 11667,-7536 11601,-7560 11551,-7599
 # 
 #: next_check_id: SCHLANGENBADERTUNNEL-2023
-#: source_id: planb2026:13.31453,52.46500438,01.06.2023, (Schlangenbader Str. + Sodener Str.: "Sperrung einer Fahrtrichtung", bis 31.12.2026)
+#: source_id: planb2026:13.31453,52.46500438,01.06.2023, (Schlangenbader Str. + Sodener Str.: "Sperrung einer Fahrtrichtung", bis 31.12.2026) (vorfristig inaktiv)
 #: check_frequency: 180d vvv
 # REMOVED --- #: next_check: 2028-01-01 vvv
 #: next_check: 2026-12-31 (planb) vvv
@@ -1063,8 +1063,8 @@ Prenzlauer Promenade: Mittelstreifen	3nocross 11872,17522 11893,17397 11920,1724
 #: note: Fußgänger+Radfahrerampel existiert südlich der Einmündung
 Prenzlauer Promenade: Mittelstreifen	3nocross 11893,17397 11920,17245 11924,17224
 Voigtstr. - Pettenkoferstr.	1 14858,12765 14832,12755
-Gryphius/Boxhagener Str.	3 14550,11732 14513,11657 14496,11620
-Gryphius/Boxhagener Str.	3 14550,11732 14513,11657 14561,11600
+Gryphius/Boxhagener Str.	3 14557,11739 14513,11657 14496,11620
+Gryphius/Boxhagener Str.	3 14557,11739 14513,11657 14561,11600
 #: note: zwischen Spreegasse und St. Wolfgang-Str. existiert eine Überquerungsmöglichkeit für Fußgänger
 Spandauer Str.: Straßenbahntrasse	3nocross 10308,12859 10360,12793 10373,12776 10431,12709
 Sana Klinikum Lichtenberg: Schranke und Tor	3 * 16541,12071 *
@@ -2349,8 +2349,8 @@ Manteuffelstr./Burchardstr.: Mittelstreifendurchbruch geschlossen	3nocross 8739,
 # REMOVED (mittlerweile als NN getaggt) --- Niederbarnimstr.: für Kfz verboten	2 14073,11995 14055,11964
 # 
 #: note: Poller nördlich der Einmündung
-Jungstr./Oderstr.	3 14675,11964 14626,11869 14550,11732
-Jungstr./Oderstr.	3 14550,11732 14626,11869 14675,11964
+Jungstr./Oderstr.	3 14675,11964 14626,11869 14557,11739
+Jungstr./Oderstr.	3 14557,11739 14626,11869 14675,11964
 Jungstr. -> Oderstr.	3 14675,11964 14626,11869 14710,11824
 Oderstr. -> Jungstr.	3 14710,11824 14626,11869 14675,11964
 # 
@@ -2376,14 +2376,14 @@ Weichselstr. -> Scharnweberstr.	3 14836,11842 14888,11934 14783,11949
 Mainzer Str.	1 14354,12012 14306,11889
 Mainzer Str.	1 14354,12012 14427,12197
 # 
-Kinzigstr.	1 14589,11975 14475,11778
+Kinzigstr.	1 14589,11975 14481,11784
 # 
 Weichselstr.	1 14888,11934 14926,12129
 # 
-Weserstr.	1 15016,11431 14949,11474 14849,11539
-Weserstr.	1 14550,11732 14622,11685 14651,11666 14710,11626 14764,11591 14830,11551 14849,11539
+Weserstr.	1 15016,11431 14950,11475 14851,11542
+Weserstr.	1 14557,11739 14627,11692 14655,11670 14713,11629 14767,11595 14832,11554 14851,11542
 #: historical_note: hier erst seit Dezember 2026
-Weserstr.	1 14550,11732 14475,11778 14416,11815
+Weserstr.	1 14557,11739 14481,11784 14416,11815
 #: note ^^^
 ######################################################################
 #: note: Brüsseler Kiez vvv

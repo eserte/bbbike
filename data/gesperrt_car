@@ -1564,8 +1564,8 @@ Mittelstreifen	3nocross::ignrte 11893,17397 11920,17245 11924,17224
 Prenzlauer Promenade -> Elsa-Brändström-Str.: Mittelstreifen	3::igndisp 11924,17224 11920,17245 11891,17240
 Elsa-Brändström-Str. -> Prenzlauer Promenade: Mittelstreifen	3::igndisp 11891,17240 11920,17245 11893,17397
 Voigtstr. - Pettenkoferstr.	1 14858,12765 14832,12755
-Gryphius/Boxhagener Str.	3 14550,11732 14513,11657 14496,11620
-Gryphius/Boxhagener Str.	3 14550,11732 14513,11657 14561,11600
+Gryphius/Boxhagener Str.	3 14557,11739 14513,11657 14496,11620
+Gryphius/Boxhagener Str.	3 14557,11739 14513,11657 14561,11600
 Straßenbahntrasse	3nocross::ignrte 10308,12859 10360,12793 10373,12776 10431,12709
 Spandauer Str. -> St. Wolfgang-Str.: Straßenbahntrasse	3::igndisp 10373,12776 10360,12793 10287,12747
 St. Wolfgang-Str. -> Spandauer Str.: Straßenbahntrasse	3::igndisp 10287,12747 10360,12793 10308,12859
@@ -2699,8 +2699,8 @@ Burchardstr. -> Alt-Tempelhof: Mittelstreifendurchbruch geschlossen	3::igndisp 8
 Burchardstr. -> Manteuffelstr.: Mittelstreifendurchbruch geschlossen	3::igndisp 8553,6665 8722,6656 8739,6701
 Manteuffelstr. -> Alt-Tempelhof: Mittelstreifendurchbruch geschlossen	3::igndisp 8739,6701 8722,6656 8787,6660
 Manteuffelstr. -> Burchardstr.: Mittelstreifendurchbruch geschlossen	3::igndisp 8707,6537 8722,6656 8553,6665
-Jungstr./Oderstr.	3 14675,11964 14626,11869 14550,11732
-Jungstr./Oderstr.	3 14550,11732 14626,11869 14675,11964
+Jungstr./Oderstr.	3 14675,11964 14626,11869 14557,11739
+Jungstr./Oderstr.	3 14557,11739 14626,11869 14675,11964
 Jungstr. -> Oderstr.	3 14675,11964 14626,11869 14710,11824
 Oderstr. -> Jungstr.	3 14710,11824 14626,11869 14675,11964
 Colbestr.	1 14468,11992 14416,11815
@@ -2718,11 +2718,11 @@ Scharnweberstr.	3 14965,11924 14888,11934 14783,11949
 Weichselstr. -> Scharnweberstr.	3 14836,11842 14888,11934 14783,11949
 Mainzer Str.	1 14354,12012 14306,11889
 Mainzer Str.	1 14354,12012 14427,12197
-Kinzigstr.	1 14589,11975 14475,11778
+Kinzigstr.	1 14589,11975 14481,11784
 Weichselstr.	1 14888,11934 14926,12129
-Weserstr.	1 15016,11431 14949,11474 14849,11539
-Weserstr.	1 14550,11732 14622,11685 14651,11666 14710,11626 14764,11591 14830,11551 14849,11539
-Weserstr.	1 14550,11732 14475,11778 14416,11815
+Weserstr.	1 15016,11431 14950,11475 14851,11542
+Weserstr.	1 14557,11739 14627,11692 14655,11670 14713,11629 14767,11595 14832,11554 14851,11542
+Weserstr.	1 14557,11739 14481,11784 14416,11815
 Brüsseler Str.	3 6539,15548 6690,15671 6802,15790
 Brüsseler Str.	3 6802,15790 6690,15671 6539,15548
 Brüsseler Str. -> Antwerpener Str.	3 6539,15548 6690,15671 6555,15827
