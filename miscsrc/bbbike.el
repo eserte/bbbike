@@ -769,7 +769,8 @@
 (defun bbbike-insert-current-url ()
   "Read ~/Downloads/current_url.txt and insert '#: by: URL' on a new line below the current one."
   (interactive)
-  (let ((url (bbbike--url-remove-tracking-parameters (bbbike-get-current-url))))
+  (let* ((url (bbbike--url-remove-tracking-parameters (bbbike-get-current-url)))
+	 (use-nocache-modifier (string-match "^https://www.berlin.de/" url)))
     (when (or (string= url "https://viz.berlin.de/aktuelle-meldungen/vizverkehrsvorschau/")
 	      (string= url "https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/")
 	      (string= url "https://viz.berlin.de/aktuelle-meldungen/verkehrsvorschau-fur-das-wochenende/")
@@ -788,7 +789,7 @@
     (beginning-of-line)
     ;(end-of-line)
     ;(forward-char 1)
-    (insert "#: by: " url "\n")))
+    (insert "#: by" (if use-nocache-modifier "[nocache]" "") ": " url "\n")))
 
 (defun bbbike-get-current-url ()
   (let ((file "~/Downloads/current_url.txt"))
