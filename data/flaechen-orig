@@ -1681,6 +1681,8 @@ Friedenauer Höhe	F:P 5810,7883 6011,7911 6131,7916 6125,7890 5811,7874 5810,788
 	F:P 9456,-1271 9457,-1329 9496,-1327 9503,-1302 9493,-1269 9456,-1271
 	F:P 365,1842 360,1860 368,1868 380,1866 386,1849 365,1842
 Sportplatz Halker Zeile	F:Sport 10481,-995 10658,-980 10675,-1176 10584,-1183 10596,-1297 10584,-1296 10571,-1202 10504,-1207 10481,-995
+#: alias: Sportkomplex Am Rosenhag
+Sportanlage Am Rosenhag	F:Sport 25515,13769 25418,13818 25269,13551 25318,13527 25420,13501 25515,13769
 #############################################################################
 # Plätze (experimentell)
 # XXX_prog: es sollte unterschieden werden zwischen Flächen, die einfach
@@ -1940,7 +1942,7 @@ Strandbad Orankesee	F:Sport 15691,16123 15680,16135 15731,16208 15793,16162 1586
 #: by: https://bvv-charlottenburg-wilmersdorf.berlin.de/pi-r/___tmp/tmp/45081036/lh0ElVSOy6IOiqOO6isnVvF0GmaSbqItvKmq8kbQ/HIkrMkfw/13-Anlagen/02/attach_F75C.pdf (N-S-Weg nicht mehr vorhanden)
 #: source_id: LMS-BR:348113/72 viz2021:13.3083,52.4779, (Fahrbahnverengung in der Mecklenburgischen Straße, bis 28.08.2026) (bis 10.07.2026) (bis 07.08.2026) (bis 11.08.2026) (bis 02.09.2026) (inaktiv)
 #: note: früher Brendel Leuchten/Reemtsma
-#: last_checked: 2026-10-17 (daf)
+#: last_checked: 2026-12-17 (daf)
 #: check_frequency: 120d
 #: next_check: 2027-12-31 (Tsp)
 	F:Industrial 3895,8079 3779,8105 3777,7984 3649,7992 3639,7800 3735,7792 3731,7689 3839,7787 3884,7829 3895,8079

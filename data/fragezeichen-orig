@@ -1477,14 +1477,14 @@ Hansastr.: Radspuren in Arbeit (2,5m breit) + Sanierung der Fahrbahn	?::inwork 1
 #: source_id: LMS-BR:391576/72 viz2021:13.49661,52.56016,28.11.2025,07:00 (Gleisbauarbeiten, bis 14.12.2025) (inaktiv)
 #: source_id: LMS-BR:401274/72 viz2021:13.50019,52.56161,09.03.2026,07:00 (Gleisbauarbeiten, bis 04.07.2026) (bis 27.07.2026) (vorfristig inaktiv)
 #: source_id: planb2026:13.49223129,52.55866135,08.09.2025, ("Sicherung gemäß Vz.-plan", bis 27.07.2026)
-#: source_id: LMS-BR:419243/72 viz2021:13.48997,52.55798,12.08.2026,07:00 vizapi2026:826/2026 (bis 04.09.2026) (bis 29.10.2026) (bis 12.11.2026) (bis 23.12.2026) (mittlerweile Abschnitt bis Darßer Str., bis 15.12.2026)
+#: source_id: LMS-BR:419243/72 viz2021:13.48997,52.55798,12.08.2026,07:00 vizapi2026:826/2026 (bis 04.09.2026) (bis 29.10.2026) (bis 12.11.2026) (bis 23.12.2026) (mittlerweile Abschnitt bis Darßer Str., bis 15.12.2026) (bis 18.01.2027)
 #: osm_watch: way id="40520565" version="56"
 #: osm_watch: way id="51317007" version="38"
 #: osm_watch: way id="624116238" version="22"
 #: last_checked: 2026-11-08
 #: check_frequency: 45d
-# REMOVED --- #: next_check: 2026-10-29 (planb + VIZ-Verkehrsmeldung)
-#: next_check: 2026-12-31 (SenUVK-Pressemitteilung)
+#: next_check: 2027-01-18 (VIZ-Verkehrsmeldung)
+# REMOVED --- #: next_check: 2026-12-31 (SenUVK-Pressemitteilung)
 Hansastr.: Radspuren entstehen	?::projected 16837,17440 16578,17285 16525,17253 16460,17214 16352,17150 16318,17128
 # 
 #: by: http://www.berlin.de/ba-pankow/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=4378&d=20191222
@@ -1860,7 +1860,7 @@ Marzahner Chaussee: Hochbordradweg entsteht	?::inwork; 19192,13350 19198,13272 1
 #: by: https://zukunft-residenzstrasse.de/aktuell/umbauarbeiten-in-der-residenzstrasse-haben-begonnen.html
 #: by: https://zukunft-residenzstrasse.de/projekte-im-foerdergebiet-lebendiges-zentrum-residenzstrasse/strassen-plaetze-und-oeffentlicher-raum/umbau-der-residenzstrasse-baubeginn-ab-2026.html
 #: by: https://zukunft-residenzstrasse.de/files/projekte/UL_2_LP_Residenzstr_1BA_P02-01-min.jpg (teilweise Radspuren zwischen Markstr. und Am Schäfersee; Richtung Norden im Bereich des Franz-Neumann-Platzes zusammen mit Busspur; Richtung Süden vor Holländerstr. auf Hochbord geführt; doppelte Ampel für Radfahrer in der Relation Residenzstr. (aus So) -> Holländerstr.)
-#: source_id: LMS-BR:411172/72 viz2021:13.36354,52.56514,08.06.2026,07:00 vizapi2026:565/2026 (Höhe Simmelstr., bis 26.06.2026) (bis 07.07.2026) (bis 05.08.2026) (bis 24.08.2026) (bis 07.09.2026) (bis 27.11.2027) (nur noch in vizapi2026 aktiv) (bis 31.12.2026)
+#: source_id: LMS-BR:411172/72 viz2021:13.36354,52.56514,08.06.2026,07:00 vizapi2026:565/2026 (Höhe Simmelstr., bis 26.06.2026) (bis 07.07.2026) (bis 05.08.2026) (bis 24.08.2026) (bis 07.09.2026) (bis 27.11.2027) (nur noch in vizapi2026 aktiv) (bis 31.12.2026) (bis 27.11.2027)
 #: osm_watch: way id="147432180" version="17"
 #: osm_watch: way id="25630356" version="33"
 #: osm_watch: way id="82456679" version="18"
@@ -2392,14 +2392,15 @@ Buckower Damm: ein Zweirichtungsradweg soll entstehen	?::projected 12939,1469 12
 #: by: https://www.entwicklungsstadt.de/weniger-parkplaetze-bessere-radwege-koepenicker-strasse-veraendert-sich/
 #: by: https://www.entwicklungsstadt.de/neue-strassenaufteilung-in-kreuzberg-was-sich-an-der-koepenicker-strasse-aendert/
 #: osm_watch: note 5125171 4
-#: source_id: planb2026:13.44149207,52.50131282,17.08.2026, ("Sicherung gemäß Vz.-plan", bis 26.10.2026) (bis 21.12.2026) (vorfristig inaktiv)
+#: source_id: planb2026:13.44149207,52.50131282,17.08.2026, ("Sicherung gemäß Vz.-plan", bis 26.10.2026) (bis 21.12.2026) (ersetzt & inaktiv)
+#: source_id: planb2026:13.44149207,52.50131282,17.08.2026, ("Sperrung einer Fahrtrichtung", bis 29.01.2027)
 #: source_id: vizapi2026:853/2026 (bis 31.12.2026) (bis 26.10.2026)
-#: source_id: bvg2024:165#HIM_FREETEXT_357977 (Umleitung via Wrangelstr. ab 31.08.2026, zwischenzeitlich 2x entfernt)
+#: source_id[inactive]: bvg2024:165#HIM_FREETEXT_357977 (Umleitung via Wrangelstr. ab 31.08.2026, zwischenzeitlich 2x entfernt)
 #: source_id[inactive]: bvg2024:140#HIM_FREETEXT_357976 (ab 31.08.2026)
 #: XXX Umleitung des Busverkehrs über die Wrangelstr. -> wird es hier eine Einbahnstraßenregelung geben (-> vermutlich nicht; allerdings werden gerade noch provisorische Bushaltestellen (2x?) gebaut)? Außerdem: es sieht so aus, als ob es eine provisorische Überfahrt zwischen Engeldamm und Bethaniendamm geben könnte -> wurde am 2026-08-20 asphaltiert.
 #: last_checked: 2026-12-11
 #: check_frequency: 30d
-# REMOVED (folgende Markierungsarbeiten witterungsbedingt) --- #: next_check: 2026-12-21 (ex-planb, infravelo, VIZ-Verkehrsmeldung, entwicklungsstadt)
+#: next_check: 2027-01-29 (planb)
 Köpenicker Str.: Umbau der Radfahrstreifen (Protektion, Verbreiterung)	?::inwork 12060,11323 12124,11280 12314,11152 12416,11084 12509,11025 12521,11016 12532,11008 12683,10896 12879,10750 12985,10665
 # REMOVED (hier möglicherweise nicht?) --- Köpenicker Str.: Umbau der Radfahrstreifen (Protektion, Verbreiterung)	?::inwork 12985,10665 13028,10629
 # 
@@ -3010,7 +3011,7 @@ Dahlemer Weg: wird hier eine Fußgängerampel realisiert?	?::projected 1763,1288 1
 #: priority: #D vvv
 # REMOVED (realisiert) --- #: by: http://www.berlin.de/ba-reinickendorf/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=4765 --- #: last_checked: 2016-10-03 --- #: next_check: 2017-03-24 --- Alt-Wittenau/Techowpromenade: wird hier ein Zebrastreifen angelegt?	?::projected 5250,20482 5218,20471 5235,20439
 #: note: nicht in der sen/uvk-Liste aufgeführt
-#: osm_watch: node id="12647483554" version="5"
+#: osm_watch: node id="12647483554" version="6"
 #: last_checked: 2026-06-07
 #: check_frequency: 120d
 Heinsestraße südlich Fellbacher Platz: wird hier ein Zebrastreifen angelegt?	?::projected 3621,23223 3627,23246 3655,23244
@@ -3316,7 +3317,7 @@ Elbestr.: evtl. Asphaltierung und Fahrradstraße?	? 12765,8605 12822,8675 12881,8
 #: by: https://www.berlin.de/ba-neukoelln/aktuelles/pressemitteilungen/2023/pressemitteilung.1375104.php (Sanierung, wird sich bis 2025 hinziehen; danach Fahrradstraße)
 #: by: https://www.berliner-woche.de/neukoelln/c-verkehr/die-oderstrasse-wird-umgestaltet_a396967 (sogar bis 2027?)
 #: by: https://www.berliner-woche.de/neukoelln/c-verkehr/stadtrat-jochen-biedermann-moechte-im-schillerkiez-die-situation-auf-gehwegen-verbessern_a415957
-#: by: https://www.schillerpromenade.berlin/projekte/umgestaltung-oderstrasse/ (Einbahnstraßenkonzept für Kfz: ab Allerstr. Einbahnstraßen Richtung N+S)
+#: by: https://www.schillerpromenade.berlin/projekte/umgestaltung-oderstrasse/ (Einbahnstraßenkonzept für Kfz: ab Allerstr. Einbahnstraßen Richtung N+S) (vorausgehende BWB-Bauarbeiten von Juli 2027 bis März 2029)
 #: by: https://www.schillerpromenade.berlin/wp/wp-content/uploads/2025/10/SGB_2025-10-02_Protokoll_13.Sitzung_bf.pdf (erst ab 2028)
 #: osm_watch: note 5601527 1
 #: XXX siehe auch qualitaet_s-Eintrag für den nördlichen Abschnitt
@@ -3642,7 +3643,7 @@ Am Falkenberg/Gartenstadtweg: Zebrastreifen geplant	?::projected 21680,948 21685
 # 
 #: by: https://www.berliner-woche.de/friedrichshain-kreuzberg/c-verkehr/massnahmepaket-fuer-fussgaenger-geschnuert_a380776 (Finanzierung unklar, vermutlich nicht 2023)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24946.pdf (vom Februar 2026: für 2026 geplant)
-#: last_checked: 2026-12-08
+#: last_checked: 2026-12-17
 #: check_frequency: 180d
 Lebuser/Palisadenstr.: Zebrastreifen geplant	?::projected 12418,12728 12384,12718 12347,12699
 # 
@@ -4183,7 +4184,7 @@ Malteserstr.: Busspur geplant, evtl. auch für Radfahrer frei	?; 7539,1529 7630,1
 #: source_id: viz2021:13.40645,52.398143,27.07.2022,07:00 (Leitungsarbeiten, bis 2.11.2022) (inaktiv)
 #: source_id: viz2021:13.406583,52.396514,10.06.2025,07:00 (Leitungsarbeiten, bis 31.12.2025) (inaktiv)
 #: source_id: viz2021:13.406732,52.393143,25.06.2025,07:00 (Buswendemöglichkeit (wegen der Leitungsarbeiten?), bis 06.10.2025) (inaktiv)
-#: source_id: LMS-BR:371939/72 viz2021:13.40677,52.39382, vizapi2026:159/2026 (bis 27.02.2026) (bis 17.07.2026) (bis 30.09.2026) (bis 23.10.2026) (bei vizapi2026 bis 09.11.2026) (bis 09.11.2026) (bis 11.12.2026) (bis 10.12.2026) (bis 17.12.2026)
+#: source_id: LMS-BR:371939/72 viz2021:13.40677,52.39382, vizapi2026:159/2026 (bis 27.02.2026) (bis 17.07.2026) (bis 30.09.2026) (bis 23.10.2026) (bei vizapi2026 bis 09.11.2026) (bis 09.11.2026) (bis 11.12.2026) (bis 10.12.2026) (bis 17.12.2026) (inaktiv)
 #: source_id: planb2026:13.40660171,52.39378081,10.06.2025, ("Sperrung einer Fahrtrichtung", bis 30.09.2026) (inaktiv) (bis 09.11.2026) (vorfristig inaktiv) (bis 09.11.2026) (bis 11.12.2026) (vorfristig inaktiv) (bis 17.12.2026)
 #: last_checked: 2026-11-04
 #: check_frequency: 120d
@@ -5486,7 +5487,7 @@ Schwedter Str.: Fahrradstraße zwischen Choriner Str. und Schönhauser Allee	?::pr
 #: by: https://www.tagesspiegel.de/berlin/bezirke/pankow/neuer-zeitplan-nach-jahrelanger-verzogerung-mit-pollern-oder-ohne-in-prenzlauer-berg-werden-zwei-neue-fahrradstrassen-eingerichtet-15061167.html (frühestens ab 2026)
 #: by: https://www.morgenpost.de/berlin/article411153220/pankow-setzt-auf-radverkehr-eine-neue-fahrradstrasse-entsteht.html (ab September 2026)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25981.pdf (Umsetzung 2027 avisiert)
-#: last_checked: 2026-11-19
+#: last_checked: 2026-12-17
 #: check_frequency: 120d
 #: next_check: 2027-12-31 (pardok)
 Saarbrücker Str.: soll Fahrradstraße werden	? 10895,13961 11052,13870 11116,13830 11251,13667
@@ -5803,7 +5804,7 @@ Schivelbeiner Str./Seelower Str.: Zebrastreifen geplant	?::projected 10767,16174
 #: by[nocache]: https://www.bz-berlin.de/berlin/zebrastreifen-verkehr-berlin-planung (Realisierung 2025)
 #: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/verkehrsplanung/fussverkehr/infrastruktur/bau-von-querungshilfen/ (zurzeit in Planung/Ausschreibung (2025-04-04))
 #: source_id: planb2026:13.42269088,52.60502046,09.11.2026,06:30 ("Fahrstreifen-Reduzierung", etwas weiter nordwestlich, an der Mazetstr., bis 11.12.2026) (inaktiv)
-#: osm_watch: node id="8834168622" version="3"
+#: osm_watch: node id="8834168622" version="4"
 #: last_checked: 2026-04-18 (mapillary)
 # REMOVED  --- #: next_check: 2025-12-31 (bz)
 Blankenfelder Str/Chartronstr.: Zebrastreifen geplant	?::projected 11510,22103 11507,22143 11505,22181
@@ -7280,7 +7281,7 @@ Friedrich-Wilhelm-Platz: Radstreifen	?::projected 5352,7428 5357,7391 5364,7330 
 #: by: https://www.berlin.de/ba-mitte/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/planung-entwurf-neubau/pdf/210518_sachstandsbericht.pdf
 #: by: https://www.berlin.de/ba-mitte/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/planung-entwurf-neubau/mobrat_sb_8.pdf (Fertigstellung des westlichen Abschnitts nun 2023 (Stand August 2021))
 #: by: https://www.berlin.de/ba-mitte/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/planung-entwurf-neubau/pdf/211123_-sachstandsbericht.pdf (mittlerweile für beide Abschnitte Fertigstellung 2022)
-#: last_checked: 2026-12-08
+#: last_checked: 2026-12-17
 #: check_frequency: 90d
 Französische Str.: werden im restlichen Abschnitt auch Radspuren realisiert?	? 9898,12161 9812,12150 9755,12144 9645,12133 9509,12117 9384,12103 9183,12076 9076,12054 8901,12008
 # 
@@ -7629,7 +7630,7 @@ Karl-Marx-Allee: Radweg vor Andreasstr. wird verbreitert	?::projected; 12134,125
 #: osm_watch: note 4669630 2
 #: XXX nach Fertigstellung Eintrag in handicap_directed anpassen/entfernen
 #: note: Furten sind da, zusätzliche Ampeln noch nicht; mittlerweile (Jan 2025) neue Absperrungen auf der Südseite, Halteverbotsschilder bis 30.06.2025
-#: last_checked: 2026-12-08
+#: last_checked: 2026-12-17
 #: check_frequency: 60d
 #: next_check: 2026-12-31 (planb)
 Koppenstr.: Übergangsmöglichkeit für Radfahrer entsteht	?::inwork 12568,12512 12592,12472 12560,12444
@@ -7767,7 +7768,7 @@ Balzerplatz: wird hier ein verkehrsberuhigter Bereich entstehen	? 20937,9229 210
 #: by[removed]: https://www.infravelo.de/projekt/gruenberger-strasse-west/ (URL hat sich geändert) (mittlerweile entfernt; möglicherweise mit dem Wedekindstr.-Eintrag kombiniert, aber dieser existiert auch nicht mehr, Redirect auf Projektkarte?!)
 #: by[removed]: https://www.infravelo.de/projekt/wedekindstrasse-gruenberger-strasse/ (zwischenzeitlich gab's einen kombinierten Eintrag, mittlerweile gelöscht)
 #: osm_watch: way id="1146013214" version="4"
-#: last_checked: 2026-12-13
+#: last_checked: 2026-12-17
 #: check_frequency: 180d
 # REMOVED --- #: check_frequency: 90d
 # REMOVED --- #: next_check: 2023-09-30
@@ -7775,7 +7776,7 @@ Balzerplatz: wird hier ein verkehrsberuhigter Bereich entstehen	? 20937,9229 210
 Grünberger Str.: geschützte Radfahrstreifen geplant	?::projected 13696,11920 13515,11969 13352,12003
 # 
 #: by[removed]: https://www.infravelo.de/projekt/wedekindstrasse/ (4. Quartal 2022 - 3. Quartal 2023) (mittlerweile 3. Quartal 2023 - 4. Quartal 2023) (2. Quartal 2024 - 4. Quartal 2024) (entfernt)
-#: last_checked: 2026-12-14
+#: last_checked: 2026-12-17
 #: check_frequency: 180d
 # REMOVED --- #: next_check: 2024-12-31
 Wedekindstr.: geschützte Radfahrstreifen geplant	?::projected 13352,12003 13217,11936 13066,11854
@@ -7846,7 +7847,7 @@ Wönnichstr.: Teileinziehung geplant	? 16977,11769 16957,11726 16915,11634
 #: by: https://entwicklungsstadt.de/neues-quartier-am-wasser-spreesight-erhaelt-baugenehmigung-in-charlottenburg/ (bis 2027)
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2025_24_1521_1604_online.pdf (Grundstücksnummerierungen)
 #: by: https://bvv-charlottenburg-wilmersdorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9489 (Vorlage zur Beschlussfassung: 4-60)
-#: osm_watch: way id="496771672" version="11"
+#: osm_watch: way id="496771672" version="12"
 #: last_checked: 2026-12-02 (mapillary)
 #: check_frequency: 360d
 #: next_check: 2027-12-31 (entwicklungsstadt (benachbartes Bauvorhaben))
@@ -8252,7 +8253,7 @@ Bruno-Taut-Str./Am Falkenberg: Neubau einer Ampelanlage	? 21848,847 21858,811 21
 #: by: https://www.entwicklungsstadt.de/neubau-am-humboldthafen-bueroprojekt-mit-dachterrasse-und-ufergastronomie-geplant/ (Erwähnung)
 #: XXX ein paar Meter existieren bereits; wird die Uferpromenade mit dem Spreeuferweg verknüpft?
 #: last_checked: 2026-12-05
-#: check_frequency: 180d
+#: check_frequency: 360d
 # REMOVED --- #: next_check: 2022-12-30
 Humboldthafen: Verlängerung der Uferpromenade	?::inwork 8119,13396 8118,13222 8160,13171 8159,13032
 # 
@@ -8347,7 +8348,7 @@ Orankestrand: Widmung einer öffentlichen Grünanlage, wird das Radfahren hier in 
 #: by: https://berliner-abendblatt.de/2023/01/25/so-soll-der-checkpoint-charlie-in-zukunft-aussehen/
 #: by: https://www.berliner-woche.de/kreuzberg/c-bauen/staedtebauliches-dialogverfahren-zum-checkpoint-charlie-beendet_a371258
 #: by: https://www.berliner-woche.de/mitte/c-verkehr/bvv-beschliesst-teileinziehung-der-suedlichen-friedrichstrasse_a377366 (Erwähnung)
-#: last_checked: 2026-12-14
+#: last_checked: 2026-12-17
 #: check_frequency: 360d
 Zimmerstr.: wird hier eine Fahrradstraße entstehen?	? 9155,11283 9478,11317 9603,11328 9737,11349 9945,11371 10072,11384
 # 
@@ -8373,7 +8374,7 @@ Zimmerstr.: wird hier eine Fahrradstraße entstehen?	? 9155,11283 9478,11317 9603
 #: by: https://www.tagesspiegel.de/berlin/neuer-pavillon-aussichtsplattform-und-viel-grau-so-soll-der-checkpoint-charlie-kunftig-aussehen-16042973.html
 #: by: https://www.entwicklungsstadt.de/checkpoint-charlie-archaeologen-entdecken-reste-der-ddr-grenzanlagen/
 #: XXX Wie wird die Situation für Radfahrer aussehen (handicap-Eintrag?)
-#: last_checked: 2026-12-08
+#: last_checked: 2026-12-17
 #: check_frequency: 120d
 #: next_check: 2030-12-31 (entwicklungsstadt)
 Friedrichstr.: Straße soll zwischen Checkpoint Charlie und Schützenstr. "eingezogen" werden	? 9478,11317 9474,11360 9468,11412
@@ -8812,6 +8813,7 @@ Kaulsdorfer Galgen: wird der Gehweg für Radfahrer freigegeben?	? 22842,12070 226
 #: by: https://www.entwicklungsstadt.de/westumfahrung-bahnhofstrasse-kommt-die-strasse-auch-ohne-tvo/
 #: by: https://www.entwicklungsstadt.de/westumfahrung-bahnhofstrasse-so-verlaeuft-die-haemmerlingstrasse-jetzt/
 #: by: https://www.entwicklungsstadt.de/haemmerlingstrasse-in-koepenick-tunnel-unter-der-s-bahn-wird-zugemacht/ (evtl. Straßenbauarbeiten an der (neuen) Hämmerlingstr. bis zum 20.12.2026?)
+#: by: https://www.entwicklungsstadt.de/haemmerlingstrasse-in-koepenick-wieder-offen-entlastung-fuer-die-bahnhofstrasse/
 #: XXX Außerdem in den Planfeststellungsunterlagen:
 #: XXX - Ampelanlage Am Bahndamm/Alte Kaulsdorfer Str.
 #: XXX - eine Unterführung für Radfahrer/Fußgänger entlang der Wuhle am Ostufer und im Anschluss eine Rampe zurück zum Straße Am Bahndamm, danach geht's am Westufer weiter; man soll also eine Schleife fahren; außerdem gibt es Treppen zu beiden Seiten der Straße Am Bahndamm
@@ -8968,6 +8970,7 @@ Quartiersweg - Wilhelm-Kabus-Str.: geplanter Geh- und Radweg	?::projected 7639,7
 #: source_id: planb2026:13.57563015,52.4471965,04.08.2025, ("geänderte Führung im Knotenpunkt", Lindenstr., bis 27.11.2026) (vorfristig inaktiv)
 #: source_id: planb2026:13.57423472,52.44936366,25.09.2026, ("Fahrstreifen-Verschwenkung", Lindenstr., bis 16.10.2026) (inaktiv) (bis 27.10.2026) (inaktiv)
 #: source_id: planb2026:13.57566983,52.447442,25.09.2026, ("geänderte Führung im Knotenpunkt", Freiheit, bis 27.11.2026) (inaktiv)
+#: source_id: planb2026:13.5756764,52.44743675,05.11.2026, ("Fahrbahneinengung", Alt-Köpenick/Freiheit/Kirchstr., bis 15.01.2027)
 #: osm_watch: note 4800371 5
 #: XXX Bauphasen laut Bauzeitenplan aus den Ausschreibungsunterlagen: Alt-Köpenick 17.02.2025 - 30.11.2025; Kirchstr. 01.12.2025 - 09.05.2027
 #: XXX nächste Bauphasen laut BVG-FAQ:
@@ -9186,7 +9189,7 @@ Blaschkoallee/Onkel-Bräsig-Str./Riesestr.: vermutlich entsteht hier eine Ampel	?
 Westfälische Str./Bielefelder Str.: vermutlich entsteht hier 2025 eine Ampel	? 3849,9582 3813,9566 3772,9550
 # 
 #: by: https://www.tagesspiegel.de/berlin/verkehrsunfalle-in-berlin-welche-gefahrenstellen-entscharft-werden-sollen-13107562.html (2025)
-#: last_checked: 2026-12-08
+#: last_checked: 2026-12-17
 #: check_frequency: 120d
 # REMOVED (2025 wohl nicht) --- #: next_check: 2025-12-31 (Tsp)
 Französische Str./Markgrafenstr.: neue Ampel sollte 2025 entstehen	? 9624,12153 9645,12133 9671,12109
@@ -9695,11 +9698,12 @@ Hubertusweg: Einziehung geplant	?::projected 3333,27766 2939,27694
 #: by: https://www.infravelo.de/projekt/friedenstrasse-2-abschnitt/ (4. Quartal 2026 - 4. Quartal 2026) (4. Quartal 2026 - 2. Quartal 2027)
 #: note: Bauarbeiten haben angefangen (gesehen 2026-10-22), Verengung, Radfahrüberholverbot; mittlerweile wird der Radverkehr Richtung Südosten per "gemeinsamer Rad- und Gehweg" über den Bürgersteig geführt
 #: source_id[inactive]: bvg2024:142#HIM_FREETEXT_370240
-#: source_id: planb2026:13.43025811,52.52512229,10.11.2026,07:00 ("Fahrstreifen-Reduzierung", bis 16.12.2026)
-#: last_checked: 2026-11-19
+#: source_id: planb2026:13.43025811,52.52512229,10.11.2026,07:00 ("Fahrstreifen-Reduzierung", bis 16.12.2026) (inaktiv)
+#: note: 2026-12-17: nicht fertig geworden: Markierungsarbeiten sind größtenteils passiert, aber es wird immer noch quer und mittlerweile in die Radspur hinein geparkt, keine Protektion, keine Umstellung der Verkehrsführung am Knick
+#: last_checked: 2026-12-17
 #: check_frequency: 30d
-#: next_check: 2026-12-16 (planb)
-# ACTIVATE_LATER --- #: next_check: 2027-06-30 (infravelo)
+# REMOVED --- #: next_check: 2026-12-16 (planb)
+#: next_check: 2027-06-30 (infravelo)
 Friedenstr.: Umbau der RVA (Protektion), Mittelinsel am Knick Platz der Vereinten Nationen, Einschränkungen für den Kfz-Verkehr	?; 11842,13576 11893,13547 11924,13529 11995,13463 12058,13403 12085,13377 12131,13333 12163,13295 12236,13229
 # 
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=11365 (2024, falls Mittel und Kapazitäten zur Verfügung stehen)
@@ -9872,7 +9876,7 @@ Rathenow: nach den Bauarbeiten mit Radschutzstreifen	? -62108,21448 -62111,21747
 #: osm_watch: way id="1151333062" version="4"
 #: osm_watch: way id="23755731" version="17"
 #: osm_watch: note 3954722 7
-#: last_checked: 2026-12-08
+#: last_checked: 2026-12-17
 #: check_frequency: 120d
 #: next_check: 2027-06-30 (infravelo)
 Charlottenstr.: mögliche Fortführung der Fahrradstraße	? 9569,11631 9581,11523 9593,11424 9603,11328
@@ -9984,7 +9988,7 @@ Thomasiusstr. - Wilsnacker Str.: Fahrradstraße soll realisiert werden	?::project
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mz4dqt66hl2a (Radverkehr kann passieren)
 #: by: https://www.entwicklungsstadt.de/bahnhof-koepenick-als-warnsignal-was-auf-zehlendorf-noch-zukommen-koennte/
 #: also_indoor: url https://bauprojekte.deutschebahn.com/p/berlin-zehlendorf/infobauarbeiten
-#: source_id: planb2026:13.25981555,52.42927677,20.10.2026, ("Vollsperrung beider Fahrbahnen", bis 16.12.2026) (vorfristig inaktiv) (bis 16.12.2026)
+#: source_id: planb2026:13.25981555,52.42927677,20.10.2026, ("Vollsperrung beider Fahrbahnen", bis 16.12.2026) (vorfristig inaktiv) (bis 16.12.2026) (inaktiv)
 #: source_id[inactive]: bvg2024:101#HIM_FREETEXT_368979 (Haltestellenverlegung ab 20.10.2026)
 #: source_id[inactive]: bvg2024:101#HIM_FREETEXT_370457 (Umleitung ab 31.10.2026)
 #: source_id[inactive]: bvg2024:112#HIM_FREETEXT_370458 (Umleitung ab 31.10.2026)
@@ -10198,12 +10202,12 @@ Puschkinallee - Am Treptower Park: wie wird die endgültige Ausschilderung ausseh
 #: next_check: 2026-12-31 (osm note)
 Am Eichgarten: Fahrradstraße?	? 5787,4400 5865,4353 5981,4342 6007,4340
 # 
-#: source_id: planb2026:13.32129636,52.42974215,01.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 05.04.2027)
-#: also_indoor: traffic (no-G[constr-work ohne Sperrung],no-T,no-H,no-W)
-#: last_checked: 2026-12-14 (traffic)
-#: check_frequency: 4d (traffic)
-# REMOVED ---  #: next_check: 2026-11-01 (planb)
-Marienstr. (Lichterfelde): Bauarbeiten geplant, wird der Radverkehr betroffen sein?	? 4972,2541 4968,2543 5065,2715 5115,2803 5117,2804
+# REMOVED --- #: source_id: planb2026:13.32129636,52.42974215,01.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 05.04.2027) (vorfristig inaktiv)
+# REMOVED --- #: also_indoor: traffic (no-G[constr-work ohne Sperrung],no-T,no-H,no-W)
+# REMOVED --- #: last_checked: 2026-12-14 (traffic)
+# REMOVED --- #: check_frequency: 4d (traffic)
+# REMOVED --- #: next_check: 2026-11-01 (planb)
+# REMOVED --- Marienstr. (Lichterfelde): Bauarbeiten geplant, wird der Radverkehr betroffen sein?	? 4972,2541 4968,2543 5065,2715 5115,2803 5117,2804
 # 
 #: next_check: 2027-12-31 (infravelo)
 Nikolsburger Platz - Nikolsburger Str.: Planung eines Zweirichtungsradwegs + Fahrradstraße	?::projected 5374,9619 5291,9675 5232,9776
@@ -10237,7 +10241,7 @@ Gudvanger Str./Krüger Str.: geplante Bauarbeiten, wird der Radverkehr betroffen 
 #: source_id: planb2026:13.39072528,52.51709824,04.11.2026, ("Sicherung gemäß Vz.-plan", bis 13.08.2027)
 #: source_id: bvg2024:100#HIM_FREETEXT_373027 (war 1x inaktiv)
 #: source_id: bvg2024:100#HIM_FREETEXT_373028 (war 1x inaktiv)
-#: last_checked: 2026-12-08 vvv
+#: last_checked: 2026-12-17 vvv
 #: next_check: 2027-08-13 (SenUVK: Ende Bauphase 1) vvv
 Unter den Linden: Verfüllung des Straßenbahntunnels, Einschränkungen	? 9984,12426 9934,12420 9858,12410 9780,12401 9771,12400 9713,12392 9664,12387 9613,12381
 #: next_check ^^^
@@ -10270,14 +10274,14 @@ Württembergische Str.: mögliche Einschränkungen durch den Thaimarkt?	? 4374,9409
 # REMOVED --- #: next_check: 2026-11-16 (planb)
 # REMOVED --- Waldsteg: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 8364,19166 8337,19160 8277,19210 8166,19308 7940,19521
 # 
-#: source_id: planb2026:13.37358011,52.48770226,23.11.2026, ("Vollsperrung beider Fahrbahnen", bis 15.01.2027) (vorfristig inaktiv)
+#: source_id: planb2026:13.37358011,52.48770226,23.11.2026, ("Vollsperrung beider Fahrbahnen", bis 15.01.2027) (vorfristig inaktiv) (bis 15.01.2027)
 #: source_id: LMS-BR:430516/72 viz2021:13.3736,52.48787,07.12.2026,07:00 vizapi2026:1317/2026 (Vollsperrung des gesamten Kreuzungsbereiches für den Kfz-Verkehr, 07.12.2026 bis 15.01.2027)
-#: also_indoor: traffic (ex-G[mittlerweile Monumentenbrücke, wrong],no-T[right],H[later,wrong],W[wrong])
+#: also_indoor: traffic (re-G[mittlerweile Monumentenbrücke, wrong],no-T[right],H[later,wrong],W[wrong])
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261204 (hier: nur für den Kfz-Verkehr gesperrt)
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n42m5ckxso2c
 #: XXX Sackgassenschilder bereits vorbereitet
 #: note: 2026-12-11: keine Bauarbeiten im Kreuzungsbereich, nur eine Verengung in der Kreuzbergstr. zu beiden Seiten der Katzbachstr.
-#: last_checked: 2026-12-11
+#: last_checked: 2026-12-17
 #: check_frequency: 7d (traffic or live)
 # REMOVED --- #: next_check: 2026-12-07 (VIZ)
 Monumentenstr./Kreuzbergstr.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 8480,9080 8389,9087 8180,9099
@@ -11271,6 +11275,7 @@ Lilienweg (Potsdam): genaue Lage? Qualität?	? -18312,7674 -18395,7365
 #: by: https://www.deutsches-architekturforum.de/thread/11060-steglitz-zehlendorf-kleinere-projekte/?postID=755872#post755872 (nördlicher Abschnitt der Erschließungsstraße existiert, aber noch nicht freigegeben)
 #: by: https://www.entwicklungsstadt.de/pandion-stellt-insolvenzantrag-was-das-fuer-die-berliner-bauprojekte-bedeutet/ (Fertigstellung 2028)
 #: by: https://www.entwicklungsstadt.de/pandion-pines-nach-dem-insolvenzantrag-wie-geht-es-mit-dem-zehlendorfer-quartier-weiter/
+#: by: https://www.entwicklungsstadt.de/nach-der-insolvenz-pandion-kuendigt-fortschritte-bei-berliner-bauprojekten-an/ (keine Erwähnung dieses Projekts)
 # REMOVED (wurde gelöscht -> https://www.openstreetmap.org/changeset/155276890) --- #: osm_watch: way id="549549387" version="10"
 #: osm_watch[closed]: note 4375518 1
 #: osm_watch: way id="1370925280" version="4"
@@ -11491,8 +11496,8 @@ Krampnitz: neue Planstraßen	?::inwork -14183,5214 -13771,5077
 #: XXX beim DPAG-Mitteilungsblatt 6/2023 als "Paul-und Paula-Promenade" bezeichnet (ein Bindestrich weniger); PLZ=10317
 #: XXX Paul-und-Paula-Promenade sowie der Stadtplatz Rummelsburger Seeblick sollen laut Plakat bis Ende 2025 fertiggestellt werden.
 #: XXX vermutlich beleuchtet; Rampe und Treppe am Paul-und-Paula-Ufer
-#: osm_watch: way id="1077916762" version="19"
-#: last_checked: 2026-12-12
+#: osm_watch: way id="1077916762" version="20"
+#: last_checked: 2026-12-16 (osm)
 #: check_frequency: 90d
 # REMOVED (Eröffnung 2025 ist nicht passiert) --- #: next_check: 2025-12-31 (Plakat)
 Paul-und-Paula-Promenade: wird gebaut	?::inwork 14984,10677 15056,10625
@@ -11943,6 +11948,7 @@ Pankower Tor: Stadtviertel mit Straßen und Wegen entsteht	?::projected 10850,179
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-27254.pdf
 #: by: https://www.entwicklungsstadt.de/berliner-verkehrsplanung-tangentialverbindung-ost-steht-vor-dem-aus/
 #: by: https://www.tagesspiegel.de/berlin/dpa-rot-grun-rot-sieht-keine-moglichkeit-fur-den-bau-einer-schnellstrasse-im-berliner-osten-16396506.html
+#: by: https://marzahn-hellersdorf.com/tvo-vor-ungewisser-zukunft-kuenftige-koalition-sieht-kein-geld-senat-nennt-keinen-zeitplan2/
 #: also_indoor: url https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/strassenbau/tangentiale-verbindung-ost/
 #: osm_watch: way id="154505652" version="17"
 #: XXX wird es bereits durch den Bau Beeinträchtigungen geben?
@@ -12283,7 +12289,7 @@ Bebauungsplan Nr. 104 in Potsdam "Heinrich-Mann-Allee/Kolonie Daheim": geplante 
 #: by: https://www.luise-nord.de/spreeufer/?date=20261006
 #: also_indoor: webcam https://portal1768.webcam-profi.de/ (Seite arbeitet fehlerhaft, aber aktuelles Bild kann man sich noch anschauen) (mittlerweile 401) (401, aber: Vorschaubild -> im neuen Tab öffnen)
 #: osm_watch: way id="124182482" version="10"
-#: last_checked: 2026-11-26
+#: last_checked: 2026-12-17
 #: check_frequency: 120d
 #: next_check: 2028-12-31 (luisenstadt-mitte)
 Uferweg geplant	?::projected 11827,11720 11676,11839 11375,11994
@@ -12702,6 +12708,8 @@ Heinersdorf, Alte Gärtnerei: neue Straßenverbindung, Verlegung des Durchgangverk
 #: by: https://marzahn-hellersdorf.com/marzahner-knoten-ab-mittwoch-ist-eine-weitere-ueberfahrt-stadteinwaerts-gesperrt/
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n4r77g54422q
 #: by[nocache]: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2026/pressemitteilung.1752730.php
+#: by: https://www.berlin.de/sen/uvk/_assets/verkehr/infrastruktur/strassenbau/marzahner-knoten/verkehrszeichenplan-20261202.pdf
+#: by: https://marzahn-hellersdorf.com/marzahner-knoten-verkehr-rollt-ueber-neue-bruecken-grossbaustelle-erreicht-wichtigen-zwischenschritt/
 #: source_id: viz2021:13.539245,52.540066,05.12.2022,07:00 (Vorbereitungsarbeiten bis 9.12.2022) (inaktiv)
 #: source_id: viz2021:13.539533,52.539819,19.12.2022,07:00 (bis 6.1.2023) (bis 31.12.2026) (bis 6.1.2023) (inaktiv)
 #: source_id: viz2021:13.539363,52.5398,06.01.2023,13:06 (bis 03.03.2023) (inaktiv)
@@ -13968,6 +13976,7 @@ Grünzug Bullengraben: wird die Grünanlage inklusive Weg bis zur Klosterstr. verl
 #: by: https://be.beteiligung.diplanung.de/file/11-191/a8e3a4d6-5f49-4c99-86e3-7b152b78bfd2
 #: by: https://www.entwicklungsstadt.de/plaene-in-hohenschoenhausen-2-500-wohnungen-hochpunkte-und-tram/
 #: by: https://bvv-lichtenberg.berlin.de/pi-r/vo020_r.asp?VOLFDNR=11338 (Änderung des Geltungsbereichs)
+#: by: https://www.entwicklungsstadt.de/lichtenberg-quartier-mit-2500-wohnungen-sucht-einen-namen/
 #: XXX Mögliche neue Straßen und Wege:
 #: XXX - Verlängerung der Bahnhofstr. bis Ferdinand-Schultze-Str.
 #: XXX - eine N-S-Straße zur Gärtnerstr.

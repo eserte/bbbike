@@ -583,7 +583,7 @@ neu asphaltiert, relativ breit	RW1; 10794,10927 10779,10934 10684,10975 10637,10
 #: source_id: 2147346758 (Leitungsbau zwischen Alte Jakobstr. und Alexandrinenstr. bis 28.5.2021) (inaktiv)
 #: source_id: viz2021:13.404081,52.505512,16.05.2022,09:00 (Leitungsarbeiten zwischen Alte Jakobstr. und Alexandrinenstr. bis 20.6.2022) (inaktiv)
 #: source_id: viz2021:13.401811,52.506118,11.03.2024,07:00 (Straßenbahnarbeiten Höhe Alte Jakobstr., bis 22.03.2024) (inaktiv)
-#: last_checked: 2026-12-07 vvv
+#: last_checked: 2026-12-17 vvv
 #: check_frequency: 60d vvv
 # REMOVED --- #: next_check: 2022-06-30 vvv
 # REMOVED (hier realisiert) --- #: last_checked: 2019-12-06 (Bauarbeiten am Rad/Gehweg Richtung Westen) --- #: check_frequency: 3d
@@ -1090,7 +1090,7 @@ neu asphaltiert, breit	RW2; 12050,12616 12005,12619 11976,12595
 #: XXX Radspur nicht befahrbar, insgesamt eine Fahrspur übrig
 #: last_checked: 2026-11-19
 #: check_frequency: 90d
-#: next_check: 2026-12-18 (VIZ-Verkehrsmeldung)
+#: next_check: 2027-06-01 (Tsp + planb + VIZ-Verkehrsmeldung)
 	RW0; 10908,13978 10933,14122 10938,14159
 teilweise Gehwegplatten, teilweise neu asphaltiert	RW1; 10938,14159 10910,14488
 neu asphaltiert	RW1; 10910,14488 10893,14705 10884,14952
@@ -2397,7 +2397,7 @@ Busspur ist immer gültig	RW5; 9028,12307 9141,12320
 Busspur ist immer gültig	RW5; 9303,12343 9358,12351 9429,12359
 	RW4; 9429,12359 9475,12365 9613,12381 9664,12387 9713,12392 9771,12400 9780,12401
 #: next_check_id: UDL-2026
-#: last_checked: 2026-12-08 vvv
+#: last_checked: 2026-12-17 vvv
 #: next_check: 2027-08-13 vvv
 #: valid: 20261126-20270813
 provisorische Radspur	RW4; 9780,12401 9858,12410
@@ -2426,7 +2426,7 @@ Busspur ist immer gültig	RW5; 10431,12709 10359,12634 10300,12587
 Busspur ist immer gültig	RW5; 10152,12491 10063,12438
 	RW4; 10063,12438 10024,12431 9984,12426
 #: next_check_id: UDL-2026
-#: last_checked: 2026-12-08 vvv
+#: last_checked: 2026-12-17 vvv
 #: next_check: 2027-08-13 vvv
 #: valid: 20261126-20270813 vvv
 provisorische Radwegführung über den Gehweg, teilweise Mosaikpflaster	RW2; 9984,12426 9934,12420 9858,12410 9780,12401 9771,12400 9713,12392 9664,12387 9613,12381
@@ -2447,7 +2447,7 @@ Busspur gilt 6-20 Uhr	RW5; 9569,11631 9701,11656 9905,11680 9991,11690 10000,116
 	RW3; 10133,11708 10213,11728 10240,11740
 geschützter Radstreifen, mit "Leitboys"	RW3; 10299,11786 10238,11741 10213,11728
 #: next_check_id: GERTRAUDENBRUECKE-2025
-#: last_checked: 2026-12-14 vvv
+#: last_checked: 2026-12-17 vvv
 #: check_frequency: 90d vvv
 # REMOVED --- #: by: https://www.berlin.de/ba-mitte/aktuelles/pressemitteilungen/2022/pressemitteilung.1233433.php --- #: XXX ist die zeitliche Beschränkung mittlerweile entfallen?
 #: XXX früher: #: note: hier sogar mit Leitboys, trotzdem als Busspur markiert und auch breit genug für Busse, Busspur-Schild erst nach 55m --- #: note: früher: Busspur gilt Mo-Fr 7-19 Uhr --- Busspur ist immer gültig	RW5;
@@ -3382,7 +3382,8 @@ Fahrradschleuse	RW4; 11221,12250 11300,12241 11347,12223
 vereinzelte Poller	RW4; 11995,13463 11924,13529 11893,13547
 Radspur kombiniert mit Bushaltestelle	RW3; 11893,13547 11842,13576 11819,13593
 	RW3; 11893,13547 11924,13529 11995,13463 12058,13403 12085,13377 12131,13333 12163,13295
-	RW4;RW4 11819,13593 11785,13625
+	RW4; 11819,13593 11785,13625
+	RW4; 11785,13625 11819,13593 11842,13576
 # 
 # REMOVED --- #: next_check_id: POPUPRADWEGE-2020 --- #: by: https://api.fixmyberlin.de/api/projects/344 (Lichtenberger Str.) --- #: by: https://www.berliner-woche.de/friedrichshain-kreuzberg/c-verkehr/bezirk-hat-drei-weitere-temporaere-fahrstreifen-eingerichtet_a261256 --- #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2020/pressemitteilung.1019446.php (Verstetigung) --- #: by: https://www.berliner-woche.de/friedrichshain/c-bauen/aus-temporaer-wird-dauerhaft_a293917 --- #: by: https://twitter.com/VIZ_Berlin/status/1329434716882268162 --- #: by: http://www.infravelo.de/projekt/lichtenberger-strasse-1/ (früherer Eintrag) --- #: by: https://www.infravelo.de/projekt/lichtenberger-strasse-4/ (bis 3. Quartal 2021) --- #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/gremien/verkehrswenderat/dokumente/2020-12_massnahmenliste_verkehrswende_uvki.pdf (Fertigstellung Frühjahr 2021) --- #: source_id: 2147346610 --- #: source_id: viz2021:13.425912,52.514912,29.06.2021,07:00 (Sanierungsarbeiten bis 2.8.2021) --- #: XXX Benutzungspflicht prüfen vvv --- #: last_checked: 2021-08-12 vvv --- #: check_frequency: 14d vvv --- #: next_check: 2021-08-17 vvv --- # REMOVED (Popup-Radweg hier wurde mittlerweile entfernt) ---	RW3; 12028,12519 12006,12464 --- #: osm_watch: way id="284761029" version="18"
 # REMOVED --- #: osm_watch: way id="4616518" version="30"
@@ -8644,7 +8645,7 @@ Verbundsteinpflaster	RW1;RW1 3909,19002 3810,19133 3546,19477
 #: source_id: adac:334221108 (bis 30.06.2026) (!) (neue ID -> inaktiv)
 #: source_id: LMS-BR:372746/72 viz2021:13.49387,52.43233, (Sperrung Seidelbastweg, bis 30.06.2026) (inaktiv)
 #: source_id: viz2021:13.49537,52.43164, (Ampelanlage außer Betrieb, kein Endedatum) (inaktiv)
-#: source_id: LMS-BR:362451/72 viz2021:13.485714,52.424228, vizapi2026b:traffxobjekte.431619 (bis 12.05.2026) (bis 31.12.2026) (laut vizapi2026b bis 01.11.2027)
+#: source_id: LMS-BR:362451/72 viz2021:13.485714,52.424228, vizapi2026b:traffxobjekte.431619 (bis 12.05.2026) (bis 31.12.2026) (laut vizapi2026b bis 01.11.2027) (bis 01.11.2027)
 #: source_id: LMS-BR:376771/72 viz2021:13.48561,52.42415, (bis 30.06.2026) (bis 28.08.2026) (bis 30.09.2026) (bis 31.12.2026)
 #: by[nocache]: https://x.com/VIZ_Berlin/status/1892218755624718652 (nur Kfz-Verkehr erwähnt)
 #: by: https://viz.berlin.de/aktuelle-meldungen/stubenrauchstrasse-in-rudow-nach-rohrbruch-gesperrt/ ("mehrere Monate", auf dem Bild scheint die Absperrung über die gesamte Fahrbahnbreite zu gehen, etwa 90m vor der Kanalstraße)

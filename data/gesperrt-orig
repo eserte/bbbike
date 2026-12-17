@@ -898,9 +898,7 @@ Harzburger Str. (Pankow), Klaustaler Str...	1s:q4 11442,18736 11419,18801 11463,
 # REMOVED (hier nicht) --- Faucherweg	1 -1299,14797 -1282,14789 -1251,14772 -1207,14781
 Faucherweg	1 -1207,14781 -1145,14819 -898,14894
 Römerweg	1s:q3 19236,9710 19450,9728 19459,9842
-#: next_check_id: MICHAELKIRCHPLATZ-2026
-#: XXX Einbahnstraßenregelung für den Radverkehr nach der Umgestaltung überprüfen
-Michaelkirchplatz	1 11451,11378 11458,11394 11491,11396 11514,11372 11507,11355
+Michaelkirchplatz	1s:q3 11451,11378 11458,11394 11491,11396
 #: by: Ulrike Orlowski vvv
 Berenhorststr.	1 4816,17712 4862,17934
 Berenhorststr.	1 4905,18142 4862,17934
@@ -4174,7 +4172,7 @@ Fürst-Bismarck-Steg: gesperrt	2::inwork 3879,22574 3907,22560
 # 
 #: next_check_id: UDL-2026
 #: traffic_note: Ausweichverkehr nun in der Oberwallstr. zwischen Französische Str. und Unter den Linden sowie Schinkelplatz
-#: last_checked: 2026-12-08 vvv
+#: last_checked: 2026-12-17 vvv
 #: check_frequency: 60d vvv
 #: next_check: 2027-08-13 vvv
 #: valid: 20261126-20270813 vvv
@@ -4359,9 +4357,9 @@ Görlitzer Brücken: Sperrung	2::inwork 13940,9376 13476,9720 13282,9828 13207,986
 #: osm_watch: way id="345088393" version="7"
 #: osm_watch: way id="125513277" version="8"
 #: XXX laut osm note wieder offen -> bestätigt, allerdings stehen die Bauzäune noch da und könnten wieder für eine Sperrung sorgen
-#: last_checked: 2026-12-14
+#: last_checked: 2026-12-17 (osm note)
 # REMOVED --- #: check_frequency: 120d
-#: check_frequency: 30d
+#: check_frequency: 45d
 # REMOVED --- #: next_check: 2026-05-01 (Tsp: Neubau der Brücke ab Mai 2025)
 # REMOVED --- #: next_check: 2026-05-30 (Zuschlag im Mai 2026, Beginn der Bauarbeiten wenig später?)
 # REMOVED --- #: next_check: 2029-12-31 (VIZ-Verkehrsmeldung)
@@ -4490,7 +4488,7 @@ Uferweg am Nordhafen: wegen Bauarbeiten an der Nordhafenbrücke gesperrt	2::inwor
 #: source_id: LMS-BR:400004/72 viz2021:13.425248,52.523224,25.02.2026,07:00 vizapi2026:100/2026 (bis 05.05.2026) (bis 22.07.2026) (bis 01.10.2026) (bis 25.03.2027)
 #: source_id: planb2026:13.42640002,52.52310299,03.02.2026, ("Fahrstreifen-Reduzierung", bis 01.10.2026) (bis 25.03.2027)
 #: note: außerdem ist die verkehrsrechtliche Situation der Einfahrt Richtung Weydemeyerstr. für Radfahrer unklar: komplett gesperrt oder nicht? Durchfahrt war meistens möglich, aber nicht immer -> siehe temp-blockings-Eintrag
-#: last_checked: 2026-11-16
+#: last_checked: 2026-12-17
 #: check_frequency: 30d
 #: next_check: 2027-03-25 (VIZ-Verkehrsmeldung + planb)
 #: valid: -20270325
@@ -5067,7 +5065,7 @@ Ingeborg-Drewitz-Allee: wegen Bauarbeiten gesperrt	2::inwork 7542,12736 7541,127
 #: osm_watch: way id="1163350372" version="3"
 #: osm_watch: note 3644429 9
 #: source_id: planb2026:13.40104073,52.51246588,10.01.2022, (hier nur "Gehwegvollsperrung", bis 31.03.2028)
-#: last_checked: 2026-12-08
+#: last_checked: 2026-12-17
 #: check_frequency: 60d
 #: next_check: 2028-03-31 (planb)
 # REMOVED --- #: next_check: 2030-12-31 (bbr-bund website)
@@ -5882,12 +5880,11 @@ Valeska-Gert-Str. - Am Postbahnhof: wegen Bauarbeiten gesperrt	2::inwork 12825,1
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261104 (neue Bauphase beim Europaplatz)
 #: source_id: 2147340791 (möglicherweise inaktiv)
 #: source_id: viz2021:13.370715,52.524195,15.10.2012,08:00 (bis 31.12.2026) (inaktiv)
-#: source_id: LMS-BR:290429/72 viz2021:13.3707,52.52584,03.01.2023,13:38 viz2021:13.3707,52.52584, (bis 31.12.2026)
+#: source_id: LMS-BR:290429/72 viz2021:13.3707,52.52584,03.01.2023,13:38 viz2021:13.3707,52.52584, (bis 31.12.2026) (bis 31.12.2035)
 #: also_indoor: traffic
-#: XXX tatsächlich schon wieder offen?
 #: last_checked: 2026-12-05 vvv
-#: check_frequency: 180d vvv
-#: next_check: 2026-12-31 vvv
+#: check_frequency: 360d vvv
+#: next_check: 2035-12-31 vvv
 #: osm_watch: way id="154807176" version="73"
 #: osm_watch: way id="186329816" version="55"
 Friedrich-List-Ufer: Baustelle, Fahrbahn wegen S-Bahn-Tunnelbau gesperrt	2:inwork 8106,13130 8102,13304 8099,13391

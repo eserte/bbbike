@@ -109,7 +109,7 @@ Nußbaumallee - Ahornallee: temporäre Einbahnstraßenregelung für Kfz	1 1732,12224
 #: XXX Außerdem: der S-Bahnhof wird zukünftig wohl südlich des Bahnunterführung sein
 #: XXX Unterführung wird voraussichtlich im Sommer 2025 fertig sein (Termin wurde nicht gehalten)
 #: XXX Eröffnung des Fußgängertunnels am 4.2.2025
-#: last_checked: 2026-09-19 (mapillary)
+#: last_checked: 2026-12-17 (indorr)
 #: check_frequency: 90d
 # REMOVED --- #: next_check: 2025-12-31 (blankenfelde-mahlow website)
 Bhf. Blankenfelde: neue Unterführung ist noch nicht für den Kfz-Verkehr fertig	2::inwork 11667,-7536 11601,-7560 11551,-7599
@@ -2447,7 +2447,7 @@ Ecksteinweg	1 17762,5408 17736,5441
 #: by: https://www.berlin.de/ba-charlottenburg-wilmersdorf/aktuelles/pressemitteilungen/2024/pressemitteilung.1503507.php (vor der Nelson-Mandela-Schule)
 #: by: https://www.berlin.de/ba-charlottenburg-wilmersdorf/aktuelles/pressemitteilungen/2025/pressemitteilung.1592341.php (Bauarbeiten bis 29.8.2025)
 #: by: https://www.tagesspiegel.de/berlin/bezirke/charlottenburg-wilmersdorf/sicherer-schulweg-neue-einbahnstrasse-in-berlin-wilmersdorf-soll-kinder-schutzen-14247473.html
-#: osm_watch: note 4935336 3
+#: osm_watch[closed]: note 4935336 3
 #: osm_watch: way id="4395632" version="29"
 Pfalzburger Str.	1 4858,9594 4875,9891
 # 
@@ -2465,6 +2465,8 @@ Max-Sabersky-Allee (Teltow)	1 2696,189 2902,329
 # 
 #: historical_note: zusätzlich seit den Umbauarbeiten im Herbst 2026 mit einer Pollerreihe am westlichen Ende
 Melchiorstr.: Fahrradstraße ohne Freigabe für Anlieger	2 11507,11355 11542,11342
+#: historical_note: seit der Umgestaltung im Herbst 2026 ist hier für Radfahrer frei
+Michaelkirchplatz	1 11491,11396 11514,11372 11507,11355
 # 
 #: next_check_id: LANGENSCHEIDTBRUECKE-2025
 #: by: https://www.tagesspiegel.de/berlin/hitze-beschadigte-das-bauwerk-brucke-in-berlin-schoneberg-nach-feuer-gesperrt-15061564.html
