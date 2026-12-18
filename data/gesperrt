@@ -61,13 +61,13 @@ Futranplatz	1 22388,4737 22451,4749
 (Am S-Bahnhof Plänterwald): Asphalt	1 15357,8286 15284,8214 15256,8247 15242,8263 15303,8343
 Wuhletalstr.	1 20691,17463 20727,17558 20769,17650 20855,17807 20912,17872
 Knoten Märkische/Landsberger Allee	2::inwork 19015,14901 19175,14968
-Knoten Märkische/Landsberger Allee	1 19254,15000 19200,14963
-Knoten Märkische/Landsberger Allee	2::inwork 19408,15007 19350,14997 19214,14966 19200,14963
+Knoten Märkische/Landsberger Allee	2::inwork 19364,15045 19512,15092 19565,15106 19694,15141 19852,15201
 Knoten Märkische/Landsberger Allee	2::inwork 19452,14807 19464,14971 19408,15007
-Knoten Märkische/Landsberger Allee	2::inwork 19852,15201 19744,15128 19614,15061 19408,15007
 Knoten Märkische/Landsberger Allee	2::inwork 19516,14993 19551,14961 19615,14960 19643,15025 19614,15061
 Knoten Märkische/Landsberger Allee: nur Rechtsabbiegen erlaubt	3 19644,15320 19512,15092 19565,15106
+Knoten Märkische/Landsberger Allee	2::inwork 19512,15092 19644,15320
 Knoten Märkische/Landsberger Allee	2::inwork 19694,15141 19707,15206 19654,15219 19577,15166
+(Frank-Schweitzer-Str. - Landsberger Allee)	2::inwork 19256,14906 19254,14925 19319,14970 19318,14984 19309,15023
 Alt-Blankenburg	1 13576,20849 13562,20913 13662,20917 13712,20919 13909,20928
 Alt-Blankenburg	1 13909,20928 13677,20873 13576,20849
 Seestr.	1 5043,14671 5255,14757 5311,14786 5437,14844
@@ -180,7 +180,7 @@ Joachimstr.	1s 10082,13686 10142,13556 10199,13446
 Wilhelmsaue	1 4778,8769 4917,8772 5164,8771
 Wilhelmsaue	1 5164,8740 4918,8740 4777,8742
 Schweidnitzer Str	1 3220,9598 3225,9844
-Johann-Georg-Str.	1 3108,10069 3170,10041 3348,9806
+Johann-Georg-Str.	1 3110,10095 3135,10090 3349,9820
 Damaschkestr.	1 3123,10504 3027,10560
 Lietzenseeufer	1 2864,11214 2806,11241 2748,11206 2621,11190 2621,11065
 Darßer Str.	1 15000,18056 15019,18104 15053,18118 15152,18115
@@ -229,7 +229,7 @@ Wilseder Str.	1 6295,5158 6276,4915
 Dickhardtstr.	1 5806,7205 5827,7187 5824,6974 5826,6871 5811,6833 5752,6751 5604,6709 5533,6753
 Roennebergstr.	1 5533,6753 5383,6905 5384,6933
 Schmitzweg	1 5879,19352 5851,19440 5823,19544
-Barbarossaplatz	1s 6731,9559 6747,9531 6727,9497 6694,9537 6692,9546 6731,9559
+Barbarossaplatz	1s 6731,9559 6747,9531 6727,9497
 In den neuen Gärten	1 7111,3432 7318,3306 7359,3349 7409,3331 7472,3308
 Braillestr.	1 4430,5324 4477,5250 4516,5194
 Mudrackzeile	1 6985,17812 7020,17690
@@ -1910,12 +1910,12 @@ Straßenbahntrasse	3nocross::ignrte 10525,12789 10695,12933 10733,12967
 Karl-Liebknecht-Str. -> Rosa-Luxemburg-Str.: Straßenbahntrasse	3::igndisp 10525,12789 10695,12933 10685,12966
 Rosa-Luxemburg-Str. -> Karl-Liebknecht-Str.: Straßenbahntrasse	3::igndisp 10685,12966 10695,12933 10733,12967
 Mittelstreifen	3nocross::ignrte 6492,9782 6447,9661 6445,9538
-Martin-Luther-Str. -> Traunsteiner Str.: Mittelstreifen	3::igndisp 6492,9782 6447,9661 6542,9606
+Martin-Luther-Str. -> Traunsteiner Str.: Mittelstreifen	3::igndisp 6492,9782 6447,9661 6542,9614
 Martin-Luther-Str. -> Speyerer Str.: Mittelstreifen	3::igndisp 6445,9538 6447,9661 6341,9546
 Speyerer Str. -> Martin-Luther-Str.: Mittelstreifen	3::igndisp 6341,9546 6447,9661 6492,9782
-Speyerer Str. -> Traunsteiner Str.: Mittelstreifen	3::igndisp 6341,9546 6447,9661 6542,9606
-Traunsteiner Str. -> Martin-Luther-Str.: Mittelstreifen	3::igndisp 6542,9606 6447,9661 6445,9538
-Traunsteiner Str. -> Speyerer Str.: Mittelstreifen	3::igndisp 6542,9606 6447,9661 6341,9546
+Speyerer Str. -> Traunsteiner Str.: Mittelstreifen	3::igndisp 6341,9546 6447,9661 6542,9614
+Traunsteiner Str. -> Martin-Luther-Str.: Mittelstreifen	3::igndisp 6542,9614 6447,9661 6445,9538
+Traunsteiner Str. -> Speyerer Str.: Mittelstreifen	3::igndisp 6542,9614 6447,9661 6341,9546
 Mittelstreifen	3nocross::ignrte 6504,9961 6504,9865 6492,9782
 Martin-Luther-Str. -> Luitpoldstr.: Mittelstreifen	3::igndisp 6504,9961 6504,9865 6518,9867
 Martin-Luther-Str. -> Luitpoldstr.: Mittelstreifen	3::igndisp 6492,9782 6504,9865 6463,9862
@@ -1970,8 +1970,6 @@ Bundesallee	1::igndisp 5463,9961 5464,9934 5467,9866
 Linksabbiegen nicht möglich	3nocross::ignrte 19681,15405 19664,15366 19644,15320 19619,15262 19604,15227 19577,15166 19516,14993 19452,14807 19425,14655
 Märkische Allee -> Parkpl. Le Prom: Linksabbiegen nicht möglich	3::igndisp 19681,15405 19664,15366 19687,15337
 Parkpl. Le Prom -> Märkische Allee: Linksabbiegen nicht möglich	3::igndisp 19687,15337 19664,15366 19644,15320
-Märkische Allee -> Landsberger Allee: Linksabbiegen nicht möglich	3::igndisp 19619,15262 19644,15320 19512,15092
-Landsberger Allee -> Märkische Allee: Linksabbiegen nicht möglich	3::igndisp 19512,15092 19644,15320 19664,15366
 Märkische Allee -> Parkpl. Le Prom: Linksabbiegen nicht möglich	3::igndisp 19644,15320 19619,15262 19657,15246
 Parkpl. Le Prom -> Märkische Allee: Linksabbiegen nicht möglich	3::igndisp 19657,15246 19619,15262 19604,15227
 unbequem passierbarer Mittelstreifen	3nocross::ignrte 9865,10227 9858,10199 9837,10117

@@ -543,7 +543,7 @@ Revaler Str.: Kopfsteinpflaster	Q2 14442,11101 14357,11148 14286,11186 14211,112
 #: next_check_id: REVALER-2024
 #: note: asphaltierter Radweg
 # XXX wegen Bauarbeiten ist der Radweg größtenteils nicht nutzbar, früher: Revaler Str.: Asphalt	Q0; 13588,11490 13565,11492 13473,11456
-#: last_checked: 2026-12-11
+#: last_checked: 2026-12-18
 #: check_frequency: 90d
 #: next_check: 2028-04-30 (planb)
 # REMOVED --- #: next_check: 2027-12-31 (entwicklungsstadt)
@@ -854,7 +854,7 @@ Stargardtstr.: Asphalt	Q0 7212,17756 7477,17832
 #: XXX: wird die Windscheidstr. asphaltiert?
 # REMOVED (für Radfahrer offen) --- #: XXX ist während der Bauarbeiten hier eine Einbahnstraße? Offen in welche Richtung?
 #: osm_watch: way id="4515622" version="28"
-#: last_checked: 2026-11-07
+#: last_checked: 2026-12-18
 #: check_frequency: 360d
 # REMOVED --- #: next_check: 2022-12-31
 Windscheidstr.: Kopfsteinpflaster, OK	Q1- 3283,11097 3340,10888
@@ -876,7 +876,7 @@ Rönnestr.: Asphalt	Q0 2698,10645 2673,10670
 #: osm_watch: way id="1101189359" version="7"
 #: osm_watch: way id="1101189360" version="7"
 #: osm_watch[closed]: note 4529248 5
-#: last_checked: 2026-11-07
+#: last_checked: 2026-12-18
 # REMOVED --- #: check_frequency: 60d
 #: check_frequency: 180d
 # REMOVED --- #: next_check: 2025-12-31 (ex-infravelo)
@@ -3601,12 +3601,13 @@ Köbisstr.: Gehwegplatten, einige Schäden	Q1+ 7103,11247 6851,11346
 zum Hiroshimasteg: Kleinsteinpflaster	Q1- 7253,11208 7252,11202 7235,11203 7233,11189 7252,11188
 Hiroshimasteg: unebene Holzbohlen	Q1 7252,11188 7248,11143
 #: next_check_id: KOEPENICKER-2026
-#: osm_watch: note 5467923 5
+#: osm_watch: note 5467923 6
 #: XXX bleibt der Asphalt?
 #: historical_note: früher (bis Ende August 2026): Gehwegplatten, Q0-
 #: note: Richtung Nordwesten eigentlich nur für den Linienverkehr frei (Verbotsschild überdeckt das Fußgängerschild), aber in der Gegenrichtung ist Gehweg, Radfahrer frei weiterhin sichtbar
-#: last_checked: 2026-12-14
-#: next_check: 2026-12-17 (VIZ-Verkehrsmeldung)
+#: last_checked: 2026-12-18
+#: check_frequency: 14d
+# REMOVED --- #: next_check: 2026-12-17 (VIZ-Verkehrsmeldung)
 Melchiorstr. - Mariannenplatz: Asphalt	Q0 11917,11186 11944,11152
 (Weg am Humboldthain): Betonpflaster mit breiten Fugen	Q2 9255,15816 9092,15789
 (Weg am Humboldthain): Betonpflaster mit breiten Fugen	Q2+ 9092,15789 8934,15740
@@ -14129,7 +14130,7 @@ Reinhardtstr. (Tempelhof): schlechtes Kopfsteinpflaster	Q3 9136,6552 9107,6529 9
 Landsberger Allee [Nebenfahrbahn]: Asphalt	Q0 17252,14495 17400,14511
 Landsberger Allee [Nebenfahrbahn]: Asphalt	Q0 17526,14531 17656,14549 17824,14572
 Klaus-Selmke-Str.: Asphalt	Q0 21133,11387 21275,11547
-Kurfürstendamm: Asphaltschäden	Q0-; 5475,10808 5656,10876
+Kurfürstendamm: Asphaltschäden	Q1+; 5475,10808 5656,10876
 Bruno-Bauer-Str.: Gehwegplatten	Q0- 12893,6527 12904,6488 12921,6424
 Priesterweg: Asphalt mit einigen Schäden, Gehwegplatten	Q1 7224,7553 7220,7445 7227,7352
 #: historical_note: früher (bis August 2028): Asphalt mit einigen Schäden, Q1+; (Richtung Norden)
@@ -18794,7 +18795,7 @@ Paul-Robeson-Str.: Kopfsteinpflaster	Q2 10245,16367 10438,16340 10606,16319 1075
 Liebenwalder Str.: Kopfsteinpflaster	Q2 7158,16167 7175,16185 7458,16207 7727,16223 7793,16233
 # 
 #: by: Tobias (iow...):
-Starnberger Str.: Asphalt	Q0 6542,9606 6598,9656 6649,9703
+Starnberger Str.: Asphalt	Q0 6542,9614 6595,9660 6648,9708
 # 
 #: by: Michael Stoeter: vvv
 #: note: http://www.berlin.de/ba-spandau/presse/archiv/20080516.0900.100594.html
@@ -19326,7 +19327,7 @@ Jungfernstieg: Asphalt	Q0 5510,2883 5425,2735 5332,2568 5229,2395
 #: by ^^^
 # 
 #: by: Jürgen Solms: vvv
-Traunsteiner Str.: Asphalt	Q0 6541,9538 6542,9606 6447,9661
+Traunsteiner Str.: Asphalt	Q0 6541,9538 6542,9614 6447,9661
 Marinesteig: Asphalt	Q0 -2726,3432 -2776,3512
 Marinesteig: Asphalt	Q0 -3053,3298 -2776,3512 -2700,3554
 #: by: ^^^
@@ -28316,7 +28317,9 @@ Steinmetzstr. (Lichtenrade): schlechte Fahrbahnqualität (Feldstein-Belag)	Q3 105
 #: confirmed_by: rainer anders, srt
 Falckensteinstr. (Lichtenrade): schlechte Fahrbahnqualität (Feldstein-Belag)	Q3 10638,-2638 10638,-2735 10679,-2842 10751,-3030 10769,-3064
 #: confirmed_by: srt
-Paplitzer Str.: schlechte Fahrbahnqualität (Feldstein-Belag)	Q3 10735,-3142 10769,-3064 10783,-3033 10831,-2919 10884,-2795 10900,-2756 10927,-2687 10949,-2635
+Paplitzer Str.: schlechte Fahrbahnqualität (Feldstein-Belag)	Q3 10735,-3142 10769,-3064 10783,-3033 10831,-2919
+#: historical_note: früher (bis ca. 10.12.2026): schlechte Fahrbahnqualität (Feldstein-Belag)
+Paplitzer Str.: abgeschliffenes Kopfsteinpflaster	Q1- 10831,-2919 10884,-2795 10900,-2756 10927,-2687 10949,-2635
 #: confirmed_by: rainer anders, srt vvv
 #: note: allerdings ist die oberste Deckschicht teilweise schon abgeblättert vvv
 Paplitzer Str.: asphaltiert	Q0- 10949,-2635 10989,-2543 11021,-2464 11027,-2448
@@ -31308,6 +31311,7 @@ Bechstedter Weg: Asphalt	Q0 3467,9045 3661,8815
 Zum Bechstedter Weg: Asphalt	Q1 3661,8815 3701,8849
 #: corrected_by: srt (Kleinpflaster -> ...)
 Münstersche Str.: Verbundsteinpflaster	Q1 3840,9683 3698,9624
+#: confirmed_by: srt
 Ruhrstr.: Asphalt	Q0 3983,9343 4224,9241
 Hektorstr.: Asphalt	Q1 3189,10141 3206,10458
 Walter-Benjamin-Platz: Gehwegplatten	Q0 4256,10583 4381,10583

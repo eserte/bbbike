@@ -142,19 +142,21 @@ Wuhletalstr.	1 20691,17463 20727,17558 20769,17650 20855,17807 20912,17872
 Knoten Märkische/Landsberger Allee	2::inwork 19015,14901 19175,14968
 Knoten Märkische/Landsberger Allee	1no 19175,14968 19196,14976
 Knoten Märkische/Landsberger Allee	1no 19200,14963 19157,14948 19015,14901
-#: osm_watch: way id="4696052" version="31"
-Knoten Märkische/Landsberger Allee	1no 19254,15000 19309,15023 19364,15045 19512,15092 19565,15106 19694,15141 19852,15201
-Knoten Märkische/Landsberger Allee	1 19254,15000 19200,14963
-Knoten Märkische/Landsberger Allee	2::inwork 19408,15007 19350,14997 19214,14966 19200,14963
+Knoten Märkische/Landsberger Allee	1no 19254,15000 19309,15023 19364,15045
+#: osm_watch: way id="4696052" version="32"
+#: osm_watch: note 5682882 1
+Knoten Märkische/Landsberger Allee	2::inwork 19364,15045 19512,15092 19565,15106 19694,15141 19852,15201
+# REMOVED --- Knoten Märkische/Landsberger Allee	1 19254,15000 19200,14963
+# REMOVED (Verschwenkung auf südliche Fahrbahn) --- Knoten Märkische/Landsberger Allee	2::inwork 19408,15007 19350,14997 19214,14966 19200,14963
 #: osm_watch: way id="30884033" version="26"
 Knoten Märkische/Landsberger Allee	2::inwork 19452,14807 19464,14971 19408,15007
-#: osm_watch: way id="4696050" version="26"
-Knoten Märkische/Landsberger Allee	2::inwork 19852,15201 19744,15128 19614,15061 19408,15007
+#: osm_watch: way id="4696050" version="28"
+# REMOVED (Verschwenkung auf südliche Fahrbahn) --- Knoten Märkische/Landsberger Allee	2::inwork 19852,15201 19744,15128 19614,15061 19408,15007
 #: osm_watch: way id="30884034" version="26"
 Knoten Märkische/Landsberger Allee	2::inwork 19516,14993 19551,14961 19615,14960 19643,15025 19614,15061
 Knoten Märkische/Landsberger Allee: nur Rechtsabbiegen erlaubt	3 19644,15320 19512,15092 19565,15106
-#: note: Radfahrer dürfen und sollen den Bürgersteig in beiden Richtungen benutzen
-Knoten Märkische/Landsberger Allee	1no 19512,15092 19644,15320
+#: historical_note: Radfahrer dürfen und sollen den Bürgersteig in beiden Richtungen benutzen
+Knoten Märkische/Landsberger Allee	2::inwork 19512,15092 19644,15320
 #: note: Radfahrer dürfen und sollen den Bürgersteig in beiden Richtungen benutzen
 Knoten Märkische/Landsberger Allee	1no 19196,14976 19205,14980 19254,15000
 #: by: https://viz.berlin.de/aktuelle-meldungen/verkehrsvorschau-viz/?date=20251124 (Sperrung ab 25.11.2025 bis voraussichtlich Ende März 2026)
@@ -169,6 +171,8 @@ Knoten Märkische/Landsberger Allee	2::inwork 19694,15141 19707,15206 19654,15219
 # REMOVED (zukünftige Anbindung an die Unterführung und Rampe prüfen) --- Frank-Schweitzer-Str.	1no 19195,14931 19178,14924
 # REMOVED --- Frank-Schweitzer-Str.	2::inwork 19178,14924 19111,14894 19117,14875
 # REMOVED --- Frank-Schweitzer-Str.	1no 19117,14875 19256,14906
+#: XXX: wird diese Verbindung jemals wieder hergestellt?
+(Frank-Schweitzer-Str. - Landsberger Allee)	2::inwork 19256,14906 19254,14925 19319,14970 19318,14984 19309,15023
 #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
@@ -363,7 +367,7 @@ Joachimstr.	1s:q3 10082,13686 10142,13556 10199,13446
 Wilhelmsaue	1 4778,8769 4917,8772 5164,8771
 Wilhelmsaue	1 5164,8740 4918,8740 4777,8742
 Schweidnitzer Str	1 3220,9598 3225,9844
-Johann-Georg-Str.	1 3108,10069 3170,10041 3348,9806
+Johann-Georg-Str.	1 3110,10095 3135,10090 3349,9820
 Damaschkestr.	1 3123,10504 3027,10560
 # REMOVED --- Herbartstr.	1 2346,11147 2340,11045
 Lietzenseeufer	1 2864,11214 2806,11241 2748,11206 2621,11190 2621,11065
@@ -438,7 +442,16 @@ Dickhardtstr.	1 5806,7205 5827,7187 5824,6974 5826,6871 5811,6833 5752,6751 5604
 Roennebergstr.	1 5533,6753 5383,6905 5384,6933
 Schmitzweg	1 5879,19352 5851,19440 5823,19544
 # REMOVED (nicht mehr) --- Schmitzweg	1 5823,19544 5731,19824
-Barbarossaplatz	1s:q4 6731,9559 6747,9531 6727,9497 6694,9537 6692,9546 6731,9559
+# 
+Barbarossaplatz	1s:q4 6731,9559 6747,9531 6727,9497
+#: next_check_id: BARBAROSSAPLATZ-2025
+#: historical_note: früher (vor den Bauarbeiten 2026): 1s:q4
+#: note: provisorische Radspur für den Radverkehr
+#: last_checked: 2026-12-18
+#: check_frequency: 60d
+#: next_check: 2027-04-30 (planb)
+Barbarossaplatz	1no 6727,9497 6694,9537 6692,9546 6731,9559
+# 
 In den neuen Gärten	1 7111,3432 7318,3306 7359,3349 7409,3331 7472,3308
 Braillestr.	1 4430,5324 4477,5250 4516,5194
 Mudrackzeile	1 6985,17812 7020,17690
@@ -4352,7 +4365,7 @@ Görlitzer Brücken: Sperrung	2::inwork 13940,9376 13476,9720 13282,9828 13207,986
 # 
 #: next_check_id: MUEHLENDAMMBRUECKE-2024
 #: by: https://www.deutsches-architekturforum.de/thread/14486-neubau-m%C3%BChlendammbr%C3%BCcke-in-bau/?postID=773634#post773634
-#: osm_watch: note 4545425 9
+#: osm_watch: note 4545425 10
 #: osm_watch[closed]: note 4555181 3
 #: osm_watch: way id="345088393" version="7"
 #: osm_watch: way id="125513277" version="8"
@@ -4628,7 +4641,7 @@ Hedwig-Porschütz-Str.: Einbahnstraßenregelung	1s:q4:inwork 7757,14318 7735,14305
 #: osm_watch: way id="202157026" version="11"
 #: osm_watch: way id="202157023" version="9"
 #: osm_watch: way id="1051153667" version="5"
-#: last_checked: 2026-12-05 vvv
+#: last_checked: 2026-12-18 vvv
 #: check_frequency: 60d vvv
 #: next_check: 2027-12-31 (Tsp, entwicklungsstadt, MoPo) vvv
 Marx-Engels-Forum: Umbauarbeiten, Sperrungen	2::inwork 10300,12587 10363,12535 10405,12462 10416,12394
@@ -5092,7 +5105,7 @@ Kurstr.: Bauarbeiten, Fahrbahn und Gehwege gesperrt	2::inwork 10230,11839 10122,
 # 
 #: XXX früher gab es einen temp_blockings-Eintrag; evtl. wird es hier in Zukunft eine Durchfahrtmöglichkeit geben
 #: osm_watch: node id="12731777446" version="1"
-#: osm_watch: node id="9448539551" version="1"
+#: osm_watch: node id="9448539551" version="2"
 #: historical_note: früher: je nach Lage der Bauzäune "Durchfahrt nicht erlaubt" oder "Durchfahrt durch Bauzäune versperrt", am 2023-10-18 waren die Bauzäune weggeschoben, aber Schilder haben die Durchfahrt weiterhin verboten; mittlerweile (Februar 2024) wohl wieder dauerhaft versperrt; am 2024-06-18 mittags offen; am 2024-07-19 abends geschlossen; am 2024-10-14 mittags offen; am 2024-12-05 mittags offen und es sind keine Schilder erkennbar, die die Durchfahrt verbieten; am 2025-01-27 ebenso
 #: last_checked: 2026-12-06
 # REMOVED --- #: check_frequency: 30d
@@ -5226,7 +5239,8 @@ Hedwigskathedrale: Durchgang wegen Bauarbeiten gesperrt	2::inwork 9808,12182 977
 # REMOVED --- #: next_check_id: OSTBAHNHOF-2021 --- #: last_checked: 2021-11-03 --- #: check_frequency: 14d --- Erich-Steinfurth-Str., Hermann-Stöhr-Platz: wegen Kranarbeiten gesperrt	2::inwork 12413,11901 12453,11790 12378,11806
 # 
 #: next_check_id: OSTBAHNHOF-2021
-#: source_id: planb2026:13.43551948,52.50901002,01.04.2026, ("Sicherung gemäß Vz.-plan", bis 31.12.2026)
+#: source_id: planb2026:13.43551948,52.50901002,01.04.2026, ("Sicherung gemäß Vz.-plan", bis 31.12.2026) (vorfristig inaktiv)
+#: source_id: planb2026:13.43674664,52.51038735,01.10.2026,00:00 ("Fahrstreifen-Reduzierung", bis 31.12.2027)
 #: last_checked: 2026-11-21
 #: check_frequency: 60d
 #: next_check: 2026-12-31 (Tsp, planb)
@@ -5324,7 +5338,7 @@ Am Osthafen: abgesperrt, vielleicht dauerhaft	2::inwork 14480,10157 14487,10199
 #: by: https://stralauer-one.com/ (Kernsanierung bis 2026) (Zertifikat mittlerweile ungültig) (wieder gültiges Zertifikat)
 #: by: https://www.studiocaspar.com/projekt/stralauer-one/ (Bauzeit bis 2026)
 #: osm_watch: note 4853760 1
-#: last_checked: 2026-12-11 vvv
+#: last_checked: 2026-12-18 vvv
 #: check_frequency: 180d vvv
 #: next_check: 2026-12-31 vvv
 Eierkühlhaus/Stralauer One (Straßenseite): wegen Hochbauarbeiten gesperrt	2::inwork 13338,10801 13433,10759

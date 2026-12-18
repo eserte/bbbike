@@ -11722,7 +11722,7 @@ Reinhardtstr. (Tempelhof): schlechtes Kopfsteinpflaster	Q3 9136,6552 9107,6529 9
 Landsberger Allee [Nebenfahrbahn]: Asphalt	Q0 17252,14495 17400,14511
 Landsberger Allee [Nebenfahrbahn]: Asphalt	Q0 17526,14531 17656,14549 17824,14572
 Klaus-Selmke-Str.: Asphalt	Q0 21133,11387 21275,11547
-Kurfürstendamm: Asphaltschäden	Q0; 5475,10808 5656,10876
+Kurfürstendamm: Asphaltschäden	Q1; 5475,10808 5656,10876
 Bruno-Bauer-Str.: Gehwegplatten	Q0 12893,6527 12904,6488 12921,6424
 Priesterweg: Asphalt mit einigen Schäden, Gehwegplatten	Q1 7224,7553 7220,7445 7227,7352
 Crailsheimer Str.: Asphalt	Q0 7171,4200 7158,4232 7142,4350 7138,4379
@@ -13828,7 +13828,7 @@ Marienstr.: Beton	Q0 5253,3066 5311,3169 5371,3279 5468,3302
 Emmichstr.: Kopfsteinpflaster	Q2 7285,2377 7370,2400 7424,2400 7559,2385 7645,2352
 Paul-Robeson-Str.: Kopfsteinpflaster	Q2 10245,16367 10438,16340 10606,16319 10754,16305 10997,16280
 Liebenwalder Str.: Kopfsteinpflaster	Q2 7158,16167 7175,16185 7458,16207 7727,16223 7793,16233
-Starnberger Str.: Asphalt	Q0 6542,9606 6598,9656 6649,9703
+Starnberger Str.: Asphalt	Q0 6542,9614 6595,9660 6648,9708
 Torweg: asphaltiert	Q0 -7952,14632 -7757,14606 -7550,14579 -7418,14564
 Torweg: unbefestigter Weg	Q2 -8637,14720 -8459,14687
 Torweg: asphaltiert	Q0 -8459,14687 -8289,14664
@@ -14007,7 +14007,7 @@ Machonstr.: asphaltiert	Q0 9032,4791 9047,4686 9070,4512 9087,4378
 Jungfernstieg: Asphalt	Q0 5559,3058 5549,3038 5493,2931
 Jungfernstieg: Asphalt	Q0 5493,2931 5511,2911 5510,2883
 Jungfernstieg: Asphalt	Q0 5510,2883 5425,2735 5332,2568 5229,2395
-Traunsteiner Str.: Asphalt	Q0 6541,9538 6542,9606 6447,9661
+Traunsteiner Str.: Asphalt	Q0 6541,9538 6542,9614 6447,9661
 Marinesteig: Asphalt	Q0 -2726,3432 -2776,3512
 Marinesteig: Asphalt	Q0 -3053,3298 -2776,3512 -2700,3554
 Schollenweg: Asphalt	Q0 3236,21601 3211,21678 3156,21832 3081,22048
@@ -16933,7 +16933,8 @@ Straße 49 (Heinersdorf): guter Asphalt	Q0 12780,17318 12609,17405 12500,17460 12
 Steinträgerweg: Asphalt	Q0 12963,2365 12948,2484 12937,2575 12924,2617 12907,2660 12849,2751 12810,2751 12694,2758
 Steinmetzstr. (Lichtenrade): schlechte Fahrbahnqualität (Feldstein-Belag)	Q3 10573,-2891 10679,-2842 10770,-2796 10828,-2774 10884,-2795
 Falckensteinstr. (Lichtenrade): schlechte Fahrbahnqualität (Feldstein-Belag)	Q3 10638,-2638 10638,-2735 10679,-2842 10751,-3030 10769,-3064
-Paplitzer Str.: schlechte Fahrbahnqualität (Feldstein-Belag)	Q3 10735,-3142 10769,-3064 10783,-3033 10831,-2919 10884,-2795 10900,-2756 10927,-2687 10949,-2635
+Paplitzer Str.: schlechte Fahrbahnqualität (Feldstein-Belag)	Q3 10735,-3142 10769,-3064 10783,-3033 10831,-2919
+Paplitzer Str.: abgeschliffenes Kopfsteinpflaster	Q1 10831,-2919 10884,-2795 10900,-2756 10927,-2687 10949,-2635
 Paplitzer Str.: asphaltiert	Q0 10949,-2635 10989,-2543 11021,-2464 11027,-2448
 Paplitzer Str.: asphaltiert	Q0 11027,-2448 11073,-2037
 Haeftenzeile: Beton	Q0 2135,14475 2142,14573

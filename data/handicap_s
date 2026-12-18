@@ -47,7 +47,6 @@ Baerwaldstr.: Bauarbeiten, Fahrbahn gesperrt, Engstellen am Hochbordradweg	q2::i
 Stienitzseestr.: Hochbauarbeiten, Sperrung der Fahrbahn	q4::inwork 26228,5041 26236,4926
 Friedrich-Krause-Ufer: Bauarbeiten, Engstelle, ggfs. Umwege	q2::inwork 7314,14599 7368,14573
 (Jean-Monnet-Str. - Europaplatz Nord): Engstellen durch Baustelleneinrichtungen	q2::inwork 7995,13537 7963,13489
-Kurfürstenstr.: Bauarbeiten, Fahrbahn Richtung Osten gesperrt, Gehweg für Radfahrer frei	q3::inwork; 7121,10609 7181,10587 7315,10537
 Sigismundstr.: Fahrbahn gesperrt	q3::inwork 7894,11288 7934,11275 8031,11249
 Rankestr.: Einmündungsbereich Breitscheidplatz gesperrt, Ausweichen auf Gehweg, ggfs. Bordsteine, Umwege	q4::inwork 5669,10704 5782,10884
 Detmolder Str.: Baustelleneinrichtungsfläche, Radweg gesperrt	q4::inwork; 4786,8007 4711,8013
@@ -2469,6 +2468,7 @@ Bruno-Baum-Grünzug: Grünanlage, Fußgänger	q3 20260,15434 20245,15394 20004,15251
 Baruther Str.: asphaltierte Kissen (2x)	q1 9837,9856 9723,9842
 Solmsstr.: asphaltierte Kissen (2x)	q1 9723,9842 9705,9732
 Fürbringerstr.: asphaltierte Kissen (2x)	q1 9705,9732 9820,9718
+Nostitzstr.: Fahrbahnschwelle	q1 9505,9306 9524,9426
 Blücherstr.: asphaltierte Kissen (2x)	q1 10306,9640 10429,9514 10580,9361
 (Nordpromenade, entlang der S-Bahn): einige Fußgänger	q2 20640,12095 20807,12083
 Carl-Weder-Park: gemeinsamer Geh- und Radweg	q1 12595,6299 12614,6301 12638,6307 12812,6343 12979,6374
@@ -2858,6 +2858,7 @@ Koppenstr. [Nebenstraße]: möglicher Parkplatz-/Lieferverkehr	q1; 12518,12120 125
 Gottfried-Funeck-Weg: vier Bodenschwellen, einige Fußgänger	q1 22416,14148 22172,14287 22061,14471 22026,14501
 (Betriebsweg Beermannstr. - Am Treptower Park): Kurven, einige Fußgänger	q2 14128,9360 14131,9371 14114,9384
 Wuhlheide, An der Alten Försterei - Hämmerlingstr.: Bordstein	q3 21958,6248 21962,6258
+Steinacher Str., Wendehammer: Bordstein	q2 6206,8700 6100,8681
 (Bleicheroder Str. - Pasewalker Str.): Fußgänger	q2 11845,19121 11884,19169 11895,19183 11908,19255 11912,19279
 (Bleicheroder Str. - Pasewalker Str.): Drängelgitter an der Straßenbahnquerung	q4 11912,19279 11929,19281
 Ebersstr.: Gehweg entlang des Schulhofs, Radfahren verboten, ggfs. schieben	q4 7242,8586 7270,8616 7288,8635
@@ -3679,7 +3680,7 @@ Tannenweg: gegen die Einbahnstraßenrichtung, ggfs. schieben	q3::igndisp; -3023,1
 Tannenweg: gegen die Einbahnstraßenrichtung, ggfs. schieben	q3::igndisp; -3038,18063 -3028,18027
 Isarstr.: gegen die Einbahnstraßenrichtung, ggfs. schieben	q4::igndisp; 12349,8464 12368,8356
 Anton-Saefkow-Str.: gegen die Einbahnstraßenrichtung, ggfs. schieben	q4::igndisp; 13183,14400 13088,14469 13013,14523 12901,14594 12862,14618 12780,14675 12700,14726 12575,14812 12528,14845
-Barbarossaplatz: gegen die Einbahnstraßenrichtung, ggfs. schieben	q4::igndisp; 6731,9559 6747,9531 6727,9497 6694,9537 6692,9546 6731,9559
+Barbarossaplatz: gegen die Einbahnstraßenrichtung, ggfs. schieben	q4::igndisp; 6731,9559 6747,9531 6727,9497
 Niederlagstr.: gegen die Einbahnstraßenrichtung, ggfs. schieben	q4::igndisp; 9943,12364 9934,12420
 Barbarastr.: gegen die Einbahnstraßenrichtung, ggfs. schieben	q3::igndisp; 6456,3038 6372,2959 6329,2916 6359,2875
 Parchimer Str.: gegen die Einbahnstraßenrichtung, ggfs. schieben	q4::igndisp; 22212,12403 22212,12422 22257,12481 22258,12573 22272,12610

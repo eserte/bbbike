@@ -119,7 +119,7 @@ Petersburger Str.: gemeinsamer Rad- und Gehweg, eng, Umwege	q3::inwork; 13383,13
 #: note: für Radfahrer existiert eine offizielle Fahrgasse, allerdings schmal und mit kurzen Bordsteinrampen
 #: osm_watch: way id="1072662716" version="38"
 #: osm_watch: way id="1072662717" version="42"
-#: last_checked: 2026-12-11
+#: last_checked: 2026-12-18
 #: check_frequency: 90d
 #: next_check: 2028-04-30 (planb)
 # REMOVED --- #: next_check: 2027-12-31 (entwicklungsstadt)
@@ -643,7 +643,7 @@ Adele-Schreiber-Krieger-Str.: Bauarbeiten, Sperrung der Fahrbahn	q4::inwork 8662
 #: add_fragezeichen: Wann sind die Bauarbeiten hier beendet? vvv
 #: also_indoor: traffic (G,W[teilweise],T[teilweise]) vvv
 #: source_id: planb2026:13.38375056,52.51772337,26.11.2017, ("Fahrstreifen-Reduzierung", bis 30.04.2028)
-#: last_checked: 2026-12-05 vvv
+#: last_checked: 2026-12-18 vvv
 #: check_frequency: 30d (traffic) vvv
 # REMOVED --- #: check_frequency: 60d vvv
 #: osm_watch: way id="24242892" version="47"
@@ -788,7 +788,7 @@ Petriplatz: Bauarbeiten, Fahrbahn gesperrt, Ausweichen auf engen Gehweg	q4::inwo
 #: also_indoor: traffic
 #: source_id: planb2026:13.39082309,52.51741878,25.07.2023, ("Sicherung gemäß Vz.-plan", bis 31.12.2026)
 #: priority: #B vvv
-#: last_checked: 2026-12-17 vvv
+#: last_checked: 2026-12-18 vvv
 #: check_frequency: 90d vvv
 # REMOVED --- #: next_check: 2026-12-31 (entwicklungsstadt, planb) vvv
 #: osm_watch: way id="153698394" version="19"
@@ -939,7 +939,7 @@ Charlottenstr.: wegen Bauarbeiten eine Einbahnstraße Richtung Süden	q4::inwork; 
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261020
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mybz4u2rn22m
 #: note: Zumindest in der Anfangsphase Stau und Chaos...
-#: last_checked: 2026-12-11 vvv
+#: last_checked: 2026-12-18 vvv
 #: check_frequency: 30d vvv
 #: next_check: 2027-07-31 (VIZ-Verkehrsmeldung) vvv
 #: source_id: LMS-BR:425971/72 viz2021:13.39447,52.4917, (bis 31.12.2026) (bis 31.07.2027)
@@ -954,9 +954,9 @@ Solmsstr.: Sperrung vor der Gneisenaustr., Radfahrer frei	q2::inwork 9705,9732 9
 #: source_id: planb2026:13.40010762,52.49438384,10.12.2025,07:00 ("Sicherung gemäß Vz.-plan", Blücherstr./Urbanstr., bis 18.12.2026) (bis 31.03.2027)
 #: source_id: planb2026:13.40137423,52.49550722,08.04.2026, ("Vollsperrung beider Fahrbahnen", Tempelherrenstr., bis 28.12.2026)
 #: note: Beide planb-Einträge sind wohl relevant.
-#: last_checked: 2026-11-20 vvv
+#: last_checked: 2026-12-18 vvv
 #: check_frequency: 60d vvv
-#: next_check: 2026-12-18 (planb: früherer Eintrag) vvv
+#: next_check: 2027-03-31 (planb) vvv
 # hier wird der spätere planb-Eintrag verwendet:
 #: valid: -20270331 vvv
 Tempelherrenstr.: Baustelleneinrichtung blockiert den Radweg	q4::inwork 10180,9852 10190,9872
@@ -966,13 +966,13 @@ Tempelherrenstr.: Baustelleneinrichtung blockiert die Fahrbahn	q4::inwork 10190,
 #: check_frequency ^^^
 #: last_checked ^^^
 # 
-#: source_id: LMS-BR:423027/72 viz2021:13.39866,52.4964,22.09.2026,07:00 vizapi2026:984/2026 (bis 28.12.2026)
+#: source_id: LMS-BR:423027/72 viz2021:13.39866,52.4964,22.09.2026,07:00 vizapi2026:984/2026 (bis 28.12.2026) (bis 15.07.2027)
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mw3g6efh6q2n (sieht nach "Gehweg frei für Radfahrer" aus)
 #: note: mittlerweile nur Richtung Osten mit "Radfahrer frei"-Schild, Richtung Westen ist es abhanden gekommen oder wurde absichtlich entfernt
 #: last_checked: 2026-12-11
-#: check_frequency: 30d
-#: next_check: 2026-12-28
-#: valid: -20261228
+#: check_frequency: 60d
+#: next_check: 2027-07-15
+#: valid: -20270715
 Johanniterstr.: Bauarbeiten, Fahrbahn gesperrt, Gehweg für Radfahrer frei	q3::inwork 10066,10071 10251,9979
 # 
 #: source_id: LMS-BR:380721/72 viz2021:13.40045,52.4905, (bis 31.12.2026) (bis 31.07.2027) (bis 16.07.2027)
@@ -982,7 +982,7 @@ Johanniterstr.: Bauarbeiten, Fahrbahn gesperrt, Gehweg für Radfahrer frei	q3::in
 #: osm_watch: way id="4611912" version="40"
 #: osm_watch: way id="8005348" version="32"
 #: osm_watch: way id="8005347" version="29"
-#: last_checked: 2026-10-20 vvv
+#: last_checked: 2026-12-18 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2027-07-16 (VIZ-Verkehrsmeldung) vvv
 #: valid: -20270716 vvv
@@ -1147,17 +1147,6 @@ Friedrich-Krause-Ufer: Bauarbeiten, Engstelle, ggfs. Umwege	q2::inwork 7314,1459
 # 
 ### Tiergarten ###
 # 
-#: source_id: planb2026:13.35816899,52.50101227,14.09.2026,06:00 ("Sperrung einer Fahrtrichtung", bis 18.12.2026)
-#: source_id: LMS-BR:422272/72 viz2021:13.35543,52.50171,14.09.2026,07:00 vizapi2026:927/2026 (bis 18.12.2026)
-#: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20260911 (Leitungsarbeiten, bis Mitte Dez 2026 Sperrung für den Kfz-Verkehr Richtung Osten)
-#: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mvhdhbjylp2n (bis Mitte Dez 2026)
-#: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreiefcctrjnw357paidtjkftxmf4samejtdohdsh5tkpa63hqpx5avq (Gehweg für Radfahrer frei)
-#: note: teilweise recht eng und recht viel Fußgängerverkehr, deshalb q2 -> q3
-#: last_checked: 2026-11-07
-#: next_check: 2026-12-18 (planb + vizapi2026)
-#: valid: -20261218
-Kurfürstenstr.: Bauarbeiten, Fahrbahn Richtung Osten gesperrt, Gehweg für Radfahrer frei	q3::inwork; 7121,10609 7181,10587 7315,10537
-# 
 #: next_check_id: MUSEUMDERMODERNE-2021
 #: by: https://www.deutsches-architekturforum.de/thread/4119-kulturforum/?postID=748729#post748729
 #: also_indoor: traffic (G,H,B)
@@ -1165,7 +1154,7 @@ Kurfürstenstr.: Bauarbeiten, Fahrbahn Richtung Osten gesperrt, Gehweg für Radfah
 #: osm_watch: way id="707100249" version="34"
 #: note: erst ab dem östlichen Strang des Matthäikirchplatzes gesperrt, allerdings gibt es an dieser Stelle nur Bordsteine
 # REMOVED (existiert nicht mehr) --- #: also_indoor: webcam https://baudoku.1000eyes.de/cam/deininger/B8A44F22CFEF/index.php?action=archive
-#: last_checked: 2026-11-24 (osm)
+#: last_checked: 2026-12-18
 #: check_frequency: 180d
 #: next_check: 2029-12-31 (entwicklungsstadt)
 Sigismundstr.: Fahrbahn gesperrt	q3::inwork 7894,11288 7934,11275 8031,11249
@@ -1206,7 +1195,7 @@ Sigismundstr.: Fahrbahn gesperrt	q3::inwork 7894,11288 7934,11275 8031,11249
 #: osm_watch: way id="4491984" version="29"
 #: XXX etwa 60m der Fahrbahn sind gesperrt
 #: also_indoor: traffic (re-G,T,ex-W)
-#: last_checked: 2026-10-26 (traffic)
+#: last_checked: 2026-12-18
 #: check_frequency: 120d
 #: next_check: 2027-01-31 (planb + VIZ-Verkehrsmeldung)
 #: valid: -20270131
@@ -2400,7 +2389,7 @@ Hebbelstr.: Fußgänger	q2 3117,11852 3251,12025 3262,12040 3288,12061
 #: osm_watch: note 5350535 2
 #: osm_watch: way id="30909343" version="27"
 #: source_id: planb2026:13.43196346,52.4975659,01.02.2024,07:00 (hier: "Haltverbote", bis 31.12.2026) (bis 31.10.2027)
-#: last_checked: 2026-12-11
+#: last_checked: 2026-12-18
 #: check_frequency: 180d
 #: next_check: 2028-12-31 (entwicklungsstadt)
 Spreewaldplatz: Fußgänger, Engstellen	q3 12341,10218 12292,10374
@@ -2871,7 +2860,7 @@ Buschrosenplatz: enge Straße	q1 13002,5548 13054,5556 13075,5470
 #: osm_watch: way id="1377234658" version="2"
 #: osm_watch: way id="11636138" version="16"
 #: source_id: planb2026:13.35375098,52.49913271,15.10.2024,06:00 (hier: "Haltverbote", bis 31.12.2027)
-#: last_checked: 2026-10-03 (architektur-urbanistik)
+#: last_checked: 2026-12-18
 #: check_frequency: 120d
 # REMOVED --- #: next_check: 2027-12-31 ("Haltverbote", planb)
 #: next_check: 2027-08-31 (entwicklungsstadt)
@@ -5492,6 +5481,8 @@ Baruther Str.: asphaltierte Kissen (2x)	q1 9837,9856 9723,9842
 Solmsstr.: asphaltierte Kissen (2x)	q1 9723,9842 9705,9732
 # (temporär entfernt) --- Solmsstr.: asphaltierte Kissen (2x)	q1 9705,9732 9676,9564
 Fürbringerstr.: asphaltierte Kissen (2x)	q1 9705,9732 9820,9718
+#: note: vor der Kreuzung Bergmannstr., nicht umfahrbar
+Nostitzstr.: Fahrbahnschwelle	q1 9505,9306 9524,9426
 #: note: sowie ein weiterer umfahrbarer Kissen an der nordwestlichen Einfahrt sowie eine umfahrbare Fahrbahnschwelle an der südöstlichen Einfahrt
 Blücherstr.: asphaltierte Kissen (2x)	q1 10306,9640 10429,9514 10580,9361
 #: note: (noch) keine Ausschilderung
@@ -6284,6 +6275,9 @@ Gottfried-Funeck-Weg: vier Bodenschwellen, einige Fußgänger	q1 22416,14148 22172
 # 
 #: XXX_prog: BS, ansonsten entfernen
 Wuhlheide, An der Alten Försterei - Hämmerlingstr.: Bordstein	q3 21958,6248 21962,6258
+# 
+#: XXX_prog: BS, ansonsten entfernen
+Steinacher Str., Wendehammer: Bordstein	q2 6206,8700 6100,8681
 # 
 ######################### User Contributions #################################
 #: section: User Contributions vvv

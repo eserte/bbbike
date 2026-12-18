@@ -18,7 +18,7 @@ Luisenstr.: Bauarbeiten, Sperrung für den Kfz-Verkehr, Fahrgasse für den Radverk
 #: osm_watch: way id="4401967" version="73"
 #: osm_watch[closed]: note 5649504 3
 #: source_id: planb2026:13.38205084,52.51396559,05.12.2019, ("Fahrstreifen-Reduzierung", bis 31.12.2026)
-#: last_checked: 2026-12-01 (architektur-urbanistik)
+#: last_checked: 2026-12-18
 #: check_frequency: 180d
 #: next_check: 2028-12-31 (BA-Pressemitteilung)
 Wilhelmstr.: Bauarbeiten, Einbahnstraßenregelung	1::inwork 8901,12008 8861,12125
@@ -95,24 +95,6 @@ Nußbaumallee - Ahornallee: temporäre Einbahnstraßenregelung für Kfz	1 1732,12224
 # REMOVED --- #: next_check ^^^
 #: check_frequency ^^^
 #: priority ^^^
-# 
-#: next_check_id: BHFBLANKENFELDE-2023
-#: by: https://bauprojekte.deutschebahn.com/p/dresdner-bahn?date=20230316 (Beginn der Bauarbeiten)
-#: by: https://www.baustellen-doku.info/berlin_dresdener-bahn/PFA3_Landesgrenze-Mahlow-Blankenfelde/20230703/
-#: by: https://bauprojekte.deutschebahn.com/p/dresdner-bahn/infobauarbeiten?date=20250912 (Freigabe im Sep 2025 nicht möglich, kein neuer Freigabetermin)
-#: by: https://www.blankenfelde-mahlow.de/planen-bauen/bauen/dresdner-bahn/?date=20250923 (bis Ende 2025)
-#: by: https://www.maz-online.de/lokales/teltow-flaeming/blankenfelde-mahlow/baustellenfrust-in-blankenfelde-wird-die-karl-marx-strasse-jemals-fertig-ZQL5RZFXGFBXBPTTUK6RNPIBB4.html
-#: by: https://www.blankenfelde-mahlow.de/blankenfelde-mahlow/aktuelles/aktuelle-meldung-2026/gemeinde-hat-alle-hebel-in-bewegung-gesetzt/
-#: also_indoor: traffic (G,T,W)
-#: osm_watch: way id="1223345278" version="14"
-#: osm_watch: way id="1262225305" version="10"
-#: XXX Außerdem: der S-Bahnhof wird zukünftig wohl südlich des Bahnunterführung sein
-#: XXX Unterführung wird voraussichtlich im Sommer 2025 fertig sein (Termin wurde nicht gehalten)
-#: XXX Eröffnung des Fußgängertunnels am 4.2.2025
-#: last_checked: 2026-12-17 (indorr)
-#: check_frequency: 90d
-# REMOVED --- #: next_check: 2025-12-31 (blankenfelde-mahlow website)
-Bhf. Blankenfelde: neue Unterführung ist noch nicht für den Kfz-Verkehr fertig	2::inwork 11667,-7536 11601,-7560 11551,-7599
 # 
 #: next_check_id: SCHLANGENBADERTUNNEL-2023
 #: source_id: planb2026:13.31453,52.46500438,01.06.2023, (Schlangenbader Str. + Sodener Str.: "Sperrung einer Fahrtrichtung", bis 31.12.2026) (vorfristig inaktiv)
@@ -2486,7 +2468,7 @@ Michaelkirchplatz	1 11491,11396 11514,11372 11507,11355
 #: XXX wegen Brandschaden für Kfz-Verkehr komplett gesperrt
 #: also_indoor: traffic (G,no-T,H[basemap?],no-W)
 #: priority: #C
-#: last_checked: 2026-11-26 (entwicklungsstadt)
+#: last_checked: 2026-12-18
 #: check_frequency: 30d
 # REMOVED --- #: next_check: 2026-11-15 (pardok (Herbst 2026))
 Langenscheidtbrücke	2::inwork 7647,9196 7735,9121

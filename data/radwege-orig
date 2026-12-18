@@ -273,7 +273,7 @@ für Radfahrer freigegebene Busspur ist immer gültig	RW1; 7633,10394 7689,10514 7
 für Radfahrer freigegebene Busspur ist immer gültig	RW1; 7689,10514 7633,10394
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/S18-26332.pdf
 #: XXX zeitliche Ausweitung für 2021 geplant --- zumindest Richtung Norden an der Kurfürstenstr. schon realisiert
-#: last_checked: 2026-10-16 (mapillary) vvv
+#: last_checked: 2026-12-18 vvv
 #: check_frequency: 60d vvv
 für Radfahrer freigegebene Busspur gilt Mo-Fr 7-9 Uhr und 14-18 Uhr	RW1; 7820,10768 7912,10945 7968,11048 7980,11070
 für Radfahrer freigegebene Busspur gilt Mo-Fr 7-9 Uhr und 14-18 Uhr	RW1; 7980,11070 7968,11048 7912,10945 7820,10768 7689,10514
@@ -305,7 +305,7 @@ für Radfahrer freigegebene Busspur ist immer gültig	RW1; 8217,11455 8145,11438 8
 #: osm_watch: way id="305483806" version="14"
 #: osm_watch: way id="25042039" version="39"
 # XXX für Radfahrer freigegebene Busspur gilt 7-18 Uhr	RW1; 8083,11381 8065,11349 8031,11249
-#: last_checked: 2026-09-07
+#: last_checked: 2026-12-18
 #: check_frequency: 180d
 #: next_check: 2030-06-30 (entwicklungsstadt)
 	RW4; 8083,11381 8065,11349 8031,11249
@@ -386,7 +386,7 @@ asphaltiert	RW2; 13850,10612 13865,10606 13919,10583
 # REMOVED --- #: next_check_id: STRALAUER-2019 --- #: note: laut rbb bis 30.9.2022, allerdings ist hier von "ab Ehrenbergstr." die Rede --- #: note: mittlerweile ist die provisorische Radspur bis etwa 80m vor Bödikerstr. verlängert --- #: XXX hier wird ein asphaltierter Bürgersteigradweg entstehen --- #: last_checked: 2022-11-07 --- #: check_frequency: 7d --- #: next_check: 2022-12-16
 #: next_check_id: STRALAUER-2019
 #: XXX wird hier noch ein Radwegschild aufgestellt? vvv
-#: last_checked: 2026-12-12 vvv
+#: last_checked: 2026-12-18 vvv
 #: check_frequency: 30d vvv
 # REMOVED --- #: next_check: 2022-12-27
 #: historical_note: früher: Gehweg für Radfahrer frei, einige Schäden im Asphalt, RW1;
@@ -2365,7 +2365,7 @@ Busspur ist immer gültig	RW5; 2828,10040 2974,10081 3111,10116 3189,10141 3289,1
 #: next_check_id: RANKE-2026
 #: next_check_id: BREITSCHEIDPLATZ-2026
 #: XXX wieder herstellen: Busspur ist immer gültig	RW5; 5656,10876 5725,10892 5782,10884 5907,10821
-#: last_checked: 2026-10-06
+#: last_checked: 2026-12-18
 #: check_frequency: 60d
 Busspur aufgehoben, 20km/h-Regelung	RW0; 5656,10876 5725,10892 5782,10884 5907,10821
 Busspur ist immer gültig	RW5; 5907,10821 6025,10746 6116,10688 6171,10657
@@ -2498,7 +2498,7 @@ Busspur ist immer gültig	RW5; 10376,11879 10391,11898 10423,11936 10460,11979 10
 #: source_id: viz2021:13.40582,52.51402,19.08.2024,07:42 (bis 25.11.2024) (bereits am nächsten Tag inaktiv)
 #: source_id: planb2026:13.40538641,52.51376419,05.11.2024, ("Sicherung gemäß Vz.-plan", bis 31.12.2029)
 #: XXX Mühlendammbrücke: geplanter Neubau --- wird es zu Einschränkungen für den Radverkehr kommen? Was ist mit dem Uferweg? Wie wird sich der geplante Umleitungsverkehr für Lkw in der Rathausstraße auswirken?
-#: last_checked: 2026-12-14 vvv
+#: last_checked: 2026-12-18 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2029-12-31 (planb + ex-VIZ-Verkehrsmeldung) vvv
 #: historical_note: früher: Busspur gilt Mo-Fr 7-19 Uhr, dann: Busspur ist immer gültig,	RW5;
@@ -2767,7 +2767,7 @@ Verbundsteinpflaster	RW1; 5808,10396 5764,10322 5700,10226 5463,9961
 # REMOVED --- #: XXX Nürnberger Str.: mittlerweile gibt es wegen einer Hochbaustelle provisorische Radspuren; Halteverbotsschilder bis 30.06.2025
 #: osm_watch: way id="4491980" version="31"
 #: priority: #B
-#: last_checked: 2026-10-06 vvv
+#: last_checked: 2026-12-18 vvv
 #: check_frequency: 120d vvv
 # REMOVED --- #: check_frequency: 90d vvv
 # REMOVED --- #: next_check: 2025-06-30 (Halteverbotsschilder) vvv
@@ -6246,7 +6246,7 @@ Grünbeschichtung	RW4;RW4 17166,11944 17210,11950 17338,11969
 Gehweg für Radfahrer frei	RW1; 2654,9757 2559,9879
 	RW1;RW1 2654,9757 2664,9744 2719,9671 2730,9621
 	RW6;RW6 4517,9401 4495,9184
-	RW6;RW6 4699,9202 4619,9200 4495,9184
+	RW6;RW6 4699,9202 4619,9200 4495,9184 4467,9163
 	RW6;RW6 4920,9000 4815,9098 4735,9171
 	RW6;RW6 4657,9481 4685,9418 4699,9202 4700,9179 4713,8997 4689,8953
 	RW6;RW6 4713,8997 4920,9000
@@ -7409,7 +7409,7 @@ Verbundsteinpflaster	RW1;RW1 20625,275 20656,164 20668,121 20684,105
 #: by: https://www.entwicklungsstadt.de/bundestagsbueros-in-mitte-historische-fassade-nach-sanierung-wieder-sichtbar/
 #: source_id: viz2021:13.385484,52.518162,12.08.2024,07:00 (Leitungsarbeiten, Sperrung für Kfz-Verkehr, bis 23.08.2024) (inaktiv)
 #: source_id: planb2026:13.38582143,52.51678137,04.05.2026, ("Sicherung gemäß Vz.-plan", bis 23.03.2027)
-#: last_checked: 2026-12-05 vvv
+#: last_checked: 2026-12-18 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2027-03-23 (planb) vvv
 # REMOVED --- #: next_check: 2027-12-31 (entwicklungsstadt) vvv
@@ -8491,8 +8491,8 @@ Grünbeschichtung	RW3;RW4 3123,10504 3106,10554 3093,10594
 Grünbeschichtung	RW3;RW3 3119,10386 3123,10504
 #: note: in Südrichtung hoffnungslos zugeparkt (gesehen: 2013-10-22, 2013-12-21, 2014-05-24, 2019-08-04 (So!))
 #: note: in Nordrichtung ebenso (gesehen: 2014-05-24)
-Grünbeschichtung	RW3;RW3 3119,10386 3111,10116 3108,10069
-Grünbeschichtung	RW3;RW3 3108,10069 3092,9886
+Grünbeschichtung	RW3;RW3 3119,10386 3111,10116 3110,10095
+Grünbeschichtung	RW3;RW3 3110,10095 3092,9886
 # 
 asphaltiert	RW1;RW9 -1872,24336 -1953,24435 -1982,24514
 Verbundsteinpflaster	RW1;RW2 10849,17848 10894,17864 10922,17886 10934,17896
@@ -8715,7 +8715,7 @@ wenige Meter Radweg am Anfang	RW0; 3337,12855 3400,13107
 #: source_id: planb2026:13.4508501,52.50859501,06.11.2026, ("Fahrstreifen-Reduzierung", Warschauer Str., bis 30.04.2028)
 #: XXX Baucontainer stehen auf dem Radweg, trotzdem ist die Einbahnstraße noch offen für Radfahrer; mittlerweile per Gelbmarkierung auch relativ offiziell
 #: XXX früher: asphaltiert	RW2; 13588,11490 13565,11492 13473,11456
-#: last_checked: 2026-12-11
+#: last_checked: 2026-12-18
 #: check_frequency: 90d
 #: next_check: 2028-04-30 (planb)
 # REMOVED --- #: next_check: 2027-12-31 (entwicklungsstadt)
@@ -8891,7 +8891,7 @@ Gehweg für Radfahrer frei	RW1; 20611,14445 20474,14442 20367,14429
 	RW2; 2033,10613 2010,10651 1982,10697 1960,10710 1928,10728
 #: XXX prüfen, ob die Suggestivstreifen Richtung Osten unbeschildert bleiben
 #: priority: #C
-#: last_checked: 2026-12-07
+#: last_checked: 2026-12-18
 #: check_frequency: 45d
 # REMOVED --- #: next_check: 2024-09-26
 	RW4;RW3 11335,10375 11316,10372 11130,10326 11117,10326
@@ -9327,11 +9327,13 @@ geschützter Radstreifen	RW4; 8430,10710 8527,10621 8644,10408 8661,10377 8724,10
 #: note: zwischen Uhlandstr. und Savignyplatz vermutlich nur temporär (Bauarbeiten) Busspur, Radfahrer frei
 #: note: im Bereich Savignyplatz Bauarbeiten, Richtung Osten möglicherweise keine Radspur
 #: note: zwischen Krumme Str. und Wilmersdorfer Str. Richtung Westen praktisch keine Radspur mehr
-#: last_checked: 2026-12-12 (Tsp) vvv
+#: last_checked: 2026-12-18 vvv
 #: check_frequency: 60d vvv
 # REMOVED --- #: next_check: 2026-09-01 (Tsp+entwicklungsstadt: Rückbau?) vvv
 #: note: Kantstr., Richtung Osten
-provisorischer Radstreifen hinter den parkenden Autos	RW4; 3795,11098 3975,11087 4100,11078 4289,11060 4415,11053 4532,11046 4709,11036
+#: historical_note: früher: provisorischer Radstreifen hinter den parkenden Autos
+provisorischer Radstreifen	RW4; 3795,11098 3975,11087
+provisorischer Radstreifen hinter den parkenden Autos	RW4; 3975,11087 4100,11078 4289,11060 4415,11053 4532,11046 4709,11036
 provisorischer Radstreifen	RW4; 4709,11036 4821,11026 4911,11018
 provisorischer Radstreifen hinter den parkenden Autos	RW4; 4911,11018 5090,11007
 provisorischer Radstreifen (hier meistens zugeparkt)	RW4; 5090,11007 5236,10994
@@ -9340,8 +9342,8 @@ provisorischer Radstreifen	RW4; 5488,10978 5373,10981 5236,10994
 provisorischer Radstreifen hinter den parkenden Autos	RW4; 5236,10994 5090,11007 4911,11018
 provisorischer Radstreifen	RW4; 4911,11018 4821,11026
 provisorischer Radstreifen hinter den parkenden Autos	RW4; 4821,11026 4709,11036 4532,11046 4415,11053 4289,11060 4100,11078 3975,11087
-#: historical_note: vor der bauzeitlichen Verkehrsführung: provisorischer Radstreifen, Linienverkehr frei	RW4;
-nur teilweise mit provisorischer Radspur	RW0; 3975,11087 3795,11098
+#: historical_note: früher provisorischer Radstreifen, Linienverkehr frei, RW4;, dann bauzeitlich nur teilweise mit provisorischer Radspur, RW0;
+Busspur in Mittellage	RW5; 3975,11087 3795,11098
 # REMOVED --- #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
@@ -10032,7 +10034,7 @@ Leitboys bzw. Radspur hinter parkenden Autos	RW4; 6994,9288 7118,9315
 #: osm_watch[closed]: note 4803321 2
 #: source_id: planb2026:13.35661917,52.49021456,15.05.2026,00:01 ("-", bis 03.03.2027)
 #: XXX Wann wird die Radspur freigegeben?
-#: last_checked: 2026-11-20
+#: last_checked: 2026-12-18
 #: check_frequency: 90d
 #: next_check: 2027-03-03 (planb)
 Leitboys, wegen Hochbauarbeiten abgesperrt	RW0; 7118,9315 7202,9329 7299,9346
@@ -10043,7 +10045,7 @@ Leitboys bzw. Radspur hinter parkenden Autos	RW4; 7418,9366 7299,9346
 #: next_check_id: GRUNEWALDSTR-2025
 #: next_check_id: ELSSHOLZ-2025
 #: XXX Wann wird die Radspur freigegeben?
-#: last_checked: 2026-11-20
+#: last_checked: 2026-12-18
 #: check_frequency: 90d
 #: next_check: 2027-03-03 (planb)
 Leitboys, wegen Hochbauarbeiten abgesperrt	RW0; 7299,9346 7202,9329 7118,9315
