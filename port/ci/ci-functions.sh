@@ -383,6 +383,11 @@ install_old_perl_dependencies() {
 		cpanm --quiet --notest Module::Build::Tiny~"<0.048" IO::Socket::SSL~"!=2.087"
 		;;
 	esac
+	case "$PERLBREW_PERL" in
+	    5.8|5.10|5.12)
+		cpanm --quiet --notest IO::Socket::IP~"<0.42"
+		;;
+	esac
 	# Next phase
         case "$PERLBREW_PERL" in
 	    5.8|5.10|5.12|5.14|5.16|5.18|5.20|5.22)
@@ -407,11 +412,6 @@ install_old_perl_dependencies() {
 		# ExtUtils::ParseXS 3.59 causes Pango build failures
 		# with old perls
 		cpanm --quiet --notest ExtUtils::ParseXS~"<3.59"
-		;;
-	esac
-	case "$PERLBREW_PERL" in
-	    5.8|5.10|5.12)
-		cpanm --quiet --notest IO::Socket::IP~"<0.42"
 		;;
 	esac
 	case "$PERLBREW_PERL" in
