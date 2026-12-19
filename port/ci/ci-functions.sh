@@ -380,7 +380,8 @@ install_old_perl_dependencies() {
 	    5.8)
 		# Module::Build::Tiny: Plack needs in a deeper prereq this module, which requires CPAN::Requirements::Dynamic, which needs perl 5.10
 		# IO::Socket::SSL does not compile anymore with 5.8.9, see https://github.com/noxxi/p5-io-socket-ssl/issues/157
-		cpanm --quiet --notest Module::Build::Tiny~"<0.048" IO::Socket::SSL~"!=2.087"
+		# Archive::Zip needs now perl 5.10: https://metacpan.org/release/PHRED/Archive-Zip-1.69/source/Changes#L47
+		cpanm --quiet --notest Module::Build::Tiny~"<0.048" IO::Socket::SSL~"!=2.087" Archive::Zip~"<=1.68"
 		;;
 	esac
 	case "$PERLBREW_PERL" in
