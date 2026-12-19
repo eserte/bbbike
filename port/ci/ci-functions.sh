@@ -390,7 +390,13 @@ install_old_perl_dependencies() {
 	esac
 	# Next phase
         case "$PERLBREW_PERL" in
-	    5.8|5.10|5.12|5.14|5.16|5.18|5.20|5.22)
+	    5.8|5.10|5.12)
+		# Test::TCP 2.23 runs only with perl 5.14+
+		cpanm --quiet --notest Test::TCP~"<2.23"
+		;;
+	esac
+        case "$PERLBREW_PERL" in
+	    5.14|5.16|5.18|5.20|5.22)
 		# Test::TCP 2.24 runs only with perl 5.24+
 		cpanm --quiet --notest Test::TCP~"<2.24"
 		;;
