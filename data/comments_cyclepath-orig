@@ -655,10 +655,15 @@ Suggestivstreifen	RW3;RW3 22868,30412 22904,30359
 Verbundsteinpflaster	RW1;RW1 2246,31162 2219,31171 2173,31187 2126,31207 2042,31236 1931,31275 1918,31279 1762,31318 1737,31303
 	RW3;RW2 1329,-753 1235,-714
 	RW2;RW2 1329,-753 1390,-759 1453,-746 1495,-747 1550,-761 1684,-927
-	RW4;RW2 731,-585 685,-591 590,-618 465,-662 351,-738
+	RW4; 731,-585 685,-591 590,-618 465,-662 351,-738
+#: historical_note: früher benutzungspflichtig
+	RW1; 351,-738 465,-662 590,-618 685,-591 731,-585
 	RW3;RW3 731,-585 757,-587 791,-598 948,-684 1067,-699 1212,-706 1235,-714
 	RW4;RW4 351,-738 212,-834 154,-876 -36,-1017 -68,-1041
-	RW2;RW2 -68,-1041 -90,-1056 -248,-1160 -556,-1402 -624,-1468
+	RW2; -68,-1041 -90,-1056 -194,-1124
+#: historical_note: früher RW2;
+	RW4; -194,-1124 -90,-1056 -68,-1041
+	RW2;RW2 -194,-1124 -248,-1160 -556,-1402 -624,-1468
 	RW2;RW2 -624,-1468 -671,-1507 -713,-1542 -866,-1615 -1196,-1771 -1291,-1770 -1457,-1722 -1664,-1720 -1781,-1676 -1973,-1560 -2056,-1544 -2115,-1551 -2184,-1575 -2267,-1612 -2498,-1741
 #: note: alter Hochbordradweg (Verbundsteinpflaster) auf der Nordseite ist noch immer erkennbar und eigentlich als solcher benutzbar
 	RW3;RW3 -2498,-1741 -2662,-1841 -2789,-1919 -2842,-1976 -2946,-2130 -2989,-2177 -3020,-2208
@@ -2040,7 +2045,7 @@ asphaltiert	RW2; -3848,-5359 -3821,-5159
 #: historical_note: früher benutzungspflichtig
 Gehweg für Radfahrer frei, Verbundsteinpflaster	RW1; -2740,-3476 -2617,-3262 -2577,-3189 -2549,-3139 -2422,-2905 -2415,-2891 -2335,-2745 -2273,-2632 -2223,-2540 -2172,-2445 -2161,-2424 -2111,-2315 -2082,-2260 -2023,-2143
 #: historical_note: früher benutzungspflichtig
-Gehweg für Radfahrer frei, Verbundsteinpflaster	RW1; -2023,-2143 -1958,-2007 -1896,-1924 -1797,-1804 -1715,-1767
+Gehweg für Radfahrer frei, Verbundsteinpflaster	RW1; -2023,-2143 -1958,-2007 -1896,-1924 -1860,-1880 -1797,-1804 -1741,-1773 -1715,-1767
 #: historical_note: früher benutzungspflichtig
 Gehweg für Radfahrer frei, Verbundsteinpflaster	RW1; -1715,-1767 -1664,-1720
 #: historical_note: früher benutzungspflichtig

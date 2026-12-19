@@ -2209,7 +2209,7 @@ Reulestr.	N 8858,4579 8561,4535
 Rathausstr. (Mariendorf)	H 8784,5095 8813,5004 8827,4874 8848,4683 8858,4579 8867,4506 8868,4498 8881,4360 8932,4188 8962,4096 9003,3947 9021,3878 9051,3692
 Ringstr. (Tempelhof, Mariendorf)	H 9021,3878 8855,3997 8780,4054 8615,4151 8394,4261 8295,4303 8161,4360 8105,4384 7994,4430 7911,4465 7874,4481 7690,4563
 #: note: Privatstraßen vvv
-Altes Gaswerk Mariendorf	N 8295,4303 8266,4221 8347,3886 8404,3648 8461,3410
+Altes Gaswerk Mariendorf	N 8295,4303 8266,4221 8347,3886 8366,3806 8404,3648 8461,3410
 Im Marienpark	N 8404,3648 8346,3633 8178,3591 8070,3563
 Im Marienpark	N 8178,3591 8167,3641 8163,3660 8173,3672 8327,3706 8346,3633
 #: note ^^^
@@ -12447,7 +12447,7 @@ Alt-Kladow	N -7170,4962 -7080,4896 -7038,4885 -6947,4861 -6919,4870 -6863,4889 -
 Imchenplatz	N -6811,4893 -6863,4889
 Rohrsängersteig	NN -7038,4885 -6879,4775 -6866,4765
 # REMOVED (Neuordnung der Koordinaten) --- (zum Hafen Wannsee)	NN -4827,1433 -4791,1561 -4870,1464 -4905,1514
-(zum Hafen Wannsee)	NN -4944,1298 -4911,1396 -4973,1350 -4984,1398
+(zum Hafen Wannsee)	NN -4944,1298 -4911,1406 -4946,1359 -4982,1355 -4984,1398
 Ronnebypromenade	NN -4905,1514 -4943,1439 -4984,1398 -5002,1382 -5067,1400
 (Ronnebypromenade - Königstr.)	NN -5067,1400 -5127,1392 -5135,1377
 #: oldname: Wilhelmstrand
@@ -21419,7 +21419,7 @@ Am Kaniswall	N 32823,-149 32817,4 32872,128
 #: source_id: viz2021:13.338005,52.51368,16.03.2021,08:00 (hier: Einschränkungen an der Gegenfahrbahn, bis 10.1.2025) (bis 31.08.2026) (inaktiv)
 #: source_id: LMS-BR:233438/72 viz2021:13.33801,52.51361,09.01.2025,11:20 viz2021:13.33801,52.51361, (bis 31.08.2026) (bis 31.12.2027) (bei vizapi2026 vorfristig entfernt + wieder da + vorfristig entfernt + wieder da + vorfristig entfernt + wieder da + und weg + da + etc.)
 #: source_id: planb2026:13.3379672,52.5136581,01.02.2021, ("Sicherung gemäß Vz.-plan", bis 31.12.2027)
-#: last_checked: 2026-10-19 (mapillary)
+#: last_checked: 2026-12-19
 #: check_frequency: 180d
 #: next_check: 2027-12-31 (VIZ-Verkehrsmeldung + planb)
 (Umleitungsstrecke im Tiergarten)	NN 6164,11947 6132,11984 6024,11978 5925,11943 5900,11913

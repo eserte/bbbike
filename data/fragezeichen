@@ -594,8 +594,6 @@ Herrenhof: Qualität?	? 59259,80538 59325,80664 59305,80701 59481,80950
 Weserstr. (Teltow): Fahrbahnbeschaffenheit?	? 347,-784 458,-885 528,-917 597,-948
 Havelstr. (Teltow): Fahrbahnbeschaffenheit im südöstlichen Abschnitt?	? 288,-1040 353,-1105 403,-1166 501,-1262 544,-1320
 Kleiststr. (Stahnsdorf): Fahrbahnbeschaffenheit im südlichen Abschnitt?	? -569,-1670 -497,-1802
-Wilhelm-Külz-Str. (Stahnsdorf): Qualität? Genaue Lage?	? -2184,-1575 -2070,-1651 -1992,-1713 -1931,-1732 -1864,-1733 -1739,-1728
-Dorfplatz (Stahnsdorf): Qualität? Einbahnstraße auch für Radfahrer gültig? Genaue Lage?	? -2070,-1651 -2132,-1760 -2288,-1905 -2242,-1933 -1992,-1713
 Mies-van-der-Rohe-Str. (Potsdam): Qualität? Existiert eine Verbindung zum Fußweg?	? -14216,372 -14086,337
 Peter-Behrens-Str. (Potsdam): Qualität? Existiert eine Verbindung zum Fußweg?	? -14176,482 -14032,434
 Konrad-Wachsmann-Str. (Potsdam): Qualität? Existiert die Straße schon?	? -14114,580 -14254,659
@@ -625,9 +623,6 @@ Domstrengbrücke und Verbindung zum Grillendamm: Qualität?	? -46302,103 -46305,13
 Banzendorf - Hindenberg: Qualität?	? -18287,67361 -18101,67745 -18267,68226 -18260,68442 -17866,69551 -17808,69926 -17941,70276 -18048,70542 -17823,70759
 Golzow - Senftenhütte: Qualität der Straße?	? 38597,57514 38956,57644 39237,58124 39783,58604 39940,58908 40109,58965 40362,59162
 Steinweg (Kleinmachnow): Qualität im nördlichen Abschnitt?	? -2287,-35 -2339,272 -2387,548 -2406,665
-Märkische Heide (Kleinmachnow): Qualität?	? -3125,-454 -3206,-34 -3135,84 -3038,137 -2945,159 -2818,182 -2718,200 -2619,219 -2513,239 -2339,272
-Waldwinkel (Kleinmachnow): Qualität im nördlichen Abschnitt?	? -3030,-424 -3135,84
-Grasweg (Kleinmachnow): Qualität im nördlichen Abschnitt?	? -2937,-389 -3038,137
 Sperberfeld (Kleinmachnow): Qualität im südlichen Abschnitt?	? -2645,-406 -2583,-480
 Rodelberg (Kleinmachnow): Qualität im westlichen Abschnitt?	? -2645,-406 -2533,-328 -2451,-305 -2372,-291
 Heidereiterweg (Kleinmachnow): Qualität im südlichen Abschnitt?	? -2429,-385 -2451,-305
@@ -749,6 +744,7 @@ Schönwerder - B198: zweispuriger Plattenweg (ist der Abschnitt nach Schönwerder 
 Schönwerder - B198: zweispuriger Plattenweg (ist der Abschnitt nach Schönwerder mittlerweile asphaltiert?)	? 37760,104661 37559,103631 37410,103257
 Dortustr. (Potsdam): Kopfsteinpflaster (Wurde das Kopfsteinpflaster der Dortustr. auch zwischen den Fahrbahnen der Hegelallee abgefräst?)	? -13140,-766 -13137,-737
 Am Havelblick (Potsdam): Kopfsteinpflaster (ist das Kopfsteinpflaster mäßig oder eher schlecht?)	? -12492,-2555 -12442,-2389 -12623,-2367
+Friesenstr. (Zeuthen): schlechtes Kopfsteinpflaster (Nach den Schleifarbeiten vermutlich bessere Qualität)	? 25817,-5856 25842,-5903 25893,-6002
 Hammer: teilweise schlechtes Kopfsteinpflaster, Sandbanketten (ist hier mittlerweile asphaltiert?)	? 12243,52862 12212,52762 11994,52768 11747,52381
 Langenberg - Bansin: Asphalt (tatsächlich Asphalt oder nur ein Waldweg?)	? 55234,177013 55335,176921 55531,176625 55452,176481 55620,176402 55724,176149 55759,176100
 Kachlin - Dargen: guter Asphalt mit einigen schadhaften Stellen (nur gesehen, nicht befahren)	? 52553,166779 52425,166396
@@ -819,10 +815,8 @@ Niederstr.: vermutete Asphaltierungsarbeiten (Wurde die Niederstraße vollständig
 Elsflether Weg: Zebrastreifen soll entstehen (Ist der neue Zebrastreifen fertig?)	? -4040,13593 -4011,13656 -3992,13593
 # added from bbbike-temp-blockings-optimized
 Frank-Schweitzer-Str.: möglicherweise bald wieder offen (Stand 16.12.2026: offiziell noch gesperrt) (Ist die Frank-Schweitzer-Str. mittlerweile wieder offen?)	? 19414,15132 19424,15068 19400,15027 19339,14930
-Uferweg am Teltowkanal: zwischen Königsberger Str. und Wismarer Str. Leitungsarbeiten, Sperrung geplant bis November 2026 [ab Wismarer Str. gesperrt] (Besteht die Sperrung des Uferwegs weiterhin?)	? 3698,1450 3821,1725 3980,2102
-Uferweg am Teltowkanal: zwischen Königsberger Str. und Wismarer Str. Leitungsarbeiten, Sperrung geplant bis November 2026 (Besteht die Sperrung des Uferwegs weiterhin?)	? 3980,2102 4064,2293 4209,2641
+Magnus-Hirschfeld-Ufer: in Höhe Kanzlergarten Baustelleneinrichtung, für Rad- und Fußverkehr gesperrt, voraussichtlich bis Ende 2026 (Ist der Uferweg weiterhin gesperrt?)	? 7772,12694 7521,12581
 Wittekindstr.: Bauarbeiten zwischen Arnulfstr. und Tankredstr., Sperrung, evtl. ist auch der Radverkehr betroffen, geplant bis Ende 2027 (Gibt es hier eine Sperrung oder Einbahnstraßenregelung? Gilt diese auch für den Radverkehr?)	? 8365,5502 8365,5418
-Altes Gaswerk Mariendorf: Bauarbeiten, Straße gesperrt, Ende der Bauarbeiten unbekannt (Ist die Straße weiterhin wegen Bauarbeiten gesperrt?)	? 8347,3886 8404,3648 8461,3410
 Mauerweg, Karolinenhöhe - Hahneberg: Sanierung, mögliche Sperrung, bis Sommer 2026, evtl. werden die Bauarbeiten verlängert [Mauerweg, Karolinenhöhe - Hahneberg] (Sind die Bauarbeiten beendet?)	? -5564,11209 -5742,11314 -6012,11458 -6081,11508 -6174,11571 -6397,11664 -6431,11683 -6483,11710 -6527,11731 -6580,11771 -6609,11780 -6612,11796
 Blockdammweg: Bauarbeiten, Fahrbahn (Rampe zur Brücke und Anbindung zur Wandlitzstr.) komplett gesperrt, geplant bis 18.12.2026, evtl. werden die Bauarbeiten verlängert [Blockdammweg, Rampe] (Ist der Blockdammweg (Rampe zur Brücke) wieder offen?)	? 17748,8844 17762,8855 17904,8924
 Blockdammweg: Bauarbeiten, Fahrbahn (Rampe zur Brücke und Anbindung zur Wandlitzstr.) komplett gesperrt, geplant bis 18.12.2026, evtl. werden die Bauarbeiten verlängert [Blockdammweg - Wandlitzstr.] (Ist die Durchfahrt zwischen Blockdammweg und Wandlitzstraße wieder frei?)	? 17736,8850 17754,8863 17915,8945
@@ -833,3 +827,5 @@ Paul-Schmidt-Str.: Bauarbeiten zwischen Arnulfstr. und Gerdsmeyerweg, Sperrung, 
 Uferweg am Hohenzollernkanal: mögliche Sperrung mittels Bauzäunen im Bereich der KGA Plötzensee (wegen erheblicher Wurzelschäden), Ende der Sperrung unbekannt (Besteht die Sperrung des Uferwegs weiterhin?)	? 4284,15739 4459,15723 4664,15491 4754,15388 4777,15398
 Am Wiesenrain: offiziell Einbahnstraßenregelung vor dem S-Bhf. Hirschgarten, offen Richtung Westem, Ende der Bauarbeiten unbekannt [Am Wiesenrain: Einbahnstraßenregelung] (Besteht die Einbahnstraßenregelung in der Straße "Am Wiesenrain" noch immer?)	? 23931,5992 24122,6007
 Steffenstr.: Bauarbeiten, Fahrbahn gesperrt, Gehweg noch offen (Wurden die Bauarbeiten beendet?)	? 15536,14956 15568,14901 15580,14880
+Taubenstr.: Bauarbeiten zwischen Mauerstr. und Glinkastr., Einbahnstraßenregelung, möglicherweise bis Ende Januar 2027 (Besteht die Einbahnstraßenregelung weiterhin?)	? 9138,11872 9207,11880
+Feldstr./Ackerstr.: Bauarbeiten, Abschnitte der Fahrbahn gesperrt, voraussichtlich bis Ende Januar 2027 [Feldstr.] (Sind die Bauarbeiten hier beendet?)	? 8953,14528 9003,14608 9048,14681

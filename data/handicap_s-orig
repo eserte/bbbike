@@ -330,7 +330,7 @@ Röblingstr.: Sperrung der Fahrbahn (Einbahnstraßenregelung), linker Gehweg für R
 #: source_id: planb2026:13.45361302,52.4854625,06.07.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 30.06.2028) (vorfristig inaktiv) (bis 30.06.2028)x
 #: source_id: planb2026:13.45606815,52.48428848,02.06.2025, ("Fahrbahneinengung", bis 30.04.2027)
 #: note: Länge der Einbahnstraßenregelung etwa 150m
-#: last_checked: 2026-12-09
+#: last_checked: 2026-12-19
 #: check_frequency: 90d
 #: next_check: 2027-04-30 (planb)
 # REMOVED --- #: next_check: 2028-06-30 (ex-planb, Halteverbotsschilder)
@@ -976,7 +976,7 @@ Tempelherrenstr.: Baustelleneinrichtung blockiert die Fahrbahn	q4::inwork 10190,
 Johanniterstr.: Bauarbeiten, Fahrbahn gesperrt, Gehweg für Radfahrer frei	q3::inwork 10066,10071 10251,9979
 # 
 #: source_id: LMS-BR:380721/72 viz2021:13.40045,52.4905, (bis 31.12.2026) (bis 31.07.2027) (bis 16.07.2027)
-#: source_id: planb2026:13.40268317,52.48973279,13.05.2025, ("Sicherung gemäß Vz.-plan", bis 31.12.2026) (vorfristig inaktiv) (bis 31.12.2026)
+#: source_id: planb2026:13.40268317,52.48973279,13.05.2025, ("Sicherung gemäß Vz.-plan", bis 31.12.2026) (vorfristig inaktiv) (bis 31.12.2026) (bis 16.07.2027)
 #: source_id: LMS-BR:431614/72 viz2021:13.402029,52.492541, (bis 16.07.2027)
 #: osm_watch: way id="1061707899" version="12"
 #: osm_watch: way id="4611912" version="40"
@@ -1122,7 +1122,7 @@ Friedrich-Krause-Ufer: Bauarbeiten, Engstelle, ggfs. Umwege	q2::inwork 7314,1459
 #: osm_watch[closed]: note 3913793 11
 #: osm_watch[closed]: note 4157644 3
 #: osm_watch: way id="1283287449" version="5"
-#: last_checked: 2026-11-18 (webcam)
+#: last_checked: 2026-12-19 (webcam)
 #: check_frequency: 60d
 #: next_check: 2027-03-15 (caimmo website: Anfang 2027)
 (Jean-Monnet-Str. - Europaplatz Nord): Engstellen durch Baustelleneinrichtungen	q2::inwork 7995,13537 7963,13489
@@ -1248,7 +1248,7 @@ Detmolder Str.: Baustelleneinrichtungsfläche, Radweg gesperrt	q4::inwork; 4786,8
 #: source_id: bvg2024:171#HIM_FREETEXT_303697 (Verlegung der Haltestelle, kein Endedatum)
 #: source_id: planb2026:13.44982843,52.48243991,06.01.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 30.09.2028)
 #: XXX Wann sind die Bauarbeiten zu Ende?
-#: last_checked: 2026-09-06 (mapillary)
+#: last_checked: 2026-12-16 (mapillary)
 #: check_frequency: 180d
 #: next_check: 2028-09-30 (planb)
 # REMOVED --- #: next_check: 2028-11-30 (entwicklungsstadt)
@@ -1256,7 +1256,7 @@ Brockenstr.: Hochbauarbeiten, Sperrung der Fahrbahn	q4::inwork 13687,8734 13575,
 # 
 #: note: Einbahnstraßenschilder nur an der Elsenstr.; auf der Seite der Wildenbruchstr. gibt es Schilder "Vorgeschriebene Fahrtrichtung geradeaus"; Engstelle ist nicht besonders lang, deshalb q2; mittlerweile sind die Einbahnstraßenschilder an der Elsenstr. verschwunden; mittlerweile (2026-10-05, 2026-11-14) gibt es nur noch ein aktives Schild "Vorgeschriebene Fahrtrichtung geradeaus", das andere ist weggedreht)
 #: source_id: planb2026:13.4472157,52.48491004,21.01.2025, ("Fahrbahneinengung", bis 31.07.2026) (bis 26.02.2027)
-#: last_checked: 2026-11-14
+#: last_checked: 2026-12-16 (mapillary)
 #: check_frequency: 120d
 # REMOVED --- #: check_frequency: 30d
 #: next_check: 2027-02-26 (planb)
@@ -1745,7 +1745,7 @@ Buckower Chaussee [Nebenstraße]: Absperrung auf der Fahrbahn, ggfs. auf den Bürg
 #: by: https://www.berlin.de/ba-steglitz-zehlendorf/aktuelles/pressemitteilungen/2026/pressemitteilung.1748720.php (Informationsveranstaltung)
 #: by: https://www.entwicklungsstadt.de/parkplatz-oder-stadtplatz-zukunft-des-kranoldplatzes-wird-verhandelt/
 #: source_id: planb2026:13.32837204,52.42765752,30.06.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 06.08.2027)
-#: last_checked: 2026-08-02
+#: last_checked: 2026-12-19
 #: check_frequency: 360d
 #: next_check: 2027-08-06 (planb)
 Kranoldplatz (Lichterfelde): Bauarbeiten, Sperrung der südlichen Spange	q4::inwork 5317,2345 5417,2383
@@ -3727,7 +3727,7 @@ Schillingweg: eng, parkende Autos	q1 11259,23928 11224,23879 11190,23832 11165,2
 Am Vierling: Fußgänger	q1 -472,4185 -444,4126
 #: note: der nördliche Abschnitt hat getrennte Wege für Fußgänger und Radfahrer
 Mutter-Mochow-Weg: Fußgänger	q1 -1849,2043 -1802,1919
-(zum Hafen Wannsee): Fußgänger	q2 -4944,1298 -4911,1396 -4973,1350 -4984,1398
+(zum Hafen Wannsee): Fußgänger	q2 -4944,1298 -4911,1406 -4946,1359 -4982,1355 -4984,1398
 Ronnebypromenade: Fußgänger	q2 -4905,1514 -4943,1439 -4984,1398 -5002,1382 -5067,1400
 (Ronnebypromenade - Königstr.): Fußgänger, Rampe	q3 -5067,1400 -5127,1392 -5135,1377
 (Paul-Krause-Str. - Borussenstr.): steil, eng	q3 -3983,2280 -3966,2291 -3972,2265 -3955,2283 -3938,2287

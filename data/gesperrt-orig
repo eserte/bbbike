@@ -1987,6 +1987,9 @@ Friedrich-Ebert-Str.: Mittelstreifen	3nocross -12431,-2096 -12255,-2123 -12213,-
 ###################################################################### 
 #: section: Sperrungen anderswo in Brandenburg vvvvvvvvvvvvvvvvvvvvvvv
 # 
+Wilhelm-Külz-Str. (Stahnsdorf)	1 -1797,-1804 -1863,-1737
+Wilhelm-Külz-Str. (Stahnsdorf)	1 -1863,-1737 -1741,-1773
+Dorfplatz (Stahnsdorf)	1 -1992,-1713 -2005,-1730 -2242,-1933 -2288,-1905 -2132,-1760 -2070,-1651
 B246: straßenbegleitender Radweg ist benutzungspflichtig	2::igndisp 13445,-20018 13475,-20029
 #: note: straßenbegleitender Radweg ist benutzungspflichtig, biegt aber von der L77 ab, ohne dass man auf die Landstraße gelangen kann; in der Gegenrichtung wohl keine Radfahrverbote
 L77 Saarmund	1::igndisp -8554,-9807 -8514,-9709 -8507,-9605
@@ -4158,6 +4161,9 @@ Tor, geschlossen	BNP:10::trailer=15 -761,16641
 Schwingtor	BNP:5::trailer=10 9321,13882
 Schwingtor	BNP:5::trailer=10 9291,13952
 # 
+Drängelgitter	BNP:3::trailer=10 -3231,-2902
+Drängelgitter	BNP:3::trailer=10 -3210,-2813
+# 
 #: section ^^^
 ############################################################################
 #: section temporäre Sperrungen (Baustellen etc.) vvvvvvvvvvvvvvvvvvvvvvvvvv
@@ -4175,12 +4181,13 @@ Brachvogelstr. - Carl-Herz-Ufer: Bauzäune, Weg gesperrt	2::inwork 10066,10071 10
 #: by: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2026/pressemitteilung.1746839.php ("... Brücke umgehend vollgesperrt")
 #: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/brueckenbau/fuerst-bismarck-steg/?date=20261204 (voraussichtlicher Baubeginn: III. Quartal 2027)
 #: by: https://www.morgenpost.de/berlin/article413846456/einsturzgefahr-beliebte-bruecke-auf-schulweg-in-reinickendorf-wird-abgerissen.html
+#: by: https://bvv-reinickendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=14811 (Empfehlung)
 #: also_indoor: url https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/brueckenbau/fuerst-bismarck-steg/
 #: XXX Neubau geplant
 #: osm_watch: way id="25722363" version="12"
 #: last_checked: 2026-12-02 (BA-Pressemitteilung)
 # REMOVED --- #: check_frequency: 120d
-#: next_check: 2028-03-15 (SenMVKU website: Baubeginn + angenommene über 6 Monate)
+#: next_check: 2028-03-15 (SenMVKU website: Baubeginn III. Quartal 2027 + angenommene Bauzeit über 6 Monate)
 Fürst-Bismarck-Steg: gesperrt	2::inwork 3879,22574 3907,22560
 # 
 #: next_check_id: UDL-2026
@@ -4868,16 +4875,16 @@ Am Alten Flugplatz: Straße gesperrt	2::inwork 19697,8776 19754,8809 19778,8823 1
 # REMOVED (Süd/Westseite ist weiterhin frei für Radfahrer/Fußgänger) --- Nordufer/Sylter Str.: Sperrung, angeblich auch für Fußgänger und Radfahrer	? 6334,14756 6213,14777 5984,14819 5848,14977
 Virchow-Klinikum: Zufahrt gesperrt	2::inwork 6213,14777 6210,14808
 # 
-#: next_check_id: KANZLERPARK-2024
-#: note: ein temp_blockings-Eintrag existiert ebenfalls
-#: osm_watch: way id="1263834183" version="7"
-#: last_checked: 2026-11-16 (osm)
-#: check_frequency: 120d
-#: next_check: 2026-12-31 (Schilder vor Ort)
-# REMOVED --- #: valid: -20251030
-#: note: valid-Datum "präventiv" gesetzt (1/2 Jahr länger als next_check)
-#: valid: -20270630
-Magnus-Hirschfeld-Ufer: Sperrung in Höhe Kanzlergarten	2::inwork 7856,12746 7772,12694 7521,12581 7447,12520
+# REMOVED (mittlerweile mit Fußgängerschutztunnel?) --- #: next_check_id: KANZLERPARK-2024
+# REMOVED --- #: note: ein temp_blockings-Eintrag existiert ebenfalls
+# REMOVED --- #: osm_watch: way id="1263834183" version="7"
+# REMOVED --- #: last_checked: 2026-11-16 (osm)
+# REMOVED --- #: check_frequency: 120d
+# REMOVED --- #: next_check: 2026-12-31 (Schilder vor Ort)
+# REMOVED --- # REMOVED --- #: valid: -20251030
+# REMOVED --- #: note: valid-Datum "präventiv" gesetzt (1/2 Jahr länger als next_check)
+# REMOVED --- #: valid: -20270630
+# REMOVED --- Magnus-Hirschfeld-Ufer: Sperrung in Höhe Kanzlergarten	2::inwork 7856,12746 7772,12694 7521,12581 7447,12520
 # 
 #: next_check_id: BAB100-2022
 #: osm_watch: note 5229170 5
@@ -5051,7 +5058,7 @@ Paul-und-Paula-Promenade: wird gebaut	2::inwork 14886,10748 14909,10732 14984,10
 #: by: https://entwicklungsstadt.de/regierungsviertel-hier-waechst-die-erweiterung-des-bundeskanzleramtes/
 #: by: https://www.entwicklungsstadt.de/erweiterung-des-bundeskanzleramtes-baukoerper-steht-neue-bruecke-wartet-auf-ihren-einbau/
 #: source_id: planb2026:13.36217895,52.52071288,01.01.2025, ("Vollsperrung beider Fahrbahnen", südliche Fahrbahn der Ingeborg-Drewitz-Allee, bis 10.01.2028)
-#: last_checked: 2026-11-15 (mapillary) vvv
+#: last_checked: 2026-12-19 (daf) vvv
 #: check_frequency: 180d vvv
 #: next_check: 2028-01-10 (planb) vvv
 #: osm_watch: way id="1357789475" version="6"
@@ -5270,7 +5277,7 @@ Erich-Steinfurth-Str.: Bauarbeiten, gesperrt	2::inwork 12608,11692 12645,11673
 # 
 #: next_check_id: STRD17JUNI-2021
 #: osm_watch: way id="1080224659" version="13"
-#: last_checked: 2026-11-19 (osm) vvv
+#: last_checked: 2026-12-19 vvv
 #: check_frequency: 180d vvv
 #: next_check: 2027-12-31 (VIZ-Verkehrsmeldung) vvv
 Straße des 17. Juni: Radweg gesperrt	1::igndisp 6164,11947 5900,11913
@@ -5896,7 +5903,7 @@ Valeska-Gert-Str. - Am Postbahnhof: wegen Bauarbeiten gesperrt	2::inwork 12825,1
 #: source_id: viz2021:13.370715,52.524195,15.10.2012,08:00 (bis 31.12.2026) (inaktiv)
 #: source_id: LMS-BR:290429/72 viz2021:13.3707,52.52584,03.01.2023,13:38 viz2021:13.3707,52.52584, (bis 31.12.2026) (bis 31.12.2035)
 #: also_indoor: traffic
-#: last_checked: 2026-12-05 vvv
+#: last_checked: 2026-12-19 vvv
 #: check_frequency: 360d vvv
 #: next_check: 2035-12-31 vvv
 #: osm_watch: way id="154807176" version="73"

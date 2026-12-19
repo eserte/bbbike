@@ -1671,7 +1671,7 @@ Fahrbahn und Radweg asphaltiert	Q0 -20710,-7872 -20725,-8059 -20936,-8343 -21251
 	Q0 -16283,-6740 -16079,-6643 -16006,-6579 -15829,-6534 -15732,-6454 -15583,-6329 -15269,-5900 -15228,-5678 -14947,-5405 -14824,-5199 -14733,-4982 -14697,-4583 -14262,-4175 -14204,-3944 -14116,-3826 -14095,-3670 -14031,-3554 -14038,-3356 -13891,-3173 -13771,-3023 -13718,-2991 -13634,-2978 -13567,-2967 -13532,-2963 -13481,-2956 -13450,-2951 -13381,-2943 -13325,-2935 -13155,-2913 -13062,-2901
 	Q0 -13062,-2901 -13022,-2776 -13003,-2754 -12879,-2573 -12796,-2488 -12779,-2467 -12756,-2437 -12743,-2387 -12713,-2279 -12708,-2257 -12697,-2235 -12655,-2202 -12620,-2174 -12534,-2125 -12431,-2096
 	Q0 -17643,-7028 -17660,-7125 -17755,-7282 -17911,-7436 -18009,-7492
-	Q0 -5662,-3583 -5463,-3467 -5327,-3317 -5156,-3192 -4963,-3121 -4885,-3087 -4456,-2968 -3965,-2749 -3933,-2734 -3908,-2723 -3885,-2712 -3775,-2663 -3650,-2609 -3484,-2531 -3252,-2368 -3105,-2267 -3020,-2208 -2989,-2177 -2946,-2130 -2842,-1976 -2789,-1919 -2662,-1841 -2498,-1741 -2267,-1612 -2184,-1575 -2115,-1551 -2056,-1544 -1973,-1560 -1781,-1676 -1664,-1720 -1457,-1722 -1291,-1770 -1196,-1771 -866,-1615 -713,-1542 -671,-1507 -624,-1468 -556,-1402 -248,-1160 -90,-1056 -68,-1041 -36,-1017 154,-876 212,-834 351,-738 465,-662 590,-618 685,-591 731,-585 757,-587 791,-598 948,-684 1067,-699 1212,-706 1235,-714 1329,-753 1390,-759 1453,-746
+	Q0 -5662,-3583 -5463,-3467 -5327,-3317 -5156,-3192 -4963,-3121 -4885,-3087 -4456,-2968 -3965,-2749 -3933,-2734 -3908,-2723 -3885,-2712 -3775,-2663 -3650,-2609 -3484,-2531 -3252,-2368 -3105,-2267 -3020,-2208 -2989,-2177 -2946,-2130 -2842,-1976 -2789,-1919 -2662,-1841 -2498,-1741 -2267,-1612 -2184,-1575 -2115,-1551 -2056,-1544 -1973,-1560 -1781,-1676 -1664,-1720 -1457,-1722 -1291,-1770 -1196,-1771 -866,-1615 -713,-1542 -671,-1507 -624,-1468 -556,-1402 -248,-1160 -194,-1124 -90,-1056 -68,-1041 -36,-1017 154,-876 212,-834 351,-738 465,-662 590,-618 685,-591 731,-585 757,-587 791,-598 948,-684 1067,-699 1212,-706 1235,-714 1329,-753 1390,-759 1453,-746
 	Q0 3465,563 3412,534 3255,428 3177,374 2958,229 2754,101 2556,-28 2457,-100 2333,-204 2208,-315 2114,-359 1932,-437 1744,-543 1672,-577 1621,-610 1492,-697 1460,-714 1453,-746
 	Q0 -5201,-35443 -5621,-35171 -5722,-34792
 	Q0 -5722,-34792 -6145,-34688 -6467,-34622 -7769,-33957 -8779,-33414
@@ -5542,14 +5542,15 @@ Hufeisen (Kleinmachnow): Asphalt	Q0 -3186,-777 -3260,-782 -3328,-783 -3370,-743 
 An der Koppel (Kleinmachnow): Asphalt	Q0 -3041,-889 -3153,-776 -3189,-731
 An der Koppel (Kleinmachnow): Asphalt	Q0 -3153,-776 -3186,-777
 Reiterweg (Kleinmachnow): Asphalt	Q0 -3289,-519 -3224,-583 -3160,-610 -3127,-641 -3075,-696 -3059,-742 -2897,-905
-Märkische Heide (Kleinmachnow): Kleinsteinpflaster	Q2 -3040,-554 -3125,-454
-Waldwinkel (Kleinmachnow): Kleinsteinpflaster	Q1- -2975,-494 -3030,-424
-Grasweg (Kleinmachnow): Kleinsteinpflaster	Q1- -2911,-442 -2937,-389
-Sperberfeld (Kleinmachnow): Kleinsteinpflaster	Q1- -2818,182 -2715,-314
+Märkische Heide (Kleinmachnow): Kleinsteinpflaster	Q2+ -3040,-554 -3125,-454 -3190,-110 -3206,-34 -3135,84 -3038,137 -2945,159 -2818,182 -2718,200 -2619,219 -2513,239 -2339,272
+Neubauernsiedlung (Kleinmachnow): unbefestigte Straße	Q2 -3190,-110 -3257,-120
+Waldwinkel (Kleinmachnow): Kleinsteinpflaster	Q2+ -2975,-494 -3030,-424 -3135,84
+Grasweg (Kleinmachnow): Kleinsteinpflaster	Q2+ -2911,-442 -2937,-389 -3038,137
+Sperberfeld (Kleinmachnow): Kleinsteinpflaster	Q2+ -2818,182 -2715,-314
 Sperberfeld (Kleinmachnow): Asphalt	Q0 -2715,-314 -2645,-406
 Rodelberg (Kleinmachnow): Verbundsteinpflaster	Q1 -2372,-291 -2387,-203
-Haberfeld (Kleinmachnow): Kleinsteinpflaster	Q1- -2628,-272 -2718,200
-Lupinenschlag (Kleinmachnow): Kleinsteinpflaster	Q1- -2531,-233 -2619,219
+Haberfeld (Kleinmachnow): Kleinsteinpflaster	Q2+ -2628,-272 -2718,200
+Lupinenschlag (Kleinmachnow): Kleinsteinpflaster	Q2+ -2531,-233 -2619,219
 Heidereiterweg (Kleinmachnow): Beton	Q0- -2432,-211 -2513,239
 Heidereiterweg (Kleinmachnow): Verbundsteinpflaster	Q1 -2451,-305 -2454,-290 -2421,-282 -2432,-211
 Steinweg (Kleinmachnow): Beton	Q0- -2202,-232 -2263,-187
@@ -5621,13 +5622,20 @@ Gonfrevillestr. (Teltow): Fahrbahn asphaltiert	Q0 1368,-1307 1401,-1310 1437,-12
 Heinrich-Zille-Str.: Kleinsteinpflaster	Q2 -3484,-2531 -3846,-1821
 Friedrich-Naumann-Str. (Stahnsdorf): Asphalt	Q0 -3484,-2531 -3410,-2654
 #: by: osm
-Friedrich-Naumann-Str. (Stahnsdorf): Asphalt	Q0 -3410,-2654 -3317,-2742 -3209,-2797 -3008,-2767
+Friedrich-Naumann-Str. (Stahnsdorf): Asphalt	Q0 -3410,-2654 -3317,-2742 -3207,-2801 -3008,-2767
 Friedrich-Naumann-Str. (Stahnsdorf): Asphalt	Q0 -3008,-2767 -2903,-2753 -2861,-2741
 Friedrich-Naumann-Str. (Stahnsdorf): grobes Verbundsteinpflaster	Q1- -2861,-2741 -2835,-2726 -2766,-2683 -2701,-2647
 Friedrich-Naumann-Str. (Stahnsdorf): Asphalt	Q0 -2701,-2647 -2629,-2593 -2590,-2557 -2416,-2394 -2394,-2378
 Friedrich-Naumann-Str. (Stahnsdorf): Asphalt mit Schäden	Q1 -2394,-2378 -2275,-2314 -2162,-2256 -2113,-2215
 Am Upstall (Stahnsdorf): Asphalt	Q0- -2101,-2061 -2113,-2215 -2111,-2315
-Kirchstr. (Stahnsdorf): Asphalt	Q0 -2242,-1933 -2230,-1967 -2101,-2061 -2023,-2143
+Kirchstr. (Stahnsdorf): Kleinsteinpflaster	Q2+ -2242,-1933 -2234,-1952
+Kirchstr. (Stahnsdorf): Asphalt	Q0 -2234,-1952 -2230,-1967 -2101,-2061 -2023,-2143
+Dorfplatz (Stahnsdorf): Kleinsteinpflaster	Q2+ -2070,-1651 -2132,-1760 -2288,-1905 -2242,-1933 -2005,-1730 -1992,-1713
+Wilhelm-Külz-Str. (Stahnsdorf): Kopfsteinpflaster	Q2 -2184,-1575 -2070,-1651 -1992,-1713 -1931,-1732 -1863,-1737
+Wilhelm-Külz-Str. (Stahnsdorf): Asphalt	Q0 -1863,-1737 -1797,-1804
+Wilhelm-Külz-Str. (Stahnsdorf): Asphalt	Q0 -1741,-1773 -1863,-1737
+Wilhelm-Külz-Str. (Stahnsdorf): Kopfsteinpflaster	Q2 -1822,-1734 -1863,-1737
+Krughofstr. (Stahnsdorf): Asphalt	Q0 -2005,-1730 -1860,-1880
 #: note: sehr unregelmäßige, kleine Steine
 Heidestr.: unebenes Kleinsteinpflaster	Q2- -3908,-2723 -3725,-3032
 Heidestr.: Asphalt	Q0 -3725,-3032 -3687,-3099
@@ -8118,7 +8126,7 @@ Dreilindener Weg: Asphalt	Q0 -3589,-150 -3808,-329 -3910,-473 -3996,-711
 # 
 #: by: Ricarda Mache
 #: confirmed_by: srt
-Bahnhofstr. (Stahnsdorf): Asphalt	Q0 -2878,-3004 -2918,-3010 -3004,-3000 -3159,-2968 -3235,-2953 -3356,-2926 -3451,-2901 -3472,-2880 -3528,-2810 -3650,-2609
+Bahnhofstr. (Stahnsdorf): Asphalt	Q0 -2878,-3004 -2918,-3010 -3004,-3000 -3159,-2968 -3240,-2951 -3359,-2923 -3451,-2901 -3472,-2880 -3528,-2810 -3650,-2609
 # 
 #: by: rjoop photos: vvvv
 Försterei Zedlitz - Straße nach Krampnitz: wassergebundene Decke	Q1 -10955,3723 -11011,3721 -11156,3523 -11247,3503 -11299,3471 -11334,3365 -11395,3270 -11528,3111
@@ -10379,6 +10387,10 @@ Wilhelm-Busch-Str. (Teltow): Verbundsteinpflaster	Q1+ 3623,-384 3626,-346 3741,-
 Gradnauerstr. (Kleinmachnow): Kopfsteinpflaster	Q2 -184,722 -87,637 11,549
 Bergstr. (Stahnsdorf): Asphalt	Q0 -3168,-2498 -3097,-2616 -3045,-2705 -3008,-2767 -2878,-3004
 Bahnhofstr. (Stahnsdorf): Kleinsteinpflaster	Q2 -2878,-3004 -2817,-2967 -2720,-2937 -2657,-2907
+Elstersteg (Stahnsdorf): unbefestigte Straße	Q2 -3359,-2923 -3348,-2883 -3235,-2912
+Amselsteg (Stahnsdorf): unbefestigte Straße	Q2 -3240,-2951 -3235,-2912
+Amselsteg (Stahnsdorf): Verbundsteinpflaster	Q1+ -3235,-2912 -3231,-2902 -3223,-2877
+Amselsteg (Stahnsdorf): unbefestigter Weg	Q2 -3223,-2877 -3210,-2813 -3207,-2801
 Welsow - Kerkow: Asphalt	Q0 49734,74527 49777,74463 49811,74177 49853,74158 49969,74149 50100,74058 50121,73960 50176,73842 50213,73705 50191,73574 50131,73439 50027,73351 49966,73257 49945,73025 50000,72647 49975,72419 49265,71609 49011,71344
 Welsow - Bruchhagen: Kopfsteinpflaster	Q3 48296,74641 48229,74776 48213,75201 47887,75782 47769,75729
 B198 - Straußenhof: Asphalt	Q0 48469,65641 48368,65696 48272,65796 48130,65861

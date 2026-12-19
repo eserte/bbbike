@@ -1052,10 +1052,14 @@ Rollbergstr.: Asphalt	Q0 11963,8074 12147,8117
 #: next_check_id: KARLMARXSTR-2018
 #: by: https://www.berliner-woche.de/neukoelln/c-verkehr/demonstration-gegen-umleitungsverkehr-auf-der-rollbergstrasse_a176441 ("Die Rollbergstraße soll geteert werden", nach Abschluss der Bauarbeiten in der KMS)
 #: by: http://www.abendblatt-berlin.de/2019/05/04/neukoelln-neues-von-der-mammut-baustelle/ (Fugenverguss fertiggestellt) (stimmt aber nicht!)
+#: by: https://www.kms-sonne.de/projekte/strassen-plaetze-und-gruenflaechen/boddin-rollbergstrasse/ (Bauarbeiten voraussichtlich 2030 bis 2032)
+#: by: https://newsletter.kms-sonne.de/mailing/101/9670297/0/5706e7fbc1/index.html
 #: last_checked: 2026-11-07 vvv
-#: check_frequency: 120d vvv
+#: check_frequency: 360d vvv
+#: next_check: 2032-12-31 (kms-sonne) vvv
 Rollbergstr.: Kopfsteinpflaster	Q2- 12295,8154 12327,8161 12407,8177
 Rollbergstr.: Kopfsteinpflaster	Q2 12407,8177 12545,8209 12714,8249
+#: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
 # 
@@ -1403,7 +1407,7 @@ Jagdschloss Grunewald - westlicher Hüttenweg: Kopfsteinpflaster	Q3+ 340,6598 218
 #: XXX wird hier die Fahrbahnbeschaffenheit verbessert?
 #: osm_watch: way id="4810830" version="47"
 #: osm_watch: way id="1431956179" version="2"
-#: last_checked: 2026-05-30
+#: last_checked: 2026-12-19
 #: check_frequency: 720d
 #: next_check: 2028-12-31
 Bismarckstr.: Kopfsteinpflaster	Q2 -4892,1267 -5028,1133 -5092,1130 -5419,897 -5488,833 -5616,780 -6009,559
@@ -2584,7 +2588,8 @@ Am Teltowkanal: Feldweg, holprig	Q2 20496,2321 20499,2285 20303,2254 20282,2259
 Am Teltowkanal: feiner Schotter	Q1 3381,1022 3366,1007 3364,944 3355,893 3304,832
 Am Teltowkanal: Asphalt	Q0 3304,832 3261,835
 Am Teltowkanal: feiner Schotter	Q1 3261,835 3232,803
-Am Teltowkanal: Asphalt	Q0 3381,1022 3419,1049 3635,1215 3710,1317 3766,1389
+#: historical_note: früher ohne Wurzelschäden, Q0
+Am Teltowkanal: Asphalt mit einigen Wurzelschäden	Q0- 3381,1022 3419,1049 3635,1215 3710,1317 3766,1389
 (Ostpreußendamm - Erbkaveln): Asphalt, mit leichten Schäden	Q1+ 3642,727 3561,789
 (Ostpreußendamm - Erbkaveln): Asphalt	Q0 3561,789 3550,810
 (Erbkaveln - Teltowkanaluferweg): Asphalt	Q0 3550,810 3511,887
@@ -8253,7 +8258,7 @@ Mühlenstr.: Asphalt	Q0 6842,2995 6763,2879 6745,2848
 #: note: früher das infravelo-Projekt "muehlenstrasse-1"
 #: XXX Wird das Kopfsteinpflaster auch hier durch Asphalt ersetzt? Und bedeutet das, dass die Route durch den Gemeindepark nicht realisiert wird?
 #: osm_watch: way id="702312697" version="7"
-#: last_checked: 2026-08-02
+#: last_checked: 2026-12-19
 #: check_frequency: 120d
 # REMOVED --- #: next_check: 2023-02-24
 Mühlenstr.: Kopfsteinpflaster	Q2+ 6745,2848 6665,2836
@@ -9722,8 +9727,8 @@ Gehwegplatten	Q0 21844,238 21963,261 21979,274 21991,273 22008,262
 #: by: https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=7231 (Antrag für die Unterquerung, Juni 2022 gestellt)
 #: osm_watch: way id="127080608" version="8"
 #: XXX siehe auch Maßnahme Gr.9; außerdem soll die Straße "Am Kanal" asphaltiert werden -> letzteres ist realisiert
-#: note: jemand hat hier Teppiche ausgelegt, um die Lage etwas zu lindern (gesehen: 2018-05-06, 2019-01-02, 2019-10-19, 2020-11-28, 2021-04-24, 2022-06-06, 2022-10-05, 2024-12-04, 2025-06-21, 2026-06-10)
-#: last_checked: 2026-06-10
+#: note: jemand hat hier Teppiche ausgelegt, um die Lage etwas zu lindern (gesehen: 2018-05-06, 2019-01-02, 2019-10-19, 2020-11-28, 2021-04-24, 2022-06-06, 2022-10-05, 2024-12-04, 2025-06-21, 2026-06-10, 2026-12-17 (mapillary))
+#: last_checked: 2026-12-17 (mapillary)
 #: check_frequency: 360d
 Unterführung unter Adlergestell und Bahn: sandig, aber notdürftig mit Teppichen ausgelegt	Q3+ 20939,2413 20904,2426 20810,2398
 (Hartriegelstr. - Michael-Brückner-Str.): Verbundsteinpflaster	Q1+ 18695,5076 18622,5049 18514,5028 18425,5032
@@ -10058,8 +10063,12 @@ Tellheimstr.: Beton	Q0 -3115,1189 -2885,1306
 Von-der-Trenck-Str.: Beton	Q0 -3308,1377 -3044,1578
 Isoldestr.: Asphalt	Q0 -4033,1416 -4003,1234
 Reichsbahnstr.: Kopfsteinpflaster	Q2 -4554,1391 -4579,1397 -4648,1334
-(zum Hafen Wannsee): Verbundsteinpflaster	Q1 -4944,1298 -4911,1396 -4973,1350 -4984,1398
-Ronnebypromenade: Verbundsteinpflaster	Q1 -4905,1514 -4943,1439 -4984,1398 -5002,1382 -5067,1400
+#: historical_note: früher (vor den Umbauarbeiten 2025 (?) Verbundsteinpflaster
+(zum Hafen Wannsee): Asphalt	Q0 -4944,1298 -4911,1406 -4946,1359 -4982,1355
+#: historical_note: früher (vor den Umbauarbeiten 2025 (?) Verbundsteinpflaster
+(zum Hafen Wannsee): Kleinsteinpflaster	Q1- -4982,1355 -4984,1398
+#: historical_note: früher (vor den Umbauarbeiten 2025 (?) Verbundsteinpflaster
+Ronnebypromenade: glattes Steinpflaster	Q0- -4905,1514 -4943,1439 -4984,1398 -5002,1382 -5067,1400
 (Ronnebypromenade - Königstr.): Verbundsteinpflaster	Q1 -5067,1400 -5127,1392 -5135,1377
 Haagstr.: Asphalt	Q0 -3030,2349 -2882,2373 -2920,2472
 Hoiruper Str.: schlechtes Kopfsteinpflaster	Q3 -3440,3015 -3515,3110
@@ -12615,7 +12624,7 @@ Veilchenblütenweg: unbefestigte Schotterstraße	Q2 11664,21246 11656,21309
 (Am Lehnshof - Tegeler Fließ): Verbundsteinpflaster	Q1 4336,22984 4332,22916
 (Am Tegeler Hafen - Tegeler Insel): glattes Betonpflaster und Moabiter Kissen	Q2 1788,20364 1778,20377 1756,20405
 Im Brachfeldwinkel: wassergebundene Decke	Q1 3024,21286 3068,21150
-Altes Gaswerk Mariendorf: Asphalt	Q0 8295,4303 8266,4221 8347,3886 8404,3648 8461,3410
+Altes Gaswerk Mariendorf: Asphalt	Q0 8295,4303 8266,4221 8347,3886 8366,3806 8404,3648 8461,3410
 Im Marienpark: mäßiges bis schlechtes Kopfsteinpflaster	Q3+ 8404,3648 8346,3633 8178,3591 8070,3563
 Im Marienpark: mäßiges bis schlechtes Kopfsteinpflaster	Q3+ 8178,3591 8167,3641
 Im Marienpark: Asphalt	Q0 8167,3641 8163,3660 8173,3672 8327,3706 8346,3633
@@ -16803,12 +16812,12 @@ Majakowskiring: asphaltiert	Q0 10434,18907 10373,18887 10358,18882
 #: by: https://www.berliner-woche.de/pankow/c-bauen/senat-stellt-mehr-foerdermittel-fuer-hertha-und-hugenottenplatz-bereit_a365807 (Erwähnung, außerdem Weiterführung der Fahrradstraße in der Waldstr.)
 #: by: https://www.morgenpost.de/bezirke/pankow/article409226405/berlin-pankow-aerger-um-holperpiste-fahrradprojekt-nach-zehn-jahren-gestoppt.html (aus finanziellen Gründen gestoppt)
 #: by: https://bvv-pankow.berlin.de/pi-r/vo020_r.asp?VOLFDNR=7300 (Erwähnung)
-#: by: https://bvv-pankow.berlin.de/pi-r/vo020_r.asp?VOLFDNR=5094 (möglicher Baustart ... im Frühling 2027)
+#: by: https://bvv-pankow.berlin.de/pi-r/vo020_r.asp?VOLFDNR=5094 (möglicher Baustart ... im Frühling 2027) (Umsetzung ab dem zweiten Quartal 2027 bis Ende 2027)
 #: osm_watch: way id="4764684" version="35"
 #: osm_watch: way id="26790073" version="23"
 #: last_checked: 2026-10-19 (mapillary)
 #: check_frequency: 360d
-#: next_check: 2027-04-15 (BVV-Drucksache: möglicher Baustart  im Frühling 2027)
+#: next_check: 2027-04-15 (BVV-Drucksache: möglicher Baustart im Frühling bzw II. Quartal 2027)
 Güllweg: mäßiges Kopfsteinpflaster	Q2 10115,19105 10095,19179 10086,19209 10014,19421
 #: by: ^^^
 # 
@@ -29469,10 +29478,12 @@ Reclamweg: guter Asphalt	Q0 -5196,12452 -5126,12425
 #: corrected_by: srt (Q2 -> Q1)
 (Hauffallee - Blankenburger Pflasterweg): größtenteils fester Sandweg, gut befahrbar	Q1 14284,19451 14328,19527 14366,19602 14374,19728 14338,19830 14348,19861
 #: confirmed_by: srt
-Grünauer Weg: mäßiges Kopfsteinpflaster	Q2-; 25182,-2915 25174,-2901 25113,-2797 25090,-2757 25041,-2675 25007,-2620
+#: historical_note: vor dem Abschleifen im Herbst/Winter 2026: mäßiges Kopfsteinpflaster, Q2-;
+Grünauer Weg: abgeschliffenes Kopfsteinpflaster	Q2+; 25182,-2915 25174,-2901 25113,-2797 25090,-2757 25041,-2675 25007,-2620
 #: confirmed_by: srt
 #: note: "auf rechter Straßenseite (Richtung Dorfmitte) befindet sich ein Sandstreifen, der die Fahrt erträglich macht"
-Grünauer Weg: mäßiges Kopfsteinpflaster, Sandstreifen auf der rechten Straßenseite	Q2; 25007,-2620 25041,-2675 25090,-2757 25113,-2797 25174,-2901 25182,-2915
+#: historical_note: vor dem Abschleifen im Herbst/Winter 2026: Kopfsteinpflaster ... Q2;
+Grünauer Weg: abgeschliffenes Kopfsteinpflaster, Sandstreifen auf der rechten Straßenseite	Q2; 25007,-2620 25041,-2675 25090,-2757 25113,-2797 25174,-2901 25182,-2915
 #: confirmed_by: srt
 #: corrected_by: anonymous ("Unbefestigte Sandpiste, im Winter oder nach Regen nicht befahrbar (Pfützen, Eis, Schlamm), im Sommer O.K.")
 # REMOVED --- Alter Radelander Weg: fester Sandweg im Wald, lässt sich gut befahren, im Winter oder nach Regen nicht befahrbar (Pfützen, Eis, Schlamm)	Q1- 25007,-2620 24997,-2601 24224,-1271 24158,-1153 23457,35

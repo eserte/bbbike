@@ -32,6 +32,7 @@ Wilhelmstr.: Bauarbeiten, Einbahnstraßenregelung	1::inwork 8901,12008 8861,12125
 #: also_indoor: traffic (G[S->N offen],T[S->N offen],H[S->N offen],W[unklare Richtung])
 #: source_id: LMS-BR:400896/72 viz2021:13.38226,52.53129,05.03.2026,07:00 (bis 11.05.2026) (bis 11.05.2028)
 #: source_id: planb2026:13.38301586,52.5305563,13.01.2026, ("Sperrung einer Fahrtrichtung", bis 11.05.2028)
+#: source_id: bvg2024:n6#HIM_FREETEXT_380397 (wird die Einbahnstraßenrichtung wieder umgedreht?)
 #: osm_watch: way id="1471571709" version="3"
 #: osm_watch: way id="4597200" version="35"
 #: osm_watch: way id="1108289467" version="12"
@@ -41,7 +42,8 @@ Wilhelmstr.: Bauarbeiten, Einbahnstraßenregelung	1::inwork 8901,12008 8861,12125
 #: traffic_note: Offizielle Umleitung via Ida-von-Arnim-Str. - Scharnhorststr., an der Ecke sogar provisorische abknickende Vorfahrtsregelung; erhöhter Autoverkehr hier.
 #: last_checked: 2026-12-01 (mapillary) vvv
 #: check_frequency: 120d vvv
-#: next_check: 2028-05-11 (VIZ-Verkehrsmeldung + planb) vvv
+#: next_check: 2026-12-20 (BVG: Einbahnstraßenrichtung?) vvv
+# MAYBE ACTIVATE_LATER: #: next_check: 2028-05-11 (VIZ-Verkehrsmeldung + planb) vvv
 # REMOVED (ursprüngliche Sperrung) --- Chausseestr.: Tunneldeckensanierung zwischen Zinnowitzer Str. und Habersaathstr., Sperrung der Fahrbahn Richtung Wedding	1s:q4::inwork 8870,13926 8831,13973 8732,14098
 Chausseestr.: Tunneldeckensanierung zwischen Zinnowitzer Str. und Habersaathstr., Sperrung der Fahrbahn Richtung Friedrichstr.	1::inwork 8732,14098 8831,13973 8870,13926
 #: note: für den Radverkehr existiert eine Furt an der Baustelle vorbei
@@ -97,7 +99,7 @@ Nußbaumallee - Ahornallee: temporäre Einbahnstraßenregelung für Kfz	1 1732,12224
 #: priority ^^^
 # 
 #: next_check_id: SCHLANGENBADERTUNNEL-2023
-#: source_id: planb2026:13.31453,52.46500438,01.06.2023, (Schlangenbader Str. + Sodener Str.: "Sperrung einer Fahrtrichtung", bis 31.12.2026) (vorfristig inaktiv)
+#: source_id: planb2026:13.31453,52.46500438,01.06.2023, (Schlangenbader Str. + Sodener Str.: "Sperrung einer Fahrtrichtung", bis 31.12.2026) (vorfristig inaktiv) (bis 31.12.2026)
 #: check_frequency: 180d vvv
 # REMOVED --- #: next_check: 2028-01-01 vvv
 #: next_check: 2026-12-31 (planb) vvv
