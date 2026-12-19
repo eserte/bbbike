@@ -385,6 +385,12 @@ install_old_perl_dependencies() {
 	esac
 	# Next phase
         case "$PERLBREW_PERL" in
+	    5.8|5.10|5.12|5.14|5.16|5.18|5.20|5.22)
+		# Test::TCP 2.24 runs only with perl 5.24+
+		cpanm --quiet --notest Test::TCP~"<2.24"
+		;;
+	esac
+        case "$PERLBREW_PERL" in
 	    5.8|5.10|5.12|5.14|5.16|5.18)
 		# Object::Iterate 1.143 runs only with perl 5.20+
 		# Imager 1.034 fails for <= 5.18: https://github.com/tonycoz/imager/issues/569
