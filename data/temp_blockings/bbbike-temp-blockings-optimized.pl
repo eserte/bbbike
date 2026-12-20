@@ -3646,30 +3646,7 @@ Kleistpark	2::night 7310,9622 7307,9528
        undef,
        undef,
        undef,
-       {
-         'data' => '#: by: https://www.weihnachteninberlin.de/weihnachtsmaerkte/971805-955635-adventsmarkt-am-kollwitzplatz.html
-#: tempex: 4th_advent & T12-T19
-#: note: scheint nicht stattzufinden, wenn der 4. Advent auf Heiligabend fällt
-	2::xmas 11317,14564 11247,14578 11155,14554
-',
-         'from' => 1797670800,
-         'id' => 2521,
-         'periodic' => 1,
-         'recurrences' => [
-                            [
-                              'yearly',
-                              'days',
-                              17,
-                              'months',
-                              12,
-                              'start',
-                              '2024-01-01T00:00:00'
-                            ]
-                          ],
-         'text' => 'Advents-Ökomarkt am Kollwitzplatz: Wörther Str. zwischen Kollwitz- bis Knaackstraße gesperrt, 20.12.2026, 12:00 bis 19:00 Uhr',
-         'type' => 'gesperrt',
-         'until' => 1797782400
-       },
+       undef,
        undef,
        undef,
        undef,
@@ -5238,7 +5215,7 @@ Passauer Str.: Fahrbahn gesperrt	q4::inwork 6021,10405 6116,10688
 #: osm_watch: way id="1384307412" version="1"
 #: osm_watch: way id="1384307411" version="2"
 #: osm_watch: note 3914565 22
-#: last_checked: 2026-11-06 (indoor research)
+#: last_checked: 2026-12-20 (indoor research)
 #: check_frequency: 45d
 # REMOVED --- #: next_check: 2025-12-31 (blankenfelde-mahlow website)
 	2::inwork 10346,-4027 10366,-4011 10778,-3988 11338,-3945
@@ -5935,7 +5912,7 @@ Wiltbergstr.: Komplettsperrung	2::inwork 16166,25767 16121,25818
 #: source_id: adac:1081908618 (Bahnhofstr., bis voraussichtlich 01.03.2026) (neue ID -> inaktiv)
 #: source_id: adac:1089346904 (Goltzstr., bis voraussichtlich 31.03.2026) (neue ID -> inaktiv)
 #: source_id: LMS-BR:376495/72 viz2021:13.40071,52.38669,16.07.2025,07:00 (bis 01.03.2026) (bis 18.05.2026) (bis 31.12.2026) (bis 28.06.2030)
-#: source_id: LMS-BR:392668/72 viz2021:13.40504,52.38669,09.12.2025,00:00 (Mellener Str. (nicht eingetragen), bis 18.05.2026) (bis 31.12.2026) (nun eingetragen, bis 31.12.2027)
+#: source_id: LMS-BR:392668/72 viz2021:13.40504,52.38669,09.12.2025,00:00 (Mellener Str. (nicht eingetragen), bis 18.05.2026) (bis 31.12.2026) (nun eingetragen, bis 31.12.2027) (bei vizapi2026b bis 22.12.2026)
 #: source_id[inactive]: bvg2024:m76#HIM_FREETEXT_292859
 #: source_id: bvg2024:m76#HIM_FREETEXT_328938
 #: source_id: planb2026:13.40051363,52.38316265,03.06.2024, ("Sperrung einer Fahrtrichtung", bis 31.12.2027) (vorfristig inaktiv) (bis 31.12.2027) (vorfristig inaktiv) (bis 31.12.2027)
@@ -6783,14 +6760,14 @@ Hönower Weg	2::inwork 17383,9719 17471,9688
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mvrlyjpkv22e (hier nur Kfz-Verkehr ...)
 #: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreihfe6u7oe5kqkqbhj4wmlgd4deong77upackrzwnq7dn3hc4co57u (... aber auf dem Verkehrszeichenplan ist keine Ausnahme für den Radverkehr erkennbar; bis Sophienstr. gesperrt)
 # REMOVED (nach den Gleisbauarbeiten reaktivieren) --- #: also_indoor: traffic (ex-G,T,ex-H,ex-W)
-#: also_indoor: traffic (re-G[later],T[sogar bis Weinmeisterstr],re-H[bis Sophienstr],ex-W[bis Neue Schönhauser])
+#: also_indoor: traffic (re-G[later],T[sogar bis Weinmeisterstr],re-H[bis Sophienstr],re-W[bis Neue Schönhauser])
 # REMOVED --- #: note: offizielle Umleitungen für Radfahrer: Richtung Süden via Neue Schönhauser Str. und Weinmeisterstr., Richtung Norden via Auguststr.
 # REMOVED --- #: XXX Sind Radfahrer noch immer betroffen? (Stand 23.12.2023: ja, gesamte Fahrbahn gesperrt außer für Straßenbahnen) --- #: last_checked: 2024-01-03 (mapillary) vvv --- #: check_frequency: 45d vvv --- #: next_check: 2024-01-09 vvv
 # REMOVED --- #: osm_watch: way id="36892597" version="40" --- Rosenthaler Str.	q4::inwork 10341,13376 10340,13337 10321,13259 10313,13227
 # ACTIVATE_LATER --- #: note: offiziell gesperrt für alle außer Trams, Einsatzfahrzeuge, Baustellenfahrzeuge; kurz vor der Einmündung ist die westliche Fahrbahnhälfte gesperrt
 #: note: mittlerweile sind etwa 90m ab Hackescher Markt frei, dafür muss man (wenn man auf der falschen Seite ist) einen großen Umweg über die Neue Schönhauser Str. machen
 #: osm_watch: way id="84960597" version="29"
-#: last_checked: 2026-12-19 vvv
+#: last_checked: 2026-12-20 (traffic) vvv
 #: check_frequency: 30d vvv
 #: next_check: 2026-12-21 (planb + VIZ-Verkehrsmeldung; wenn fertig -> alten Eintrag reaktivieren) vvv
 # REMOVED --- #: next_check: 2027-05-31 (planb)
@@ -7803,33 +7780,7 @@ Am Schwanenberg: einige Fußgänger, Grünanlage	q4 15752,9385 15793,9334
        undef,
        undef,
        undef,
-       {
-         'data' => '#: by[nocache]: https://x.com/VIZ_Berlin/status/1869796587712467317
-#: by: https://pbs.twimg.com/media/GfKxCRhXEAA0vc3?format=png&name=900x900
-#: by: https://www.berlin.de/weihnachtsmarkt/5734847-3496862-weihnachtsmarkt-in-der-boelschestrasse.html
-#: source_id: viz2021:13.62548,52.45697,20.12.2024,06:00 (bis 22.12.2024) (inaktiv)
-#: source_id: viz2021:13.494454,52.421146,20.12.2024,19:00 (bis 22.12.2024) (inaktiv)
-#: source_id: LMS-BR:393717/72 viz2021:13.62548,52.45697,19.12.2025,06:00 (bis 21.12.2025) (inaktiv)
-#: source_id: planb2026:13.6247076,52.45048763,18.12.2026,14:00 ("Vollsperrung beider Fahrbahnen", bis 20.12.2026)
-#: source_id: LMS-BR:431647/72 viz2021:13.62548,52.45697,18.12.2026,06:00 (bis 20.12.2026)
-	q4::xmas 25539,5237 25544,5326 25546,5359 25548,5398 25553,5486 25561,5622 25563,5666 25567,5749 25571,5829 25579,5958
-',
-         'from' => 1797462000,
-         'id' => 4233,
-         'periodic' => 1,
-         'recurrences' => [
-                            [
-                              'yearly',
-                              'days',
-                              17,
-                              'months',
-                              12
-                            ]
-                          ],
-         'text' => 'Bölschestr.: Weihnachtsmarkt, zwischen Aßmannstr. und Fürstenwalder Damm gesperrt, vom 18.12.2026 14:00 Uhr bis 20.12.2026 20:00 Uhr',
-         'type' => 'handicap',
-         'until' => 1797793200
-       },
+       undef,
        {
          'data' => '#: by: https://www.sjk.de/aktuelles/2024/baustart-im-st-joseph-krankenhaus-berlin-tempelhof.html (Abrissarbeiten bis Ende 2024, Bauarbeiten bis Ende 2028)
 #: by: https://entwicklungsstadt.de/baustart-in-tempelhof-neues-klinikgebaeude-fuer-das-st-joseph-krankenhaus/ (bis Ende 2028, Verzögerungen möglich)
@@ -8118,10 +8069,11 @@ Merler Weg	q4::inwork 18987,13248 19027,13242 19180,13219
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2025_39_2469_2528_online.pdf (Grundstücksnummerierung)
 #: also_indoor: traffic (ex-G,no-T)
 #: source_id: planb2026:13.33010553,52.51739967,02.06.2025,07:00 ("Sicherung gemäß Vz.-plan", bis 31.12.2026)
+#: source_id: planb2026:13.32987222,52.51712518,01.01.2027,07:00 ("Sicherung gemäß Vz.-plan", bis 30.09.2027)
 #: XXX Sperrung/Einbahnstraßenregelung im Zusammenhang mit der angrenzenden Hochbaustelle
 #: last_checked: 2026-12-02 (mapillary) vvv
 #: check_frequency: 90d vvv
-#: next_check: 2026-12-31 (planb) vvv
+#: next_check: 2027-09-30 (planb) vvv
 # REMOVED --- #: next_check: 2027-12-31 (entwicklungsstadt) vvv
 #: osm_watch: note 4702892 4
 Gutenbergstr.: Einbahnstraße	q4::inwork; 5518,12159 5317,12242
@@ -8748,7 +8700,7 @@ Brachvogelstr./Alexandrinenstr. - Carl-Herz-Ufer.: Fußgänger, Grünanlage	q4 1006
 #: XXX In Zukunft Sackgasse (außer Fußgänger).
 #: also_indoor: traffic (G[zu lang?],no-T,no-W,no-H)
 #: osm_watch: way id="1163982841" version="5"
-#: osm_watch: note 3566736 18
+#: osm_watch: note 3566736 20
 #: add_fragezeichen: Ist die Schubertstr. weiterhin wegen Bauarbeiten gesperrt?
 #: last_checked: 2026-12-16
 # REMOVED --- #: check_frequency: 14d (traffic)
@@ -9180,7 +9132,7 @@ Kolmarer Str.: Baustelleneinrichtungsfläche	q4::inwork 11418,14290 11354,14187
        undef,
        {
          'data' => '#: next_check_id: ELLABAROWSKY-2024
-#: also_indoor: traffic (re-G[nur südlich],T,re-W[nur südlich],ex-H[nur nördlich])
+#: also_indoor: traffic (re-G[nur südlich],T,re-W,ex-H[nur nördlich])
 #: by: https://www.architektur-urbanistik.berlin/index.php?threads/s%C3%BCdkreuz-iii-%E2%80%93-gotenstra%C3%9Fe-ella-barowsky-stra%C3%9Fe.1267/page-4#post-27571
 #: by: https://www.entwicklungsstadt.de/quartiersprojekt-bella-am-suedkreuz-spektakulaere-bilder-der-schoeneberger-grossbaustelle/ ("B\'Ella")
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_51_3681_3756_online.pdf (Grundstücksnummerierungen (Gotenstr. + Ella-Barowsky-Str.))
@@ -9190,7 +9142,7 @@ Kolmarer Str.: Baustelleneinrichtungsfläche	q4::inwork 11418,14290 11354,14187
 #: note: laut osm note mittlerweile ein schmaler Weg frei -> bestätigt, mit Umwegen: mittlerweile ist der östliche Bürgersteig normal freigegeben
 #: osm_watch: note 4847575 8
 #: osm_watch: note 5200828 3
-#: last_checked: 2026-12-07 (architektur-urbanistik) vvv
+#: last_checked: 2026-12-20 (traffic) vvv
 #: check_frequency: 14d (traffic) vvv
 # REMOVED --- #: next_check: 2025-12-21
 #	2::inwork 7497,7761 7499,7880
@@ -9958,7 +9910,7 @@ Hechelstr./Zobeltitzstr.	q4::inwork 4786,18168 4739,17960 4683,17669
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261119
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n2pvyptuup2o
 #: also_indoor: traffic (T)
-#: last_checked: 2026-12-18 (traffic) vvv
+#: last_checked: 2026-12-20 (traffic) vvv
 #: check_frequency: 3d (traffic) vvv
 # REMOVED --- #: next_check: 2026-12-18 (VIZ-Verkehrsmeldung) vvv
 Zobeltitzstr./General-Woyna-Str.	q4::inwork; 4139,18091 4248,18066 4370,18039
@@ -10372,20 +10324,7 @@ Eisenbahnstr. zwischen Kastanienweg und An der Föhse	q4::inwork -21277,-3302 -21
          'type' => 'handicap',
          'until' => 1840557600
        },
-       {
-         'data' => '#: next_check_id: KUMMERSDORFGUT-2026
-#: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~14-07-2026-l-70-zwischen-kummersdorf-gut-und-sperenberg-ab-august-vollgesperrt
-#: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~15-10-2026-l70_beginn-asphaltarbeiten-zwischen-kummersdorf-gut-und-dem-durchlass (bis 9. November 2026)
-#: source_id: LS/222-W/26/094 (3.8.2026 bis 31.10.2026) (inaktiv) (bis 29.01.2027)
-#: source_id: LS/222-W/26/095 (3.8.2026 bis 31.10.2026) (Teilfreigabe ab 09.11.2026, Gesamtbaumaßnahme bis 04.12.2026) (bis 31.01.2027)
-	2::inwork 9300,-34066 9068,-34115 8564,-34625 8340,-34842 8218,-34884 7351,-35307 5971,-35320 5765,-35529 5865,-35773 5750,-36364
-',
-         'from' => 1785621600,
-         'id' => 4679,
-         'text' => 'Kummersdorf Gut - Sperenberg: Bauarbeiten, Sperrung, geplant bis Ende Januar 2027',
-         'type' => 'gesperrt',
-         'until' => 1801422000
-       },
+       undef,
        undef,
        undef,
        undef,
@@ -11958,8 +11897,8 @@ Krumme Lanke: zwischen Fischerhüttenstraße und Ottmachauer Straße	2::inwork -753
        },
        undef,
        {
-         'data' => '#: source_id: planb2026:13.46083747,52.50091848,25.11.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 19.12.2026)
-#: source_id: LMS-BR:429463/72 viz2021:13.4612,52.50101,25.11.2026,07:00 (Fahrbahnerneuerung, bis 19.12.2026) (nur noch Verengung -> close) (reopened again)
+         'data' => '#: source_id: planb2026:13.46083747,52.50091848,25.11.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 19.12.2026) (inaktiv)
+#: source_id: LMS-BR:429463/72 viz2021:13.4612,52.50101,25.11.2026,07:00 (Fahrbahnerneuerung, bis 19.12.2026) (nur noch Verengung -> close) (reopened again) (inaktiv)
 #: also_indoor: traffic (G,T,H,W)
 #: note: Fahrbahnerneuerung, ein Strang könnte jeweils befahrbar sein (27.11.2026: westlicher Strang offen, östlicher Strang aufgerissen, allerdings gibt es Verbotsschilder am südlichen Ende; 06.12.2026 + 19.12.2026: Fahrbahn komplett gesperrt)
 #: last_checked: 2026-12-19 vvv
@@ -12176,12 +12115,12 @@ Märkische Allee	2::inwork 19664,15366 19644,15320 19619,15262 19604,15227 19577,
 #: by: https://www.bahninfo-forum.de/read.php?9,871710,871710#msg-871710
 #: by: https://www.tagesspiegel.de/berlin/bezirke/spandau/grosser-wasserschaden-im-berliner-nordwesten-alles-steht-still-zwischen-spandau-und-reinickendorf--bis-weihnachten-16423093.html
 #: by[nocache]: https://www.berlin.de/ba-reinickendorf/aktuelles/pressemitteilungen/2026/pressemitteilung.1754294.php
-#: source_id: LMS-BR:431529/72 viz2021:13.25458,52.56196,
+#: source_id: LMS-BR:431529/72 viz2021:13.25458,52.56196, (bei vizapi2026b bis 23.12.2026)
 #: source_id: bvg2024:133#HIM_FREETEXT_379980
 #: source_id: bvg2024:x33#HIM_FREETEXT_380147
 #: also_indoor: traffic (G,T,H,W)
 #: last_checked: 2026-12-17 (BA-Pressemitteilung)
-#: next_check: 2026-12-24 (VIZ)
+#: next_check: 2026-12-23 (vizapi2026b)
 	2::inwork 240,17524 506,18327 560,18494 847,18738 929,18741 1218,18751
 ',
          'from' => 1797375600,

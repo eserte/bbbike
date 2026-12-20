@@ -9448,6 +9448,7 @@ Jülicher Str.: wird zur Fahrradstraße	?::projected 9448,16060 9446,16060 9458,16
 # 
 #: by: https://www.ls.brandenburg.de/ls/de/pressemitteilung/ansicht/~05-06-2025-b103-knotenpunkt-l-155-bis-meyenburg (bis 30.10.2026)
 #: by: https://www.ls.brandenburg.de/ls/de/pressemitteilung/ansicht/~14-10-2025-b103-zwischen-knotenpunkt-l-155-bis-meyenburg
+#: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~16-12-2026-b_103-bei-meyenburg-verkehrsfreigabe (Verkehrseinschränkungen bis Frühjahr 2027)
 #: source_id: LS/223-K/25/111 (bis 30.10.2026) (bis 18.12.2026) (Gesamtmaßnahme bis 31.03.2027)
 #: next_check: 2027-03-31 (Verkehrsmeldung)
 B103 bis Meyenburg: Radweg geplant	? -71558,93501 -71361,94170 -71170,96717 -71130,96866 -71051,97421 -70910,98104 -70552,98832
@@ -10223,13 +10224,6 @@ Am Eichgarten: Fahrradstraße?	? 5787,4400 5865,4353 5981,4342 6007,4340
 Nikolsburger Platz - Nikolsburger Str.: Planung eines Zweirichtungsradwegs + Fahrradstraße	?::projected 5374,9619 5291,9675 5232,9776
 # REMOVED (hier vermutlich nicht (Länge der Fahrradstraße stimmt ansonsten nicht) --- Nikolsburger Platz - Nikolsburger Str.: Planung eines Zweirichtungsradwegs + Fahrradstraße entstehen	?::projected 5232,9776 5219,9808
 # 
-#: next_check_id: KUMMERSDORFGUT-2026
-#: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~14-07-2026-l-70-zwischen-kummersdorf-gut-und-sperenberg-ab-august-vollgesperrt
-#: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~15-10-2026-l70_beginn-asphaltarbeiten-zwischen-kummersdorf-gut-und-dem-durchlass (bis 9. November 2026)
-#: XXX nicht die gesamte Strecke, nur 1km
-#: next_check: 2027-01-31 (VIZ-Verkehrsmeldung)
-Kummersdorf Gut - Sperenberg: wurde irgendwo hier ein Radweg gebaut?	?::inwork 9300,-34066 9068,-34115 8564,-34625 8340,-34842 8218,-34884 7351,-35307 5971,-35320 5765,-35529 5865,-35773 5750,-36364
-# 
 #: next_check_id: UDL-2026
 #: by: https://www.berliner-zeitung.de/article/unter-den-linden-der-vergessene-tunnel-von-1916-wird-abgerissen-10375394 (ab Oktober 2026; "der Fuß- und Radverkehr wird im unmittelbaren Umfeld der Baustelle umgeleitet")
 #: by: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2026/pressemitteilung.1734463.php (Rückbau Lindentunnel: Bauphase 0 ab 4.11.2026, Bauphase 1 mit separaten Radspuren + Fußgängerampeln ab 11.11.2026)
@@ -10493,7 +10487,6 @@ Pomonaring (Potsdam-Bornim): Qualität? Genaue Lage der Straße?	? -16107,1195 -16
 #    Bollmannsteig|Potsdam|| (vermutlich der Fritze-Bollmann-Steig gemeint?)
 #    Bornimer Weg|Potsdam|| (es gibt allerdings einen "Weg nach Bornim")
 #    Güterfelder Weg|Potsdam||
-#    Hakendamm|Potsdam|| (gab's mal bis 1945)
 #    Havelhof|Potsdam||
 #    Joachim-Niemeyer-Weg|Potsdam||
 #    Nattwerder|Potsdam||-20957,1588 (eigentlich nur ein Dorf?)
@@ -10520,6 +10513,10 @@ Pomonaring (Potsdam-Bornim): Qualität? Genaue Lage der Straße?	? -16107,1195 -16
 #    Schloßtheater|Potsdam||-15813,-1211
 #    Sizilianischer Garten|Potsdam||-14691,-867
 #    Wurzelweg|Potsdam||-11387,-4862
+# 
+#    Hakendamm|Potsdam|| (gab's mal bis 1945) (im DPAG 12/2026 mit PLZ=14482 gelistet)
+#: XXX laut osm gibt es hier diese Straße, auf Mapillary-Bildern ohne Straßenschilder, Potsdam.coords.data-Eintrag fehlt
+Hakendamm	? -10844,-2143 -10851,-2174 -10913,-2230 -10986,-2205
 # 
 #: by: http://www.potsdam.de/cms/dokumente/26838366_1771576/7b9e9382/ENDFASSUNGPdmStadt%2017_13.pdf vvv
 #: by: http://www.potsdam.de/sites/default/files/documents/abl_pdmstadt_05_2015_web.pdf vvv
@@ -11144,7 +11141,7 @@ II. Städtischer Friedhof Eythstraße: Teilfläche wird wegen eines Schulbaus aufge
 #: by: https://www.entwicklungsstadt.de/526-wohnungen-in-karlshorst-was-auf-der-grossbaustelle-bereits-fertig-ist/
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_53_3801_3956_online.pdf (Grundstücksnummerierungen)
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/pressemitteilungen/2026/pressemitteilung.1750038.php (Baugenehmigung, Osserweg)
-#: XXX neue Straßen entstehen, Bebauungsplan XVII-50ab --- Gartenstadt Karlshorst II; fehlen alle in Berlin.coords.data; PLZ laut LOR: 10318
+#: XXX neue Straßen entstehen, Bebauungsplan XVII-50ab --- Gartenstadt Karlshorst II; fehlen alle in Berlin.coords.data; PLZ laut LOR und DPAG 12/2026: 10318
 #: last_checked: 2026-11-04 (architektur-urbanistik) vvv
 #: check_frequency: 60d vvv
 #: next_check: 2031-12-31 (entwicklungsstadt) vvv
@@ -13180,7 +13177,7 @@ Regionalbahnhof Köpenick	?::inwork 22530,6100
 #: by: https://www.entwicklungsstadt.de/900-wohnungen-fuer-tempelhof-marienhoefe-erreichen-naechsten-meilenstein/
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_51_3681_3756_online.pdf (Grundstücksnummerierungen)
 #: XXX überwiegend Fuß- und Radwege sowie verkehrsberuhigte Bereiche geplant
-#: XXX eine Privatstraße bekommt den Namen "Ilse-Fehling-Straße" (fehlt in Berlin.coords.data)
+#: XXX eine Privatstraße bekommt den Namen "Ilse-Fehling-Straße" (fehlt in Berlin.coords.data, PLZ laut DPAG 12/2026 12105)
 #: last_checked: 2026-10-30 (daf) vvv
 #: check_frequency: 540d vvv
 # REMOVED --- #: next_check: 2026-03-01 (Pressemitteilung der Senatskanzlei) vvv
@@ -14758,7 +14755,7 @@ Zum Weizenring (Potsdam-Bornim): Qualität? Genaue Lage der Straße?	? -16534,1625
 Gröbenstr. (Potsdam-Bornim): Qualität?	? -17646,1636 -18095,1928
 Am Großen Herzberg (Potsdam-Eiche): Qualität?	? -17419,551 -17083,624 -16939,671
 Hangelsberg - Kienbaum: Qualität?	? 45968,619 47190,2995 47806,4379 48009,5898 48070,6124
-Striewitzweg (Teltow): Qualität im südlichen Abschnitt der Straße: wo genau sind die Kopfsteinpflaster- und Betonabschnitte? Ist ein Abschnitt südlich der Potsdamer Str. eine Einbahnstraße?	? 281,-1433 313,-1363 385,-1205 403,-1166 457,-1051 528,-917 598,-757 590,-618
+Striewitzweg (Teltow): Qualität im südlichen Abschnitt der Straße: wo genau sind die Kopfsteinpflaster- und Betonabschnitte? Ist ein Abschnitt südlich der Potsdamer Str. eine Einbahnstraße?	? 281,-1433 313,-1363 385,-1205 403,-1166 457,-1051 528,-917 598,-757
 # REMOVED (30er-Zone) --- Striewitzweg (Teltow): Qualität im nördlichen Abschnitt? Ist die Straße hier verkehrsberuhigt?	? 577,-543 550,-396 525,-347
 Altdöbern - Calau: Qualität?	? 55259,-83091 55388,-83077 55768,-82862 54521,-79452 54572,-78865 54600,-77483 53827,-76082
 # 
