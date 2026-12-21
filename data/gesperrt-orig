@@ -1143,7 +1143,7 @@ Lankestrand: Privatweg	2 -3689,11291 -3679,11248 -3673,11216
 Joachimstr.	1s:q3 22009,5593 21907,5517 21789,5427
 Fuchsbergeweg	1s:q3 20595,9558 20592,9298
 Piesporter Str. - Liebermannstr.	1 15217,17284 15267,17349 15278,17352
-(Marchlewskistr. - Gubener Str.)	1s:q4 13168,12219 13173,12202 13097,12166
+(Marchlewskistr. - Gubener Str.)	1s:q4 13171,12220 13176,12209 13097,12166
 Alter Schönefelder Weg	1 19590,1554 19606,1573 19634,1609 19648,1665 19669,1729 19743,1804
 Alter Schönefelder Weg	1 19613,1561 19606,1573
 Südstern	1 10713,9260 10625,9259 10564,9292
@@ -4205,7 +4205,7 @@ Bebelplatz: Sperrung vor Unter den Linden	2::inwork 9702,12307 9713,12392
 #: last_checked ^^^
 # 
 #: next_check_id: WAISENTUNNEL-2026
-#: last_checked: 2026-12-07
+#: last_checked: 2026-12-21
 #: check_frequency: 30d
 #: next_check: 2030-12-31 (entwicklungsstadt)
 Rolandufer: Fahrbahn und Bürgersteige wegen Bauarbeiten gesperrt	2::inwork 11155,12184 11278,12185
@@ -4706,7 +4706,7 @@ Bitterfelder Brücke: Zugang gesperrt	2::inwork 20354,16563 20336,16581 20297,165
 #: source_id: bvg2024:250#HIM_FREETEXT_308566 (zwischenzeitlich entfernt)
 #: source_id: bvg2024:250#HIM_FREETEXT_307841 (zwischenzeitlich entfernt, 2x)
 #: source_id: planb2026:13.39284854,52.5646458,02.11.2026, ("Fahrbahneinengung", Nordbahnstr., bis 31.12.2026)
-#: last_checked: 2026-11-22 (bahninfo-forum) vvv
+#: last_checked: 2026-12-20 (mapillary) vvv
 #: next_check: 2026-12-31 (VIZ-Verkehrsmeldung + planb) vvv
 #: osm_watch: way id="1199394070" version="8"
 Sternstr.: temporäre Einbahnstraßenregelung	1::inwork 9323,17667 9383,17757
@@ -4834,7 +4834,7 @@ Erpetal - S-Bhf. Hirschgarten: Baustraße, gesperrt für öffentlichen Verkehr	2::i
 #: osm_watch: way id="4612427" version="23"
 #: source_id: planb2026:13.41545231,52.51320684,25.03.2024, ("Sicherung gemäß Vz.-plan", bis 31.12.2027)
 #: also_indoor: traffic (G,W)
-#: last_checked: 2026-12-07
+#: last_checked: 2026-12-21
 #: check_frequency: 45d
 #: next_check: 2027-12-31 (planb)
 # ACTIVATE_LATER --- #: next_check: 2028-07-31 (entwicklungsstadt)
@@ -4842,7 +4842,7 @@ Am Köllnischen Park: Bauarbeiten, Fahrbahn und Gehwege gesperrt	2::inwork 11185,
 # 
 #: next_check_id: GARTENSTADTKARLSHORST-2025
 #: by: https://www.deutsches-architekturforum.de/thread/10517-wohnpark-gartenstadt-karlshorst-und-umgebung/?postID=758952#post758952
-#: osm_watch: way id="618834389" version="17"
+#: osm_watch: way id="618834389" version="18"
 #: osm_watch: way id="43619494" version="9"
 #: source_id: planb2026:13.53894732,52.48609659,31.12.2024,07:00 (hier nur "Gehwegvollsperrung", bis 31.12.2026) (vermutlich ersetzt, vorfristig inaktiv)
 #: source_id: planb2026:13.53894732,52.48609659,22.03.2022,07:00 ("Gehwegvollsperrung", bis 31.12.2027)
@@ -4884,7 +4884,7 @@ Virchow-Klinikum: Zufahrt gesperrt	2::inwork 6213,14777 6210,14808
 # REMOVED --- # REMOVED --- #: valid: -20251030
 # REMOVED --- #: note: valid-Datum "präventiv" gesetzt (1/2 Jahr länger als next_check)
 # REMOVED --- #: valid: -20270630
-# REMOVED --- Magnus-Hirschfeld-Ufer: Sperrung in Höhe Kanzlergarten	2::inwork 7856,12746 7772,12694 7521,12581 7447,12520
+# REMOVED --- Magnus-Hirschfeld-Ufer: Sperrung in Höhe Kanzlergarten	2::inwork 7856,12746 7772,12694 7625,12628 7559,12601 7521,12581 7447,12520
 # 
 #: next_check_id: BAB100-2022
 #: osm_watch: note 5229170 5
@@ -4904,6 +4904,7 @@ Betriebsweg Kiefholzstr. - Görlitzer Bahndamm/Park: noch gesperrt	2::inwork 1407
 #: by: https://www.tagesspiegel.de/berlin/monatelang-ohne-ersichtlichen-grund-gesperrt-aktivisten-offnen-eigenmachtig-neuen-radweg-an-der-a100-15272876.html
 #: by: https://www.entwicklungsstadt.de/erste-fotos-so-sieht-der-neue-radweg-an-der-a100-sonnenallee-aus/
 #: by: https://www.entwicklungsstadt.de/nach-monatelanger-verzoegerung-a100-radweg-vor-vollstaendiger-oeffnung/ (Öffnung am 9.12.2026?)
+#: by: https://www.entwicklungsstadt.de/a100-verlaengerung-neue-verzoegerung-bei-den-planungen-fuer-den-17-bauabschnitt/
 #: note: manchmal ist der Bauzaun auf einer Seite offen, aber auf der anderen Seite weiterhin zu
 #: note: manchmal auf einer Seite offen und auf der anderen Seite nicht geprüft, gesehen 2024-09-30 (Mo) 17:53 (nordöstliche Seite), 2024-11-19 (Di) 08:03 (nordöstliche Seite), 2024-12-18 (Mi) (nordöstliche Seite), 2025-01-27 (Mo) 12:18 (Dieselstr., NW, SW, SO, aber nicht NO), 2025-01-29 (Mi) 14:23 (Kiefholzstr. NO), 2025-02-10 (Mo) 12:31 (Kiefholzstr NW und NO), 2025-04-05 (Sa) 11:45 (Kiefholzstr.), 2025-04-12 (Sa) 10:18 (Kiefholzstr. NO)
 #: note: manchmal aber sogar auf beiden Seiten offen, gesehen: 2024-08-17 (Sa) 11:00 (nordöstlicher Abschnitt), 2024-10-14 (Mo) 12:17 (mindestens nordöstlicher Abschnitt)
@@ -4926,7 +4927,7 @@ Weg entlang der A100, westliche Seite: gesperrt, Durchfahrt wegen festen Toren n
 # 
 #: next_check_id: PLANSTRASSE9-2023
 #: next_check_id: GARTENSTADTKARLSHORST-2025
-#: osm_watch: way id="20420585" version="37"
+#: osm_watch: way id="20420585" version="39"
 #: source_id: planb2026:13.53894732,52.48609659,31.12.2024,07:00 ("Gehwegvollsperrung", gehört zum Komplex Gartenstadt Karlshorst, bis 31.12.2026) (vermutlich ersetzt, vorfristig inaktiv)
 #: source_id: planb2026:13.53894732,52.48609659,22.03.2022,07:00 ("Gehwegvollsperrung", gehört zum Komplex Gartenstadt Karlshorst, bis 31.12.2027)
 #: last_checked: 2026-09-16

@@ -12,7 +12,7 @@
 # 
 #: next_check_id: STRDPARISERKOMMUNE-2026
 #: source_id[inactive]: bvg2024:240#HIM_FREETEXT_366164
-#: last_checked: 2026-12-17
+#: last_checked: 2026-12-21
 #: check_frequency: 14d
 #: next_check: 2027-02-19 (VIZ-Verkehrsmeldung)
 #: valid: -20270219
@@ -20,7 +20,7 @@
 Straße der Pariser Kommune: Radverkehrsführung auf dem Hochbord, eng und Umwege	q2::inwork; 12822,12067 12833,12154
 # 
 #: next_check_id: STRDPARISERKOMMUNE-2026
-#: last_checked: 2026-11-29
+#: last_checked: 2026-12-21
 #: check_frequency: 21d
 #: next_check: 2027-02-19 (VIZ-Verkehrsmeldung)
 #: valid: -20270219
@@ -350,7 +350,7 @@ Heidelberger Str.: Einbahnstraßenregelung	q3::inwork; 14011,8787 13837,8932 1366
 #: osm_watch: way id="1219203456" version="28"
 #: osm_watch: way id="884139300" version="31"
 #: osm_watch: way id="1127801487" version="18"
-#: last_checked: 2026-12-06 (mapillary) vvv
+#: last_checked: 2026-12-16 (mapillary) vvv
 #: check_frequency: 90d vvv
 #: next_check: 2027-06-30 (VIZ-Verkehrsmeldung) vvv
 # REMOVED (andere Verkehrsführung) --- Marggraffbrücke: Behelfsbrücke, Engstellen	q2::inwork 16747,6813 16720,6845 16677,6892 16627,6945
@@ -390,12 +390,12 @@ Güldenhofer Ufer: Bauarbeiten, Fahrbahn gesperrt	q4::inwork 16630,6800 16677,689
 #: source_id: planb2026:13.54992368,52.43804574,03.08.2026,06:00 ("Vollsperrung beider Fahrbahnen", Arndtstr. und Nipkowstr., bis 25.09.2026) (inaktiv)
 #: source_id: planb2026:13.54988628,52.43806477,07.09.2026,06:00 ("Vollsperrung beider Fahrbahnen", nur Arndtstr., bis 08.01.2027)
 #: add_fragezeichen: Bestehen die Sperrungen weiterhin? vvv
-#: last_checked: 2026-12-15 (traffic) vvv
+#: last_checked: 2026-12-21 (traffic) vvv
 #: check_frequency: 7d (traffic) vvv
 # REMOVED --- #: next_check: 2026-11-30 (Baustellenschild) vvv
 # REMOVED (see below) --- #: valid: -20261130 vvv
 #: valid: -20270108 vvv
-#: also_indoor: traffic (re-G,T,ex-H[later],no-W)
+#: also_indoor: traffic (re-G,ex-T,ex-H[later],no-W)
 Arndtstr. (Adlershof): Bauarbeiten der Wasserbetriebe, Sperrung der Fahrbahn	q4::inwork 20592,3633 20449,3799
 # REMOVED (mittlerweile wohl eine Sperrung, keine Einbahnstraße mehr) --- Arndtstr. (Adlershof): Bauarbeiten der Wasserbetriebe, Einbahnstraßenregelung	q4::inwork; 20592,3633 20449,3799
 # REMOVED (keine Sperrung mehr, nur die übliche Einbahnstraße) --- #: also_indoor: traffic (G,T,H,no-W)
@@ -479,7 +479,7 @@ Limburger Str.: Engstelle wegen eines Containers auf der Fahrbahn	q3 6869,15441 
 #: by: https://www.entwicklungsstadt.de/kalkscheune-in-mitte-historisches-gebaeude-erhaelt-eine-umfassende-sanierung/ (bis 2028)
 #: source_id: planb2026:13.38960657,52.5240045,01.07.2026,06:00 ("Sperrung einer Fahrtrichtung", bis 31.12.2028)
 #: also_indoor: traffic (none)
-#: last_checked: 2026-11-25 (entwicklungsstadt)
+#: last_checked: 2026-12-21
 #: check_frequency: 120d
 #: next_check: 2028-12-31
 Kalkscheunenstr.: Bauarbeiten, Einbahnstraßenregelung	q4::inwork; 9385,13174 9401,13072
@@ -504,7 +504,7 @@ Kalkscheunenstr.: Bauarbeiten, Einbahnstraßenregelung	q4::inwork; 9385,13174 940
 # REMOVED --- An der Kommandantur: Gerüstbauarbeiten, Fahrbahn gesperrt	q4::inwork 9943,12364 9996,12372
 # 
 #: next_check_id: MAERKISCHESMUSEUM-2026
-#: last_checked: 2026-12-07
+#: last_checked: 2026-12-21
 #: check_frequency: 45d
 #: next_check: 2029-06-30 (entwicklungsstadt: Eröffnung des Märkische Museums erst 2029)
 Wallstr. (Mitte): Verschwenkung, Radverkehr wird abschnittsweise auf dem provisorisch asphaltierten Bürgersteig geführt	q2+::inwork 11160,12071 11111,12027 11054,11992
@@ -583,7 +583,7 @@ Littenstr.: Fahrbahn wegen Bauarbeiten gesperrt	q4::inwork 11139,12243 11155,121
 #: source_id: planb2026:13.38976332,52.5093633,26.06.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 14.08.2026) (bis 01.10.2026) (inaktiv) (bis 08.01.2027)
 #: source_id: planb2026:13.38976332,52.5093633,26.09.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 30.10.2026) (siehe oben, vorfristig inaktiv)
 #: source_id: planb2026:13.38965765,52.50934715,23.11.2026, ("Vollsperrung beider Fahrbahnen", bis 18.12.2026) (bis 30.04.2027)
-#: last_checked: 2026-12-17
+#: last_checked: 2026-12-21
 # ACTIVATE_LATER: #: check_frequency: 14d
 #: next_check: 2027-01-08 (planb: Ende, früherer Eintrag)
 Krausenstr.: Sperrung der Fahrbahn	q3::inwork 9456,11513 9331,11497
@@ -633,7 +633,7 @@ Krausenstr.: Sperrung der Fahrbahn	q3::inwork 9456,11513 9331,11497
 #: osm_watch[closed]: note 2514010 15
 #: osm_watch: way id="4592739" version="36"
 #: XXX Es gibt zwar eine offizielle Umleitungsstrecke auch für Radfahrer zur Margarete-Steffin-Str., aber diese führt über eine Wiese (!). Außerdem gibt es einen breiten, eher wenig frequentierten Gehweg.
-#: last_checked: 2026-11-24
+#: last_checked: 2026-12-21
 #: check_frequency: 120d
 #: next_check: 2028-12-21 (ex-VIZ-Verkehrsmeldung + planb)
 Adele-Schreiber-Krieger-Str.: Bauarbeiten, Sperrung der Fahrbahn	q4::inwork 8662,12776 8735,12780
@@ -698,6 +698,7 @@ Bunsenstr.: Bauarbeiten, Fahrbahn gesperrt	q4::inwork 8904,12489 8892,12576
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2024_33_2299_2354_online.pdf (Einziehung von benachbarten Flurstücken)
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2024_46_3407_3446_online.pdf (Einziehung von Straßenland (danebenliegende Grundstücke))
 #: by: https://www.entwicklungsstadt.de/drei-religionen-unter-einem-dach-house-of-one-entsteht-am-petriplatz/ (geplante Fertigstellung: 2028)
+#: by: https://www.entwicklungsstadt.de/ein-haus-drei-religionen-und-eine-gemeinsame-vision-fuer-berlin/
 #: source_id: LMS-BR:306235/72 viz2021:13.40486,52.51353,27.04.2023,07:00 (Verengung in der Gertraudenstr., bis 31.03.2028)
 #: add_fragezeichen: Wann sind die Bauarbeiten beendet?
 #: XXX verursachende Bauarbeiten sind die am House of One
@@ -1365,7 +1366,7 @@ Hüttenroder Weg: Hochbauarbeiten, Engstelle	q2::inwork; 13279,8947 13455,8800
 #: by: https://bvv-neukoelln.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9872 (Anfrage)
 #: by[nocache]: https://bvv-neukoelln.berlin.de/pi-r/___tmp/tmp/45081036/4TdO9jW0jy8P2moQ8I79JwwgqBs8wmiws9IKXye5/kNJOiul/01-Anlagen/02/1012MA_2063_Stubenrauchstrasse_halbeSperrung_v.pdf (Arbeiten in Höhe Kanalstr. bis Ende Oktober 2025?)
 #: source_id: LMS-BR:372744/72 viz2021:13.495371,52.43164, (Kanalstr., bis 30.06.2026) (bis 30.11.2025) (bis 23.12.2025) (bis 02.01.2026) (inaktiv) (bis 22.01.2026) (inaktiv)
-#: source_id: LMS-BR:376771/72 viz2021:13.48561,52.42415, (bis 30.06.2026) (bis 28.08.2026) (ab Kanalstr., bis 30.09.2026) (mittlerweile ab Neuköllner Str., bis 30.09.2026) (bis 31.12.2026)
+#: source_id: LMS-BR:376771/72 viz2021:13.48561,52.42415, (bis 30.06.2026) (bis 28.08.2026) (ab Kanalstr., bis 30.09.2026) (mittlerweile ab Neuköllner Str., bis 30.09.2026) (bis 31.12.2026) (bis 01.03.2027)
 #: source_id: planb2026:13.49473836,52.43124572,25.02.2025, ("Sperrung einer Fahrtrichtung", bis 30.09.2026) (inaktiv) (bis 31.12.2026)
 #: source_id: planb2026:13.48550459,52.42414361,06.03.2025, ("Fahrstreifen-Reduzierung", bis 31.12.2026)
 #: last_checked: 2026-11-12 (mapillary) vvv
@@ -1995,7 +1996,7 @@ Tiergarten: einige Fußgänger	q1 7765,11737 7733,11713 7682,11703 7648,11708 7575
 (Tiergarten, nördlich der Straße des 17. Juni): einige Fußgänger	q1 8068,12237 7836,12247 7789,12255 7686,12243 7661,12229
 #: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/brueckenbau/nordwegbruecke/ (noch keine geplante Bauzeit)
 #: osm_watch: way id="28583353" version="6"
-#: last_checked: 2026-08-13
+#: last_checked: 2026-12-21
 #: check_frequency: 120d
 (Tiergarten, nördlich der Straße des 17. Juni): einige Fußgänger, Engstelle an der Nordwegbrücke	q3 7661,12229 7653,12227
 (Tiergarten, nördlich der Straße des 17. Juni): einige Fußgänger	q1 7653,12227 7449,12216 7288,12156 7215,12129 6812,12057

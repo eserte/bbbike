@@ -1139,7 +1139,7 @@ Böcklinstr.: Kopfsteinpflaster	Q2 14674,11370 14598,11245
 #: note: bei regem Kfz-Verkehr ist es nicht möglich, den asphaltierten Fahrbahnabschnitt zu benutzen
 #: corrected_by: Fil (vorher Q1-)
 #: osm_watch: way id="266580485" version="30"
-#: last_checked: 2026-12-01 (mapillary)
+#: last_checked: 2026-12-19 (mapillary)
 #: check_frequency: 90d
 Tino-Schwierzina-Str.: außen Kopfsteinpflaster, Straßenbahntrasse asphaltiert	Q2 12736,17998 12462,17814
 # 
@@ -2880,7 +2880,7 @@ Gartenufer: Kleinsteinpflaster	Q1 6200,11417 6277,11397 6337,11365 6346,11326
 #: historical_note: früher: Kopfsteinpflaster mit großen Fugen, Q3+
 Elisabeth-Abegg-Str.: Asphalt	Q0 7930,12912 7858,12830 7822,12796 7789,12764
 Elisabeth-Abegg-Str.: Kopfsteinpflaster mit großen Fugen	Q3+ 7858,12830 7837,12860
-Spreeuferweg: glatte Gehwegplatten und fester Sandweg an den Seiten	Q0 7051,12426 7122,12384 7183,12372 7217,12383 7314,12419 7447,12520 7521,12581 7772,12694 7856,12746 7908,12804 7945,12878
+Spreeuferweg: glatte Gehwegplatten und fester Sandweg an den Seiten	Q0 7051,12426 7122,12384 7183,12372 7217,12383 7314,12419 7447,12520 7521,12581 7559,12601 7625,12628 7772,12694 7856,12746 7908,12804 7945,12878
 Delbrückstr. (Neukölln): Kopfsteinpflaster	Q2- 12743,6645 12860,6667 12981,6689 13099,6712
 Delbrückstr. (Neukölln): Asphalt	Q0 13099,6712 13117,6716
 Rungiusstr.: sehr guter Asphalt	Q0 13158,5490 13136,5593 13116,5689 13105,5748 13080,5882 13064,5953 13027,6168
@@ -6295,8 +6295,8 @@ Witzenhauser Str.: Rasengittersteine	Q2+ 18059,14838 18170,14890
 Witzenhauser Str.: Asphalt	Q0- 18170,14890 18222,14917
 Witzenhauser Str.: Asphalt mit Schäden	Q1 18222,14917 18282,14940 18318,14923 18424,14791
 Themarer Str.: Asphalt mit Schäden	Q1 18424,14791 18412,14712 18357,14631
-(Marchlewskistr. - Gubener Str.): Kleinsteinpflaster	Q2+ 13097,12166 13173,12202 13168,12219
-Gubener Str.: Kopfsteinpflaster	Q2+ 13168,12219 13151,12266
+(Marchlewskistr. - Gubener Str.): Kleinsteinpflaster	Q2+ 13097,12166 13176,12209 13171,12220
+Gubener Str.: Kopfsteinpflaster	Q2+ 13171,12220 13151,12266
 Gubener Str.: Asphalt	Q0 13151,12266 13198,12311
 # REMOVED (ja) --- #: XXX bleibt das Kopfsteinpflaster nach den Bauarbeiten? --- #: last_checked: 2014-05-16
 Platz vor dem neuen Tor: Kopfsteinpflaster	Q2 8590,13653 8594,13625 8601,13584
@@ -12651,7 +12651,7 @@ Am Cleantech Business Park: Asphalt	Q0 19428,16692 19459,16767 19449,16797 19408
 #: source_id[inactive]: bvg2024:240#HIM_FREETEXT_370275 (Umleitung ab 30.10.2026)
 #: source_id: vizapi2026:1158/2026 (Kraneinsatz 30.10.2026 bis 31.10.2026, hier: Sperrung für Kfz-Verkehr)
 #: XXX im Schatten der kleinen Baustelle an der Simon-Dach-Str. gab es Ausbesserungsarbeiten, so dass zwischen Warschauer Str. und Simon-Dach-Str. abschnittsweise neuer Asphalt aufgetragen wurden, im restlichen Abschnitt bis zur Gärtnerstr. sind die Schadstellen nur markiert
-#: last_checked: 2026-12-17
+#: last_checked: 2026-12-21
 #: check_frequency: 45d
 # REMOVED --- #: next_check: 2026-10-30 (planb + BVG: wird es auch für den Radverkehr eine Sperrung geben?)
 Grünberger Str.: etwas loser Asphalt	Q0-; 13352,12003 13515,11969 13696,11920 14006,11843 14127,11811 14272,11775
@@ -28326,7 +28326,8 @@ Steinmetzstr. (Lichtenrade): schlechte Fahrbahnqualität (Feldstein-Belag)	Q3 105
 #: confirmed_by: rainer anders, srt
 Falckensteinstr. (Lichtenrade): schlechte Fahrbahnqualität (Feldstein-Belag)	Q3 10638,-2638 10638,-2735 10679,-2842 10751,-3030 10769,-3064
 #: confirmed_by: srt
-Paplitzer Str.: schlechte Fahrbahnqualität (Feldstein-Belag)	Q3 10735,-3142 10769,-3064 10783,-3033 10831,-2919
+#: historical_note: früher (bis ca. 21.12.2026): schlechte Fahrbahnqualität (Feldstein-Belag)
+Paplitzer Str.: abgeschliffenes Kopfsteinpflaster	Q1- 10735,-3142 10769,-3064 10783,-3033 10831,-2919
 #: historical_note: früher (bis ca. 10.12.2026): schlechte Fahrbahnqualität (Feldstein-Belag)
 Paplitzer Str.: abgeschliffenes Kopfsteinpflaster	Q1- 10831,-2919 10884,-2795 10900,-2756 10927,-2687 10949,-2635
 #: confirmed_by: rainer anders, srt vvv
