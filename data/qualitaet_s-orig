@@ -543,7 +543,7 @@ Revaler Str.: Kopfsteinpflaster	Q2 14442,11101 14357,11148 14286,11186 14211,112
 #: next_check_id: REVALER-2024
 #: note: asphaltierter Radweg
 # XXX wegen Bauarbeiten ist der Radweg größtenteils nicht nutzbar, früher: Revaler Str.: Asphalt	Q0; 13588,11490 13565,11492 13473,11456
-#: last_checked: 2026-12-18
+#: last_checked: 2026-12-22
 #: check_frequency: 90d
 #: next_check: 2028-04-30 (planb)
 # REMOVED --- #: next_check: 2027-12-31 (entwicklungsstadt)
@@ -14392,6 +14392,7 @@ Marlene-Dietrich-Platz: unebenes Kleinsteinpflaster	Q2+ 8253,11306 8280,11296 82
 #: by: https://bvv-reinickendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=14623 (Antwort)
 #: by: https://www.entwicklungsstadt.de/ute-bonde-haelt-an-baumfaellungen-fest-116-baeume-in-reinickendorf-weiter-bedroht/
 #: by: https://bvv-reinickendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=14734 (Einwohneranfrage)
+#: by: https://www.entwicklungsstadt.de/ollenhauerstrasse-in-berlin-126-neue-baeume-sollen-116-alte-ersetzen/
 #: XXX geplante Sanierung der Fahrbahn, dabei gibt es hier vielleicht auch Verbesserungen; was wird mit den vorhandenen Hochbordabschnitten? vvv
 #: last_checked: 2026-06-07 vvv
 #: next_check: 2031-12-31 (infravelo, BA-Seite) vvv
@@ -21672,7 +21673,7 @@ Pfahlerstr.: guter Asphalt	Q0 5541,18435 5423,18438 5301,18447
 #: corrected_by: srt (Kopfsteinpflaster -> ...)
 #: next_check_id: FUCHSSTEINERWEG-2026
 #: XXX bekommt bis Oktober 2027 eine neue Fahrbahn ("wasserdurchlässiges Drainpflaster")
-#: next_check: 2026-12-31 (Pressemitteilung: nächster Bauabschnitt, siehe temp_blockings-Eintrag)
+#: next_check: 2027-02-28 (planb) (siehe temp_blockings-Eintrag)
 Fuchssteinerweg: Asphalt mit starken Schäden	Q2 2531,25368 2667,25367 2728,25386 2749,25418 2794,25514
 #: corrected_by: Wolfhard Schleese (Kopfsteinpflaster -> Kleinpflastersteine)
 #: confirmed_by: srt (zumindest "Kleinpflastersteine")

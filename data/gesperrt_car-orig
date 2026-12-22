@@ -17,7 +17,7 @@ Luisenstr.: Bauarbeiten, Sperrung für den Kfz-Verkehr, Fahrgasse für den Radverk
 #: osm_watch: way id="85255870" version="53"
 #: osm_watch: way id="4401967" version="73"
 #: osm_watch[closed]: note 5649504 3
-#: source_id: planb2026:13.38205084,52.51396559,05.12.2019, ("Fahrstreifen-Reduzierung", bis 31.12.2026)
+#: source_id: planb2026:13.38205084,52.51396559,05.12.2019, ("Fahrstreifen-Reduzierung", bis 31.12.2026) (vorfristig inaktiv)
 #: last_checked: 2026-12-21
 #: check_frequency: 180d
 #: next_check: 2028-12-31 (BA-Pressemitteilung)
@@ -2017,12 +2017,13 @@ Radieschenpfad	1 20582,18475 20635,18381
 #: osm_watch: way id="24202434" version="29"
 #: osm_watch[closed]: note 3010817 27
 #: source_id: planb2026:13.49117481,52.48399567,28.06.2024,06:00 ("Fahrbahneinengung", bis 30.06.2028)
-#: source_id: planb2026:13.48734388,52.48202581,26.08.2024, ("Fahrbahneinengung", bis 30.06.2028)
+#: source_id: planb2026:13.48734388,52.48202581,26.08.2024, ("Fahrbahneinengung", bis 30.06.2028) (vorfristig inaktiv)
+#: source_id: planb2026:13.49116536,52.48393013,04.01.2027,07:00 ("keine Fahrbahn-Einschränkung", bis 30.04.2027)
 #: XXX Wird der Asphalt ersetzt werden? Mittlerweile ist der südöstliche Fahrbahnrand abgesperrt --- Anzeichen für erste Bauarbeiten? Mittlerweile (2024-09-30) wurden die Absperrungen wieder zum Waldrand geschoben; die Markierung zur Trennung von Rad/Fuß- und Pkw/Lkw-Verkehr existiert noch, samt einiger entsprechender Verkehrszeichen. Zwischendurch standen die Absperrungen auf der Fahrbahn, seit März 2026 nur noch eine Trennlinie, seit April 2026 wieder Absperrungen zwecks Trennung, September und November 2026 keine Absperrungen auf der Fahrbahn mehr
 #: note: Durch die neue Schrankenanlage scheint es für Radfahrer keine Einschränkungen zu geben.
 #: last_checked: 2026-11-27 (mapillary)
 #: check_frequency: 30d
-#: next_check: 2027-04-15 (entwicklungsstadt: geplante Eröffnung)
+#: next_check: 2027-04-30 (entwicklungsstadt: geplante Eröffnung; planb)
 # REMOVED --- #: next_check: 2028-06-30 (planb)
 Dammweg: per Schranke für den Autoverkehr gesperrt	2 15869,8355 16388,8821
 # 

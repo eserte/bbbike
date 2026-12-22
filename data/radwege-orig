@@ -123,7 +123,7 @@ alter Verbundsteinpflasterradweg	RW1; 8779,9812 8779,9829 8779,9851 8784,9972 87
 #: source_id: planb2026:13.38002097,52.49796024,06.03.2025,07:00 ("Sperrung einer Fahrtrichtung", bis 31.07.2027) (vorfristig inaktiv)
 #: source_id: planb2026:13.37988823,52.49738494,03.11.2026,07:00 ("Sicherung gemäß Vz.-plan", bis 30.08.2027)
 #: also_indoor: traffic (G[basemap],T,H,W)
-#: osm_watch: way id="1089751372" version="9"
+#: osm_watch: way id="1089751372" version="10"
 #: last_checked: 2026-12-19 (traffic)
 #: check_frequency: 30d
 # REMOVED --- #: check_frequency: 120d
@@ -8716,7 +8716,7 @@ wenige Meter Radweg am Anfang	RW0; 3337,12855 3400,13107
 #: source_id: planb2026:13.4508501,52.50859501,06.11.2026, ("Fahrstreifen-Reduzierung", Warschauer Str., bis 30.04.2028)
 #: XXX Baucontainer stehen auf dem Radweg, trotzdem ist die Einbahnstraße noch offen für Radfahrer; mittlerweile per Gelbmarkierung auch relativ offiziell
 #: XXX früher: asphaltiert	RW2; 13588,11490 13565,11492 13473,11456
-#: last_checked: 2026-12-18
+#: last_checked: 2026-12-22
 #: check_frequency: 90d
 #: next_check: 2028-04-30 (planb)
 # REMOVED --- #: next_check: 2027-12-31 (entwicklungsstadt)
@@ -9321,6 +9321,8 @@ geschützter Radstreifen	RW4; 8430,10710 8527,10621 8644,10408 8661,10377 8724,10
 #: by: https://www.tagesspiegel.de/berlin/radweg-streit-in-der-berliner-kantstrasse-aktivisten-ubermalen-lieferzonen-markierungen-16191706.html
 #: by: https://www.entwicklungsstadt.de/radweg-in-charlottenburg-soll-verschwinden-duh-zieht-erneut-vor-gericht/
 #: by: https://www.tagesspiegel.de/berlin/bezirke/charlottenburg-wilmersdorf/linksbundnis-will-plan-der-berliner-verkehrssenatorin-durchkreuzen-kantstrassen-radwege-sollen-bleiben--doch-jetzt-verblassen-sie-von-selbst-16385272.html
+#: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/20/SchrAnfr/S20-10255.pdf (weitere Markierungsarbeiten frühestens ab Ende März 2027)
+#: by: https://www.entwicklungsstadt.de/kantstrasse-in-berlin-streit-um-den-radweg-geht-weiter/
 #: source_id: LMS-BR:379465/72 viz2021:13.30931,52.50658,11.08.2025,07:00 viz2021:13.30931,52.50658, (Bauarbeiten Höhe Krumme Str., bis 28.11.2025) (inaktiv)
 #: source_id: planb2026:13.31467663,52.50621667,01.10.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 06.11.2026) (inaktiv)
 #: note: mittlerweile hat die Disziplin nachgelassen und es wird teilweise auf der Radspur geparkt, gesehen Richtung Westen Höhe Uhlandstr. am 2024-11-28
@@ -9329,8 +9331,8 @@ geschützter Radstreifen	RW4; 8430,10710 8527,10621 8644,10408 8661,10377 8724,10
 #: note: im Bereich Savignyplatz Bauarbeiten, Richtung Osten möglicherweise keine Radspur
 #: note: zwischen Krumme Str. und Wilmersdorfer Str. Richtung Westen praktisch keine Radspur mehr
 #: last_checked: 2026-12-18 vvv
-#: check_frequency: 60d vvv
-# REMOVED --- #: next_check: 2026-09-01 (Tsp+entwicklungsstadt: Rückbau?) vvv
+#: check_frequency: 90d vvv
+#: next_check: 2027-03-31 (pardok) vvv
 #: note: Kantstr., Richtung Osten
 #: historical_note: früher: provisorischer Radstreifen hinter den parkenden Autos
 provisorischer Radstreifen	RW4; 3795,11098 3975,11087
@@ -9345,7 +9347,7 @@ provisorischer Radstreifen	RW4; 4911,11018 4821,11026
 provisorischer Radstreifen hinter den parkenden Autos	RW4; 4821,11026 4709,11036 4532,11046 4415,11053 4289,11060 4100,11078 3975,11087
 #: historical_note: früher provisorischer Radstreifen, Linienverkehr frei, RW4;, dann bauzeitlich nur teilweise mit provisorischer Radspur, RW0;
 Busspur in Mittellage	RW5; 3975,11087 3795,11098
-# REMOVED --- #: next_check ^^^
+#: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
 #: note: Kantstr., Richtung Osten
@@ -9659,9 +9661,9 @@ Poller	RW4; 9247,4915 9239,4980 9206,5193
 #: source_id: viz2021:13.377485,52.466729,13.11.2023,06:00 (Leitungsarbeiten bis 01.12.2023) (inaktiv)
 #: source_id: LMS-BR:406426/72 viz2021:13.37196,52.46981, vizapi2026:390/2026 (Umbau Knotenpunkt und Modernisierung der LZA an der Alboinstr./A100, bis 27.10.2026) (bis 15.01.2027) (bis 28.02.2027)
 #: source_id: LMS-BR:426671/72 viz2021:13.37412,52.46869, vizapi2026:1153/2026 (Schöneberger Str./Ringbahnstr., Fahrbahnverengung, bis 30.11.2026) (bei vizapi2026 entfernt) (bis 23.12.2026) (bis 29.01.2027)
-#: source_id: planb2026:13.37313754,52.46918969,07.04.2026, ("Sicherung gemäß Vz.-plan", an der Alboinstr./A100, bis 27.10.2026) (vorfristig inaktiv) (bis 15.01.2027)
+#: source_id: planb2026:13.37313754,52.46918969,07.04.2026, ("Sicherung gemäß Vz.-plan", an der Alboinstr./A100, bis 27.10.2026) (vorfristig inaktiv) (bis 15.01.2027) (bis 28.02.2027)
 #: source_id: planb2026:13.37804884,52.46634064,13.07.2026, ("Sicherung gemäß Vz.-plan", Schöneberger/Borussiastr., bis 27.11.2026) (inaktiv)
-#: source_id: planb2026:13.37429521,52.46852017,27.10.2026,06:00 ("Fahrstreifen-Reduzierung", Schöneberger Str./Ringbahnstr., bis 30.11.2026) (vorfristig inaktiv) (bis 23.12.2026)
+#: source_id: planb2026:13.37429521,52.46852017,27.10.2026,06:00 ("Fahrstreifen-Reduzierung", Schöneberger Str./Ringbahnstr., bis 30.11.2026) (vorfristig inaktiv) (bis 23.12.2026) (vorfristig inaktiv)
 #: osm_watch: way id="4357826" version="25"
 #: osm_watch: way id="354645907" version="21"
 #: osm_watch: way id="354645904" version="15"
