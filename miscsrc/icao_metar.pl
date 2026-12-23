@@ -49,6 +49,20 @@ GetOptions("sitecode=s" => \$wanted_site_code,
 	   "timeout=i" => \$timeout,
 	   "fallback!" => \$use_fallback,
 	   "auto-fallback!" => \$use_auto_fallback,
+	   "test-directory=s" => sub {
+	       my $directory = $_[1];
+	       if (!-d $directory) {
+		   die "The specified directory <$directory> does not exist (and it should contain sample metar files).\n";
+	       }
+	       if ($^O eq 'MSWin32') {
+		   $metar_url_cb = sub {
+		       require URI::file;
+		       URI::file->new_abs("$directory/$_[0].TXT")->as_string;
+		   };
+	       } else {
+		   $metar_url_cb = sub { "file://$directory/$_[0].TXT" };
+	       }
+	   },
 	  )
     or usage;
 
