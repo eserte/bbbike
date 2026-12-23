@@ -991,7 +991,7 @@ Poller	RW3; 7745,15160 7845,15066 7911,15008
 # 
 für Radfahrer freigegebene Busspur gilt Mo-Sa 6-19 Uhr	RW1;RW1 7911,15008 7573,14734
 #: next_check_id: FENN-2026
-#: last_checked: 2026-12-05
+#: last_checked: 2026-12-23
 #: check_frequency: 90d
 #: next_check: 2027-06-04 (planb + VIZ-Verkehrsmeldung)
 # ACTIVATE_LATER: für Radfahrer freigegebene Busspur gilt Mo-Sa 6-19 Uhr	RW1;RW1 7573,14734 7533,14702 7514,14687 7480,14660 7458,14643
@@ -1089,7 +1089,7 @@ neu asphaltiert, breit	RW2; 12050,12616 12005,12619 11976,12595
 #: note: später wieder einsetzen: RW4;
 #: note: hinter der Kreuzung: Gehwegplatten	RW1; 10933,14122 10938,14159
 #: XXX Radspur nicht befahrbar, insgesamt eine Fahrspur übrig
-#: last_checked: 2026-11-19
+#: last_checked: 2026-12-23
 #: check_frequency: 90d
 #: next_check: 2027-06-01 (Tsp + planb + VIZ-Verkehrsmeldung)
 	RW0; 10908,13978 10933,14122 10938,14159
@@ -1508,7 +1508,7 @@ Fahrradschleuse	RW3; 7612,14325 7566,14404
 #: note: Sellerstr., Richtung Südwesten
 Radweg am Anfang nur aufgemalt, die letzten 110m etwas neueres Verbundsteinpflaster	RW1; 8057,14876 7960,14794 7829,14665
 #: next_check_id: NORDHAFENBRUECKE-2026
-#: last_checked: 2026-12-05 vvv
+#: last_checked: 2026-12-23 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2028-03-03 (VIZ-Verkehrsmeldung) vvv
 #: XXX früher RW1;, nun Benutzungspflicht
@@ -1862,7 +1862,7 @@ Verbundsteinpflaster, Bord	RW2; 5255,14757 5043,14671
 #: historical_note: war als Popup-Radweg abschnittsweise mit Baken abgesichert
 #: osm_watch: way id="1133993735" version="9"
 #: osm_watch: way id="203884042" version="28"
-#: last_checked: 2026-12-02 vvv
+#: last_checked: 2026-12-23 vvv
 #: check_frequency: 30d vvv
 # REMOVED --- #: check_frequency: 120d
 #: next_check: 2027-03-31 (VIZ-Verkehrsmeldung) vvv
@@ -1883,7 +1883,7 @@ alter Asphalt, schmal	RW1; 13434,13234 13481,13128 13530,13014 13579,12904 13622
 #: osm_watch: way id="4615746" version="61"
 #: osm_watch: way id="1082929723" version="18"
 #: source_id: 2147346157 (bis 19.10.2020) (inaktiv)
-#: last_checked: 2026-12-02 vvv
+#: last_checked: 2026-12-23 vvv
 #: check_frequency: 30d vvv
 # REMOVED --- #: check_frequency: 120d
 #: next_check: 2027-03-31 (VIZ-Verkehrsmeldung) vvv
@@ -2851,7 +2851,7 @@ teils asphaltiert, teils provisorisch	RW1; 14095,9624 14031,9673
 	RW6;RW6 7439,9154 7596,9249
 # laut Dominik S. hier nur eine 30er-Zone - ich glaube, er hat recht:	RW6;RW6 6274,8447 6173,8378 6060,8334
 	RW6;RW6 6060,8334 5918,8221
-	RW6;RW6 9400,14400 9375,14419 9279,14495 9197,14562 9048,14681
+	RW6;RW6 9375,14419 9279,14495 9197,14562 9048,14681
 	RW1;RW1 3521,9059 3422,9178 3382,9223 3314,9304 3127,9522
 	RW3; 6460,8688 6477,8654
 	RW2;RW2 6025,12494 6098,12446 6173,12396
@@ -3891,7 +3891,7 @@ neu asphaltiert	RW1; 6989,15323 6833,15215
 abschnittsweise neu asphaltiert	RW1; 6833,15215 6715,15152
 #: XXX Bauarbeiten, hier wird auch asphaltiert
 #: osm_watch: note 5275733 5
-#: last_checked: 2026-12-08 (mapillary)
+#: last_checked: 2026-12-23
 alte Gehwegplatten	RW1; 6715,15152 6626,15104
 alte Gehwegplatten	RW1; 6626,15104 6561,15041 6528,15000 6504,14969 6445,14893 6334,14756
 Verbundsteinpflaster	RW1; 6334,14756 6445,14893 6504,14969 6528,15000 6561,15041 6626,15104
@@ -8078,7 +8078,7 @@ Radweg teilweise aufgemalt, teilweise fehlt die Markierung völlig	RW1; 3983,2302
 Radspur teilweise hinter den parkenden Autos	RW4; 8732,14098 8607,14253
 Poller	RW4; 8607,14253 8732,14098
 #: next_check_id: CHAUSSEE-2026
-#: last_checked: 2026-11-24
+#: last_checked: 2026-12-23
 #: check_frequency: 120d
 #: next_check: 2028-05-11 (VIZ-Verkehrsmeldung)
 provisorische Radspur (Gelbmarkierung)	RW3; 8732,14098 8831,13973

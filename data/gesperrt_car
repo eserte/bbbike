@@ -3,8 +3,6 @@
 #:
 Luisenstr.: Bauarbeiten, Sperrung für den Kfz-Verkehr, Fahrgasse für den Radverkehr	2::inwork 8732,12804 8735,12780
 Wilhelmstr.: Bauarbeiten, Einbahnstraßenregelung	1::inwork 8901,12008 8861,12125
-Chausseestr.: Tunneldeckensanierung zwischen Zinnowitzer Str. und Habersaathstr., Sperrung der Fahrbahn Richtung Friedrichstr.	1::inwork 8732,14098 8831,13973 8870,13926
-Habersaathstr.: Sperrung der Durchfahrt für Kfz-Verkehr	2::inwork 8732,14098 8571,13999
 Soorstr.: temporäre Einbahnstraßenregelung für Kfz	1 1792,11889 1917,12367
 Lindenallee: temporäre Einbahnstraßenregelung für Kfz	1 1664,12332 1690,12407
 Ahornallee: temporäre Einbahnstraßenregelung für Kfz	1 1768,12174 1788,12252 1799,12291 1822,12372
@@ -683,6 +681,7 @@ Lenbachstr.: Einbahnstraße (genau genommen nur das östlichste Stück)	1 5883,6519
 Augustenburger Platz: nur für Radfahrer und Anlieger frei	2:Anlieger 6561,15041 6545,15116 6537,15156 6562,15177
 Mittelstreifen	3nocross::ignrte 6561,15041 6528,15000 6504,14969
 Föhrer Str. -> Fehmarner Str.: Mittelstreifen	3::igndisp 6561,15041 6528,15000 6709,14782
+Fehmarner Str. -> Föhrer Str.: Mittelstreifen	3::igndisp 6709,14782 6528,15000 6504,14969
 Mittelstreifen	3nocross::ignrte 6504,14969 6445,14893 6334,14756
 Föhrer Str. -> Buchstr.: Mittelstreifen	3::igndisp 6504,14969 6445,14893 6596,14740
 Buchstr. -> Föhrer Str.: Mittelstreifen	3::igndisp 6596,14740 6445,14893 6334,14756
@@ -1138,7 +1137,6 @@ Lenther Steig	1 1022,14898 1037,14814 1042,14721
 Mittelstreifen	3nocross::ignrte 6144,7677 6082,7594 5955,7420
 Hauptstr. -> Wielandstr.: Mittelstreifen	3::igndisp 6144,7677 6082,7594 6081,7227
 Wielandstr. -> Hauptstr.: Mittelstreifen	3::igndisp 6081,7227 6082,7594 5955,7420
-Fehmarner Str.	1 6709,14782 6528,15000
 Mittelstreifen	3nocross::ignrte 1960,11426 1821,11408 1625,11380
 Kaiserdamm -> Soorstr.: Mittelstreifen	3::igndisp 1960,11426 1821,11408 1861,11284
 Kaiserdamm -> Soorstr.: Mittelstreifen	3::igndisp 1625,11380 1821,11408 1787,11509

@@ -499,7 +499,7 @@ Alte Rhinstr. -> Landsberger Allee: hoher Bordstein	DH:kerb_up 18225,14398 18183
 # REMOVED --- #: next_check: 2026-12-31 vvv
 # REMOVED --- #: valid: 20240618- vvv
 Landsberger Allee	DH:t=60 19205,14980 19196,14976 19200,14963
-#: osm_watch: node id="11992227603" version="1"
+#: osm_watch: node id="11992227603" version="2"
 Landsberger Allee	DH:t=60 19015,14901 18831,14823 18553,14678
 # REMOVED --- #: valid: ^^^
 # REMOVED --- #: next_check ^^^
@@ -569,7 +569,7 @@ Marggraffbrücke: Radfahrer Richtung Nordwesten müssen den gegenüberliegenden Rad
 #: source_id: planb2026:13.36313514,52.53573288,03.03.2026, ("Sperrung einer Fahrtrichtung", bis 03.03.2027)
 #: source_id: planb2026:13.36541116,52.53701767,23.07.2025,06:00 ("Fahrstreifen-Verschwenkung", bis 01.03.2028)
 #: osm_watch: note 5189408 3
-#: last_checked: 2026-10-21 vvv
+#: last_checked: 2026-12-23 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2028-03-03 (VIZ-Verkehrsmeldung) vvv
 Nordhafenbrücke: Radfahrer Richtung Heidestr. müssen auf den gegenüberliegenden Radweg wechseln	DH:t=30 7829,14665 7733,14570 7711,14548
@@ -590,7 +590,7 @@ Nordhafenbrücke: Radfahrer Richtung Heidestr. müssen auf den gegenüberliegenden 
 #: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreiaetw6dynkeoljo4ukwim7uxfkoffiwky5j5vulm7iqtzvsq4jiui (unscharfer verkehrsplan)
 #: historical_note: außerdem: Fußgängerampel Richtung Tegeler Str. verschoben; Radwegbenutzungspflicht im Baustellenbereich
 #: historical_note: Fennstr.: im Baustellenbereich Überqueren nicht möglich	3nocross::inwork 7480,14660 7514,14687 7533,14702 7573,14734 7911,15008
-#: last_checked: 2026-12-05
+#: last_checked: 2026-12-23
 #: check_frequency: 90d
 #: next_check: 2027-06-04 (planb + VIZ-Verkehrsmeldung)
 Fennstr.: Radfahrer Richtung Perleberger Brücke/Nordufer müssen auf den gegenüberliegenden Radweg wechseln	DH:t=30:h=q2,150 7573,14734 7533,14702 7514,14687 7480,14660 7458,14643
@@ -624,7 +624,7 @@ Fennstr.: Radfahrer Richtung Perleberger Brücke/Nordufer müssen auf den gegenübe
 # 
 #: next_check_id: PETERSBURGER-2024
 # REMOVED (ja) --- #: XXX prüfen, ob die Sperrung der Mühsamstr. aufgehoben wurde und nun die Querungsmöglichkeit Straßmannstr. gesperrt ist
-#: last_checked: 2026-12-02 vvv
+#: last_checked: 2026-12-23 vvv
 #: check_frequency: 60d vvv
 #: next_check: 2027-03-31 (VIZ-Verkehrsmeldung) vvv
 Bersarinplatz/Petersburger Str.: Umweg in Richtung Norden nötig, Anforderungsampel	DH:len=40:tl 13747,12642 13695,12643 13681,12624

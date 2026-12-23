@@ -1668,7 +1668,7 @@ Südring, Virchow-Klinikum	1 6073,14892 6106,14890
 #: also_indoor: webcam https://0204i26j48.bautvplus.de/cam1/image.jpg
 #: XXX wegen Bauarbeiten komplett gesperrt --- vermutlich wird die Straße dauerhaft zurückgebaut
 #: XXX früherer Eintrag: Südring, Virchow-Klinikum	1 6106,14890 6118,14889 6158,14851
-#: last_checked: 2026-12-09 (webcam) vvv
+#: last_checked: 2026-12-23 vvv
 #: check_frequency: 360d vvv
 #: next_check: 2028-12-31 (entwicklungsstadt) vvv
 Südring, Virchow-Klinikum	2::inwork 6106,14890 6118,14889 6158,14851 6180,14806 6210,14808 6252,14812
@@ -1679,7 +1679,7 @@ Virchow-Klinikum	2::inwork 6106,14890 6104,14937
 # 
 #: XXX nach den Bauarbeiten die alte Einbahnstraßenregelung eintragen
 #: note: es gibt eine provisorische Verbindung zur Weststr. (mittlerweile bei bbbike eingezeichnet)
-#: last_checked: 2026-08-12 vvv
+#: last_checked: 2026-12-23 vvv
 #: check_frequency: 120d vvv
 #: osm_watch: way id="273858820" version="13"
 #: osm_watch: way id="1239079510" version="2"
@@ -4170,6 +4170,35 @@ Drängelgitter	BNP:3::trailer=10 -3210,-2813
 #: temporary: vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
 #: section in Berlin vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
 # 
+#: next_check_id: CHAUSSEE-2026
+#: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mgajtghhk22z (bis Mitte 2028)
+#: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreic7uvofh3wrzpb7wyvjerbuse4cytqqbdur2lbewv4g3yj6exeobi@jpeg
+#: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreigbzjnvlhpronxht3kltljejlvulbku2mwya5iobwkufrdryx7ud4@jpeg
+#: by: https://viz.berlin.de/aktuelle-meldungen/verkehrsvorschau-viz/?date=20260304
+#: by: https://www.entwicklungsstadt.de/mehrjaehrige-sperrung-in-mitte-u6-bauarbeiten-legen-teil-der-chausseestrasse-lahm/
+#: also_indoor: traffic (G[S->N offen],T[S->N offen],H[S->N offen],W[unklare Richtung])
+#: source_id: LMS-BR:400896/72 viz2021:13.38226,52.53129,05.03.2026,07:00 (bis 11.05.2026) (bis 11.05.2028)
+#: source_id: planb2026:13.38301586,52.5305563,13.01.2026, ("Sperrung einer Fahrtrichtung", bis 11.05.2028)
+#: source_id: bvg2024:n6#HIM_FREETEXT_380397 (wird die Einbahnstraßenrichtung wieder umgedreht?)
+#: osm_watch: way id="1471571709" version="4"
+#: osm_watch: way id="4597200" version="35"
+#: osm_watch: way id="1108289467" version="12"
+#: osm_watch[closed]: note 5192591 2
+#: osm_watch[closed]: note 5192593 1
+#: osm_watch[closed]: note 5634948 6
+#: traffic_note: Offizielle Umleitung via Ida-von-Arnim-Str. - Scharnhorststr., an der Ecke sogar provisorische abknickende Vorfahrtsregelung; erhöhter Autoverkehr hier.
+#: last_checked: 2026-12-23 vvv
+#: check_frequency: 120d vvv
+#: next_check: 2028-05-11 (VIZ-Verkehrsmeldung + planb) vvv
+Chausseestr.: Tunneldeckensanierung zwischen Zinnowitzer Str. und Habersaathstr., Sperrung der Fahrbahn Richtung Wedding	1s:q4::inwork 8870,13926 8831,13973 8732,14098
+# REMOVED (zwischendurch in gesperrt_car) --- Chausseestr.: Tunneldeckensanierung zwischen Zinnowitzer Str. und Habersaathstr., Sperrung der Fahrbahn Richtung Friedrichstr.	1::inwork 8732,14098 8831,13973 8870,13926
+# REMOVED (in gesperrt_car) --- #: note: für den Radverkehr existiert eine Furt an der Baustelle vorbei --- Habersaathstr.: Sperrung der Durchfahrt für Kfz-Verkehr	2::inwork 8732,14098 8571,13999
+# REMOVED (hier nicht) --- Zinnowitzer Str.: Einbahnstraßenregelung wegen des Umleitungsverkehrs	1s:q4::inwork 9070,14058 9011,14019
+Zinnowitzer Str.: Einbahnstraßenregelung wegen des Umleitungsverkehrs	1s:q4::inwork 9011,14019 8870,13926
+#: next_check ^^^
+#: check_frequency ^^^
+#: last_checked ^^^
+# 
 #: osm_watch: note 5450363 2
 #: last_checked: 2026-12-11
 #: check_frequency: 30d
@@ -4301,6 +4330,7 @@ Rue Racine: Sperrung (Fahrbahn und Bürgersteig)	2::inwork 4334,21540 4307,21506
 #: check_frequency: 180d vvv
 #: by: http://www.dafmap.de/d/berlin.html?id=3036&mt=0&zoom=14
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2025_11_0713_0768_online.pdf (Grundstücksnummerierungen)
+#: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_57_4309_4432_online.pdf (Grundstücksnummerierungen)
 #: osm_watch: way id="37138024" version="16"
 Rita-Maiburg-Str.: Wann wird die Straße fertiggestellt? Qualität vermutlich Asphalt. Radwege?	2::inwork 20346,-773 20468,-897 20779,-1216 20809,-1269 20817,-1301 20872,-1748
 #: osm_watch: way id="193822258" version="5"
@@ -4413,14 +4443,14 @@ Knoten am ehemaligen Flughafen Tegel: Sperrung	2::inwork 2880,15884 2828,15903
 #: next_check_id: PETERSBURGER-2024
 #: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/strassenbau/petersburger-strasse/ (Querungsmöglichkeit Straßmannstr. bis Mitte November 2026 gesperrt) (voraussichtlich bis Mitte Dezember 2026)
 #: osm_watch: way id="182614432" version="30"
-#: last_checked: 2026-12-02 vvv
+#: last_checked: 2026-12-23 vvv
 #: check_frequency: 30d vvv
-#: next_check: 2026-12-18 (SenUVK-Seite) vvv
+# REMOVED --- #: next_check: 2026-12-18 (SenUVK-Seite) vvv
 #: note: eine Überquerung etwa 80m weiter nördlich ist möglich
 Petersburger Str.: Überquerung in Höhe Straßmannstr. nicht möglich	3nocross::inwork 13481,13128 13530,13014 13579,12904
 # REMOVED --- Petersburger Str.: Überquerung in Höhe Kochhannstr. nicht möglich	3nocross::inwork 13481,13128 13434,13234 13383,13349
 # REMOVED --- #: last_checked: 2026-10-11 --- Petersburger Str.: Überquerung in Höhe Mühsamstr. nicht möglich	3nocross::inwork 13685,12664 13622,12806 13579,12904
-#: next_check ^^^
+# REMOVED --- #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
 # 
@@ -4499,7 +4529,7 @@ Müncheberger Str.: Gehweg gesperrt, Fahrbahn existiert nicht mehr	2::inwork 1255
 #: osm_watch: way id="1495906089" version="1"
 #: osm_watch: way id="971631807" version="9"
 #: osm_watch: way id="971631806" version="9"
-#: last_checked: 2026-10-21
+#: last_checked: 2026-12-23
 #: check_frequency: 60d
 #: next_check: 2028-03-03 (VIZ-Verkehrsmeldung)
 Uferweg am Nordhafen: wegen Bauarbeiten an der Nordhafenbrücke gesperrt	2::inwork 7653,14570 7695,14545 7753,14528
@@ -4870,7 +4900,7 @@ Am Alten Flugplatz: Straße gesperrt	2::inwork 19697,8776 19754,8809 19778,8823 1
 #: osm_watch[closed]: note 4126450 4
 #: osm_watch: note 4719416 2
 #: XXX bei osm nun teilweise als wieder offen gekennzeichnet, aber das ist wohl ein StreetComplete-Unfall
-#: last_checked: 2026-12-09 (webcam)
+#: last_checked: 2026-12-23
 #: check_frequency: 360d
 #: next_check: 2028-12-31
 # REMOVED (Süd/Westseite ist weiterhin frei für Radfahrer/Fußgänger) --- Nordufer/Sylter Str.: Sperrung, angeblich auch für Fußgänger und Radfahrer	? 6334,14756 6213,14777 5984,14819 5848,14977
@@ -5757,7 +5787,7 @@ Jüdenstr.: zwischen Grunerstr. und Parochialstr. komplett gesperrt	2::inwork 107
 #: XXX danach könnte die Qualität der Wege besser sein
 #: by: http://www.stadtentwicklung.berlin.de/aktuell/pressebox/archiv_volltext.shtml?arch_1608/nachricht6146.html
 #: by: http://www.berlin.de/b-intern.de/wb/landesverwaltungsamt/_assets/aufgabenbereiche/amtsblatt-archiv/abl-2017/abl_2017_13_1401_1520_online.pdf (Widmung als Grünanlage)
-#: last_checked: 2026-12-05 vvv
+#: last_checked: 2026-12-23 vvv
 #: check_frequency: 60d vvv
 #: source_id: 2147341188 (inaktiv)
 #: osm_watch: way id="1039765907" version="7"

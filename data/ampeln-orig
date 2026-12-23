@@ -94,7 +94,7 @@ Hansastr./Feldtmannstr.: provisorische Ampel	X::inwork 16460,17214
 #: source_id: planb2026:13.43879907,52.51156593,14.04.2026, ("Fahrstreifen-Verschwenkung", bis 31.03.2028)
 #: source_id: planb2026:13.4389493,52.51163164,20.04.2026,06:00 ("Fahrstreifen-Verschwenkung", bis 31.03.2028)
 #: source_id: LMS-BR:419361/72 viz2021:13.43972,52.51393,13.08.2026,07:00 vizapi2026:830/2026 (bis 15.10.2026) (bis 20.10.2026) (bis 21.12.2026) (bis 19.02.2027)
-#: last_checked: 2026-12-21
+#: last_checked: 2026-12-23
 #: check_frequency: 21d
 # REMOVED --- #: next_check: 2026-12-21 (VIZ-Verkehrsmeldung + ex-planb)
 #: next_check: 2027-02-19 (VIZ-Verkehrsmeldung)
@@ -145,15 +145,6 @@ Allee der Kosmonauten/Meeraner Str.	X::inwork 18382,13492
 # REMOVED --- #: check_frequency: 60d
 # REMOVED --- #: next_check: 2026-12-12 (VIZ-Verkehrsmeldung zur möglicherweise verknüpften Baustelle)
 # REMOVED --- Allee der Kosmonauten/Krankenhauszufahrt	X::inwork::alternating 17779,13457
-# 
-# REMOVED --- #: next_check_id: FELD-2026
-# REMOVED --- #: source_id: LMS-BR:417487/72 viz2021:13.38351,52.53674,29.07.2026,07:00 vizapi2026:760/2026 (bis 16.10.2026) (bis 18.12.2026) (vorfristig inaktiv)
-# REMOVED --- #: source_id: planb2026:13.38382088,52.53641823,28.07.2026, ("Gegenverkehrsanlage (LZA)", bis 18.12.2026) (inaktiv)
-# REMOVED --- #: note: Richtung Süden wird der Radverkehr mit Benutzungspflicht über den Bürgersteig (Charlottenburger Platten) geführt (etwa 120m)
-# REMOVED --- #: last_checked: 2026-12-01 (mapillary)
-# REMOVED --- #: next_check: 2026-12-18 (planb + ex-VIZ-Verkehrsmeldung)
-# REMOVED --- #: valid: -20261218
-# REMOVED --- Gärtnerstr./Feldstr.: Gegenverkehrsregelung	X::inwork::alternating 8953,14528
 # 
 # REMOVED (möglicherweise an der Kreuzung Sterndamm, Erweiterung der bestehenden Ampelanlage) --- #: by: https://viz.berlin.de/aktuelle-meldungen/vizverkehrsvorschau/?date=20260724
 # REMOVED --- #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mrm3orm7ck26
@@ -238,7 +229,7 @@ Gneisenaustr./Schleiermacherstr.: provisorische Fußgängerampel	F::inwork 10032,9
 #: osm_watch: node id="13704066872" version="1"
 #: osm_watch: node id="13704066873" version="1"
 #: note: manchmal bekommt man zügig nach Betätigen der Anforderung grün (gesehen: 2026-04-15 Wed 10:20) (mit Wartzezeit: 2026-08-12 Wed 10:50)
-#: last_checked: 2026-10-21
+#: last_checked: 2026-12-23
 #: check_frequency: 90d
 #: next_check: 2028-03-03 (VIZ-Verkehrsmeldung)
 Sellerstr./Nordhafenbrücke: provisorische Fußgängerampel	F::inwork 7733,14570
@@ -651,7 +642,7 @@ Michael-Brückner-Str.	F::inwork 17808,5669
 # REMOVED --- #: next_check_id: RUNGE-2023 --- #: source_id: viz2021:13.417345,52.512721,24.10.2023,11:00 (bis 23.11.2023) (inaktiv) --- #: last_checked: 2023-10-31 (mapillary) --- #: next_check: 2023-11-23 --- #: valid: -20231123 --- Brückenstr./Rungestr.: Gegenverkehrsregelung	X::inwork::alternating 11291,11876
 # 
 #: next_check_id: METZER-2023
-#: last_checked: 2026-11-19
+#: last_checked: 2026-12-23
 #: check_frequency: 90d
 #: next_check: 2027-06-01 (Tsp + planb + VIZ-Verkehrsmeldung)
 # REMOVED (wird vermutlich länger dauern (2029?)) --- #: valid: -20251219
@@ -741,11 +732,11 @@ Gürtelstr./Weserstr.	F::inwork 15016,11431
 # REMOVED --- #: next_check: 2026-12-31 vvv
 # REMOVED --- #: valid: 20240618- vvv
 #: XXX_prog gilt nicht für stadtauswärts fahrende Radfahrer auf dem Bürgersteig
-#: osm_watch: node id="11992227603" version="1"
+#: osm_watch: node id="11992227603" version="2"
 #: note: manchmal kaputt oder ausgeschaltet (gesehen 2023-05-06 Sa gegen 12:10, 2023-11-25 gegen 11:30, 2024-12-08 So gegen 14:15, ein Tag in September 2025 gegen 05:00)
 #: note: Anforderungsampel
 	F::inwork 18831,14823
-#: osm_watch: node id="10573986817" version="5"
+#: osm_watch: node id="10573986817" version="6"
 #: XXX_prog gilt nicht für stadtauswärts fahrende Radfahrer auf dem Bürgersteig
 #: note: Anforderungsampel
 	F::inwork 19196,14976
@@ -4660,7 +4651,7 @@ Parkhausausfahrt auf der westlichen Seite	X 11256,12647
 #: note: Anforderungsampel
 #: XXX zurzeit ausgeschaltet, später wieder F0 -> F
 #: osm_watch: node id="9908000230" version="3"
-#: last_checked: 2026-12-05
+#: last_checked: 2026-12-23
 #: next_check: 2027-06-04 (planb + VIZ-Verkehrsmeldung)
 	F0 7533,14702
 #: note: Anforderungsampel
@@ -4754,11 +4745,21 @@ Parkhausausfahrt auf der westlichen Seite	X 11256,12647
 #: next_check_id: CHAUSSEE-2026
 #: osm_watch: node id="26748289" version="10"
 #: XXX möglicherweise im Zusammenhang mit den neuen Bauarbeiten in der Chausseestr.
-#: last_checked: 2026-10-19 (mapillary)
+#: last_checked: 2026-12-23
 #: check_frequency: 60d
 #: next_check: 2028-05-11 (VIZ-Verkehrsmeldung)
 #: valid: -20280511
 	X::inwork 8336,14586
+# 
+#: next_check_id: CHAUSSEE-2026
+# REMOVED --- #: next_check_id: FELD-2026 --- #: source_id: LMS-BR:417487/72 viz2021:13.38351,52.53674,29.07.2026,07:00 vizapi2026:760/2026 (bis 16.10.2026) (bis 18.12.2026) (vorfristig inaktiv) --- #: source_id: planb2026:13.38382088,52.53641823,28.07.2026, ("Gegenverkehrsanlage (LZA)", bis 18.12.2026) (inaktiv) --- #: note: Richtung Süden wird der Radverkehr mit Benutzungspflicht über den Bürgersteig (Charlottenburger Platten) geführt (etwa 120m) --- #: last_checked: 2026-12-01 (mapillary) --- #: next_check: 2026-12-18 (planb + ex-VIZ-Verkehrsmeldung) ---  #: valid: -20261218 ---  Gärtnerstr./Feldstr.: Gegenverkehrsregelung	X::inwork::alternating 8953,14528
+#: note: Vermutung: im Zusammenhan mit der Umleitungsstrecke für die Chausseestr.
+#: last_checked: 2026-12-23
+#: check_frequency: 60d
+#: next_check: 2028-05-11 (VIZ-Verkehrsmeldung)
+#: valid: -20280511
+Gärtnerstr./Feldstr.: provisorische Fußgängerampel anstelle des Zebrastreifens	F::inwork 8953,14528
+# 
 # 
 #: historical_note: eine provisorische Ampel gab es hier lange (4 oder 5 Jahre?), im Dezember 2025 wurde die permanente Ampel fertiggestellt
 #: note: Anforderung für Radfahrer aus der Boyenstr. sowie linksabbiegende Radfahrer in die Boyenstr.

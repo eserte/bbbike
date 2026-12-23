@@ -12,7 +12,7 @@
 # 
 #: next_check_id: STRDPARISERKOMMUNE-2026
 #: source_id[inactive]: bvg2024:240#HIM_FREETEXT_366164
-#: last_checked: 2026-12-21
+#: last_checked: 2026-12-23
 #: check_frequency: 14d
 #: next_check: 2027-02-19 (VIZ-Verkehrsmeldung)
 #: valid: -20270219
@@ -20,7 +20,7 @@
 Straße der Pariser Kommune: Radverkehrsführung auf dem Hochbord, eng und Umwege	q2::inwork; 12822,12067 12833,12154
 # 
 #: next_check_id: STRDPARISERKOMMUNE-2026
-#: last_checked: 2026-12-21
+#: last_checked: 2026-12-23
 #: check_frequency: 21d
 #: next_check: 2027-02-19 (VIZ-Verkehrsmeldung)
 #: valid: -20270219
@@ -78,7 +78,7 @@ Fredersdorfer Str.: Einfahrt verboten	q4::inwork; 13086,12186 13051,12167
 # REMOVED (Einfahrt-verboten-Schilder sind verschwunden) --- #: note: Halteverbotsschilder bis 30.06.2025 --- #: last_checked: 2025-08-05 --- #: check_frequency: 30d --- # REMOVED --- #: next_check: 2025-06-30 (Halteverbotsschilder) --- Dirschauer Str.: Hochbauarbeiten, Einbahnstraßenregelung	q3::inwork; 14031,11569 13970,11366
 # 
 #: next_check_id: PETERSBURGER-2024
-#: last_checked: 2026-12-02 vvv
+#: last_checked: 2026-12-23 vvv
 #: next_check: 2027-03-31 (VIZ-Verkehrsmeldung) vvv
 #: source_id: planb2026:13.45274687,52.51888366,19.08.2024, ("Sperrung einer Fahrtrichtung", bis 31.12.2026) (vorfristig inaktiv) (bis 31.12.2026) (vorfristig inaktiv)
 #: source_id: viz2021:13.452029,52.520542,23.08.2024,07:00 (bis 30.09.2027) (vorfristig inaktiv)
@@ -424,7 +424,7 @@ Arndtstr. (Adlershof): Bauarbeiten der Wasserbetriebe, Sperrung der Fahrbahn	q4:
 ### Wedding/Gesundbrunnen ###
 # 
 #: next_check_id: FENN-2026
-#: last_checked: 2026-12-05
+#: last_checked: 2026-12-23
 #: check_frequency: 90d
 #: next_check: 2027-06-04 (planb + VIZ-Verkehrsmeldung)
 Nordufer: Einfahrt verboten, ggfs. Bürgersteig benutzen	q4::inwork; 7458,14643 7429,14667
@@ -1091,7 +1091,7 @@ Stienitzseestr.: Hochbauarbeiten, Sperrung der Fahrbahn	q4::inwork 26228,5041 26
 #: source_id: planb2026:13.35334176,52.53143774,28.11.2022, ("Sicherung gemäß Vz.-plan", bis 30.09.2026) (bis 30.11.2026) (bis 18.12.2026) (bis 31.03.2027)
 #: source_id: LMS-BR:325489/72 viz2021:13.358912,52.537703, (bis 25.09.2026) (bis 13.11.2026) (bei vizapi2026 bis 13.11.2026) (bis 04.12.2026) (inaktiv) (bis 18.12.2026) (bis 31.03.2027)
 #: osm_watch: note 5403292 5
-#: last_checked: 2026-12-05
+#: last_checked: 2026-12-23
 #: next_check: 2027-03-31 (planb + VIZ-Verkehrsmeldung)
 #: valid: -20270331
 Friedrich-Krause-Ufer: Bauarbeiten, Engstelle, ggfs. Umwege	q2::inwork 7314,14599 7368,14573
@@ -6279,6 +6279,8 @@ Wuhlheide, An der Alten Försterei - Hämmerlingstr.: Bordstein	q3 21958,6248 2196
 # 
 #: XXX_prog: BS, ansonsten entfernen
 Steinacher Str., Wendehammer: Bordstein	q2 6206,8700 6100,8681
+# 
+Ackerstr.: Fußgänger	q3 9400,14400 9375,14419
 # 
 ######################### User Contributions #################################
 #: section: User Contributions vvv

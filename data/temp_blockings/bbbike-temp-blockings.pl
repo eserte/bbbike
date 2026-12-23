@@ -7144,7 +7144,7 @@ EOF
 EOF
      },
      { from  => $isodate2epoch->("2026-11-10 00:00:00"), # 1164612153, # 2006-11-27 08:22
-       until => $isodate2epoch->("2026-12-23 23:59:59"), # $isodate2epoch->("2026-11-30 23:59:59"), # 1164656874, # 2006-12-15 23:59 1166223599
+       until => 1798045457, # $isodate2epoch->("2026-12-23 23:59:59"), # $isodate2epoch->("2026-11-30 23:59:59"), # 1164656874, # 2006-12-15 23:59 1166223599
 #      text  => 'Oranienburger Str. (Reinickendorf) in Richtung stadteinwärts, zwischen Jansenstr. und Tessenowstr. Baustelle, Fahrtrichtung gesperrt (bis Mitte Dezember 2006)',
 #      text  => 'Jansenstr.: Bauarbeiten, Einbahnstraße, offen Richtung Westen, bis Ende November 2026',
        text  => 'Jansenstr.: Bauarbeiten, Einbahnstraße, offen Richtung Westen, bis 23.12.2026',
@@ -7153,7 +7153,7 @@ EOF
 # REMOVED --- #: source_id: IM_004175 (inaktiv (2006)) --- 1::inwork 5533,19811 5523,19746 5495,19571 5486,19515 5476,19450
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mzwpb2xn5o2e
 #: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreigxxcsho2eo3z2qht7ipmkz3ivdbqm7tdal4nnlrwidsrsft5nsye
-#: source_id: LMS-BR:427972/72 viz2021:13.33491,52.58465,10.11.2026,07:00 vizapi2026:1202/2026 (bis 30.11.2026) (bei vizapi2026 bis 23.12.2026) (bis 23.12.2026)
+#: source_id: LMS-BR:427972/72 viz2021:13.33491,52.58465,10.11.2026,07:00 vizapi2026:1202/2026 (bis 30.11.2026) (bei vizapi2026 bis 23.12.2026) (bis 23.12.2026) (inaktiv)
 #: source_id: planb2026:13.33482528,52.58450845,23.10.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 23.12.2026)
 	q4::inwork; 5422,19829 5439,19826 5533,19811
 EOF
@@ -18140,6 +18140,7 @@ EOF
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_01_0001_0064_online.pdf (Termine 2026)
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_02_0065_0148_online.pdf (unveränderte Termine 2026)
 #: by: https://www.bundestag.de/parlament/plenum/sitzungskalender/bt2027-1158140
+#: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_57_4309_4432_online.pdf (Termine 2027)
 # REMOVED (ja) --- #: add_fragezeichen: Ist der Friedrich-Ebert-Platz tatsächlich (manchmal) offen?
 #: next_check: 2027-12-17 (Termine 2028?)
 	2::temp 8554,12593 8540,12420
@@ -33488,7 +33489,7 @@ EOF
        until => undef, #  $isodate2epoch->("2026-12-15 23:59:59"), # 1623963765, # vorzeitig aufgehoben --- $isodate2epoch->("2021-06-18 23:59:59"), # 1615579406, # $isodate2epoch->("2021-03-13 23:59:59"),
 #      text  => 'Rigaer Str./Liebigstr.: Sperrungen wegen eines Polizeieinsatzes, eventuell ist auch der Radverkehr betroffen, vom 16.06.2021 15:00 Uhr bis 18.06.2021',
 #      text  => 'Rigaer Str./Liebigstr.: mögliche Sperrungen wegen eines Polizeieinsatzes, vom 14.12.2026 12:00 Uhr bis 15.12.2026',
-       text  => 'Rigaer Str.: mögliche Sperrung',
+       text  => 'Rigaer Str.: mögliche Sperrung wegen eines Polizeieinsatzes, voraussichtlich bis Anfang Januar 2027',
        type  => 'gesperrt',
        data  => <<EOF,
 #: by: http://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2021_24_2053_2104_online.pdf
@@ -33504,8 +33505,9 @@ EOF
 #: source_id[inactive]: bvg2024:21#HIM_FREETEXT_379202 (Unterbrechung wegen eines Polizei-Einsatzes)
 #: source_id: planb2026:13.45903168,52.51744575,14.12.2026,10:00 ("Sicherung gemäß Vz.-plan", bis 05.01.2027)
 #: add_fragezeichen: Bestehen die polizeilichen Absperrungen weiterhin?
-#: next_check: 2026-12-21
-# ACTIVATE_LATER: #: next_check: 2027-01-05
+#: last_checked: 2026-12-23
+#: check_frequency: 10d
+#: next_check: 2027-01-05
 Rigaer Str.	2::temp 14133,12482 14091,12494 13991,12522
 # REMOVED (hier wohl nicht mehr) ---	3::temp 13761,12578 13991,12522 13905,12374
 # REMOVED (hier wohl nicht mehr) ---	3::temp 13905,12374 13991,12522 13761,12578
@@ -39634,15 +39636,19 @@ EOF
        text  => 'Augsburger Str.: Hochbauarbeiten an der Joachimsthaler Str., Einbahnstraße, offen Richtung Osten, Ende der Bauarbeiten unbekannt',
        type  => 'handicap',
        data  => <<EOF,
+#: by: https://www.entwicklungsstadt.de/kudamm-eck-finanzierung-gesichert-baustart-fuer-fruehjahr-2026-geplant/
+#: by[nocache]: https://www.medicke.de/news/modernisierung-der-fassade-ku-damm-eck-in-berlin/
+#: by: https://www.deutsches-architekturforum.de/thread/9593-city-west-kudamm-%C3%B6stl-fasanen-u-tauentzienstr-kl-projekte/?postID=809340#post809340
 #: source_id: LMS-BR:411529/72 viz2021:13.331742,52.502949,11.06.2026,06:00 (bis 31.12.2026) (bis 01.06.2027)
 #: source_id: planb2026:13.33263422,52.50263083,02.06.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 01.06.2027)
 #: source_id: planb2026:13.33260922,52.50263534,15.09.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 31.03.2027) (vorfristig inaktiv)
 #: source_id: LMS-BR:422360/72 viz2021:13.331585,52.503004,15.09.2026,06:00 (bis 31.03.2027)
+#: source_id: LMS-BR:432045/72 viz2021:13.3313,52.50303,23.12.2026,06:00 (Einbahnstraßenregelung, bis 31.03.2027)
 #: osm_watch: note 4984535 1
 #: osm_watch: way id="1144627217" version="6"
 #: also_indoor: traffic (re-W,re-G[in basemap],ex-T,H)
 #: add_fragezeichen: Wann wird die Einbahnstraßenregelung aufgehoben?
-#: last_checked: 2026-12-18
+#: last_checked: 2026-12-22 (daf)
 #: check_frequency: 30d (traffic)
 # REMOVED --- #: check_frequency: 90d
 #: next_check: 2027-06-01 (VIZ-Verkehrsmeldung + planb)
@@ -40418,7 +40424,7 @@ EOF
        type  => 'gesperrt',
        recurring => 1,
        data  => <<EOF,
-#: note: Sa-Öffnung gesehen: 2025-07-26 13:54
+#: note: Sa-Öffnung gesehen: 2025-07-26 Sat 13:54, 2026-12-23 Sat 12:07
 #: note: abends länger geöffnet, gesehen: 2026-03-27 Fri 22:13, 2026-05-29 Fri 22:24
 #: tempex: summer T17:00-T05:00, winter T20:00-T05:00, sa, su, holiday vvv
 	2::temp 6470,14990 6504,14969
@@ -43014,7 +43020,7 @@ EOF
 #: by: https://www.tagesspiegel.de/berlin/bezirke/pankow/dauerbaustelle-in-berlin-prenzlauer-berg-neuer-endtermin-steht--wird-er-diesmal-wirklich-eingehalten-15569872.html (voraussichtlich bis Juni 2027)
 #: by: https://www.entwicklungsstadt.de/50-000-bohrloecher-in-einer-tunneldecke-berlins-u-bahn-als-sanierungsfall/
 #: note: Ein Radfahren-verboten-Schild steht an der Schönhauser Allee Richtung Norden, aber bezieht sich das auf die abgesperrte Radspur oder auch die Fahrbahn? Manchmal ist das Schild auch umgedreht (siehe Mapillary 2024-06-01), meistens nicht (gesehen: 2024-05-17, 2024-09-18, 2024-09-29, 2024-11-03, 2024-12-11, 2025-01-15, 2026-03-02). Radfahrer benutzen hier die Fahrbahn.
-#: last_checked: 2026-12-12 (osm) vvv
+#: last_checked: 2026-12-23 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2027-06-01 (Tsp + planb + VIZ-Verkehrsmeldung) vvv
 Schönhauser Allee: Radspur gesperrt	q4::inwork; 10908,13978 10933,14122
@@ -46342,6 +46348,7 @@ EOF
        recurring => 1,
        data  => <<EOF,
 #: note: Sa-Öffnung gesehen (Tor zu, aber nicht verschlossen): 2025-07-26 Sat 13:57
+#: note: Sa verschlossen: 2026-12-23 Sat 12:02
 #: note: an einem Mi tagsüber *verschlossen*, gesehen am 2025-12-03 Wed 12:06
 	2::temp 5857,14985 5867,14993
 EOF
@@ -51772,18 +51779,19 @@ EOF
 #: by: https://www.architektur-urbanistik.berlin/index.php?threads/neubau-b%C3%BCro-und-verwaltungsgeb%C3%A4ude-sellerstra%C3%9Fe-17.1188/ (Hochbauarbeiten nebenan)
 #: by: https://www.deutsches-architekturforum.de/thread/9772-wedding-gesundbrunnen-kleinere-projekte/?postID=746695#post746695
 #: XXX offizielle Radroutenausschilderung (welche? Mauerweg? Abzweig des Pankewegs?)
-#: osm_watch: note 4801950 19
-#: osm_watch: way id="53168806" version="8"
+#: osm_watch: note 4801950 21
+#: osm_watch: way id="53168806" version="9"
 #: osm_watch: way id="1463464930" version="3"
 # REMOVED --- #: osm_watch: way id="1093001262" version="4"
 #: note: allerdings können die Bauzäune weggeschoben sein, gesehen: 2026-05-16 Sat 15:38, 2026-09-15 Tue 17:52 (Zettel am westlichen Ende: Befahren verboten - Einsturzgefahr)
 #: add_fragezeichen: Sind alle Bauarbeiten beendet?
-#: last_checked: 2026-11-24 vvv
+#: last_checked: 2026-12-23 vvv
 #: check_frequency: 30d vvv
 Pankebrücke	2::inwork 7875,14526 7866,14541 7862,14546 7845,14554
 (Sellerpark - Erika-Heß-Eisstadion)	2::inwork 7866,14541 7897,14565 7899,14577
 Mauerweg	2::inwork 7875,14526 7884,14517 7940,14447
 Mauerweg	2::inwork 7927,14438 7940,14447 7996,14487
+	2::inwork 7875,14526 7872,14510 7884,14517
 #: check_frequency ^^^
 #: last_checked ^^^
 EOF
@@ -52679,7 +52687,7 @@ EOF
 #: osm_watch: way id="1409889274" version="22"
 #: osm_watch: way id="1430307301" version="7"
 #: add_fragezeichen: Besteht die Sperrung noch immer? vvv
-#: last_checked: 2026-12-17 (osm) vvv
+#: last_checked: 2026-12-23 vvv
 #: check_frequency: 120d vvv
 #: next_check: 2028-04-30 (deal magazin) vvv
 # REMOVED (mittlerweile wieder offen, wegen der Bauarbeiten an der Nordhafenbrücke) ---	2::inwork 7662,14579 7696,14577 7733,14570
@@ -54897,12 +54905,13 @@ EOF
 #: osm_watch: way id="1431729132" version="5"
 #: osm_watch: way id="109434523" version="10"
 #: osm_watch: way id="109434525" version="10"
-#: osm_watch: note 4765768 9
+#: osm_watch: note 4765768 10
 #: priority: #A
 #: add_fragezeichen: Besteht die Sperrung des Uferwegs weiterhin?
 #: note: Bauzäune können weggeschoben sein, so dass eine Durchfahrt möglich ist (gesehen: 2026-08-12 Wed 11:06, 2026-10-10 Sat 12:50)
-#: last_checked: 2026-10-10
-#: check_frequency: 60d
+#: note: Bauzäune lässt nur eine Passage für schmale Fußgänger zu, gesehen: 2026-12-23 Sat 11:53
+#: last_checked: 2026-12-23
+#: check_frequency: 90d
 	2::inwork 4284,15739 4459,15723 4664,15491 4754,15388 4777,15398
 EOF
      },
@@ -56200,7 +56209,7 @@ EOF
 #: osm_watch: note 5414689 3
 #: also_indoor: traffic (ex-G,T,ex-H,ex-W)
 #: XXX Laut osm note von SGA Nk bis vorauss. Ende 2026
-#: last_checked: 2026-11-24 (traffic)
+#: last_checked: 2026-12-23 (traffic)
 #: check_frequency: 30d (traffic)
 #: next_check: 2027-03-31 (VIZ-Verkehrsmeldung)
 # REMOVED --- #: next_check: 2026-12-31 (SGA Nk)
@@ -56475,7 +56484,7 @@ EOF
 #: source_id: LMS-BR:420754/72 viz2021:13.37628,52.54915,31.08.2026,07:00 (bis 31.10.2026) (bis 31.12.2026) (bis 31.03.2027)
 #: source_id: planb2026:13.37630466,52.54908701,31.08.2026, ("Vollsperrung beider Fahrbahnen", bis 31.10.2026) (bis 31.12.2026)
 #: also_indoor: traffic (G[later],T,H,W)
-#: last_checked: 2026-12-10 (traffic)
+#: last_checked: 2026-12-23 (traffic)
 #: check_frequency: 14d (traffic)
 #: next_check: 2027-03-31 (VIZ-Verkehrsmeldung)
 	q4::inwork 8338,15987 8430,15901
@@ -57140,6 +57149,7 @@ EOF
        type  => 'handicap',
        data  => <<'EOF',
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mx43iza3y62o (Auf der Bayreuther Straße beginnen am Morgen Leitungsarbeiten. Die Straße ist bis Mitte Dezember in beiden Richtungen zwischen Wittenbergplatz und Kurfürstenstraße für den Kfz- und Radverkehr gesperrt)
+#: by: https://www.entwicklungsstadt.de/abriss-neben-dem-ibis-hotel-was-am-wittenbergplatz-entstehen-soll/
 #: also_indoor: traffic (G,T,H,W)
 #: source_id: planb2026:13.34457377,52.50146588,05.10.2026, ("Sicherung gemäß Vz.-plan", bis 11.12.2026) (vorfristig inaktiv)
 #: source_id: LMS-BR:424350/72 viz2021:13.34385,52.50181,05.10.2026,07:00 vizapi2026:1027/2026 (bis 11.12.2026) (bis 25.02.2027)
@@ -57397,21 +57407,20 @@ Genter Str.: Umgestaltung	q4::inwork 7064,15515 7012,15571
 EOF
      },
      { from  => 1791151200, # 2026-10-05 00:00
-       until => $isodate2epoch->("2027-01-29 23:59:59"), # $isodate2epoch->("2026-12-18 23:59:59"),
+       until => 1798029940, # $isodate2epoch->("2027-01-29 23:59:59"), # $isodate2epoch->("2026-12-18 23:59:59"),
 #      text  => 'Feldstr./Ackerstr.: Bauarbeiten, Abschnitte der Fahrbahn gesperrt, voraussichtlich bis Mitte Dezember 2026',
        text  => 'Feldstr./Ackerstr.: Bauarbeiten, Abschnitte der Fahrbahn gesperrt, voraussichtlich bis Ende Januar 2027',
        type  => 'handicap',
        data  => <<'EOF',
 #: next_check_id: FELD-2026
-#: add_fragezeichen: Sind die Bauarbeiten hier beendet?
-#: next_check: 2026-12-18 vvv
+# REMOVED (ja) --- #: add_fragezeichen: Sind die Bauarbeiten hier beendet? --- #: next_check: 2026-12-18 vvv
 #: source_id: planb2026:13.38356642,52.53669311,14.04.2026,06:00 ("Fahrbahneinengung", bis 18.12.2026) (inaktiv)
 Feldstr.	q3::inwork 8953,14528 9003,14608 9048,14681
 #: source_id: planb2026:13.38505726,52.53801223,05.10.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 18.12.2026) (bis 29.01.2027)
 #: source_id: LMS-BR:424334/72 viz2021:13.38497,52.5381,05.10.2026,06:00 (bis 18.12.2026) (inaktiv)
 #: source_id: bvg2024:247#HIM_FREETEXT_365764 (Haltestelle verlegt, bis 29.01.2027)
 Ackerstr.	q3::inwork 9048,14681 8945,14764
-#: next_check ^^^
+# REMOVED --- #: next_check ^^^
 EOF
      },
      { from  => 1791151200, # 2026-10-05 00:00
@@ -58177,7 +58186,7 @@ EOF
 #: by: https://fahrinfo.vbb.de/him-uploads/1794573933925_1.jpg
 #: note: der östliche Bürgersteig grenzt an eine Grünfläche und ist nicht besonders frequentiert
 #: traffic_note: Mittlerweile Ausweichverkehr über Kadiner Str. und Hildegard-Jadamowitz-Str.
-#: last_checked: 2026-12-21
+#: last_checked: 2026-12-23
 #: check_frequency: 14d
 #: next_check: 2026-12-30 (VIZ-Verkehrsmeldung + planb)
 	q4::inwork 13086,12186 13019,12316
@@ -58274,9 +58283,9 @@ EOF
        text  => 'Björnsonstr. und Buggestr.: Bauarbeiten, evtl. ist auch der Radverkehr von Sperrungen betroffen, geplant bis 31.03.2027',
        type  => 'handicap',
        data  => <<'EOF',
-#: also_indoor: traffic (G,T[nur Bugge],no-H,W[later])
+#: also_indoor: traffic (G,ex-T[nur Bugge],no-H,W[later])
 #: source_id: planb2026:13.31034317,52.46444887,01.06.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 30.03.2027) (bis 31.03.2027) (vorfristig inaktiv) (bis 31.03.2027)
-#: last_checked: 2026-11-24 (traffic) vvv
+#: last_checked: 2026-12-23 (traffic) vvv
 #: check_frequency: 30d (traffic) vvv
 #: next_check: 2027-03-31 (ex-planb) vvv
 Buggestr.	q4::inwork 4178,6507 4117,6435 4045,6402
@@ -58575,12 +58584,12 @@ EOF
 #: by: https://www.tagesspiegel.de/berlin/bezirke/spandau/grosser-wasserschaden-im-berliner-nordwesten-alles-steht-still-zwischen-spandau-und-reinickendorf--bis-weihnachten-16423093.html
 #: by[nocache]: https://www.berlin.de/ba-reinickendorf/aktuelles/pressemitteilungen/2026/pressemitteilung.1754294.php
 #: by: https://viz.berlin.de/aktuelle-meldungen/bernauer-strasse-in-tegel/ (geplante Freigabe am 23.12.2026 ca. 11h)
-#: source_id: LMS-BR:431529/72 viz2021:13.25458,52.56196, (bei vizapi2026b bis 23.12.2026) (bis 22.12.2026)
+#: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n5d45wet7o23
+#: source_id: LMS-BR:431529/72 viz2021:13.25458,52.56196, (bei vizapi2026b bis 23.12.2026) (bis 22.12.2026) (inaktiv)
 #: source_id: bvg2024:133#HIM_FREETEXT_379980
 #: source_id: bvg2024:x33#HIM_FREETEXT_380147
-#: also_indoor: traffic (G,T,H,W)
-#: last_checked: 2026-12-17 (BA-Pressemitteilung)
-#: next_check: 2026-12-23 (vizapi2026b)
+#: also_indoor: traffic (G,ex-T,ex-H,W)
+# REMOVED --- #: last_checked: 2026-12-17 (BA-Pressemitteilung) --- #: next_check: 2026-12-23 (vizapi2026b)
 	2::inwork 240,17524 506,18327 560,18494 847,18738 929,18741 1218,18751
 EOF
      },
@@ -58594,6 +58603,15 @@ EOF
 #: check_frequency: 120d
 #: next_check: 2027-12-31 (planb)
 	q4::inwork 4396,9237 4414,9255 4428,9283 4427,9305
+EOF
+     },
+     { from  => undef,
+       until => undef,
+       text  => 'zum Freibad Plötzensee: Saisonbetrieb, Eintritt',
+       permanent => 1,
+       type  => 'gesperrt',
+       data  => <<'EOF',
+zum Freibad Plötzensee	2::temp 5321,14978 5323,15030 5310,15089 5252,15182
 EOF
      },
     );

@@ -2859,6 +2859,7 @@ Gottfried-Funeck-Weg: vier Bodenschwellen, einige Fuﬂg‰nger	q1 22416,14148 22172
 (Betriebsweg Beermannstr. - Am Treptower Park): Kurven, einige Fuﬂg‰nger	q2 14128,9360 14131,9371 14114,9384
 Wuhlheide, An der Alten Fˆrsterei - H‰mmerlingstr.: Bordstein	q3 21958,6248 21962,6258
 Steinacher Str., Wendehammer: Bordstein	q2 6206,8700 6100,8681
+Ackerstr.: Fuﬂg‰nger	q3 9400,14400 9375,14419
 (Bleicheroder Str. - Pasewalker Str.): Fuﬂg‰nger	q2 11845,19121 11884,19169 11895,19183 11908,19255 11912,19279
 (Bleicheroder Str. - Pasewalker Str.): Dr‰ngelgitter an der Straﬂenbahnquerung	q4 11912,19279 11929,19281
 Ebersstr.: Gehweg entlang des Schulhofs, Radfahren verboten, ggfs. schieben	q4 7242,8586 7270,8616 7288,8635
@@ -3820,6 +3821,8 @@ Hˆnower Str. (Karlshorst) (Ausweichen auf Sandbankette mˆglich): gegen die Einba
 Neue Bahnhofstr.: gegen die Einbahnstraﬂenrichtung, ggfs. schieben	q3::igndisp; 14908,11231 14918,11249
 Dolgenseestr.: gegen die Einbahnstraﬂenrichtung, ggfs. schieben	q4::igndisp; 17774,9934 17761,9971 17559,10024
 Kˆpenicker Str.: gegen die Einbahnstraﬂenrichtung, ggfs. schieben	q4::igndisp::igndisp; 21137,11346 21137,11294
+Chausseestr.: Tunneldeckensanierung zwischen Zinnowitzer Str. und Habersaathstr., Sperrung der Fahrbahn Richtung Wedding: gegen die Einbahnstraﬂenrichtung, ggfs. schieben	q4::inwork::igndisp; 8870,13926 8831,13973 8732,14098
+Zinnowitzer Str.: Einbahnstraﬂenregelung wegen des Umleitungsverkehrs: gegen die Einbahnstraﬂenrichtung, ggfs. schieben	q4::inwork::igndisp; 9011,14019 8870,13926
 Am Wriezener Bahnhof: Einbahnstraﬂenregelung: gegen die Einbahnstraﬂenrichtung, ggfs. schieben	q3::inwork::igndisp; 12758,11915 12788,11898 12944,11760
 Wriezener Karree: gegen die Einbahnstraﬂenrichtung, ggfs. schieben	q3::inwork::igndisp; 12959,11631 12728,11850
 Streustr.: Bauarbeiten, Einbahnstraﬂenregelung: gegen die Einbahnstraﬂenrichtung, ggfs. schieben	q3::inwork::igndisp; 12890,16121 12675,16214
