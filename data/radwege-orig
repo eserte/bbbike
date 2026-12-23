@@ -1508,10 +1508,9 @@ Fahrradschleuse	RW3; 7612,14325 7566,14404
 #: note: Sellerstr., Richtung Südwesten
 Radweg am Anfang nur aufgemalt, die letzten 110m etwas neueres Verbundsteinpflaster	RW1; 8057,14876 7960,14794 7829,14665
 #: next_check_id: NORDHAFENBRUECKE-2026
-#: source_id: LMS-BR:400640/72 viz2021:13.36314,52.53583,03.03.2026,05:00 (bis 03.03.2027)
 #: last_checked: 2026-12-05 vvv
 #: check_frequency: 90d vvv
-#: next_check: 2028-03-03 vvv
+#: next_check: 2028-03-03 (VIZ-Verkehrsmeldung) vvv
 #: XXX früher RW1;, nun Benutzungspflicht
 Radweg am Anfang nur aufgemalt, die letzten 110m etwas neueres Verbundsteinpflaster	RW2; 7829,14665 7733,14570
 #: XXX früher RW3;, nun muss man auf die andere Straßenseite wechseln
@@ -9438,7 +9437,7 @@ Poller	RW4; 9383,13986 9469,14004 9659,14043 9676,14046 9804,14071 9821,14073 99
 #: note ^^^
 # 
 asphaltierter gemeinsamer Geh- und Radweg, sehr breit	RW2;RW8 20205,-548 20272,-501 20585,-272 20671,-205 20777,-88 20895,39 21025,176 21115,271
-asphaltierter gemeinsamer Geh- und Radweg, sehr breit	RW2;RW8 21115,271 21286,449 21613,923 21656,989 21829,1351
+asphaltierter gemeinsamer Geh- und Radweg, sehr breit	RW2;RW8 21115,271 21286,449 21613,923 21656,989 21768,1223 21829,1351
 # 
 #: note: Treskowallee, Richtung Süden
 Verbundsteinpflaster	RW1; 18694,10018 18703,9997 18740,9907 18769,9839 18807,9746 18823,9708 18860,9605 18866,9584 18871,9565
@@ -9667,7 +9666,7 @@ Poller	RW4; 9247,4915 9239,4980 9206,5193
 #: osm_watch: way id="4357826" version="25"
 #: osm_watch: way id="354645907" version="21"
 #: osm_watch: way id="354645904" version="15"
-#: last_checked: 2026-10-14 vvv
+#: last_checked: 2026-11-13 (mapillary) vvv
 #: check_frequency: 90d vvv
 #: next_check: 2027-06-30 (infravelo) vvv
 	RW3; 8739,6701 8653,6781

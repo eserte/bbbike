@@ -246,7 +246,7 @@ Dorfplatz	1 21074,-475 20986,-529 20920,-556 20783,-528
 Dorfplatz	1 20783,-528 20866,-520 20956,-491 21074,-475
 # 
 # REMOVED (mittlerweile mit Radweg) --- B96a (Kfz-Straße)	2 20272,-501 20585,-272 20671,-205 20777,-88 20895,39 21025,176 21115,271
-# REMOVED (mittlerweile mit Radweg) --- B96a (Kfz-Straße)	2 21115,271 21286,449 21613,923 21656,989 21829,1351
+# REMOVED (mittlerweile mit Radweg) --- B96a (Kfz-Straße)	2 21115,271 21286,449 21613,923 21656,989 21768,1223 21829,1351
 B96a (Kfz-Straße)	2 21829,1351 21862,1532
 B96a (Kfz-Straße)	2 21862,1532 21819,1595 21506,1768
 # 
@@ -4501,7 +4501,7 @@ Müncheberger Str.: Gehweg gesperrt, Fahrbahn existiert nicht mehr	2::inwork 1255
 #: osm_watch: way id="971631806" version="9"
 #: last_checked: 2026-10-21
 #: check_frequency: 60d
-#: next_check: 2028-03-03
+#: next_check: 2028-03-03 (VIZ-Verkehrsmeldung)
 Uferweg am Nordhafen: wegen Bauarbeiten an der Nordhafenbrücke gesperrt	2::inwork 7653,14570 7695,14545 7753,14528
 # 
 #: next_check_id: PLDVEREINTENNATIONEN-2026
@@ -4814,12 +4814,13 @@ Erpetal - S-Bhf. Hirschgarten: Baustraße, gesperrt für öffentlichen Verkehr	2::i
 #: osm_watch: way id="25796737" version="25"
 #: osm_watch: way id="1272701939" version="5"
 #: source_id: planb2026:13.52192808,52.49221042,28.07.2026,07:00 ("Fahrbahneinengung", Römerweg, bis 31.12.2026) (vorfristig inaktiv)
+#: source_id: planb2026:13.52310469,52.49208919,23.12.2026,06:00 ("Sicherung gemäß Vz.-plan", Römerweg vor der Schule, bis 30.07.2027)
 #: XXX Neubau: Integrierte Sekundarschule (ISS) in Karlshorst
 #: XXX laut osm opening_date der landuse=construction-Fläche 2026-08-24 (könnte passen, erster Schultag nach den Sommerferien 2026)
 #: last_checked: 2026-12-12
 #: check_frequency: 30d
 # REMOVED --- #: next_check: 2026-08-24 (SenSBW-Pressemitteilung: Schulbeginn)
-#: next_check: 2026-12-31 (planb (benachbarte Baustelle))
+#: next_check: 2027-07-30 (planb (benachbarte Baustelle))
 (Römerweg - Weg entlang der Bahnstrecke): Hochbauarbeiten, Weg gesperrt	2::inwork 18452,9755 18421,9764 18436,9842 18445,9887
 # 
 #: next_check_id: MAERKISCHESMUSEUM-2026

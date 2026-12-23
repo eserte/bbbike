@@ -567,10 +567,11 @@ Marggraffbrücke: Radfahrer Richtung Nordwesten müssen den gegenüberliegenden Rad
 #: by: https://www.tagesspiegel.de/berlin/ein-jahr-lang-einschrankungen-an-der-nordhafenbrucke-in-berlin-mitte-wird-ab-dienstag-gebaut-15310076.html
 #: source_id: LMS-BR:400640/72 viz2021:13.36314,52.53583,03.03.2026,05:00 (bis 03.03.2027)
 #: source_id: planb2026:13.36313514,52.53573288,03.03.2026, ("Sperrung einer Fahrtrichtung", bis 03.03.2027)
+#: source_id: planb2026:13.36541116,52.53701767,23.07.2025,06:00 ("Fahrstreifen-Verschwenkung", bis 01.03.2028)
 #: osm_watch: note 5189408 3
 #: last_checked: 2026-10-21 vvv
 #: check_frequency: 90d vvv
-#: next_check: 2028-03-03 vvv
+#: next_check: 2028-03-03 (VIZ-Verkehrsmeldung) vvv
 Nordhafenbrücke: Radfahrer Richtung Heidestr. müssen auf den gegenüberliegenden Radweg wechseln	DH:t=30 7829,14665 7733,14570 7711,14548
 # REMOVED (-> ampeln-orig) --- Überquerung der Sellerstr. mit Ampel	DH:tl 7696,14577 7733,14570 7753,14528
 # REMOVED --- Überquerung der Sellerstr. mit Ampel	DH:tl 7696,14577 7733,14570 7829,14665
@@ -777,10 +778,10 @@ Krahmerstr. - Stockweg: Verbindung gesperrt, Umweg über 100m südlich gelegene Üb
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3m5uy6otmjs2v
 #: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreid7c6nz4ocq4ym77hrvbmr5wph3fuip2nlgs7n3uxoinmvbamwpbq@jpeg
 #: source_id: LMS-BR:390463/72 viz2021:13.31636,52.44039,18.11.2025,07:00 vizapi2026:515/2025 (bis 28.09.2026) (bis 30.10.2026) (bis 15.12.2026) (bis 31.12.2026) (bis 01.02.2027)
-#: source_id: planb2026:13.31622592,52.44039446,04.11.2025, ("Sicherung gemäß Vz.-plan", bis 28.09.2026) (bis 30.10.2026) (bis 31.12.2026)
+#: source_id: planb2026:13.31622592,52.44039446,04.11.2025, ("Sicherung gemäß Vz.-plan", bis 28.09.2026) (bis 30.10.2026) (bis 31.12.2026) (bis 31.03.2027)
 #: last_checked: 2025-12-06 (mapillary)
-#: next_check: 2027-02-01 (VIZ-Verkehrsmeldung)
-#: valid: 20251117-20270201
+#: next_check: 2027-03-31 (planb)
+#: valid: 20251117-20270331
 Dürerstr. - Hindenburgdamm: voraussichtlich keine Abbiegemöglichkeit, linken Bürgersteig benutzen	DH:h=q4,160 4476,3820 4570,3884 4551,4042
 # 
 # REMOVED --- #: next_check_id: FRANKFURTERALLEE-2025

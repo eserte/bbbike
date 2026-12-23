@@ -203,43 +203,7 @@ Auflösebereich bis zum Alexanderplatz	2::temp 11589,12768 11289,12908 11226,1294
        undef,
        undef,
        undef,
-       {
-         'data' => '#: by: https://www.berlin.de/weihnachtsmarkt/3249571-3496862-spandauer-weihnachtsmarkt-in-der-altstad.html (2020)
-#: by: https://www.weihnachteninberlin.de/weihnachtsmaerkte/971839-955635-spandauer-weihnachtsmarkt-in-der-altstad.html
-#: by: https://www.berlin.de/weihnachtsmarkt/3249571-3496862-spandauer-weihnachtsmarkt-in-der-altstad.html?date=20211026
-#: by: https://www.berlin.de/weihnachtsmarkt/3249571-3496862-spandauer-weihnachtsmarkt-in-der-altstad.html?date=20221108
-#: by: https://www.berlin.de/ba-spandau/aktuelles/pressemitteilungen/2024/pressemitteilung.1483109.php
-#: by: https://www.tagesspiegel.de/berlin/bezirke/berlins-grosste-fussgangerzone-kunftiger-betreiber-fur-den-spandauer-weihnachtsmarkt-gefunden-13354381.html
-#: osm_watch: node id="9278469937" version="9"
-	2::xmas -3275,14407 -3231,14383 -3204,14368 -3155,14340
-	2::xmas -3275,14407 -3338,14333
-	2::xmas -3150,14631 -3185,14556 -3205,14512 -3228,14468 -3275,14407
-	2::xmas -3275,14407 -3350,14446 -3393,14470 -3410,14479 -3440,14498 -3481,14523
-	2::xmas -3227,14260 -3155,14340
-	2::xmas -3227,14260 -3293,14304 -3338,14333
-	2::xmas -3552,14082 -3457,14189 -3409,14241 -3338,14333
-	2::xmas -3039,14522 -3054,14498 -3089,14440 -3110,14408 -3142,14358 -3155,14340
-	2::xmas -3110,14408 -3174,14438 -3228,14468
-	2::xmas -3231,14383 -3293,14304
-',
-         'from' => 1795302000,
-         'id' => 36,
-         'periodic' => 1,
-         'recurrences' => [
-                            [
-                              'yearly',
-                              'days',
-                              20,
-                              'months',
-                              11,
-                              'start',
-                              '2022-01-01T00:00:00'
-                            ]
-                          ],
-         'text' => 'Spandauer Weihnachtsmarkt, vom 23.11.2026 bis 22.12.2026',
-         'type' => 'gesperrt',
-         'until' => 1797980399
-       },
+       undef,
        undef,
        undef,
        undef,
@@ -6155,7 +6119,7 @@ Brückenabriss, Komplettsperrung	2::inwork 2924,15914 2892,15983 2809,16143
        {
          'data' => '#: source_id: LMS-BR:411529/72 viz2021:13.331742,52.502949,11.06.2026,06:00 (bis 31.12.2026) (bis 01.06.2027)
 #: source_id: planb2026:13.33263422,52.50263083,02.06.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 01.06.2027)
-#: source_id: planb2026:13.33260922,52.50263534,15.09.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 31.03.2027)
+#: source_id: planb2026:13.33260922,52.50263534,15.09.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 31.03.2027) (vorfristig inaktiv)
 #: source_id: LMS-BR:422360/72 viz2021:13.331585,52.503004,15.09.2026,06:00 (bis 31.03.2027)
 #: osm_watch: note 4984535 1
 #: osm_watch: way id="1144627217" version="6"
@@ -6558,7 +6522,7 @@ ab Wismarer Str. gesperrt	2::inwork 3698,1450 3821,1725 3980,2102
 #: source_id: planb2026:13.50989979,52.49288278,01.12.2025,06:00 (Hönower Weg im gesperrten Abschnitt: "Vollsperrung beider Fahrbahnen", bis 29.08.2026) (inaktiv)
 #: source_id: planb2026:13.50856246,52.49155942,20.04.2026,07:00 (westlich Neuer Feldweg: "Fahrbahneinengung", bis 26.02.2027)
 #: source_id: planb2026:13.50599279,52.49211836,01.12.2025,06:00 (westlich+östlich Neuer Feldweg: "Vollsperrung beider Fahrbahnen", bis 26.02.2027) (vorfristig inaktiv)
-#: source_id: planb2026:13.50770874,52.49258813,01.12.2025,06:00 (westlich+östlich+südlich Kreuzung Hönower Weg/Neuer Feldweg: "Vollsperrung beider Fahrbahnen", bis 26.02.2027) (vorfristig inaktiv)
+#: source_id: planb2026:13.50770874,52.49258813,01.12.2025,06:00 (westlich+östlich+südlich Kreuzung Hönower Weg/Neuer Feldweg: "Vollsperrung beider Fahrbahnen", bis 26.02.2027) (vorfristig inaktiv) (bis 26.02.2027)
 #: last_checked: 2026-12-17 (traffic) vvv
 #: check_frequency: 14d vvv
 # REMOVED --- #: check_frequency: 45d vvv
@@ -8305,10 +8269,10 @@ Zinsgutstr.: mögliche Bauarbeiten	q4::inwork 20679,3944 20845,3825
        undef,
        {
          'data' => '#: also_indoor: traffic (ex-G[later,nur nördlicher Abschnitt],re-T[nur nördlicher Abschnitt],ex-W[later],no-H)
-#: source_id: planb2026:13.32579475,52.45558476,01.10.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 01.12.2026) (vorfristig inaktiv) (bis 08.12.2026) (vorfristig inaktiv) (bis 06.01.2027)
-#: last_checked: 2026-12-16 (traffic)
+#: source_id: planb2026:13.32579475,52.45558476,01.10.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 01.12.2026) (vorfristig inaktiv) (bis 08.12.2026) (vorfristig inaktiv) (bis 06.01.2027) (bis 04.02.2027)
+#: last_checked: 2026-12-23 (traffic)
 #: check_frequency: 14d (traffic)
-#: next_check: 2027-01-06 (planb: Ende)
+#: next_check: 2027-02-04 (planb: Ende)
 	q4::inwork 5183,5437 5274,5557 5276,5622
 # REMOVED (alte Sperrung) --- #: also_indoor: traffic (re-G[Südendstr+ex-Heesestr],ex-T[Südendstr],ex-W[Südendstr],A[Heesestr+Südendstr])
 # REMOVED (alte Sperrung) --- #: osm_watch: way id="1237862681" version="7"
@@ -8329,20 +8293,20 @@ Zinsgutstr.: mögliche Bauarbeiten	q4::inwork 20679,3944 20845,3825
 ',
          'from' => undef,
          'id' => 4312,
-         'text' => 'Heesestr.: Sperrung der Fahrbahn, evtl. ist der Radverkehr betroffen, geplant bis Anfang Januar 2027',
+         'text' => 'Heesestr.: Sperrung der Fahrbahn, evtl. ist der Radverkehr betroffen, geplant bis Anfang Februar 2027',
          'type' => 'handicap',
          'until' => undef
        },
        {
-         'data' => '#: source_id: planb2026:13.33187108,52.44705489,01.09.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 08.02.2027) (vorfristig inaktiv) (bis 08.02.2027) (vorfristig inaktiv)
+         'data' => '#: source_id: planb2026:13.33187108,52.44705489,01.09.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 08.02.2027) (vorfristig inaktiv) (bis 08.02.2027) (vorfristig inaktiv) (bis 23.02.2027)
 #: also_indoor: traffic (G,T[mittlerweile närdlich Goebenstr],no-H,no-W)
 #: note: zumindest am südlichen Ende ist Gehweg, Radfahrer frei ausgeschildert; deshalb: q4 -> q3
 #: last_checked: 2026-12-19 (traffic) vvv
 #: check_frequency: 14d (traffic) vvv
 # MAYBE ACTIVATE_LATER: #: check_frequency: 30d (traffic) vvv
-#: next_check: 2027-02-08 (planb) vvv
-# REMOVED (hier mittlerweile offen) --- Sedanstr.: Sperrung, Gehweg für Radfahrer frei	q3::inwork 5541,4305 5630,4476
+#: next_check: 2027-02-23 (planb) vvv
 Sedanstr.: Sperrung der Fahrbahn	q4::inwork 5630,4476 5658,4548 5668,4584 5691,4636 5709,4674
+# REMOVED (hier mittlerweile offen) --- Sedanstr.: Sperrung, Gehweg für Radfahrer frei	q3::inwork 5541,4305 5630,4476
 # REMOVED (keine Sperrung gesehen) --- Johanna-Stegen-Str.: mögliche Sperrung	q3::inwork 5630,4476 5692,4432
 #: next_check ^^^
 #: check_frequency ^^^
@@ -8353,7 +8317,7 @@ Sedanstr.: Sperrung der Fahrbahn	q4::inwork 5630,4476 5658,4548 5668,4584 5691,4
          'id' => 4313,
          'text' => 'Sedanstr.: Bauarbeiten, Sperrung der Fahrbahn, voraussichtlich bis Februar 2027',
          'type' => 'handicap',
-         'until' => 1802127599
+         'until' => 1803423599
        },
        {
          'data' => '#: source_id: viz2021:13.370567,52.455681,14.04.2025,07:00 (bis 13.06.2025 + weitere Arbeiten) (bis 11.07.2025 + ...) (inaktiv)
@@ -8623,7 +8587,7 @@ Schottstr.	q4::inwork; 16276,12273 16397,12397
 #: source_id: LMS-BR:406326/72 viz2021:13.38017,52.51979,28.04.2026,10:00 (bis 28.10.2026) (bis 31.08.2028)
 #: source_id: vizapi2026:17/2025 (bis 28.10.2026)
 #: source_id: planb2026:13.38013957,52.51948663,03.07.2025, ("Gegenverkehrsanlage (LZA)", Ampel in der Luisenstr., aber auch der Schiffbauerdamm, bis 28.10.2026) (inaktiv) (bis 27.11.2026) (inaktiv)
-#: source_id: planb2026:13.38013596,52.51971929,28.11.2026, ("Sicherung gemäß Vz.-plan", Schiffbauerdamm und Luisenstr./Margarete-Steffin-Str., bis 10.01.2027) (vorfristig inaktiv)
+#: source_id: planb2026:13.38013596,52.51971929,28.11.2026, ("Sicherung gemäß Vz.-plan", Schiffbauerdamm und Luisenstr./Margarete-Steffin-Str., bis 10.01.2027) (vorfristig inaktiv) (bis 28.03.2027)
 #: note: laut Halteverbotsschilder bis 01.07.2026, laut Verkehrsportalen (z.B. rbb) bis 12.05.2026
 #: osm_watch: note 4846255 3
 #: osm_watch: way id="1429845843" version="8"
@@ -9894,7 +9858,7 @@ Auguste-Viktoria-Allee: Fahrbahn gesperrt, Radweg offen, aber evtl. Engstellen m
 Auguste-Viktoria-Allee: Einbahnstraßenregelung	q4::inwork; 4414,18243 4531,18217
 #: source_id: planb2026:13.32189184,52.57020444,09.01.2026,07:00 ("Fahrbahneinengung", hier Einbahnstraße Radfahrer frei, bis 31.08.2026) (inaktiv)
 # Auguste-Viktoria-Allee: Einbahnstraßenregelung	q4::inwork; 4531,18217 4609,18199
-#: source_id: planb2026:13.31478951,52.57115558,01.08.2026,06:00 ("Vollsperrung beider Fahrbahnen", westlicher Abschnitt, bis 28.08.2026) (inaktiv) (bis 30.10.2026) (inaktiv) (bis 31.12.2026)
+#: source_id: planb2026:13.31478951,52.57115558,01.08.2026,06:00 ("Vollsperrung beider Fahrbahnen", westlicher Abschnitt, bis 28.08.2026) (inaktiv) (bis 30.10.2026) (inaktiv) (bis 31.12.2026) (bis 28.05.2027)
 #: source_id: planb2026:13.31478951,52.57115558,09.03.2026,06:00 ("Vollsperrung beider Fahrbahnen", westlicher Abschnitt, bis 30.10.2026) (inaktiv)
 #: source_id[inactive]: bvg2024:125#HIM_FREETEXT_353159 (ab 03.08.2026)
 # REMOVED (hier nicht (mehr?)) --- Auguste-Viktoria-Allee: mögliche Sperrung der Fahrbahn	q4::inwork 3876,18348 3909,18342 4009,18322
@@ -10264,6 +10228,7 @@ Almstadtstr.: Anbindung an die Rosa-Luxemburg-Str. gesperrt, Umwege	q4::inwork 1
 #: source_id: planb2026:13.32035722,52.56030224,10.06.2026, ("Sicherung gemäß Vz.-plan", bis 27.05.2027) (vorfristig inaktiv) (bis 27.05.2027) (vorfristig inaktiv) (bis 27.05.2027) (vorfristig inaktiv)
 #: source_id: bvg2024:125#HIM_FREETEXT_348375
 #: source_id: vizapi2026:1107/2026 (bis 30.06.2027)
+#: osm_watch: way id="18091945" version="40"
 #: also_indoor: traffic (re-G,T,H,re-W)
 #: add_fragezeichen: Besteht die Sperrung des Geh- und Radwegs im Kapweg weiterhin?
 #: last_checked: 2026-12-07 (traffic)
@@ -11717,7 +11682,7 @@ Düppelstr.	q4::inwork 5141,5744 5114,5705
 #: note: offiziell für Radfahrer verboten mit Umleitung durch die Grünanlage; außerhalb der Arbeitszeiten kann man aber passieren; wenn die Baufahrzeuge arbeiten, kommen auch Fußgänger nicht vorbei
 #: last_checked: 2026-12-12
 #: check_frequency: 30d
-#: next_check: 2027-02-26
+#: next_check: 2027-02-26 (planb)
 	2::inwork 17111,9813 17383,9719
 ',
          'from' => 1794351600,
@@ -11817,19 +11782,19 @@ Düppelstr.	q4::inwork 5141,5744 5114,5705
        },
        {
          'data' => '#: source_id: planb2026:13.32825901,52.56549465,12.11.2026,06:00 ("Sperrung einer Fahrtrichtung", östl. Belowstr., bis 11.12.2026) (inaktiv)
-#: source_id: planb2026:13.32494478,52.56577485,14.12.2026,07:00 ("Vollsperrung beider Fahrbahnen", westl. Belowstr., bis 09.01.2027)
+#: source_id: planb2026:13.32494478,52.56577485,14.12.2026,07:00 ("Vollsperrung beider Fahrbahnen", westl. Belowstr., bis 09.01.2027) (bis 22.01.2027)
 # REMOVED (alte Sperrung) --- #: also_indoor: traffic (no-G,ex-T,no-H,no-W) --- #: add_fragezeichen: Gibt es hier tatsächlich eine Einbahnstraßenregelung? ---q4::inwork; 4946,17701 5144,17659
 #: also_indoor: traffic (none)
 #: last_checked: 2026-12-22 (traffic)
 #: check_frequency: 7d (traffic)
-# REMOVED --- #: next_check: 2026-12-14 (planb: Anfang)
+#: next_check: 2027-01-22 (planb)
 	q4::inwork 4830,17710 4872,17703 4946,17701
 ',
          'from' => 1797116400,
          'id' => 4859,
-         'text' => 'Von-der-Gablentz-Str.: Bauarbeiten, Sperrung, evtl. ist auch der Radverkehr betroffen, geplant vom 14.12.2026 bis 09.01.2027',
+         'text' => 'Von-der-Gablentz-Str.: Bauarbeiten, Sperrung, evtl. ist auch der Radverkehr betroffen, geplant vom 14.12.2026 bis 22.01.2027',
          'type' => 'handicap',
-         'until' => 1799535599
+         'until' => 1800658799
        },
        {
          'data' => '#: source_id: planb2026:13.42279357,52.46107292,03.08.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 30.08.2027)
