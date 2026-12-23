@@ -46,6 +46,7 @@ sub action_empty_files {
 sub action_strassen_cooked { action_cooked('strassen') }
 sub action_landstrassen_cooked { action_cooked('landstrassen') }
 sub action_landstrassen2_cooked { action_cooked('landstrassen2') }
+sub action_fragezeichen_cooked { action_cooked('fragezeichen') }
 
 sub action_cooked {
     my($base) = @_;
@@ -111,6 +112,7 @@ sub action_all {
     action_strassen_cooked();
     action_landstrassen_cooked();
     action_landstrassen2_cooked();
+    action_fragezeichen_cooked();
     action_berlin_coords_data();
     action_oldnames();
     action_berlin();
