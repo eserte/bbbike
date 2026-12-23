@@ -19,7 +19,7 @@ push @ISA, 'BBBikePlugin';
 
 use strict;
 use vars qw($VERSION);
-$VERSION = 2.64;
+$VERSION = 2.65;
 
 use BBBikeUtil qw(bbbike_aux_dir module_exists deg2rad);
 
@@ -1489,6 +1489,14 @@ sub show_openstreetmap_menu {
 	(-label => 'mapy.cz',
 	 -command => sub { showmap_mapycz(%args) },
         );
+    $link_menu->command
+	(-label => 'Freizeitkarte',
+	 -command => sub {
+	     my $scale = 17 - log(($args{mapscale_scale})/3000)/log(2);
+	     $scale = 17 if $scale > 17;
+	     my $url = sprintf "https://app.freizeitkarte-deutschland.de/#map=%.2f/%.4f/%.4f", $scale, $args{py}, $args{px};
+	     start_browser($url);
+	 });
     $link_menu->separator;
     $link_menu->command
 	(-label => 'OpenStreetMap.de',
