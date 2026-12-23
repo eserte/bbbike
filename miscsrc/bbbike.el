@@ -995,13 +995,23 @@
   'help-echo "Click button to show OSM element or note")
 
 (defun bbbike-traffic-button (button)
-  (browse-url (concat bbbike-mc-traffic-base-url "&" (bbbike--convert-coord-to-wgs84 (button-get button :bbbikepos) "lat=%lat&lon=%lon"))))
+  (let* ((spec (button-label button))
+         (coords (bbbike--convert-coord-to-wgs84 (button-get button :bbbikepos) "%lat,%lon"))
+         (lat (car (split-string coords ",")))
+         (lon (cadr (split-string coords ",")))
+         (all (string-match-p "(none)" spec)))
+    (dolist (entry `(("G" . ,(format "http://www.google.com/maps/@%s,%s,15z/data=!5m1!1e1" lat lon))
+                     ("T" . ,(format "https://plan.tomtom.com/de/?p=%s,%s,15.00z" lat lon))
+                     ("H" . ,(format "https://wego.here.com/?map=%s,%s,15.00" lat lon))
+                     ("W" . ,(format "https://www.waze.com/en/live-map/directions?to=ll.%s%%2C%s" lat lon))))
+      (when (or all (string-match-p (concat "\\(?:ex-\\|re-\\|no-\\)*" (car entry) "\\b") spec))
+        (browse-url (cdr entry))))))
 
 (define-button-type 'bbbike-traffic-button
   'action 'bbbike-traffic-button
   'follow-link t
   'face 'bbbike-button
-  'help-echo "Click button to show current traffic situation using mc.bbbike.org")
+  'help-echo "Click button to show current traffic situation")
 
 (defun bbbike-create-buttons ()
   ;; For some reason, overlays accumulate if a buffer
