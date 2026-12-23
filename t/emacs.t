@@ -20,6 +20,7 @@ BEGIN {
 
 use BBBikeUtil qw(is_in_path);
 
+chdir "$FindBin::RealBin/.." or die $!;
 my @el_files = <miscsrc/*.el>;
 plan skip_all => 'no .el files available'
     if !@el_files;
