@@ -367,8 +367,9 @@ Richard-Kolkwitz-Weg: sehr guter Asphalt	Q0 18703,9997 18708,10000 18715,10003 1
 #: osm_watch: way id="1379412008" version="1"
 #: XXX nach den Bauarbeiten vermutlich wieder: sehr guter Asphalt, Q0
 #: last_checked: 2026-12-12
-#: check_frequency: 60d
-#: next_check: 2026-12-31 (planb)
+#: check_frequency: 30d
+# REMOVED --- #: next_check: 2026-12-31 (planb)
+#: next_check: 2027-04-30 (entwicklungsstadt)
 Richard-Kolkwitz-Weg: unbefestigter Weg entlang der Baustelle	Q2 18773,10028 18844,10058
 Richard-Kolkwitz-Weg: sehr guter Asphalt	Q0 18844,10058 19124,10175 19401,10295 19675,10410 19711,10426
 Alemannenstr.: Asphalt	Q0 -3360,2917 -3417,2886
@@ -14035,7 +14036,8 @@ Weichselstr. - Sasarsteig: Mosaikpflaster	Q1 12274,8607 12276,8590 12165,8566
 #: osm_watch: note 4876470 2
 #: last_checked: 2026-10-10
 #: check_frequency: 120d
-#: next_check: 2026-12-31 (planb)
+# REMOVED --- #: next_check: 2026-12-31 (planb)
+#: next_check: 2027-08-14 (Tsp)
 (Weg am Kienhorstgraben): unbefestigter Weg, Schotter	Q2 3723,17979 3706,17931
 Hornstr.: Asphalt mit einigen Schäden	Q0- 8779,9812 8980,9751
 Birkbuschstr. - Wolfensteindamm: Asphalt	Q0 4822,5114 4810,5134 4794,5161
@@ -32965,8 +32967,8 @@ Döllner Str.: fester Sandweg mit Löchern	Q2 22313,18595 22071,18593
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26201.pdf (Fertigstellung im 3. Quartal 2026, Asphaltierung, 4m breit)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26599.pdf (Erwähnung)
 #: osm_watch: note 5438509 1
-#: osm_watch: way id="600785153" version="9"
-#: osm_watch: way id="600785151" version="5"
+#: osm_watch: way id="600785153" version="10"
+#: osm_watch: way id="600785151" version="6"
 #: osm_watch: way id="673529517" version="7"
 #: XXX: wird asphaltiert und auf 4m verbreitert; während der Bauarbeiten kann man die parallele Wohngebietsstraße benutzen
 #: add_fragezeichen: Wurden die Arbeiten am Radweg abgeschlossen? Ist der Weg nun asphaltiert?

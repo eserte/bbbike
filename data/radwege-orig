@@ -901,7 +901,8 @@ Verbundsteinpflaster, wenig Platz zu parkenden Autos	RW1; 5109,17507 5034,17535 
 #: XXX früher RW1, jetzt temporäre Benutzungspflicht, Busspur ist dort, wo es Bürgersteigradwege gibt, nicht für Radfahrer freigegeben vvv
 #: last_checked: 2026-10-10 vvv
 #: check_frequency: 180d vvv
-#: next_check: 2026-12-31 (planb) vvv
+# REMOVED --- #: next_check: 2026-12-31 (planb) vvv
+#: next_check: 2027-08-14 (Tsp) vvv
 #: XXX Benutzungspflicht nur temporär? früher R1;
 	RW2; 4016,17918 3930,17923
 #: note: zwischenzeitlich RW8;
@@ -921,7 +922,8 @@ Busspur gilt Mo-Fr 6-20 Uhr, Sa 9-18 Uhr, hohe Busfrequenz	RW5; 2268,19919 2224,
 #: XXX früher RW1, jetzt temporäre Benutzungspflicht, Busspur ist dort, wo es Bürgersteigradwege gibt, nicht für Radfahrer freigegeben; außerdem Zweirichtungsradweg im Bereich der Seidelstraßenbrücke vvv
 #: last_checked: 2026-10-10 vvv
 #: check_frequency: 180d vvv
-#: next_check: 2026-12-31 (planb) vvv
+# REMOVED --- #: next_check: 2026-12-31 (planb) vvv
+#: next_check: 2027-08-14 (Tsp) vvv
 Busspur gilt Mo-Fr 6-20 Uhr, Sa 9-18 Uhr, hohe Busfrequenz	RW5; 2015,20336 2044,20289 2109,20188 2169,20095 2224,20007 2268,19919
 Verbundsteinpflaster	RW2; 2268,19919 2394,19697 2436,19606 2477,19520 2568,19345
 Gehwegplatten, Bord gegen Gehweg	RW2; 2568,19345 2621,19241 2690,19099 2821,18831 2867,18736
@@ -5591,7 +5593,7 @@ Verbundsteinpflaster	RW1; 20323,16706 20390,16663
 #: source_id: planb2026:13.5513287,52.55294667,18.11.2024, ("Fahrstreifen-Verschwenkung", bis 31.12.2026)
 #: last_checked: 2026-10-07 vvv
 #: check_frequency: 150d vvv
-#: next_check: 2026-12-31 (ex-VIZ-Verkehrsmeldung, planb) vvv
+# REMOVED (kein Enddatum recherchierbar) --- #: next_check: 2026-12-31 (ex-VIZ-Verkehrsmeldung, planb) vvv
 #: XXX früher: Verbundsteinpflaster	RW1;
 #: osm_watch: note 4748107 4
 #: osm_watch: way id="870445662" version="20"
@@ -5607,7 +5609,7 @@ Verbundsteinpflaster	RW2; 20150,16572 19896,16611
 gemeinsamer Rad- und Gehweg	RW2; 20150,16572 20230,16560 20328,16546
 #: XXX früher: Verbundsteinpflaster	RW1;
 gemeinsamer Rad- und Gehweg, Verbundsteinpflaster	RW2; 20328,16546 20358,16560 20382,16582 20397,16621 20390,16663 20323,16706
-#: next_check ^^^
+# REMOVED --- #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
 	RW1; 19896,16611 19647,16633 19428,16692 18951,16847

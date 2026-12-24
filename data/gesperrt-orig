@@ -497,7 +497,7 @@ Kavalierstr.	1 10621,18837 10729,18584
 #: XXX Einbahnstraßenregelung umgedreht
 #: osm_watch: way id="4637773" version="31"
 #: last_checked: 2026-10-16 (mapillary)
-#: next_check: 2026-12-31 (VIZ-Verkehrsmeldung)
+#: next_check: 2027-01-04 (VIZ-Verkehrsmeldung)
 Kattegatstr.	1 9469,17560 9323,17667
 Waldhüterpfad	1 510,4202 371,4453 301,4643
 Amalienpark	1 10905,18671 10958,18512
@@ -1164,8 +1164,9 @@ Saaleckplatz	1 5178,1123 5190,1114 5212,1074 5204,1057
 # REMOVED (Tunnel wird zurückgebaut) --- #: by: http://www.stadtentwicklung.berlin.de/aktuell/pressebox/archiv_volltext.shtml?arch_1011/nachricht4142.html --- #: note: geschlossen ab 2012-12-01, kein Wiedereröffnungstermin --- Fußgängertunnels Sybel-Waitz-Str.: provisorische Schließung	2 3712,10566 3731,10563 3759,10567 3764,10580
 Meyerinckplatz	1 4030,10575 4007,10559 3981,10590 3997,10607
 #: by: https://bvv-pankow.berlin.de/pi-r/vo020_r.asp?VOLFDNR=4604 (Freigabe 2026)
-#: XXX Freigabe für den Radverkehr geplant
+#: add_fragezeichen: Freigabe der Einbahnstraße für den Radverkehr geplant, ist das bereits passiert?
 #: osm_watch: way id="23712167" version="17"
+#: osm_watch: note 5691698 1
 #: next_check: 2026-12-31 (BVV-Drucksache)
 Upsalaer Str.	1 11369,16744 11364,16887
 Fritz-Erpenbeck-Ring	1 9717,19692 9697,19758 9708,19779 9785,19807 9864,19793
@@ -4724,7 +4725,7 @@ neben der Minna-Todenhagen-Brücke: Sperrung der Rampe und Treppe	2::inwork 16997
 #: osm_watch: way id="1087144824" version="10"
 #: last_checked: 2026-10-07
 #: check_frequency: 150d
-#: next_check: 2026-12-31 (VIZ-Verkehrsmeldung)
+# REMOVED (kein Enddatum recherchierbar) --- #: next_check: 2026-12-31 (ex-VIZ-Verkehrsmeldung)
 Bitterfelder Brücke: Zugang gesperrt	2::inwork 20354,16563 20336,16581 20297,16587 20276,16563 20267,16539
 # 
 # REMOVED (mittlerweile (oder schon immer): man kommt an der Baustelle vorbei, etwas verwinkelt, aber lohnt nicht, temporär eine Degradierung q2->q3 vorzunehmen) --- #: priority: #B --- #: last_checked: 2025-04-30 --- #: next_check: 2025-07-31 (Halteverbotsschilder) --- Gounodstr.: Durchfahrt vor der Picasso-Grundschule wegen Bauarbeiten gesperrt	2::inwork 14251,15828 14366,15877
@@ -4736,8 +4737,9 @@ Bitterfelder Brücke: Zugang gesperrt	2::inwork 20354,16563 20336,16581 20297,165
 #: source_id: bvg2024:250#HIM_FREETEXT_308566 (zwischenzeitlich entfernt)
 #: source_id: bvg2024:250#HIM_FREETEXT_307841 (zwischenzeitlich entfernt, 2x)
 #: source_id: planb2026:13.39284854,52.5646458,02.11.2026, ("Fahrbahneinengung", Nordbahnstr., bis 31.12.2026)
+#: source_id: LMS-BR:347688/72 viz2021:13.39427,52.56503, (bis 04.01.2027)
 #: last_checked: 2026-12-20 (mapillary) vvv
-#: next_check: 2026-12-31 (VIZ-Verkehrsmeldung + planb) vvv
+#: next_check: 2027-01-04 (VIZ-Verkehrsmeldung) vvv
 #: osm_watch: way id="1199394070" version="8"
 Sternstr.: temporäre Einbahnstraßenregelung	1::inwork 9323,17667 9383,17757
 #: osm_watch: way id="174271093" version="26"
@@ -5185,8 +5187,9 @@ Dieselstr. - westlicher Mergenthalerring: Durchfahrt auf der südlichen Seite dur
 #: by: https://www.berlin.de/ba-reinickendorf/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=12280 (Öffnung nicht möglich)
 #: osm_watch: node id="1736425250" version="5"
 #: last_checked: 2026-12-15 (okas)
-# REMOVED --- #: check_frequency: 360d
-#: next_check: 2026-12-31 (planb)
+#: check_frequency: 360d
+# REMOVED --- #: next_check: 2026-12-31 (planb)
+#: next_check: 2027-08-14 (Tsp)
 U-Bhf. Scharnweberstr.: Durchgang gesperrt	2::inwork 3987,17808 3997,17840
 #
 # REMOVED (nicht mehr gesperrt) --- #: next_check_id: U6-2022 --- #: XXX Ist hier noch immer gesperrt? --- #: last_checked: 2025-06-06 (okas) --- #: check_frequency: 120d --- # REMOVED --- #: next_check: 2026-10-01 --- #: next_check: 2025-07-01 --- Weg am Kienhorstgraben: Durchgang zur Seidelstr. gesperrt	2::inwork 3706,17931 3723,17979
@@ -5231,9 +5234,9 @@ U-Bhf. Scharnweberstr.: Durchgang gesperrt	2::inwork 3987,17808 3997,17840
 #: source_id: LMS-BR:400692/72 viz2021:13.488547,52.494996, (Verengung in der Hauptstr., bis 13.03.2026) (bis 27.03.2026) (bis 02.04.2026) (bis 09.04.2026) (bis 17.04.2026) (inaktiv)
 #: source_id: planb2026:13.48630282,52.4933522,09.07.2025, ("Sicherung gemäß Vz.-plan" (rund um die Baustelle), bis 31.12.2026) (vorfristig inaktiv)
 #: last_checked: 2026-12-16
-#: check_frequency: 180d
-#: next_check: 2026-12-31 (Pressemitteilung SenSBW, planb)
-# REMOVED --- #: next_check: 2027-06-30
+#: check_frequency: 60d
+# REMOVED --- #: next_check: 2026-12-31 (Pressemitteilung SenSBW, planb)
+#: next_check: 2027-06-30
 Hauptstr. - Rummelsburger Ufer: wegen Hochbauarbeiten gesperrt	2::inwork 16257,9929 16178,9861
 # REMOVED --- Hauptstr. - Rummelsburger Ufer: gesperrt, möglicherweise dauerhaft	2::inwork 16178,9861 16049,9749
 # REMOVED (offen) --- #: next_check_id: AUERDREIECK-2022 --- #: last_checked: 2023-10-08 --- #: check_frequency: 7d --- #: next_check: 2023-10-31 --- Grünfläche Auerdreieck: Bauarbeiten, Weg ist gesperrt	2::inwork 13228,12632 13091,12563
@@ -5282,7 +5285,7 @@ Hedwigskathedrale: Durchgang wegen Bauarbeiten gesperrt	2::inwork 9808,12182 977
 #: source_id: planb2026:13.43674664,52.51038735,01.10.2026,00:00 ("Fahrstreifen-Reduzierung", bis 31.12.2027)
 #: last_checked: 2026-11-21
 #: check_frequency: 60d
-#: next_check: 2026-12-31 (Tsp, planb)
+#: next_check: 2027-12-31 (planb)
 Erich-Steinfurth-Str.: Bauarbeiten, gesperrt	2::inwork 12608,11692 12645,11673
 # 
 # REMOVED --- #: next_check_id: SPREEPARK-2022 --- #: by: https://ausschreibungen-deutschland.de/816165_Spreepark_Berlin_Erschliessung_Ost__Pionierweg_C1_2021_Berlin (u.a.: "Beleuchtung" (zurzeit nolighting), ~6 Monate) --- #: by: https://www.spreepark.berlin/konzept-und-grundlagen/news/detail/weitere-baumassnahmen-im-und-am-spreepark/ (Ausbesserung, Verringerung der Breite von 7 auf 4m, voraussichtlich bis Mai 2022) --- #: by: https://www.berliner-woche.de/plaenterwald/c-bauen/der-pionierweg-wird-erneuert-und-erhaelt-eine-neue-beleuchtung-korrosionsschutz-fuer-mero-halle_a327800 --- #: by: https://www.berliner-woche.de/plaenterwald/c-bauen/schiffsanleger-und-eierhaeuschen-sollen-bis-ende-des-jahres-fertig-werden_a335405 (bis Mai 2022) --- #: by: https://www.berliner-woche.de/plaenterwald/c-verkehr/spreepark-wird-fuer-radfahrer-und-fussgaenger-besser-erreichbar_a346511 --- #: by: https://www.deutsches-architekturforum.de/thread/14728-neue-pl%C3%A4ne-f%C3%BCr-den-spreepark/?postID=719337#post719337 --- # REMOVED (ja, eingetragen) --- #: XXX Wird der Weg nach den Bauarbeiten beleuchtet sein?
@@ -5376,10 +5379,12 @@ Am Osthafen: abgesperrt, vielleicht dauerhaft	2::inwork 14480,10157 14487,10199
 # 
 #: by: https://stralauer-one.com/ (Kernsanierung bis 2026) (Zertifikat mittlerweile ungültig) (wieder gültiges Zertifikat)
 #: by: https://www.studiocaspar.com/projekt/stralauer-one/ (Bauzeit bis 2026)
+#: by: https://wh-p.berlin/de/projekt/umbau-stralauer-one.html (Fertigstellung 2027)
+#: by: https://www.bueroflaechen.berlin/immo/3ifzs01dltk44 (Büroflächen ab 2. Quartal 2027 verfügbar)
 #: osm_watch: note 4853760 1
 #: last_checked: 2026-12-18 vvv
-#: check_frequency: 180d vvv
-#: next_check: 2026-12-31 vvv
+#: check_frequency: 90d vvv
+#: next_check: 2027-06-30 (bueroflaechen, wh-p) vvv
 Eierkühlhaus/Stralauer One (Straßenseite): wegen Hochbauarbeiten gesperrt	2::inwork 13338,10801 13433,10759
 #: historical_note: zwischenzeitlich (Anfang März 2026) war dieser Abschnitt offen; der Abschnitt vor dem Osthafenspeicher ist manchmal per Flatterband gesperrt (gesehen Anfang Juni 2026)
 Eierkühlhaus/Stralauer One (Uferseite): wegen Hochbauarbeiten gesperrt	2::inwork 13326,10765 13418,10724

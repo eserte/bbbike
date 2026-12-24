@@ -168,6 +168,7 @@ Gubener Str.: Engstelle an der Warschauer Str.	q3::inwork 13568,11560 13603,1153
 # 
 #: next_check_id: OSTBAHNHOF-2021
 #: by: https://bauprojekte.deutschebahn.com/p/berlin-ostbahnhof (bis 2025?)
+#: by: https://bauprojekte.deutschebahn.com/p/berlin-ostbahnhof/infobauarbeiten
 #: by: https://www.berliner-zeitung.de/mensch-metropole/friedrichshain-ploetzlich-wurde-es-hell-was-passiert-eigentlich-im-berliner-ostbahnhof-li.418658 (bis 2026)
 #: by: https://www.berliner-woche.de/friedrichshain/c-bauen/bahn-beendet-dachsanierung-am-ostbahnhof_a432168
 #: by: https://www.tagesspiegel.de/berlin/nach-15-jahren-sanierung-am-berliner-ostbahnhof-bau-einschrankungen-fur-fahrgaste-sollen-am-freitag-enden-13520704.html (bis Ende 2026)
@@ -180,7 +181,7 @@ Gubener Str.: Engstelle an der Warschauer Str.	q3::inwork 13568,11560 13603,1153
 #: osm_watch: way id="767674684" version="1"
 #: last_checked: 2026-11-21 vvv
 #: check_frequency: 60d vvv
-#: next_check: 2026-12-31 (Tsp, planb) vvv
+#: next_check: 2027-12-31 (planb) vvv
 Erich-Steinfurth-Str.: Bauarbeiten, Einbahnstraßenregelung (außer für Baufahrzeuge)	q3::inwork; 12378,11806 12453,11790 12608,11692 12634,11705 12660,11705
 (Straße der Pariser Kommune - Erich-Steinfurth-Str.): einige Fußgänger	q2; 12660,11705 12634,11705 12608,11692
 #: next_check ^^^
@@ -302,6 +303,7 @@ Mariendorfer Damm: Gehweg für Radfahrer frei, Engstellen	q2::inwork; 9621,3155 9
 #: also_indoor: traffic (G,T,H,W)
 #: source_id: LMS-BR:399339/72 viz2021:13.35937,52.4567,18.02.2026,07:00 vizapi2026:72/2026 (bis 13.11.2026) (bis 15.01.2027) (bis 31.12.2027)
 #: source_id: planb2026:13.36103702,52.45337263,18.02.2026, ("Sperrung einer Fahrtrichtung", bis 13.11.2026) (vorfristig inaktiv) (bis 25.01.2027)
+#: source_id: planb2026:13.36110417,52.45353727,26.05.2025,06:00 ("Fahrstreifen-Reduzierung", bis 31.12.2027)
 #: source_id[inactive]: bvg2024:m76#HIM_FREETEXT_375536
 #: source_id: LMS-BR:429269/72 viz2021:13.35937,52.4567, vizapi2026:1278/2026 (Wasserrohrbruch, kein Enddatum) (inaktiv, bei vizapi2026 noch da) (inaktiv)
 #: note: außerdem drei Fußgängerampeln mit Anforderung, nur für die Fahrbahn und damit für den Verkehr Richtung Norden relevant
@@ -665,7 +667,7 @@ Schadowstr.: Bauarbeiten, Einbahnstraßenregelung	q4::inwork; 8999,12498 9011,124
 #: by: https://www.entwicklungsstadt.de/harte-gegensaetze-bundestagsneubauten-in-berlin-mitte-rahmen-historisches-schadowhaus-ein/
 #: osm_watch: way id="4402037" version="28"
 #: osm_watch: way id="1241756428" version="2"
-#: next_check: 2026-12-31 (entwicklungsstadt)
+# REMOVED (s.o.) --- #: next_check: 2026-12-31 (entwicklungsstadt)
 Schadowstr.: Bauarbeiten, Einbahnstraßenregelung	q4::inwork; 9011,12423 9028,12307
 #: by: https://www.architektur-urbanistik.berlin/index.php?threads/lux-berlin-neust%C3%A4dtischer-kirchplatz.903/page-2#post-23516
 #: by: https://www.entwicklungsstadt.de/zwischen-historie-und-nachverdichtung-in-berlin-mitte-neues-wohnhaus-an-der-schadowstrasse/
@@ -787,25 +789,21 @@ Petriplatz: Bauarbeiten, Fahrbahn gesperrt, Ausweichen auf engen Gehweg	q4::inwo
 #: by: https://www.berliner-zeitung.de/article/21-jahre-warum-berlins-aeltester-bauzaun-bis-2028-stehen-bleibt-10547750 (Baubeginn Frühjahr 2027, Bauzeit 1 1/2 Jahre?)
 #: by: https://www.tagesspiegel.de/berlin/in-berlin-steht-seit-2005-ein-bauzaun-das-ist-die-langzeit-baustelle-uber-die-angela-merkel-witzelt-16371165.html
 #: also_indoor: traffic
-#: source_id: planb2026:13.39082309,52.51741878,25.07.2023, ("Sicherung gemäß Vz.-plan", bis 31.12.2026)
+#: source_id: planb2026:13.39082309,52.51741878,25.07.2023, ("Sicherung gemäß Vz.-plan", bis 31.12.2026) (bis 31.12.2027)
 #: priority: #B vvv
 #: last_checked: 2026-12-18 vvv
 #: check_frequency: 90d vvv
-# REMOVED --- #: next_check: 2026-12-31 (entwicklungsstadt, planb) vvv
+#: next_check: 2027-12-31 (planb) vvv
 #: osm_watch: way id="153698394" version="19"
 #: osm_watch: note 3954721 5
 Charlottenstr.: wegen Bauarbeiten eine Einbahnstraße Richtung Süden	q4::inwork; 9475,12365 9462,12481 9454,12558
-# REMOVED (offen) --- #: also_indoor: traffic (ex-H,ex-G) --- #: osm_watch: way id="114667396" version="13" --- Universitätsstr.: Fahrbahn wegen Bauarbeiten in Richtung Süden gesperrt	q4::inwork; 9581,12588 9613,12381
-# REMOVED --- #: next_check ^^^
+#: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
 #: next_check_id ^^^
 #: priority ^^^
-# 
-# REMOVED --- #: add_fragezeichen: Ist die Charlottenstr. ab Dorotheenstr. noch immer gesperrt?
-# REMOVED --- #: last_checked: 2024-10-25
-# REMOVED --- #: check_frequency: 21d
-# REMOVED --- Charlottenstr.: Fahrbahn an der Dorotheenstr. einige Meter gesperrt	q3::inwork; 9454,12558 9462,12481
+# REMOVED (offen) --- #: also_indoor: traffic (ex-H,ex-G) --- #: osm_watch: way id="114667396" version="13" --- Universitätsstr.: Fahrbahn wegen Bauarbeiten in Richtung Süden gesperrt	q4::inwork; 9581,12588 9613,12381
+# REMOVED (offen) --- #: add_fragezeichen: Ist die Charlottenstr. ab Dorotheenstr. noch immer gesperrt? --- #: last_checked: 2024-10-25 --- #: check_frequency: 21d --- Charlottenstr.: Fahrbahn an der Dorotheenstr. einige Meter gesperrt	q3::inwork; 9454,12558 9462,12481
 # 
 # REMOVED (scheint fertig zu sein (daf)) --- #: next_check_id: MUSEUMSINSEL-2020 --- #: next_check_id: ZEUGHAUS-2014 --- #: priority: #A --- #: last_checked: 2021-06-23 (daf) --- #: check_frequency: 14d --- Schinkelplatz: Fahrbahn wird neu gemacht	q4::inwork 9984,12426 9990,12404 9996,12372
 # REMOVED (so gut wie fertig; Radfahrer können recht gut passieren) --- #: source_id: INKO_093369 --- #: note: ab Glinkastr. nur ungefähr die halbe Strecke bis zur Friedrichstr. gesperrt, deshalb q3 --- # REMOVED (Sperrung existiert noch) --- #: XXX bei VMZ ist dieser Eintrag verschwunden --- wurde die Sperrung aufgehoben? --- #: XXX siehe auch http://berlinerbaustellen.blogspot.de/2013/12/0199-palais-behrens-palais-theising.html --- #: XXX siehe auch http://www.deutsches-architektur-forum.de/forum/showthread.php?t=7390&page=7 --- #: last_checked: 2015-07-20 --- #: check_frequency: 60d --- Behrenstr. (Mitte): Fahrbahn Richtung Friedrichstr. zwischen Glinkastr. und Friedrichstr. gesperrt	q3::inwork; 9164,12172 9373,12197

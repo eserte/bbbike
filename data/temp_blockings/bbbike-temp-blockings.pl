@@ -14504,7 +14504,7 @@ EOF
        data  => <<EOF,
 #: next_check_id: BREITSCHEIDPLATZ-2026
 # REMOVED --- #: source_id: IM_012523 (inaktiv) ---	2::inwork 5652,11004 5613,10963 5488,10978
-#: by: https://bvv-charlottenburg-wilmersdorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9473
+#: by: https://bvv-charlottenburg-wilmersdorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9473 (Antrag vom 19.03.2026: "ca. 3-5 Jahre dauernden Baumaßnahmen")
 #: by: https://www.entwicklungsstadt.de/berlin-cubes-in-der-kantstrasse-urban-gardening-trifft-terrorschutz/
 #: by: https://www.entwicklungsstadt.de/pop-up-basketballplatz-am-breitscheidplatz-ist-eroeffnet/
 #: by: https://www.entwicklungsstadt.de/sechs-wochen-basketball-pop-up-court-an-der-kantstrasse-vor-dem-abbau/
@@ -14515,8 +14515,9 @@ EOF
 #: also_indoor: traffic (T,G)
 #: XXX bis Dez 2026 oder noch viel länger (3-5 Jahre?)?
 #: last_checked: 2026-12-18 vvv
-#: check_frequency: 60d vvv
-#: next_check: 2026-12-31 (BVV) vvv
+#: check_frequency: 30d vvv
+# REMOVED --- #: check_frequency: 60d vvv
+#: next_check: 2029-12-31 (BVV) vvv
 Kantstr.	q4::inwork 5652,11004 5613,10963
 Kantstr.	q3::inwork 5613,10963 5488,10978
 #: next_check ^^^
@@ -39641,7 +39642,7 @@ EOF
 #: by: https://www.deutsches-architekturforum.de/thread/9593-city-west-kudamm-%C3%B6stl-fasanen-u-tauentzienstr-kl-projekte/?postID=809340#post809340
 #: source_id: LMS-BR:411529/72 viz2021:13.331742,52.502949,11.06.2026,06:00 (bis 31.12.2026) (bis 01.06.2027)
 #: source_id: planb2026:13.33263422,52.50263083,02.06.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 01.06.2027)
-#: source_id: planb2026:13.33260922,52.50263534,15.09.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 31.03.2027) (vorfristig inaktiv)
+#: source_id: planb2026:13.33260922,52.50263534,15.09.2026,06:00 ("Sicherung gemäß Vz.-plan", bis 31.03.2027) (vorfristig inaktiv) (bis 31.03.2028)
 #: source_id: LMS-BR:422360/72 viz2021:13.331585,52.503004,15.09.2026,06:00 (bis 31.03.2027)
 #: source_id: LMS-BR:432045/72 viz2021:13.3313,52.50303,23.12.2026,06:00 (Einbahnstraßenregelung, bis 31.03.2027)
 #: osm_watch: note 4984535 1
@@ -39652,6 +39653,7 @@ EOF
 #: check_frequency: 30d (traffic)
 # REMOVED --- #: check_frequency: 90d
 #: next_check: 2027-06-01 (VIZ-Verkehrsmeldung + planb)
+# ACTIVATE_LATER --- #: next_check: 2028-03-01 (planb: Ende der längeren Maßnahme)
 	q4::inwork; 5497,10719 5471,10719
 EOF
      },
@@ -41514,11 +41516,13 @@ EOF
 #: source_id: planb2026:13.50989979,52.49288278,01.12.2025,06:00 (Hönower Weg im gesperrten Abschnitt: "Vollsperrung beider Fahrbahnen", bis 29.08.2026) (inaktiv)
 #: source_id: planb2026:13.50856246,52.49155942,20.04.2026,07:00 (westlich Neuer Feldweg: "Fahrbahneinengung", bis 26.02.2027)
 #: source_id: planb2026:13.50599279,52.49211836,01.12.2025,06:00 (westlich+östlich Neuer Feldweg: "Vollsperrung beider Fahrbahnen", bis 26.02.2027) (vorfristig inaktiv)
-#: source_id: planb2026:13.50770874,52.49258813,01.12.2025,06:00 (westlich+östlich+südlich Kreuzung Hönower Weg/Neuer Feldweg: "Vollsperrung beider Fahrbahnen", bis 26.02.2027) (vorfristig inaktiv) (bis 26.02.2027)
-#: last_checked: 2026-12-17 (traffic) vvv
+#: source_id: planb2026:13.50770874,52.49258813,01.12.2025,06:00 (westlich+östlich+südlich Kreuzung Hönower Weg/Neuer Feldweg: "Vollsperrung beider Fahrbahnen", bis 26.02.2027) (vorfristig inaktiv) (bis 26.02.2027) (ersetzt & inaktiv)
+#: source_id: planb2026:13.50770874,52.49258813,01.12.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 26.02.2027)
+#: last_checked: 2026-12-24 (traffic) vvv
 #: check_frequency: 14d vvv
 # REMOVED --- #: check_frequency: 45d vvv
-#: next_check: 2027-02-28 (Aushang) vvv
+#: next_check: 2027-02-26 (planb) vvv
+# ACTIVATE_LATER --- #: next_check: 2027-02-28 (Aushang) vvv
 #: XXX: mögliche Engstelle zum westlichen Hönower Weg, beobachten! (empfohlene Umleitungsstrecke muss erstmal nicht benutzt werden; mittlerweile gibt es von Betriebsbahnhof Rummelsburg her kommend keine Umleitungs- oder Radfahren-verboten-Schilder mehr; mittlerweile (2026-07-18) aber doch wieder Radfahren-verboten-Schilder; 2026-07-25: nur noch Umleitungsschilder, keine Radfahren-verboten-Schilder mehr; 2026-07-29: Radfahren-verboten-Schilder sind wieder da; 2026-09-05: noch immer Radfahren-verboten-Schilder und Umleitungsschilder; 2026-10-28: weiterhin die gleiche Ausschilderung; am Nachmittag war der Durchgang wegen Arbeiten komplett gesperrt, vermutlich nur kurzfristig)
 Hönower Weg	2::inwork 17383,9719 17471,9688
 # REMOVED (hier mittlerweile offen) --- östliche Dolgenseestr.	2::inwork 17471,9688 17480,9721
@@ -43143,7 +43147,7 @@ EOF
 # REMOVED --- #: note: Halteverbotsschilder bis Ende März 2024; Länge des Baustellenbereichs etwa 70m, deshalb q3; mittlerweile Halteverbotsschilder bis 31.07.2024
 #: add_fragezeichen: Existiert die Sperrung noch immer?
 #: note: offiziell gesperrt, Absperrungen können aber weggeschoben sein
-#: last_checked: 2026-12-01 (traffic)
+#: last_checked: 2026-12-24 (traffic)
 #: check_frequency: 30d
 # REMOVED --- #: next_check: 2026-12-31 (ex-planb)
 #: next_check: 2027-04-15 (planb)
@@ -45967,8 +45971,8 @@ EOF
 #: XXX mittlerweile ist der 3. BA zwischen Charlottenstraße und Friedrichstraße geplant
 #: XXX Im Endzustand: für den Kfz-Verkehr Einbahnstraßenregelung zwischen Markgrafenstr. und Jerusalemer Str. (offen Richtung Westen), offen für Radfahrer
 #: last_checked: 2026-12-21 vvv
-#: check_frequency: 30d (bleibt die neue Sperrung erstmal stabil?) vvv
-#: next_check: 2026-12-31 (Ende des 2. BA) vvv
+#: check_frequency: 14d vvv
+# REMOVED --- #: next_check: 2026-12-31 (Ende des 2. BA) vvv
 # REMOVED --- #: next_check: 2027-07-01 (VIZ-Verkehrsmeldung) vvv
 # REMOVED (mittlerweile weitgehend offen) --- #: note: in diesem Abschnitt eigentlich keine größeren Bauarbeiten, gut befahrbar, deshalb q2 --- Krausenstr.: Fahrbahn gesperrt, Bauarbeiten	q2::inwork 10001,11577 9925,11568
 # Krausenstr./Jerusalemer Str.: Fahrbahn abschnittsweise gesperrt, Bordsteine/Schotterstraße/Bürgersteig	q3::inwork 9925,11568 10001,11577 9992,11682
@@ -45980,7 +45984,7 @@ Markgrafenstr.: Baustelleneinrichtungsfläche	q3::inwork 9725,11445 9711,11543
 #: note: zwar ist nur der Kreuzungsbereich gesperrt, aber auch der östliche Bürgersteig ist gesperrt, und auf der westlichen Seite kommt man nur auf Umwegen vorbei, eng -> q4
 Charlottenstr./Krausenstr.: Sperrung des Kreuzungsbereichs	q4::inwork 9569,11631 9581,11523 9593,11424
 # ACTIVATE_LATER I. Quartal 2027: Krausenstr.: zwischen Charlottenstr. und Friedrichstr. gesperrt	q4::inwork 9581,11523 9456,11513
-#: next_check ^^^
+# REMOVED --- #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
 # REMOVED (fertiggestellt) --- Krausenstr. (erster Bauabschnitt)	q4::inwork 10176,11593 10001,11577
@@ -52524,7 +52528,7 @@ EOF
 #: source_id: LMS-BR:417792/72 viz2021:13.41863,52.53319, (bis 31.12.2026) (bis 31.12.2027)
 #: source_id: planb2026:13.41968921,52.53405441,01.11.2025,07:00 ("Vollsperrung beider Fahrbahnen", bis 31.12.2026) (ersetzt und inaktiv)
 #: source_id: planb2026:13.41968921,52.53405441,11.08.2025,07:00 ("Vollsperrung beider Fahrbahnen", bis 31.12.2026) (bis 31.12.2027)
-#: source_id: planb2026:13.42090569,52.53360083,25.08.2026, ("Sicherung gemäß Vz.-plan", Knaackstr. und Umgebung, bis 30.10.2026) (inaktiv) (bis 27.11.2026) (inaktiv) (bis 18.12.2026) (inaktiv)
+#: source_id: planb2026:13.42090569,52.53360083,25.08.2026, ("Sicherung gemäß Vz.-plan", Knaackstr. und Umgebung, bis 30.10.2026) (inaktiv) (bis 27.11.2026) (inaktiv) (bis 18.12.2026) (inaktiv) (bis 15.01.2027)
 # REMOVED (Radverkehrsführung auf der Fahrbahn entlang der Baustelle) --- #: also_indoor: traffic (ex-G[falsch],H[falsch],W[falsch],A[falsch],T) --- #: note: Halteverbotsschilder von 17.11.2025 bis März 2026 --- #: last_checked: 2025-11-19 (traffic) --- #: next_check: 2025-11-19 (do one outdoor check) --- Knaackstr.	q4::inwork 11498,14234 11418,14290 11380,14316
 #: also_indoor: traffic (ex-G,T)
 #: last_checked: 2026-12-09 (traffic)
@@ -52750,7 +52754,7 @@ EOF
        data  => <<'EOF',
 #: note: Fahrbahn kann auch ab Treskowallee komplett gesperrt sein, Durchfahrt-verboten-Schilder sind dort vorbereitet
 #: note: alte Halteverbotsschilder bis 30.04.2026
-#: source_id: planb2026:13.52763396,52.49070532,22.09.2025, ("Vollsperrung beider Fahrbahnen", bis 31.10.2026) (bis 23.12.2026)
+#: source_id: planb2026:13.52763396,52.49070532,22.09.2025, ("Vollsperrung beider Fahrbahnen", bis 31.10.2026) (bis 23.12.2026) (inaktiv)
 #: also_indoor: traffic (ex-G,no-T,no-W,no-H)
 #: add_fragezeichen: Wann sie die Bauarbeiten beendet?
 #: last_checked: 2026-12-02 vvv
@@ -53097,8 +53101,8 @@ EOF
 EOF
      },
      { from  => undef, # 
-       until => 1798757999, # 2026-12-31 23:59
-       text  => 'Hausburgstr.: Hochbauarbeiten, Sperrung der Fahrbahn zwischen Hermann-Blankenstein-Str. und Kochhannstr., außerdem Einbahnstraßenregelung in der Hermann-Blankenstein-Str., voraussichtlich bis Ende 2026',
+       until => undef, # 1798757999, # 2026-12-31 23:59
+       text  => 'Hausburgstr.: Hochbauarbeiten, Sperrung der Fahrbahn zwischen Hermann-Blankenstein-Str. und Kochhannstr., außerdem Einbahnstraßenregelung in der Hermann-Blankenstein-Str., geplant bis Ende 2026, evtl. werden die Bauarbeiten verlängert',
        type  => 'handicap',
        data  => <<'EOF',
 #: also_indoor: traffic (G[nur Hausburgstr],T[nur Hausburgstr],no-H,no-W)
@@ -53110,6 +53114,7 @@ EOF
 #: next_check: 2026-12-31 (planb) vvv
 #: osm_watch: way id="1528007580" version="1"
 #: source_id: planb2026:13.45326165,52.52585939,28.07.2025,07:00 (hier nur eine "Fahrbahneinengung", bis 31.12.2026)
+#: source_id: planb2026:13.45324384,52.52586632,01.01.2027,07:00 ("keine Fahrbahn-Einschränkung", bis 30.04.2027)
 Hausburgstr.: gesperrter Abschnitt etwa 50m lang	q4::inwork 13742,13376 13706,13460
 #: osm_watch: way id="8428399" version="37"
 #: source_id: planb2026:13.45567523,52.52688561,29.08.2025,07:00 (hier: "keine Fahrbahn-Einschränkung", bis 31.12.2026)
@@ -54374,6 +54379,7 @@ EOF
 # REMOVED (nicht mehr gelistet) --- Engelmannweg: Sperrung der Fahrbahn	q4::inwork 4492,18013 4462,17892
 #: source_id: planb2026:13.31743849,52.57080305,07.07.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 29.08.2026) (inaktiv)
 #: source_id: planb2026:13.31733013,52.57081771,10.08.2026,07:00 ("keine Fahrbahn-Einschränkung", bis 29.01.2027)
+#: source_id: planb2026:13.31733015,52.57081771,01.08.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 28.05.2027)
 #: also_indoor: traffic (no-G,T[zwischen Woyna und Barby],no-W,no-H)
 Auguste-Viktoria-Allee: Fahrbahn gesperrt	q4::inwork; 4291,18264 4414,18243
 Auguste-Viktoria-Allee: Fahrbahn gesperrt, Radweg offen, aber evtl. Engstellen möglich	q3::inwork; 4414,18243 4291,18264
@@ -54383,7 +54389,7 @@ Auguste-Viktoria-Allee: Fahrbahn gesperrt, Radweg offen, aber evtl. Engstellen m
 Auguste-Viktoria-Allee: Einbahnstraßenregelung	q4::inwork; 4414,18243 4531,18217
 #: source_id: planb2026:13.32189184,52.57020444,09.01.2026,07:00 ("Fahrbahneinengung", hier Einbahnstraße Radfahrer frei, bis 31.08.2026) (inaktiv)
 # Auguste-Viktoria-Allee: Einbahnstraßenregelung	q4::inwork; 4531,18217 4609,18199
-#: source_id: planb2026:13.31478951,52.57115558,01.08.2026,06:00 ("Vollsperrung beider Fahrbahnen", westlicher Abschnitt, bis 28.08.2026) (inaktiv) (bis 30.10.2026) (inaktiv) (bis 31.12.2026) (bis 28.05.2027)
+#: source_id: planb2026:13.31478951,52.57115558,01.08.2026,06:00 ("Vollsperrung beider Fahrbahnen", westlicher Abschnitt, bis 28.08.2026) (inaktiv) (bis 30.10.2026) (inaktiv) (bis 31.12.2026) (bis 28.05.2027) (vorfristig inaktiv)
 #: source_id: planb2026:13.31478951,52.57115558,09.03.2026,06:00 ("Vollsperrung beider Fahrbahnen", westlicher Abschnitt, bis 30.10.2026) (inaktiv)
 #: source_id[inactive]: bvg2024:125#HIM_FREETEXT_353159 (ab 03.08.2026)
 # REMOVED (hier nicht (mehr?)) --- Auguste-Viktoria-Allee: mögliche Sperrung der Fahrbahn	q4::inwork 3876,18348 3909,18342 4009,18322
@@ -55917,7 +55923,8 @@ EOF
 #: osm_watch: way id="1423268600" version="3"
 #: osm_watch: way id="1423053720" version="9"
 # REMOVED --- #: note: laut osm note bereits wieder freigegeben ---	q4::inwork 3870,3914 3777,4042 3766,4058 3643,4232
-#: next_check: 2026-12-31 (laut BA-Pressemitteilung (siehe anderen Eintrag)) vvv
+# REMOVED --- #: next_check: 2026-12-31 (laut BA-Pressemitteilung (siehe anderen Eintrag)) vvv
+#: next_check: 2027-01-31 (planb) vvv
 	q4::inwork 3766,4058 3777,4042
 	q4::inwork 3766,4058 3787,4053
 	q3::inwork 3777,4042 3632,3943
@@ -56500,7 +56507,7 @@ EOF
 #: source_id: LMS-BR:420855/72 viz2021:13.300269,52.503098,01.09.2026,07:00 (Gervinusstr., bis 30.11.2026) (inaktiv)
 #: source_id: LMS-BR:420856/72 viz2021:13.300698,52.503318,01.09.2026,07:00 (Windscheidstr.+Droysenstr., bis 30.11.2026) (inaktiv)
 #: also_indoor: traffic (re-G,re-T,ex-H,re-W)
-#: last_checked: 2026-12-21 (traffic) vvv
+#: last_checked: 2026-12-24 (traffic) vvv
 #: check_frequency: 4d (traffic) vvv
 	q4::inwork 3093,10594 3395,10704
 Windscheidstr.: unter der Brücke nicht gesperrt, Sperrung erst im Kreuzungsbereich	q3::inwork 3395,10704 3340,10888
@@ -56814,11 +56821,12 @@ EOF
 EOF
      },
      { from  => 1789855200, # 2026-09-20 00:00
-       until => 1798758000, # 2027-01-01 00:00
-       text  => 'Franziusweg: Bauarbeiten, Sperrung, evtl. ist auch der Radverkehr betroffen, vom 21.09.2026 bis 31.12.2026',
+       until => $isodate2epoch->("2027-02-28 23:59:59"), # 1798758000, # 2027-01-01 00:00
+#      text  => 'Franziusweg: Bauarbeiten, Sperrung, evtl. ist auch der Radverkehr betroffen, vom 21.09.2026 bis 31.12.2026',
+       text  => 'Franziusweg: Bauarbeiten, Sperrung, evtl. ist auch der Radverkehr betroffen, vom 21.09.2026 bis 28.02.2027',
        type  => 'handicap',
        data  => <<'EOF',
-#: source_id: planb2026:13.38825949,52.39059599,21.09.2026, ("Vollsperrung beider Fahrbahnen", bis 31.12.2026)
+#: source_id: planb2026:13.38825949,52.39059599,21.09.2026, ("Vollsperrung beider Fahrbahnen", bis 31.12.2026) (bis 28.02.2027)
 	q4::inwork 9602,-1625 9609,-1709
 EOF
      },
@@ -57401,8 +57409,9 @@ EOF
 #: source_id: planb2026:13.35628787,52.54565524,26.10.2026, ("Sicherung gemäß Vz.-plan", bis 31.12.2026)
 #: osm_watch: way id="1185289805" version="7"
 #: last_checked: 2026-12-07 (osm)
-#: next_check: 2026-12-31 (planb)
-# ACTIVATE_LATER --- #: next_check: 2027-04-30 (BA-Pressemitteilung)
+#: check_frequency: 60d
+# REMOVED --- #: next_check: 2026-12-31 (planb)
+#: next_check: 2027-04-30 (BA-Pressemitteilung)
 Genter Str.: Umgestaltung	q4::inwork 7064,15515 7012,15571
 EOF
      },
@@ -57484,7 +57493,7 @@ EOF
        text  => 'B5 (Berlin - Dallgow): Bauarbeiten, mögliche Sperrung des Radwegs, vom 16.10.2026 06:00 bis 23.12.2026 20:00 Uhr',
        type  => 'gesperrt',
        data  => <<'EOF',
-#: source_id: LS/223-P/26/127 (Gesamtmaßnahme bis 30.04.2027) (bis 18.11.2026, Gesamtmaßnahme unverändert) (Einzelmaßnahme bis 23.12.2026)
+#: source_id: LS/223-P/26/127 (Gesamtmaßnahme bis 30.04.2027) (bis 18.11.2026, Gesamtmaßnahme unverändert) (Einzelmaßnahme bis 23.12.2026) (inaktiv)
 #: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~13-10-2026-erneuerung-b5-bei-dallgow-doeberitz_erste-bauphase-startet-16-10-2026 (hier keine Angaben zum Radweg)
 #: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~19-11-2026-b5-bei-dallgow-doeberitz_zweite-bauphase-startet-am-20-11-2026 (wieder keine Angaben zum Radweg; Gesamtvorhaben bis Mai 2027)
 #: next_check: 2026-12-23
@@ -57761,7 +57770,7 @@ EOF
 #: source_id[inactive]: bvg2024:n64#HIM_FREETEXT_372814 (inaktiv) (wieder aktiv) (nun ab 19.11.2026) (inaktiv)
 #: source_id: LMS-BR:428924/72 viz2021:13.55511,52.44043, vizapi2026:1262/2026 (Vollsperrung für Kfz-Verkehr, westlicher Abschnitt, 19.11.2026 bis 31.12.2026)
 #: XXX nach den Bauarbeiten: möglicherweise wird der vorhandene Hochbordradweg asphaltiert sein?
-#: next_check: 2026-12-31 (aktives-adlershof: 2. BA?)
+#: next_check: 2026-12-31 (aktives-adlershof: 2. BA? + VIZ-Verkehrsmeldung)
 # ACTIVATE_LATER --- #: next_check: 2027-03-31 (BA-Pressemitteilung: geplantes Ende)
 	q4::inwork 20834,4035 21053,4162 21129,4217 21146,4229
 # ACTIVATE_LATER --- 2. BA	q4::inwork 21146,4229 21179,4249 21193,4305 21206,4387 21332,4655
@@ -58092,14 +58101,14 @@ EOF
      { from  => $isodate2epoch->("2026-11-10 00:00:00"),
        until => undef, # $isodate2epoch->("2026-12-23 23:59:59"),
 #      text  => 'Artemisstr.: Bauarbeiten, mögliche Sperrung oder Einbahnstraßenregelung, evtl. ist der Radverkehr betroffen, geplant bis 23.12.2026, evtl. werden die Bauarbeiten verlängert',
-       text  => 'Artemisstr.: Bauarbeiten, mögliche Einbahnstraßenregelung, evtl. ist der Radverkehr betroffen, geplant bis 23.12.2026',
+       text  => 'Artemisstr.: Bauarbeiten, mögliche Einbahnstraßenregelung, evtl. ist der Radverkehr betroffen, geplant bis 23.12.2026, evtl. werden die Bauarbeiten verlängert',
        type  => 'handicap',
        data  => <<'EOF',
-#: source_id: planb2026:13.31717111,52.60798147,02.11.2026,06:00 ("Sperrung einer Fahrtrichtung", bis 23.12.2026)
+#: source_id: planb2026:13.31717111,52.60798147,02.11.2026,06:00 ("Sperrung einer Fahrtrichtung", bis 23.12.2026) (inaktiv)
 #: also_indoor: traffic (no-G,T,ex-H[later],no-W)
-#: last_checked: 2026-12-22 (traffic)
+#: last_checked: 2026-12-24 (traffic)
 #: check_frequency: 7d (traffic)
-#: next_check: 2026-12-23 (planb)
+# REMOVED --- #: next_check: 2026-12-23 (planb)
 	q4::inwork; 4119,22634 4232,22458 4280,22383
 EOF
      },
@@ -58144,7 +58153,7 @@ EOF
 #: source_id: planb2026:13.46255915,52.51080594,02.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 02.04.2027)
 #: also_indoor: traffic (no-G,T,no-H,no-W)
 #: XXX Kranaufbau, evtl. kann man danach wieder passieren? -> sieht nicht so aus; evtl. zu q3- oder q4+ ändern
-#: last_checked: 2026-12-20
+#: last_checked: 2026-12-24
 #: check_frequency: 30d
 #: next_check: 2027-04-02
 	q4::inwork 14395,11753 14358,11656
@@ -58320,7 +58329,7 @@ EOF
 EOF
      },
      { from  => $isodate2epoch->("2026-11-25 00:00:00"),
-       until => undef, # $isodate2epoch->("2026-12-19 23:59:59"),
+       until => 1798145449, # undef, # $isodate2epoch->("2026-12-19 23:59:59"),
 #      text  => 'Bossestr.: Bauarbeiten, Fahrbahn kann gesperrt sein, 25.11.2026 bis 19.12.2026',
        text  => 'Bossestr.: Bauarbeiten, Fahrbahn kann gesperrt sein, Ende der Bauarbeiten unbekannt',
        type  => 'handicap',
@@ -58329,14 +58338,12 @@ EOF
 #: source_id: LMS-BR:429463/72 viz2021:13.4612,52.50101,25.11.2026,07:00 (Fahrbahnerneuerung, bis 19.12.2026) (nur noch Verengung -> close) (reopened again) (inaktiv)
 #: also_indoor: traffic (G,T,H,W)
 #: note: Fahrbahnerneuerung, ein Strang könnte jeweils befahrbar sein (27.11.2026: westlicher Strang offen, östlicher Strang aufgerissen, allerdings gibt es Verbotsschilder am südlichen Ende; 06.12.2026 + 19.12.2026: Fahrbahn komplett gesperrt)
-#: last_checked: 2026-12-19 vvv
-#: check_frequency: 14d vvv
+# REMOVED --- #: last_checked: 2026-12-19 vvv --- #: check_frequency: 14d vvv
 # REMOVED --- #: next_check: 2026-12-19 (planb + VIZ) vvv
 Bossestr.	q4::inwork 14265,10579 14286,10613 14312,10657
 Bossestr. [Nebenstrang]	q4::inwork 14286,10613 14282,10618 14289,10663
 # REMOVED --- #: next_check ^^^
-#: check_frequency ^^^
-#: last_checked ^^^
+# REMOVED --- #: check_frequency ^^^ --- #: last_checked ^^^
 EOF
      },
      { from  => 1795647600, # 2026-11-26 00:00
