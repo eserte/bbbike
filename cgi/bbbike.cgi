@@ -5383,6 +5383,7 @@ EOF
 	    if ($sess) {
 		$sess->{routestringrep} = $string_rep;
 		$sess->{route} = \@out_route;
+		$sess->{speed} = \%speed_map;
 		print "<input type=hidden name=coordssession value=\"$sess->{_session_id}\">";
 		my $sessdir = "/var/tmp/coordssession";
 		mkdir $sessdir if !-d $sessdir;
