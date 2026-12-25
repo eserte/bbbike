@@ -59,7 +59,7 @@ my $json_xs_3_tests = 4;
 my $yaml_tests = 7;
 my $xml_libxml_tests = 30;
 #plan 'no_plan';
-plan tests => 289 + $ipc_run_tests + $json_xs_0_tests + $json_xs_tests + $json_xs_2_tests + $json_xs_3_tests + $yaml_tests + $xml_libxml_tests;
+plan tests => 292 + $ipc_run_tests + $json_xs_0_tests + $json_xs_tests + $json_xs_2_tests + $json_xs_3_tests + $yaml_tests + $xml_libxml_tests;
 
 if (!GetOptions(get_std_opts("cgidir", "simulate-skips", "debug"),
 	       )) {
@@ -619,6 +619,7 @@ SKIP: {
     expected_tag $resp, 'rm.route.html';
     on_routelist_page($resp);
     my $content = $resp->decoded_content;
+    like_html($content, qr{<form class="altroutebox"}, 'Found altroutebox formular');
     like_html($content, qr{Maybachufer: Di und Fr 11.00-18.30 Wochenmarkt, Behinderungen möglich}, 'Found Ausweichroute reason');
     like_html($content, qr{Ausweichroute suchen}, 'Found Ausweichroute button');
     my($ausweichroute_form) = grep { $_->attr('name') eq 'Ausweichroute' } HTML::Form->parse($resp);
@@ -632,6 +633,7 @@ SKIP: {
 	$content = $resp->decoded_content;
 	like_html($content, qr{Mögliche Ausweichroute}, 'Expected Ausweichroute text');
 	like_html($content, qr{links.*in die.*Schinkestr}, 'Expected route');
+	unlike_html($content, qr{<form class="altroutebox"}, 'altroutebox formular not shown');
     }
 
     {
@@ -649,6 +651,7 @@ SKIP: {
 		    diag 'Please install either Apache::Session or Apache::Session::Counted';
 		}
 	    };
+	unlike_html($content, qr{<form class="altroutebox"}, 'altroutebox formular not shown (even if route touches the previoiusly selected blocking)');
     }
 
  SKIP: {

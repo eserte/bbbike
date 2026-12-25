@@ -4785,7 +4785,13 @@ sub display_route {
 	}
 	$in_error_condition = 1;
     } else {
-	if (@affecting_blockings) {
+	# It may happen that an Ausweichroute still routes through the
+	# previously selected temp blockings. These need to be ignored
+	# this time.
+	my %custom = map { ($_ => 1) } @custom;
+	my @new_affecting_blockings = grep { !$custom{"temp-blocking-" . $_->{index}} } @affecting_blockings;
+
+	if (@new_affecting_blockings) {
 	    my $hidden = "";
 	    foreach my $key ($q->param) {
 		next if $key eq 'oldcs'; # do not propagate old oldcs, set a new one below
@@ -4793,7 +4799,7 @@ sub display_route {
 				      -default => [BBBikeCGI::Util::my_multi_param($q, $key)]);
 	    }
 	    print qq{<form class="altroutebox" name="Ausweichroute" action="} .
-		BBBikeCGI::Util::my_url($q) . qq{" } . (@affecting_blockings > 1 ? qq{onSubmit="return test_temp_blockings_set()"} : "") . qq{>};
+		BBBikeCGI::Util::my_url($q) . qq{" } . (@new_affecting_blockings > 1 ? qq{onSubmit="return test_temp_blockings_set()"} : "") . qq{>};
 	    print $hidden;
 	    if ($sess) {
 		print $q->hidden(-name    => 'oldcs',
@@ -4801,10 +4807,10 @@ sub display_route {
 				);
 	    }
 	    print "<b>" . M("Ereignisse, die die Route betreffen k&ouml;nnen") . "</b>:<br>";
-	    for my $tb (@affecting_blockings) {
+	    for my $tb (@new_affecting_blockings) {
 		my $lost_time_info = $tb->{lost_time}{$velocity_kmh};
 		print qq{<input};
-		if (@affecting_blockings > 1) {
+		if (@new_affecting_blockings > 1) {
 		    print qq{ type="checkbox" checked};
 		} else {
 		    print qq{ type="hidden"}
