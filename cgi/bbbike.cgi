@@ -4788,6 +4788,7 @@ sub display_route {
 	if (@affecting_blockings) {
 	    my $hidden = "";
 	    foreach my $key ($q->param) {
+		next if $key eq 'oldcs'; # do not propagate old oldcs, set a new one below
 		$hidden .= $q->hidden(-name => $key,
 				      -default => [BBBikeCGI::Util::my_multi_param($q, $key)]);
 	    }
