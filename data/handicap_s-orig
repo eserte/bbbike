@@ -119,7 +119,7 @@ Petersburger Str.: gemeinsamer Rad- und Gehweg, eng, Umwege	q3::inwork; 13383,13
 #: note: für Radfahrer existiert eine offizielle Fahrgasse, allerdings schmal und mit kurzen Bordsteinrampen
 #: osm_watch: way id="1072662716" version="38"
 #: osm_watch: way id="1072662717" version="42"
-#: last_checked: 2026-12-22
+#: last_checked: 2026-12-25
 #: check_frequency: 90d
 #: next_check: 2028-04-30 (planb)
 # REMOVED --- #: next_check: 2027-12-31 (entwicklungsstadt)
@@ -307,14 +307,15 @@ Mariendorfer Damm: Gehweg für Radfahrer frei, Engstellen	q2::inwork; 9621,3155 9
 #: source_id[inactive]: bvg2024:m76#HIM_FREETEXT_375536
 #: source_id: LMS-BR:429269/72 viz2021:13.35937,52.4567, vizapi2026:1278/2026 (Wasserrohrbruch, kein Enddatum) (inaktiv, bei vizapi2026 noch da) (inaktiv)
 #: note: außerdem drei Fußgängerampeln mit Anforderung, nur für die Fahrbahn und damit für den Verkehr Richtung Norden relevant
-#: last_checked: 2026-11-12 (traffic)
+#: last_checked: 2026-12-25
 #: check_frequency: 120d
 #: next_check: 2027-12-31 (VIZ-Verkehrsmeldung)
 #: valid: -20271231
 Röblingstr.: Sperrung der Fahrbahn (Einbahnstraßenregelung), teilweise sehr enger Gehweg (parkende Autos auf dem Bürgersteig!) für Radfahrer frei	q3::inwork; 7497,5610 7477,5475 7492,5415 7625,5231
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20260706 (weitere Arbeiten bis ca. 2029)
 #: source_id: planb2026:13.36252186,52.45206699,29.06.2026, ("Sicherung gemäß Vz.-plan", bis 13.11.2026) (vorfristig inaktiv) (bis 31.12.2027)
-#: last_checked: 2026-07-19
+#: note: mittlerweile (2026-12-25) nicht ganz klar, ob es hier eine offizielle Freigabe gibt
+#: last_checked: 2026-12-25
 #: check_frequency: 120d
 #: next_check: 2027-12-31 (planb)
 #: valid: -20271231
@@ -679,7 +680,7 @@ Mittelstr.: Bauarbeiten, Abschnitt der Fahrbahn gesperrt	q3::inwork 9011,12423 9
 #: by: https://www.entwicklungsstadt.de/nach-jahrelanger-sanierung-robert-koch-forum-wird-wieder-hochschulstandort/ (Semesterstart Februar 2027)
 #: osm_watch: way id="153698413" version="24"
 #: last_checked: 2026-11-26
-#: check_frequency: 30d
+#: check_frequency: 45d
 #: next_check: 2027-02-28 (entwicklungsstadt)
 Bunsenstr.: Bauarbeiten, Fahrbahn gesperrt	q4::inwork 8904,12489 8892,12576
 #: check_frequency ^^^
@@ -981,7 +982,7 @@ Johanniterstr.: Bauarbeiten, Fahrbahn gesperrt, Gehweg für Radfahrer frei	q3::in
 #: osm_watch: way id="4611912" version="40"
 #: osm_watch: way id="8005348" version="32"
 #: osm_watch: way id="8005347" version="29"
-#: last_checked: 2026-12-18 vvv
+#: last_checked: 2026-12-25 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2027-07-16 (VIZ-Verkehrsmeldung) vvv
 #: valid: -20270716 vvv
@@ -2388,7 +2389,7 @@ Hebbelstr.: Fußgänger	q2 3117,11852 3251,12025 3262,12040 3288,12061
 #: osm_watch: note 5350535 2
 #: osm_watch: way id="30909343" version="27"
 #: source_id: planb2026:13.43196346,52.4975659,01.02.2024,07:00 (hier: "Haltverbote", bis 31.12.2026) (bis 31.10.2027)
-#: last_checked: 2026-12-18
+#: last_checked: 2026-12-25
 #: check_frequency: 180d
 #: next_check: 2028-12-31 (entwicklungsstadt)
 Spreewaldplatz: Fußgänger, Engstellen	q3 12341,10218 12292,10374

@@ -24493,12 +24493,18 @@ EOF
 	q3::inwork; 2717,7093 2731,7247 2744,7397 2750,7444 2757,7604
 EOF
      },
-     { from  => 1404079200, # 2014-06-30 00:00
-       until => 1404511199, # 2014-07-04 23:59
-       text  => 'Sperrung der Fußgängerbrücke über den Teltowkanal, von Dienstag, dem 01.07.2014 bis Freitag, dem 04.07.2014',
+     { from  => undef, # 1404079200, # 2014-06-30 00:00
+       until => undef, # 1404511199, # 2014-07-04 23:59
+#      text  => 'Sperrung der Fußgängerbrücke über den Teltowkanal, von Dienstag, dem 01.07.2014 bis Freitag, dem 04.07.2014',
+       text  => 'Mariendorfer-Hafen-Steg: Sperrung der Fußgängerbrücke über den Teltowkanal, Dauer der Sperrung unbekannt',
        type  => 'gesperrt',
-       source_id => 'http://www.berlin.de/ba-tempelhof-schoeneberg/presse/archiv/20140624.1400.398129.html',
        data  => <<EOF,
+#: by: http://www.berlin.de/ba-tempelhof-schoeneberg/presse/archiv/20140624.1400.398129.html (alte Sperrung 2014)
+#: by: https://www.gasag-gruppe.de/medien/presse/pressemitteilungen/2025-09-30-pm-gsp-klimaschonende-waerme-fuer-marienhoefe/
+#: by: https://de.linkedin.com/posts/gasag-gruppe_erste-herausforderung-beim-bau-des-w%C3%A4rmenetzes-activity-7490652061567647744-L57Z
+#: add_fragezeichen: Ist der Mariendorfer-Hafen-Steg noch immer gesperrt?
+#: last_checked: 2026-12-25
+#: check_frequency: 30d
 	2::inwork 7769,4315 7795,4242
 EOF
      },
@@ -33498,6 +33504,7 @@ EOF
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_54_3957_4020_online.pdf
 #: by: https://www.tagesspiegel.de/berlin/dpa-eingeschlagene-fensterscheiben-und-schmierereien-an-drei-berliner-spd-buros-16403740.html
 #: by: https://www.berliner-zeitung.de/article/rigaer-94-raeumung-polizeikontrollen-autobraende-berlin-10724954
+#: by: https://www.tagesspiegel.de/berlin/rigaer-strasse-94-in-friedrichshain-sicherheitsdienst-kontrolliert-bis-zu-18-wohnungen-im-haus-16443819.html (bis zum 5.1.2027)
 #: also_indoor: traffic (G,no-T,no-H,no-W)
 #: source_id: 2147346954 (inaktiv)
 #: source_id: 2147346955 (inaktiv)
@@ -36548,7 +36555,7 @@ EOF
        data  => <<EOF,
 #: note: geöffnet (großes Tor): 2022-02-13 Sun 14:45, 2022-03-27 Sun 13:45, 2022-07-27 Wed 17:30, 2022-12-18 Sun 12:15, 2023-04-21 Fri 14:20, 2023-08-18 Fri 13:10 (allerdings nur ein etwa 120cm breiter Spalt), 2023-12-26 (Mon, Weihnachten) 12:13 (100cm breiter Spalt, Torflügel ist fest verankert), 2024-04-23 Tue 17:35 (Spalt, Mofa passt durch), 2024-08-18 Sun 13:20 (weiterhin 100cm breiter Spalt), 2026-07-07 Tue 17:15 (weiterhin 100cm breiter Spalt)
 #: osm_watch: node id="575826622" version="5" vvv
-#: last_checked: 2026-11-27 (mapillary) vvv
+#: last_checked: 2026-12-25 vvv
 #: check_frequency: 120d vvv
 	3 8260,7911 8203,7909 8161,7907
 	3 8161,7907 8203,7909 8260,7911
@@ -48162,7 +48169,7 @@ EOF
 #: osm_watch: node id="13935525208" version="1"
 #: osm_watch[closed]: note 5293716 1
 #: source_id: planb2026:13.37440267,52.47750014,09.09.2024,06:00 ("Vollsperrung beider Fahrbahnen", bis 26.01.2029)
-#: last_checked: 2026-11-27 (mapillary)
+#: last_checked: 2026-12-25
 # REMOVED --- #: check_frequency: 30d (traffic)
 #: check_frequency: 90d
 #: next_check: 2029-01-26 (planb)
@@ -48205,7 +48212,7 @@ EOF
 #      text  => 'Loewenhardtdamm: Bauarbeiten zwischen Badener Ring und General-Pape-Str., Fahrbahn gesperrt, Ende der Bauarbeiten unbekannt',
 #      text  => 'Loewenhardtdamm: Bauarbeiten in Höhe Bayernring mit Sperrung, Fahrbahn gesperrt, geplant bis Juni 2026, eventuell werden die Bauarbeiten verlängert',
 #      text  => 'Loewenhardtdamm: Bauarbeiten ab Bayernring mit Sperrung, geplant bis August 2026',
-       text  => 'Loewenhardtdamm: Anbindung südlich der General-Pape-Str. gesperrt, möglicherweise bis Ende 2026',
+       text  => 'Loewenhardtdamm: Anbindung südlich der General-Pape-Str. gesperrt, geplant bis Ende 2026, vermutlich werden die Bauarbeiten verlängert',
        type  => 'handicap',
        data  => <<EOF,
 #: also_indoor: traffic (re-G,re-W,re-T,no-H)
@@ -48214,9 +48221,9 @@ EOF
 #: source_id: planb2026:13.37232419,52.48441245,16.12.2024,06:00 ("Sperrung einer Fahrtrichtung" (allerdings zu lang), bis 21.08.2026) (vorfristig inaktiv)
 #: source_id: planb2026:13.37254838,52.48475345,16.12.2024,06:00 ("Sperrung einer Fahrtrichtung", bis 21.08.2026) (inaktiv) (bis 31.12.2026)
 #: add_fragezeichen: Bestehen die Bauarbeiten weiterhin?
-#: last_checked: 2026-11-27 (mapillary)
+#: last_checked: 2026-12-25
 #: check_frequency: 30d (traffic)
-#: next_check: 2026-12-31 (planb)
+# REMOVED (wird länger dauern) --- #: next_check: 2026-12-31 (planb)
 # REMOVED --- #: next_check: 2026-09-30 (Baustellenschild der Wasserbetriebe)
 # REMOVED (hier nicht mehr) ---	q4::inwork; 8482,8364 8380,8545
 # REMOVED ---		q4::inwork; 8380,8545 8334,8655 8306,8722
@@ -49634,7 +49641,7 @@ Sedanstr.: Sperrung der Fahrbahn	q4::inwork 5630,4476 5658,4548 5668,4584 5691,4
 EOF
      },
      { from  => $isodate2epoch->("2026-05-19 00:00:00"), # 1744520400, # 2025-04-13 07:00
-       until => $isodate2epoch->("2027-12-31 23:59:59"), # $isodate2epoch->("2027-01-15 23:59:59"), # $isodate2epoch->("2026-11-13 23:59:59"), # 1767382941, # $isodate2epoch->("2026-01-02 23:59:59"), # $isodate2epoch->("2025-09-26 17:00:00"), # 1749826800, # 2025-06-13 17:00
+       until => 1798221685, # $isodate2epoch->("2027-12-31 23:59:59"), # $isodate2epoch->("2027-01-15 23:59:59"), # $isodate2epoch->("2026-11-13 23:59:59"), # 1767382941, # $isodate2epoch->("2026-01-02 23:59:59"), # $isodate2epoch->("2025-09-26 17:00:00"), # 1749826800, # 2025-06-13 17:00
 #      text  => 'Wittekindstr.: Anbindung Arnulfstr. gesperrt, vom 14.04.2025 07:00 bis 26.09.2025 17:00',
 #      text  => 'Wittekindstr.: Anbindung Arnulfstr. gesperrt, voraussichtlich bis Anfang Januar 2026',
 #      text  => 'Wittekindstr.: Bauarbeiten zwischen Arnulfstr. und Tankredstr., Sperrung, evtl. ist auch der Radverkehr betroffen, bis 13.11.2026',
@@ -49646,7 +49653,7 @@ EOF
 #: source_id: LMS-BR:366727/72 viz2021:13.37222,52.4556, (bis 31.10.2025) (bis 28.11.2025) (bis 31.12.2025) (bis 02.01.2026) (inaktiv)
 #: source_id: LMS-BR:408759/72 viz2021:13.37222,52.4556, vizapi2026:493/2026 (bis 13.11.2026) (bis 15.01.2027) (bis 31.12.2027)
 #: osm_watch: way id="35072919" version="20"
-#: add_fragezeichen: Gibt es hier eine Sperrung oder Einbahnstraßenregelung? Gilt diese auch für den Radverkehr?
+# REMOVED (keine Bauarbeiten mehr) --- #: add_fragezeichen: Gibt es hier eine Sperrung oder Einbahnstraßenregelung? Gilt diese auch für den Radverkehr?
 	q4::inwork 8365,5502 8365,5418
 EOF
      },
@@ -51693,7 +51700,7 @@ EOF
 #: source_id: planb2026:13.37940206,52.47584079,26.01.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 31.03.2027)
 #: osm_watch: note 5559966 1
 #: add_fragezeichen: Sind die Straßen weiterhin gesperrt? vvv
-#: last_checked: 2026-11-18 vvv
+#: last_checked: 2026-12-25 vvv
 #: check_frequency: 45d vvv
 #: next_check: 2027-03-31 (VIZ-Verkehrsmeldung) vvv
 # REMOVED (die östliche Fahrbahn kann in beide Richtungen befahren werden) --- Manfred-von-Richthofen-Str.: Fahrbahn Richtung Süden gesperrt	q4::inwork; 8731,7956 8757,7841
@@ -52237,7 +52244,7 @@ EOF
 #: source_id: planb2026:13.44989871,52.50304685,28.04.2025,06:00 ("Sperrung einer Fahrtrichtung", bis 01.11.2027) (vorfristig inaktiv) (bis 01.11.2027)
 #: note: Halteverbotsschilder bis 09.01.26, mittlerweile stehen sie nicht mehr
 #: note: Ausweichen auf den Weg auf dem Mittelstreifen ist möglich
-#: last_checked: 2026-12-18
+#: last_checked: 2026-12-25
 #: check_frequency: 120d
 #: next_check: 2027-11-01 (planb + entwicklungsstadt)
 	q4::inwork 13408,10837 13436,10903
@@ -52602,7 +52609,7 @@ EOF
 #: source_id: planb2026:13.37428795,52.47883267,27.10.2025,06:00 ("Gegenverkehrsanlage (LZA)" (???), bis 24.07.2026) (inaktiv)
 #: also_indoor: traffic (ex-G,ex-T,ex-W[mittlerweile richtige Lage],no-H)
 # REMOVED (eindeutig offen, allerdings stehen noch immer Absperrgitter zwischen Fahrbahn und Bürgersteigen) --- #: add_fragezeichen: Besteht die Sperrung weiterhin? --- #: last_checked: 2026-07-07 --- #: check_frequency: 14d (traffic) --- #: next_check: 2026-07-24 (planb)
-	q4::inwork 8265,8092 8259,8265 8276,8295
+	q4::inwork 8259,8092 8259,8265 8276,8295
 EOF
      },
      { from  => $isodate2epoch->("2026-06-16 00:00:00"), # $isodate2epoch->("2025-11-09 00:00:00"),
@@ -54339,7 +54346,7 @@ EOF
 EOF
      },
      { from  => 1779141600, # 2026-05-19 00:00
-       until => $isodate2epoch->("2027-12-31 23:59:59"), # $isodate2epoch->("2027-01-15 23:59:59"), # 1794610800, # 2026-11-14 00:00
+       until => 1798221692, # $isodate2epoch->("2027-12-31 23:59:59"), # $isodate2epoch->("2027-01-15 23:59:59"), # 1794610800, # 2026-11-14 00:00
 #      text  => 'Paul-Schmidt-Str.: Bauarbeiten zwischen Arnulfstr. und Gerdsmeyerweg, Sperrung, evtl. ist auch der Radverkehr betroffen, bis 13.11.2026 23:59',
 #      text  => 'Paul-Schmidt-Str.: Bauarbeiten zwischen Arnulfstr. und Gerdsmeyerweg, Sperrung, evtl. ist auch der Radverkehr betroffen, bis 15.01.2027',
        text  => 'Paul-Schmidt-Str.: Bauarbeiten zwischen Arnulfstr. und Gerdsmeyerweg, Sperrung, evtl. ist auch der Radverkehr betroffen, geplant bis Ende 2027',
@@ -54347,7 +54354,7 @@ EOF
        data  => <<'EOF',
 #: source_id: LMS-BR:408760/72 viz2021:13.36755,52.45578, vizapi2026:494/2026 (bis 14.11.2026) (bis 15.01.2027) (bis 31.12.2027)
 #: osm_watch: way id="25155731" version="31"
-#: add_fragezeichen: Gibt es hier eine Sperrung oder Einbahnstraßenregelung? Gilt diese auch für den Radverkehr?
+# REMOVED (nur eine Einbahnstraßenregelung für den Kfz-Verkehr) --- #: add_fragezeichen: Gibt es hier eine Sperrung oder Einbahnstraßenregelung? Gilt diese auch für den Radverkehr?
 	q4::inwork 8165,5447 8059,5457 8038,5514
 EOF
      },
@@ -54417,7 +54424,7 @@ Hechelstr./Zobeltitzstr.	q4::inwork 4786,18168 4739,17960 4683,17669
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261119
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n2pvyptuup2o
 #: also_indoor: traffic (T)
-#: last_checked: 2026-12-22 (traffic) vvv
+#: last_checked: 2026-12-25 (traffic) vvv
 #: check_frequency: 4d (traffic) vvv
 # REMOVED --- #: next_check: 2026-12-18 (VIZ-Verkehrsmeldung) vvv
 Zobeltitzstr./General-Woyna-Str.	q4::inwork; 4139,18091 4248,18066 4370,18039
@@ -54658,16 +54665,16 @@ EOF
 #: note: q4 -> q3, weil verkehrsberuhigter Bereich und ggfs. geduldet
 #: osm_watch[closed]: note 5292048 1
 #: osm_watch: way id="168967374" version="11"
-#: last_checked: 2026-11-27 (mapillary)
+#: last_checked: 2026-12-25
 #: check_frequency: 30d
-Wünsthoffstr.: Einbahnstraßenregelung	q3::inwork; 8461,8097 8265,8092
+Wünsthoffstr.: Einbahnstraßenregelung	q3::inwork; 8461,8097 8259,8092
 #: source_id: planb2026:13.37587723,52.48044355,27.07.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 30.01.2027) (vorfristig inaktiv)
 #: source_id: planb2026:13.374343,52.47895565,05.10.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 29.01.2027)
 #: also_indoor: traffic (T,re-G[zu kurz?],no-W.no-H)
 #: add_fragezeichen: Ist der Bäumerplan im Bereich Loewenhardtdamm noch immer gesperrt?
 #: note: Halteverbotsschilder bis 31.01.2027
 #: note: außerdem ist die westliche Fahrbahn des Loewenhardtdamms zwischen den beiden Strängen des Bäumerplans gesperrt, Verkehr wird über die Gegenfahrbahn geführt
-#: last_checked: 2026-12-17 (traffic)
+#: last_checked: 2026-12-25
 #: check_frequency: 30d
 #: next_check: 2027-01-29 (planb)
 # REMOVED --- #: next_check: 2027-01-30 (planb)
@@ -55804,7 +55811,7 @@ EOF
 #: osm_watch: way id="1546136696" version="1"
 #: also_indoor: traffic (G[zu kurz],T[zu lang],H[zu kurz],W[zu kurz])
 #: note: bei rbb: "bis Mitte nächsten Jahres (2027) gesperrt"
-#: last_checked: 2026-12-22 (osm) vvv
+#: last_checked: 2026-12-25 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2028-03-15 (entwicklungsstadt) vvv
 Manfred-von-Richthofen-Str.	q4::inwork; 9229,8718 9158,8706 9093,8665 9011,8605
@@ -57180,11 +57187,11 @@ EOF
 #: source_id: planb2026:13.37878268,52.47848134,07.09.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 31.05.2027)
 #: also_indoor: traffic (none)
 #: note: Halteverbotsschilder bis 31.05.2027
-#: last_checked: 2026-11-18 vvv
+#: last_checked: 2026-12-25 vvv
 #: check_frequency: 60d vvv
 #: next_check:  2027-05-31 (planb + Halteverbotsschilder) vvv
-Adolf-Scheidt-Platz: Sperrung der Fahrbahn	q4::inwork 8834,8023 8783,8020 8765,8050 8731,8050
-Adolf-Scheidt-Platz: Sperrung der Fahrbahn	q4::inwork 8731,7990 8769,7994 8783,8020
+Adolf-Scheidt-Platz: Sperrung der Fahrbahn	q4::inwork 8731,7990 8769,7994 8783,8020 8765,8050 8731,8050
+Paradestr.: Sperrung der Fahrbahn	q4::inwork 8834,8023 8783,8020
 #: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
