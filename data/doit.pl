@@ -8,8 +8,7 @@
 # This program is free software; you can redistribute it and/or
 # modify it under the same terms as Perl itself.
 #
-# Mail: slaven@rezic.de
-# WWW:  http://www.rezic.de/eserte/
+# WWW:  https://github.com/eserte/bbbike
 #
 
 use FindBin;
@@ -320,21 +319,6 @@ sub action_check_connected {
 	    $d->system(@check_connected, $src);
 	    $d->touch($dest);
 	}
-    }
-}
-
-sub action_survey_today {
-    my $d = shift;
-    my $dest = "$persistenttmpdir/survey_today.bbd";
-    my @srcs = (@orig_files, "$persistenttmpdir/bbbike-temp-blockings.bbd");
-    if (_need_rebuild $dest, @srcs) {
-	my $today = strftime("%Y-%m-%d", localtime);
-	$d->run([@grepstrassen, '-directive', "last_checked~$today", @srcs],
-		'|',
-		[$perl, '-pe', 's/\t(\S+)/\tX/'],
-		'>', "$dest~",
-	       );
-	_commit_dest $d, $dest;
     }
 }
 
@@ -1101,7 +1085,6 @@ sub action_all {
     action_handicap_directed($d);
     action_check_handicap_directed($d);
     action_check_connected($d);
-    action_survey_today($d);
     action_fragezeichen_nextcheck_bbd($d);
     #action_fragezeichen_nextcheck_org($d); # collides with action_fragezeichen_nextcheck_org_exact_dist
     action_fragezeichen_nextcheck_home_home_org($d);
