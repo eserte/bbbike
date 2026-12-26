@@ -13,6 +13,9 @@ use Test::More;
 use Getopt::Long;
 use POSIX qw(strftime);
 
+plan skip_all => 'Geo::METAR not available'
+    if !eval { require Geo::METAR; 1 };
+
 GetOptions("live" => \my $live)
     or die "usage: $0 [--live]\n";
 
