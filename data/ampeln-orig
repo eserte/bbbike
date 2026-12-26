@@ -68,16 +68,16 @@ Erkner	X::inwork 34742,2111
 # REMOVED --- Scheidemannstr./Reichstag	F::inwork 8373,12416
 # 
 #: next_check_id: HANSA-2025
-#: last_checked: 2026-11-08
+#: last_checked: 2026-12-26
 # REMOVED --- #: check_frequency: 30d
 #: next_check: 2027-01-18 (VIZ-Verkehrsmeldung)
 #: valid: -20270118
 Hansastr./Liebermannstr.: provisorische Ampel	X::inwork 16139,17017
-#: last_checked: 2026-11-08
-#: check_frequency: 30d
-#: next_check: 2027-01-18 (VIZ-Verkehrsmeldung)
-#: valid: -20270118
-Hansastr./Feldtmannstr.: provisorische Ampel	X::inwork 16460,17214
+# REMOVED --- #: last_checked: 2026-11-08
+# REMOVED --- #: check_frequency: 30d
+# REMOVED --- #: next_check: 2027-01-18 (VIZ-Verkehrsmeldung)
+# REMOVED --- #: valid: -20270118
+# REMOVED --- Hansastr./Feldtmannstr.: provisorische Ampel	X::inwork 16460,17214
 # 
 #: next_check_id: STRDPARISERKOMMUNE-2026
 #: by: https://wgf.berlin/bautagebuch/fassaden-und-dachsanierung/ (Sanierung des Hausriegels, hat es was damit zu tun?) (nein)
@@ -737,12 +737,13 @@ Gürtelstr./Weserstr.	F::inwork 15016,11431
 #: note: Anforderungsampel
 	F::inwork 18831,14823
 #: osm_watch: node id="10573986817" version="6"
-#: XXX_prog gilt nicht für stadtauswärts fahrende Radfahrer auf dem Bürgersteig
+# REMOVED --- #: XXX_prog gilt nicht für stadtauswärts fahrende Radfahrer auf dem Bürgersteig
 #: note: Anforderungsampel
-	F::inwork 19196,14976
+	F::inwork 19200,14963
 # REMOVED --- #: osm_watch: node id="12382185864" version="3"
 #: XXX_prog gilt nicht für auf dem Bürgersteig fahrende Radfahrer
-	X::inwork 19309,15023
+#: note: Anforderungsampel für das Überqueren
+	X::inwork 19259,15005
 # REMOVED --- #: valid ^^^
 # REMOVED --- #: next_check ^^^
 #: check_frequency ^^^

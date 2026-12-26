@@ -54,7 +54,7 @@
 #: source_id: LMS-BR:287345/72 viz2021:13.36063,52.44674, (bis 31.08.2025) (bis 31.10.2025) (bis 12.12.2025) (bis 28.02.2026) (bis 30.04.2026) (inaktiv)
 #: source_id: LMS-BR:405906/72 viz2021:13.36206,52.4473,24.04.2026,19:00 (bis 26.04.2026) (inaktiv)
 #: source_id: planb2026:13.36164907,52.44712195,03.08.2026, (hier: "Gehwegvollsperrung", bis 24.08.2026) (inaktiv)
-#: osm_watch: note 5188307 4 vvv
+#: osm_watch: note 5188307 5 vvv
 #: last_checked: 2026-12-25 vvv
 #: check_frequency: 60d vvv
 # REMOVED --- #: next_check: 2026-08-24 (planb) vvv
@@ -1053,7 +1053,7 @@ teilweise mit Leitboys geschützt	RW4; 14523,12183 14582,12174 14621,12168 14709,
 #: source_id: viz2021:13.468303,52.514356,27.02.2023,10:00 (bis 21.04.2023) (bis 5.5.2023) (bis 8.5.2023) (bis 9.6.2023) (inaktiv)
 #: source_id: viz2021:13.472849,52.513853,13.06.2023,06:00 (Leitungsbaustelle, bis 28.07.2023) (bis 31.08.2023) (bis 15.09.2023) (inaktiv)
 #: XXX wird hier auch eine Radspur entstehen?
-#: last_checked: 2026-12-16
+#: last_checked: 2026-12-26
 #: check_frequency: 90d
 # REMOVED --- #: next_check: 2023-02-24
 	RW2; 14994,12121 15110,12107 15361,12071
@@ -5451,20 +5451,26 @@ Verbundsteinpflaster	RW1; 14994,3245 15030,3286 15162,3462 15213,3541 15263,3617
 Verbundsteinpflaster	RW1; 15030,3286 14994,3245
 # 
 #: note: Hansastr. Richtung SW
-Verbundsteinpflaster	RW1; 16837,17440 16578,17285 16525,17253
-alter Beton, Radweg nur aufgemalt	RW1; 16525,17253 16460,17214
+#: historical_note: vor den Bauarbeiten 2026: RW1;
+Verbundsteinpflaster	RW2; 16837,17440 16578,17285 16525,17253
+#: historical_note: vor den Bauarbeiten 2026: RW1;
+alter Beton, Radweg nur aufgemalt	RW2; 16525,17253 16460,17214
 #: next_check_id: HANSA-2025
-#: last_checked: 2026-11-08 vvv
+#: last_checked: 2026-12-26 vvv
 # REMOVED --- #: check_frequency: 30d vvv
 #: next_check: 2027-01-18 (VIZ-Verkehrsmeldung) vvv
 #: historical_note: bis 2026: Gehweg für Radfahrer frei, RW1; vvv
 #: note: kurze Abschnitte mit Verbundsteinpflasterradweg
 provisorischer gemeinsamer Rad- und Gehweg	RW2; 16460,17214 16352,17150 16318,17128 16296,17114 16139,17017
-provisorischer gemeinsamer Rad- und Gehweg	RW2; 16139,17017 15986,16922 15929,16870
-	RW0; 15929,16870 15875,16816 15776,16721 15735,16698 15662,16649
+#: historical_note: bis Ende 2026: provisorischer gemeinsamer Rad- und Gehweg, RW2;
+	RW3; 16139,17017 15986,16922 15929,16870
+#: historical_note: zwischendurch für den Radverkehr gesperrt (RW0;)
+	RW3; 15929,16870 15875,16816 15776,16721 15735,16698
+asphaltiert	RW2; 15735,16698 15662,16649
 #: historical_note ^^^
-#: historical_note: bis 2026: Gehweg für Radfahrer frei, die letzten 60 Meter sind benutzungspflichtig, RW1;
-provisorischer gemeinsamer Rad- und Gehweg	RW2; 15662,16649 15437,16491
+#: historical_note: bis 2026: Gehweg für Radfahrer frei, die letzten 60 Meter sind benutzungspflichtig, RW1;, dann provisorischer gemeinsamer Rad- und Gehweg, RW2;
+	RW0; 15662,16649 15571,16585 15473,16519
+	RW2; 15473,16519 15437,16491
 #: last_checked ^^^
 # REMOVED --- #: check_frequency ^^^
 #: next_check ^^^
@@ -5478,7 +5484,7 @@ provisorischer gemeinsamer Rad- und Gehweg	RW2; 15662,16649 15437,16491
 #: note: zwischen Indira-Gandhi-Str. und Orankeweg ist die südliche Fahrbahn komplett gesperrt, Radfahrer Richtung Hohenschönhausen müssen zusammen mit Fußgängern den Hochbord benutzen, Richtung Westen auch, aber das ist zumindest am Orankeweg nicht ausgeschildert -> handicap ja/nein? q1? q2? -> erstmal nicht
 #: XXX später wiederherstellen:	RW3; 15130,16098 14967,15885 14936,15857 14808,15788
 #: XXX später wiederherstellen: die letzten Meter werden als benutzungspflichtiger Radweg auf dem Hochbord geführt	RW3; 14808,15788 14653,15738
-#: last_checked: 2026-10-07
+#: last_checked: 2026-12-26
 #: check_frequency: 60d
 #: next_check: 2027-01-15 (VIZ-Verkehrsmeldung + planb)
 gemeinsamer Geh- und Radweg	RW2; 15130,16098 14967,15885 14936,15857 14808,15788 14653,15738
@@ -5486,29 +5492,32 @@ gemeinsamer Geh- und Radweg	RW2; 15130,16098 14967,15885 14936,15857 14808,15788
 #: note: Hansastr. Richtung NO
 #: XXX später wiederherstellen: die ersten Meter werden auf dem Hochbord geführt	RW3; 14653,15738 14808,15788
 #: XXX später wiederherstellen:	RW3; 14808,15788 14936,15857 14967,15885
-#: last_checked: 2026-09-06
+#: last_checked: 2026-12-26
 # REMOVED --- #: check_frequency: 60d
 #: next_check: 2027-01-15 (VIZ-Verkehrsmeldung + planb)
 gemeinsamer Geh- und Radweg	RW2; 14653,15738 14808,15788 14936,15857 14967,15885
 	RW3; 14967,15885 15130,16098 15194,16186 15236,16241 15297,16321
 die Nebenstraße ist gepflastert, die letzten Meter werden auf dem Gehweg (für Radfahrer frei) geführt	RW10; 15297,16321 15437,16491
 #: next_check_id: HANSA-2025
-#: last_checked: 2026-11-08
+#: last_checked: 2026-12-26
 # REMOVED --- #: check_frequency: 30d
 #: next_check: 2027-01-18 (VIZ-Verkehrsmeldung)
 #: historical_note: früher (bis 2026): Gehweg für Radfahrer frei	RW1; 15662,16649 15735,16698 15776,16721 15875,16816
-provisorischer gemeinsamer Rad- und Gehweg	RW2; 15437,16491 15662,16649 15735,16698 15776,16721 15875,16816 15929,16870 15986,16922 16139,17017
+#: historical_note: zwischendurch provisorischer gemeinsamer Rad- und Gehweg, RW2;
+	RW0; 15437,16491 15473,16519 15571,16585
+	RW4; 15571,16585 15662,16649 15735,16698 15776,16721 15875,16816 15929,16870 15986,16922 16139,17017
 #: historical_note: früher (bis Herbst 2025): Gehweg für Radfahrer frei, RW1;, während der Bauarbeiten bis etwa Frühjahr 2026: provisorischer gemeinsamer Geh- und Radweg, RW2;
 # XXX wegen Gleisbauarbeiten wieder aufgehoben, später wegen Radspurarbeiten aufgehoben	RW4; 15875,16816 15929,16870 15986,16922
 #gemeinsamer Geh- und Radweg	RW1; 15875,16816 15929,16870 15986,16922
 #: historical_note: früher (bis Sommer/Herbst 2025): Gehweg für Radfahrer frei, RW1;, während der Bauarbeiten bis etwa Frühjahr 2026: provisorischer gemeinsamer Geh- und Radweg, RW2;
 # XXX wegen Gleisbauarbeiten wieder aufgehoben	RW4; 15986,16922 16139,17017
 #gemeinsamer Geh- und Radweg	RW1; 15986,16922 16139,17017
-#: historical_note: früher (bis Herbst 2025): Gehweg für Radfahrer frei, RW1;, während der Gleisbauarbeiten 2026 zwischenzeitlich aufgehoben (gemeinsamer Geh- und Radweg)
-	RW4; 16139,17017 16296,17114 16318,17128 16352,17150
-#: historical_note: während der Bauarbeiten (2025/2026): provisorischer gemeinsamer Geh- und Radweg, RW2;
-	RW4; 16352,17150 16460,17214
-neues Verbundsteinpflaster, Gehweg für Radfahrer frei	RW1; 16460,17214 16525,17253 16578,17285
+#: historical_note: früher (bis Herbst 2025): Gehweg für Radfahrer frei, RW1;, während der Gleisbauarbeiten 2026 zwischenzeitlich aufgehoben (gemeinsamer Geh- und Radweg); dann wieder zwischenzeitlich Radspur
+	RW2; 16139,17017 16296,17114 16318,17128 16352,17150
+#: historical_note: während der Bauarbeiten (2025/2026): provisorischer gemeinsamer Geh- und Radweg, RW2;, dann wieder zwischenzeitlich Radspur
+	RW2; 16352,17150 16460,17214
+#: historical_note: vor den Bauarbeiten (2026): neues Verbundsteinpflaster, Gehweg für Radfahrer frei	RW1;
+	RW2; 16460,17214 16525,17253 16578,17285
 	RW2; 16578,17285 16837,17440
 # 
 	RW4; 17837,18075 17744,18016 17721,18001 17675,17971 17577,17910 17482,17844
@@ -5787,7 +5796,7 @@ neu asphaltiert	RW1; 17286,7173 17211,7280
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/pressemitteilungen/2021/pressemitteilung.1103618.php (Schadstellenbeseitigung, aber wo?)
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/buergerbeteiligung/praesentation-zur-sitzung-vom-09-05-2022.pdf ("keine Mittel")
 #: source_id: 2147342739
-#: last_checked: 2026-10-07 vvv
+#: last_checked: 2026-12-26 vvv
 #: check_frequency: 180d vvv
 #: by: http://www.berlin.de/ba-lichtenberg/presse/archiv/20120207.1005.365838.html vvv
 #: note: Darßer Str., Richtung Westen
@@ -6172,7 +6181,8 @@ meist alter Asphalt mit einigen Schäden	RW2; 18183,14573 18365,14607 18410,14614
 meist alter Asphalt mit einigen Schäden	RW1; 18553,14678 18831,14823
 #: historical_note: zwischenzeitlich Gehweg für Radfahrer frei, RW1;
 neu asphaltiert, breit	RW2; 18831,14823 19015,14901 19157,14948 19200,14963
-Gehweg für Radfahrer frei	RW1; 19200,14963 19214,14966 19350,14997
+# REMOVED --- Gehweg für Radfahrer frei	RW1; 19200,14963 19259,15005
+provisorischer Geh- und Radweg	RW2;RW8 19259,15005 19315,14991 19408,15007 19614,15061 19744,15128 19852,15201
 	RW3; 19852,15201 19987,15280 20135,15364
 Fahrradschleuse	RW3; 20135,15364 20260,15434
 	RW2; 20260,15434 20532,15564 20580,15586 20733,15657 20866,15673 21009,15658 21068,15646 21119,15635 21239,15633
@@ -6185,15 +6195,18 @@ Betonplatten	RW2; 22631,16215 22696,16208 22739,16203 22760,16197 22771,16194
 neues Verbundsteinpflaster	RW2; 22739,16203 22696,16208 22631,16215 22495,16165 22131,16000 22109,15990 21951,15918 21709,15808
 	RW2; 21709,15808 21584,15753 21475,15705 21398,15671 21239,15633
 	RW3; 21239,15633 21119,15635 21068,15646 21009,15658 20866,15673 20733,15657 20580,15586 20532,15564 20260,15434 20135,15364 19987,15280 19852,15201
-Gehweg für Radfahrer frei, eng	RW1; 19512,15092 19364,15045 19309,15023 19254,15000 19205,14980 19196,14976 19175,14968
+Gehweg für Radfahrer frei, eng	RW1; 19512,15092 19364,15045 19309,15023 19259,15005
+# REMOVED (entfernt) --- Gehweg für Radfahrer frei, eng	RW1; 19175,14968
 # REMOVED (temporär nicht verfügbar?) --- Gehweg für Radfahrer frei, eng	RW1; 19175,14968 19015,14901
 #: next_check_id: KNOTENMARZAHN-2022
-#: last_checked: 2026-12-16 vvv
+#: last_checked: 2026-12-26 vvv
 #: check_frequency: 120d vvv
-#: next_check: 2026-12-31 vvv
+#: next_check: 2029-12-31 (entwicklungsstadt) vvv
+provisorischer Geh- und Radweg	RW2;RW8 19259,15005 19200,14963
 Gehweg für Radfahrer frei	RW8; 19200,14963 19157,14948 19015,14901 18831,14823
 # REMOVED (wegen Bauarbeiten ist der nördliche Hochboard nicht nutzbar) --- Gehweg für Radfahrer frei	RW1; 18831,14823 18553,14678 18410,14614 18365,14607
-Gehweg für Radfahrer frei, eng	RW9; 19175,14968 19196,14976 19205,14980 19254,15000 19309,15023 19364,15045 19512,15092
+# REMOVED (entfernt) --- Gehweg für Radfahrer frei, eng	RW9; 19175,14968
+Gehweg für Radfahrer frei, eng	RW9; 19259,15005 19309,15023 19364,15045 19512,15092
 #: note: zwar nicht explizit als benutzungspflichtig ausgeschildert, aber die danebenliegende Fahrbahn ist eine Einbahnstraße
 Radfahrer müssen Gehweg benutzen, eng	RW8; 19512,15092 19644,15320
 #: next_check ^^^
@@ -6295,7 +6308,7 @@ asphaltierter Gehweg für Radfahrer frei	RW1;RW1 15424,19861 15354,19879 15255,19
 #: by: https://www.berlin.de/sen/uvk/_assets/verkehr/infrastruktur/strassenbau/dorfstrasse-malchow-b2/lageplan_6.pdf
 #: XXX wird der Radweg verbessert?
 # REMOVED (mittlerweile (2023-12) wieder da) --- #: XXX zwischen 2023-03 und 2023-05 ist das "Radfahrer frei"-Schild verschwunden
-#: osm_watch: way id="176753739" version="26"
+#: osm_watch: way id="176753739" version="27"
 #: last_checked: 2026-09-06
 # REMOVED --- #: check_frequency: 90d
 #: check_frequency: 180d
@@ -6706,9 +6719,7 @@ asphaltierter Rad- und Gehweg	RW2;RW2 15778,20350 15872,20496 15900,20531 16025,
 #: by: ^^^
 # REMOVED (nicht bestätigt) --- #: by: anonymous ---	RW;RW 1304,537 1447,561 1525,581
 # REMOVED (kein straßenbegleitender Radweg) --- #: by: christel lehmann [AM] ---	RW;RW 21539,17442 21555,17546 21559,17617 21576,17678 21639,17803 21698,17920 21726,17974 21804,18125 21843,18198
-#: by: christel lehmann [AM]
-#: corrected_by: srt (anscheinend nur ein kleines Stück Radweg):
-	RW;RW 21843,18198 21871,18244
+# REMOVED (ist nun NN) --- : by: christel lehmann [AM] --- #: corrected_by: srt (anscheinend nur ein kleines Stück Radweg): ---	RW;RW 21843,18198 21871,18244
 #: by: http://www.berlin.de/ba-pankow/presse/archiv/20060817.1050.45726.html vvv
 #: confirmed_by: srt
 Verbundsteinpflaster	RW1;RW1 12434,20809 12217,20643
@@ -7727,7 +7738,7 @@ Verbundsteinpflaster	RW1;RW1 17194,3343 17274,3267 17454,3096 17525,3029 17569,2
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/buergerbeteiligung/praesentation-zur-sitzung-vom-09-05-2022.pdf (keine Finanzierung des nördlichen Abschnitts möglich)
 #: source_id: viz2021:13.504732,52.563446,11.07.2023,07:00 (Erneuerung Radweg, bis 12.09.2023) (bis 20.09.2023) (inaktiv)
 #: XXX Asphaltierung des Radwegs --- wird auch dieser Abschnitt asphaltiert? (noch keine Bauarbeiten) vvv
-#: last_checked: 2026-06-21 vvv
+#: last_checked: 2026-12-26 vvv
 #: check_frequency: 180d vvv
 # REMOVED --- #: next_check: 2023-12-31 vvv
 Beton, teilweise Verbundsteinpflaster, an Einmündungen als Radspur geführt	RW2; 16718,18204 16861,18009 16905,17949 16945,17900 16981,17855
@@ -8328,7 +8339,7 @@ Grünbeschichtung	RW4; 15417,12823 15367,12815 15357,12813
 Grünbeschichtung	RW4; 15357,12813 15233,12829 15169,12839
 asphaltiertes Straßenbahnkap	RW2; 15169,12839 15117,12846 15098,12849
 #: XXX kommt hier noch ein Radwegschild hin?
-#: last_checked: 2026-10-13
+#: last_checked: 2026-12-26
 #: check_frequency: 60d
 Grünbeschichtung, Poller	RW3; 15098,12849 15010,12855
 #: note: frühere Radstreifenmarkierung nicht mehr erkennbar

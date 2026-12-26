@@ -3689,6 +3689,8 @@ Brandenburger Str.	2::xmas -13556,-1140 -13525,-1131 -13410,-1101 -13289,-1071 -
          'data' => '#: by: http://www.berlin.de/ba-tempelhof-schoeneberg/presse/archiv/20140624.1400.398129.html (alte Sperrung 2014)
 #: by: https://www.gasag-gruppe.de/medien/presse/pressemitteilungen/2025-09-30-pm-gsp-klimaschonende-waerme-fuer-marienhoefe/
 #: by: https://de.linkedin.com/posts/gasag-gruppe_erste-herausforderung-beim-bau-des-w%C3%A4rmenetzes-activity-7490652061567647744-L57Z
+#: osm_watch: note 5693102 1
+#: osm_watch: way id="150301191" version="30"
 #: add_fragezeichen: Ist der Mariendorfer-Hafen-Steg noch immer gesperrt?
 #: last_checked: 2026-12-25
 #: check_frequency: 30d
@@ -4421,21 +4423,7 @@ Großer Stern	2::temp 6828,12031 6812,12057 6787,12099 6754,12108 6725,12113 6690
        undef,
        undef,
        undef,
-       {
-         'data' => '# REMOVED --- #: source_id: 2147342779 (alte Sperrung)
-#: next_check_id: KNOTENMARZAHN-2022
-#: add_fragezeichen: Ist die Frank-Schweitzer-Str. mittlerweile wieder offen?
-#: last_checked: 2026-12-16
-#: check_frequency: 14d
-#: next_check: 2026-12-18 (osm)
-	2::inwork 19414,15132 19424,15068 19400,15027 19339,14930
-',
-         'from' => undef,
-         'id' => 2973,
-         'text' => 'Frank-Schweitzer-Str.: möglicherweise wieder offen (Stand 16.12.2026: offiziell noch gesperrt)',
-         'type' => 'gesperrt',
-         'until' => undef
-       },
+       undef,
        undef,
        undef,
        undef,
@@ -7323,7 +7311,7 @@ Wolziger Zeile: Treppe	2::inwork 10389,-2634 10398,-2636 10420,-2644
 #: source_id: planb2026:13.39962825,52.38248763,01.07.2024,07:00 ("Vollsperrung beider Fahrbahnen", bis 31.08.2026) (inaktiv)
 #: osm_watch: way id="1524062740" version="2"
 #: also_indoor: traffic (no-G,T,no-H,no-W)
-#: last_checked: 2026-12-13 (traffic)
+#: last_checked: 2026-12-26 (traffic)
 #: check_frequency: 14d (traffic)
 # REMOVED --- #: next_check: 2026-08-31 (planb)
 # REMOVED --- #: next_check: 2026-10-30 (DB website: Eröffnung voraussichtlich im Oktober 2026 + planb)
@@ -8153,8 +8141,8 @@ Flemmingstr.: Fahrbahn gesperrt	q4::inwork 21848,4882 21856,4910
 # 
 #: source_id: planb2026:13.55539477,52.43852385,19.11.2026,09:00 ("Vollsperrung beider Fahrbahnen", bis 15.01.2027)
 #: by: https://www.stromnetz.berlin/technik-und-innovationen/investitionen/baumassnahmen/umstrukturierung-des-netzes-in-treptow-koepenick/?date=20261222 (Arbeiten bis Ende I. Quartal 2027)
-#: also_indoor: traffic (G[later],T,no-W,no-H)
-#: last_checked: 2026-12-17 (traffic)
+#: also_indoor: traffic (G[later,now old constr-work],T,no-W,no-H)
+#: last_checked: 2026-12-26 (traffic)
 #: check_frequency: 10d
 #: next_check: 2027-03-31 (stromnetz.berlin)
 Zinsgutstr.: mögliche Bauarbeiten	q4::inwork 20679,3944 20845,3825
@@ -9350,9 +9338,9 @@ Hermann-Blankenstein-Str.: Einbahnstraßenregelung	q3::inwork; 13875,13532 13769,
 #: note: auch in -> gesperrt-orig
 #: osm_watch: note 4547152 8
 #: add_fragezeichen: Ist die Unterführung noch immer gesperrt?
-#: last_checked: 2026-12-16
-#: check_frequency: 90d
-# REMOVED --- #: next_check: 2026-12-31
+#: last_checked: 2026-12-26
+#: check_frequency: 120d
+#: next_check: 2029-12-31 (entwicklungsstadt)
 (Georg-Knorr-Str. - Frank-Schweitzer-Str.)	2::inwork 19173,14932 19171,14938 19157,14979
 ',
          'from' => undef,
@@ -10522,20 +10510,7 @@ Kleine Lindenstr. - Business Park Berlin: Bauzäune	2::inwork 20723,-1324 20817,-
          'type' => 'gesperrt',
          'until' => undef
        },
-       {
-         'data' => '#: next_check_id: HANSA-2025
-#: note: entweder den gegenüberliegenden Gehweg benutzen, oder der ausgeschilderten Umleitung via Falkenberger Str. und Giersstr. folgen; in der Giersstr. wurde der Bürgersteig zum Geh- und Radweg (benutzungspflichtig) gemacht
-#: last_checked: 2026-11-08
-#: check_frequency: 21d
-#: next_check: 2027-01-18 (VIZ-Verkehrsmeldung)
-	q4::inwork; 15929,16870 15875,16816 15776,16721 15735,16698 15662,16649
-',
-         'from' => undef,
-         'id' => 4714,
-         'text' => 'Hansastr.: Bauarbeiten, Bürgersteig Richtung Südwesten zwischen Falkenberger Str. und Giersstr. komplett gesperrt',
-         'type' => 'handicap',
-         'until' => undef
-       },
+       undef,
        undef,
        {
          'data' => '#: next_check_id: ZOSSENMELLENSEE-2025
@@ -11547,7 +11522,7 @@ Trautenaustr.: Bauarbeiten, Sperrung, auch für den Radverkehr?	q4::inwork 5176,9
 #: source_id: planb2026:13.48581988,52.52085312,17.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 08.01.2027)
 #: source_id: planb2026:13.48292805,52.52086395,05.01.2027,06:00 ("Vollsperrung beider Fahrbahnen", bis 12.02.2027)
 #: also_indoor: traffic (G[later],T,no-H,no-W)
-#: last_checked: 2026-12-04 (traffic)
+#: last_checked: 2026-12-26
 #: next_check: 2027-01-05 (planb: neue Sperrung im westlichen Abschnitt?)
 # REMOVED --- #: next_check: 2027-01-08 (planb: Ende der Bauarbeiten)
 	q4::inwork 15950,12886 15747,12880
@@ -11638,7 +11613,7 @@ Düppelstr.	q4::inwork 5141,5744 5114,5705
          'data' => '#: source_id: planb2026:13.46255915,52.51080594,02.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 02.04.2027)
 #: also_indoor: traffic (no-G,T,no-H,no-W)
 #: XXX Kranaufbau, evtl. kann man danach wieder passieren? -> sieht nicht so aus; evtl. zu q3- oder q4+ ändern
-#: last_checked: 2026-12-24
+#: last_checked: 2026-12-26
 #: check_frequency: 30d
 #: next_check: 2027-04-02
 	q4::inwork 14395,11753 14358,11656
@@ -11927,38 +11902,41 @@ Gotlindestr.	q4::inwork; 16859,12613 16957,12599
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n4sjcvubpc2c
 #: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreied6mbojz4u45jkrl2gs2afiva7b7ljh5jexhxoybrt37bk5lnb44 (Umleitung im Zuge der Märkischen Allee)
 #: by: https://www.berlin.de/sen/uvk/_assets/verkehr/infrastruktur/strassenbau/marzahner-knoten/verkehrszeichenplan-20261202.pdf (gleicher Plan, hochauflösend)
-#: last_checked: 2026-12-16 vvv
-#: check_frequency: 14d vvv
-#: note: am 2026-12-16 waren hier Bauarbeiten (Markierungsarbeiten? evtl. für die neue Verschwenkung?), laut Verkehrszeichenplan wird hier dauerhaft zurückgebaut
-(Frank-Schweitzer-Str. - Landsberger Allee)	2::inwork 19256,14906 19254,14925 19319,14970 19318,14984 19309,15023
-#: note: für alle Verkehrsteilnehmer gesperrt
-#: source_id: LMS-BR:431435/72 viz2021:13.54099,52.54214,16.12.2026,07:00 (bis 30.06.2027)
-Märkische Allee - Landsberger Allee	2::inwork 19644,15320 19512,15092
+#: note: von Norden her kommend Umleitungsempfehlung ab Marzahner Promenade, von Süden her (laut Verkehrszeichenplan) ab Poelchaustr., beide via Bruno-Baum-Grünzug und Le-Prom-Parkplatz
+#: source_id: vizapi2026b:traffxobjekte.642030 (für Radverkehr gesperrt, eine Umleitung für den Radverkehr ist ausgeschildert, 25.11.2025 bis 30.06.2027)
+#: last_checked: 2026-12-26 vvv
+#: check_frequency: 90d vvv
+#: next_check: 2029-12-31 (entwicklungsstadt) vvv
+Märkische Allee	2::inwork 19664,15366 19644,15320 19619,15262 19604,15227 19577,15166 19516,14993 19452,14807 19425,14655 19395,14477
+#: next_check ^^^
+#: check_frequency ^^^
+#: last_checked ^^^
+# REMOVED (nicht mehr gesperrt) --- #: note: am 2026-12-16 waren hier Bauarbeiten (Markierungsarbeiten? evtl. für die neue Verschwenkung?), laut Verkehrszeichenplan wird hier dauerhaft zurückgebaut ---  (Frank-Schweitzer-Str. - Landsberger Allee)	2::inwork 19240,14908 19240,14919 19319,14970 19315,14991
+# REMOVED (-> gesperrt-orig) --- #: note: für alle Verkehrsteilnehmer gesperrt --- #: source_id: LMS-BR:431435/72 viz2021:13.54099,52.54214,16.12.2026,07:00 (bis 30.06.2027) --- Märkische Allee - Landsberger Allee	2::inwork 19644,15320 19512,15092
 # REMOVED --- #: note: laut Verkehrszeichenplan kein Verbot, müsste vor Ort geprüft werden
 # REMOVED --- #: source_id: vizapi2026b:traffxobjekte.1078576 (Radverkehr wird über einen gemeinsamen Geh- und Radweg geführt, 15.12.2026 bis 30.06.2027)
 # REMOVED --- Landsberger Allee	2::inwork 19364,15045 19512,15092 19565,15106 19694,15141
-#: note: von Norden her kommend Umleitungsempfehlung ab Marzahner Promenade, von Süden her (laut Verkehrszeichenplan) ab Poelchaustr., beide via Bruno-Baum-Grünzug und Le-Prom-Parkplatz
-#: source_id: vizapi2026b:traffxobjekte.642030 (für Radverkehr gesperrt, eine Umleitung für den Radverkehr ist ausgeschildert, 25.11.2025 bis 30.06.2027)
-Märkische Allee	2::inwork 19664,15366 19644,15320 19619,15262 19604,15227 19577,15166 19516,14993 19452,14807 19425,14655 19395,14477
-#: check_frequency ^^^
-#: last_checked ^^^
 ',
          'from' => 1797375600,
          'id' => 4880,
-         'text' => 'Knoten Marzahn: mögliche Sperrungen für den Radverkehr',
+         'text' => 'Knoten Marzahn: Märkische Allee ist für den Radverkehr gesperrt',
          'type' => 'handicap',
          'until' => undef
        },
        {
          'data' => '#: priority: #A
-#: note: Es gibt Schilder "Verbot für Fußgänger" --- vielleicht darf der Radverkehr also doch hier entlangfahren?
-#: last_checked: 2026-12-16
+#: note: Es gibt Schilder "Verbot für Fußgänger" --- vielleicht darf der Radverkehr also doch hier entlangfahren? 2026-12-26: am westlichen Ende komplett gesperrt mit Baugrube
+#: note: Bauschild: Stromarbeiten, bis März 2027
+#: osm_watch: note 5694141 1
+#: osm_watch: way id="25860911" version="39"
+#: last_checked: 2026-12-26
 #: check_frequency: 21d
+#: next_check: 2027-03-31 (Bauschild)
 	2::inwork 16865,13000 17048,13000 17113,13025 17170,13070 17227,13075 17267,13067 17300,13061
 ',
          'from' => undef,
          'id' => 4881,
-         'text' => 'Siegfriedstr. - Landschaftspark Herzberge: Baustraße, Weg kann gesperrt sein',
+         'text' => 'Siegfriedstr. - Landschaftspark Herzberge: Bauarbeiten, Sperrung des Wegs, möglicherweise bis März 2027',
          'type' => 'gesperrt',
          'until' => undef
        },

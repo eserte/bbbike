@@ -60,14 +60,14 @@ Alter Markt	1 22470,4691 22395,4678
 Futranplatz	1 22388,4737 22451,4749
 (Am S-Bahnhof Pl‰nterwald): Asphalt	1 15357,8286 15284,8214 15256,8247 15242,8263 15303,8343
 Wuhletalstr.	1 20691,17463 20727,17558 20769,17650 20855,17807 20912,17872
-Knoten M‰rkische/Landsberger Allee	2::inwork 19015,14901 19175,14968
 Knoten M‰rkische/Landsberger Allee	2::inwork 19364,15045 19512,15092 19565,15106 19694,15141 19852,15201
 Knoten M‰rkische/Landsberger Allee	2::inwork 19452,14807 19464,14971 19408,15007
 Knoten M‰rkische/Landsberger Allee	2::inwork 19516,14993 19551,14961 19615,14960 19643,15025 19614,15061
 Knoten M‰rkische/Landsberger Allee: nur Rechtsabbiegen erlaubt	3 19644,15320 19512,15092 19565,15106
 Knoten M‰rkische/Landsberger Allee	2::inwork 19512,15092 19644,15320
 Knoten M‰rkische/Landsberger Allee	2::inwork 19694,15141 19707,15206 19654,15219 19577,15166
-(Frank-Schweitzer-Str. - Landsberger Allee)	2::inwork 19256,14906 19254,14925 19319,14970 19318,14984 19309,15023
+(Frank-Schweitzer-Str. - Landsberger Allee)	2::inwork 19240,14908 19240,14919 19319,14970 19315,14991
+Parkplatz Le Prom	1 19657,15246 19619,15262
 Alt-Blankenburg	1 13576,20849 13562,20913 13662,20917 13712,20919 13909,20928
 Alt-Blankenburg	1 13909,20928 13677,20873 13576,20849
 Seestr.	1 5043,14671 5255,14757 5311,14786 5437,14844
@@ -1974,7 +1974,6 @@ Linksabbiegen nicht mˆglich	3nocross::ignrte 19681,15405 19664,15366 19644,15320
 M‰rkische Allee -> Parkpl. Le Prom: Linksabbiegen nicht mˆglich	3::igndisp 19681,15405 19664,15366 19687,15337
 Parkpl. Le Prom -> M‰rkische Allee: Linksabbiegen nicht mˆglich	3::igndisp 19687,15337 19664,15366 19644,15320
 M‰rkische Allee -> Parkpl. Le Prom: Linksabbiegen nicht mˆglich	3::igndisp 19644,15320 19619,15262 19657,15246
-Parkpl. Le Prom -> M‰rkische Allee: Linksabbiegen nicht mˆglich	3::igndisp 19657,15246 19619,15262 19604,15227
 unbequem passierbarer Mittelstreifen	3nocross::ignrte 9865,10227 9858,10199 9837,10117
 Brachvogelstr. -> Zossener Str.: unbequem passierbarer Mittelstreifen	3::igndisp 9884,10192 9858,10199 9837,10117
 Waterloo-Ufer -> Brachvogelstr.: unbequem passierbarer Mittelstreifen	3::igndisp 9825,10206 9858,10199 9884,10192
@@ -3607,6 +3606,9 @@ Schwingtor	BNP:5:-23:trailer=10 9321,13882
 Schwingtor	BNP:5:-24:trailer=10 9291,13952
 Dr‰ngelgitter	BNP:3:-158:trailer=10 -3231,-2902
 Dr‰ngelgitter	BNP:3:-168:trailer=10 -3210,-2813
+Zum Wartenberger Anger: Baustraﬂe, Befahren nicht erlaubt	2::inwork 17824,18963 17802,18891
+Verbindung zwischen Beilsteiner Str. und Pyramidenring: wird noch gebaut, inkl. Bahn¸bergang; Qualit‰t, Vorfahrtsregelung, Straﬂenname?	2::inwork 18859,14061 18848,14102 18844,14114
+Verbindung zwischen Beilsteiner Str. und Pyramidenring: fertig, aber Durchfahrt noch verboten, Vorfahrtsregelung, Straﬂenname?	2::inwork 18844,14114 18810,14213 18688,14188
 Chausseestr.: Tunneldeckensanierung zwischen Zinnowitzer Str. und Habersaathstr., Sperrung der Fahrbahn Richtung Wedding	1s::inwork 8870,13926 8831,13973 8732,14098
 Zinnowitzer Str.: Einbahnstraﬂenregelung wegen des Umleitungsverkehrs	1s::inwork 9011,14019 8870,13926
 Brachvogelstr. - Carl-Herz-Ufer: Bauz‰une, Weg gesperrt	2::inwork 10066,10071 10168,10085 10218,10085

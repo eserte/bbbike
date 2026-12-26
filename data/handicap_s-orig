@@ -3133,9 +3133,8 @@ Cheruskerpark: Fußgänger	q1 7439,8716 7405,8698 7382,8658 7368,8595 7352,8391 73
 # REMOVED (dieser Abschnitt wird aufgegeben) --- (Georg-Knorr-Str. - Frank-Schweitzer-Str.): Unterführung, Fußgänger	q2 19173,14932 19178,14924
 (Landsberger Allee - Frank-Schweitzer-Str.): Rampe	q2- 19157,14948 19162,14931 19121,14916 19173,14932
 (Landsberger Allee/Georg-Knorr-Str. - Frank-Schweitzer-Str.): einige Fußgänger	q2 19173,14932 19195,14931
-(Georg-Knorr-Str. - Frank-Schweitzer-Str.): einige Fußgänger	q2 19178,14924 19182,14918 19232,14916
-#: XXX_prog BS (ansonsten q2)
-(Georg-Knorr-Str. - Frank-Schweitzer-Str.): einige Fußgänger, Bordstein	q3 19232,14916 19256,14906
+# REMOVED (existiert nicht mehr) --- (Georg-Knorr-Str. - Frank-Schweitzer-Str.): einige Fußgänger	q2 19178,14924 19182,14918 19232,14916
+# REMOVED (existiert nicht mehr) --- #: XXX_prog BS (ansonsten q2) --- (Georg-Knorr-Str. - Frank-Schweitzer-Str.): einige Fußgänger, Bordstein	q3 19232,14916 19240,14908
 # REMOVED --- (Rudolfplatz, Park): Fußgänger, Bordsteine, Radfahren verboten, ggfs. schieben	q3 14026,10869 13896,10851
 (Hoeppnerstr. - Hessenring): eng, Fußgänger	q3 8376,7440 8446,7524 8549,7622
 (Kolonie Zähringer Korso): eng	q3 8553,7795 8554,7746 8573,7710 8549,7622
@@ -5442,9 +5441,13 @@ Hansastr.: einige Fußgänger	q3 15236,16241 15254,16243
 #: next_check_id: KNOTENMARZAHN-2022
 #: note: Grünanlage, keine Zusatzschilder, allerdings ist hier die offizielle Umleitungsstrecke für den Marzahner Knoten: q3 -> q1 vvv
 #: XXX wie sieht es nach den Bauarbeiten aus? vvv
+#: last_checked: 2026-12-26 vvv
+#: check_frequency: 120d vvv
 #: next_check: 2029-12-31 (entwicklungsstadt) vvv
 Bruno-Baum-Grünzug: Grünanlage, Fußgänger	q1 19870,15172 19811,15126 19740,15086 19703,15043 19631,14926
 (Bruno-Baum-Grünzug - Paul-Schwenk-Str.): Grünanlage, einige Fußgänger, schmal	q2 19631,14926 19646,14917
+#: last_checked ^^^
+#: check_frequency ^^^
 #: next_check ^^^
 #: XXX ^^^
 #: note ^^^

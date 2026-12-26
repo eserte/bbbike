@@ -444,8 +444,8 @@ Lohmühlenbrücke: Asphalt	Q0 12868,9359 12897,9365
 #: by: https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/aemter/stadtentwicklungsamt/stadtplanung/2026-03-02-protokoll_ag-mobilitaet.pdf ("Belagwechsel ... nicht geplant")
 #: XXX wird die Kiefholzstr. asphaltiert?
 #: XXX Baumaßnahme: 9.9 (Realisierung nach 2011)
-#: osm_watch: way id="4686083" version="34"
-#: osm_watch: way id="1129427793" version="7"
+#: osm_watch: way id="4686083" version="35"
+#: osm_watch: way id="1129427793" version="8"
 #: last_checked: 2026-12-09
 #: check_frequency: 360d
 Kiefholzstr.: Kopfsteinpflaster	Q2 13602,9581 13450,9714 13251,9829
@@ -2513,7 +2513,7 @@ Landsberger Allee: neu asphaltierter Radweg	Q0; 18831,14823 18553,14678
 #: source_id: 2147342864 (inaktiv)
 #: source_id: 2147345560 (Radwegarbeiten) (inaktiv)
 #: check_frequency: 360d vvv
-#: last_checked: 2026-12-16 vvv
+#: last_checked: 2026-12-26 vvv
 Landsberger Allee: Beton-Radwege nur mit mäßiger Qualität (Bordsteinkanten!)	Q1; 20260,15434 20532,15564 20580,15586 20733,15657
 Landsberger Allee: Beton-Radwege, mit einigen leichten Schäden	Q0-; 20733,15657 20866,15673 21009,15658 21068,15646 21119,15635 21239,15633
 #: last_checked ^^^
@@ -7118,7 +7118,7 @@ Am Dörferweg: Asphalt	Q0 20790,18892 20868,18926 20889,18935
 # 
 #: next_check_id: FALKENBERG-2021
 #: XXX: letzte Deckschicht fehlt noch
-#: last_checked: 2026-07-22
+#: last_checked: 2026-12-26
 #: check_frequency: 150d
 Am Dörferweg: provisorischer Asphalt	Q1+ 20889,18935 20998,18980 21021,18989
 # 
@@ -10900,7 +10900,7 @@ Am Vorwerk: Beton	Q0 12697,25704 12591,25762
 Am Vorwerk: Asphalt	Q0- 12591,25762 12488,25757 12118,26153
 (Pankeweg - Wolfgang-Heinz-Str.): Verbundsteinpflaster	Q1 16131,24988 16168,24908
 Mühlenweg (Karow): Verbundsteinpflaster	Q1 15347,22275 15411,22369 15445,22352
-(Hechtgraben - Wartenberger Weg): Asphalt, einige Wurzelschäden	Q0- 16325,18796 16218,19176
+(Hechtgraben - Wartenberger Weg): Asphalt, einige Wurzelschäden	Q1+ 16325,18796 16218,19176
 (entlang des Hechtgrabens): Asphalt	Q0 16163,18780 16325,18796
 Alfred-Jung-Str.: Asphalt	Q0 15224,13269 15347,13268 15479,13273
 (Hafersteig - Wuhlgartenweg): Beton	Q1 20835,12200 20824,12177 20823,12139
@@ -12654,7 +12654,7 @@ Am Cleantech Business Park: Asphalt	Q0 19428,16692 19459,16767 19449,16797 19408
 #: source_id[inactive]: bvg2024:240#HIM_FREETEXT_370275 (Umleitung ab 30.10.2026)
 #: source_id: vizapi2026:1158/2026 (Kraneinsatz 30.10.2026 bis 31.10.2026, hier: Sperrung für Kfz-Verkehr)
 #: XXX im Schatten der kleinen Baustelle an der Simon-Dach-Str. gab es Ausbesserungsarbeiten, so dass zwischen Warschauer Str. und Simon-Dach-Str. abschnittsweise neuer Asphalt aufgetragen wurden, im restlichen Abschnitt bis zur Gärtnerstr. sind die Schadstellen nur markiert
-#: last_checked: 2026-12-23
+#: last_checked: 2026-12-26
 #: check_frequency: 45d
 # REMOVED --- #: next_check: 2026-10-30 (planb + BVG: wird es auch für den Radverkehr eine Sperrung geben?)
 Grünberger Str.: etwas loser Asphalt	Q0-; 13352,12003 13515,11969 13696,11920 14006,11843 14127,11811 14272,11775
@@ -14581,6 +14581,14 @@ Kiefholzstr. [Wohngebiet]: Verbundsteinpflaster	Q1 16448,6498 16495,6565
 (Zingster Str. - Am Berl): Beton	Q1+ 16534,18689 16607,18709 16656,18742
 # 
 Neben dem Dorfteich: Verbundsteinpflaster	Q1 17757,18991 17748,18956 17766,18949 17759,18916
+Zum Wartenberger Anger: Verbundsteinpflaster	Q1+ 17692,18872 17729,18847 17748,18860 17758,18895 17802,18891
+#: next_check_id: ZUMWARTENBERGERANGER-2026
+#: last_checked: 2026-12-26 vvv
+#: check_frequency: 120d vvv
+Zum Wartenberger Anger: unbefestigte Baustraße	Q2- 17802,18891 17824,18963
+(Neben dem Dorfteich - Zum Wartenberger Anger): unbefestigt	Q2 17759,18916 17758,18895
+#: check_frequency ^^^
+#: last_checked ^^^
 # 
 (Sonnenallee - Neltestr.): Waldweg, einige Wurzeln	Q2- 19610,4394 19750,4260
 # 
@@ -14591,8 +14599,14 @@ Neben dem Dorfteich: Verbundsteinpflaster	Q1 17757,18991 17748,18956 17766,18949
 # 
 (zur Kohlhasenbrücker Str.): Waldweg	Q2 -6998,-1320 -6946,-1418 -6879,-1504
 # 
-(Frank-Schweitzer-Str. - Landsberger Allee): Asphalt	Q0 19256,14906 19254,14925 19319,14970 19318,14984 19309,15023
-Frank-Schweitzer-Str.: welliger Asphalt	Q1 19256,14906 19339,14930
+(Frank-Schweitzer-Str. - Landsberger Allee): Asphalt	Q0 19240,14908 19240,14919 19319,14970 19315,14991
+#: historical_note: zwischendurch (bis Ende 2026): welliger Asphalt, Q1
+Frank-Schweitzer-Str.: Asphalt	Q0 19240,14908 19339,14930
+#: next_check_id: KNOTENMARZAHN-2022
+#: last_checked: 2026-12-26
+#: check_frequency: 120d
+Frank-Schweitzer-Str.: provisorischer Asphalt	Q1 19414,15132 19424,15068 19409,15042
+Frank-Schweitzer-Str.: Asphalt	Q0 19409,15042 19339,14930
 # 
 (Parkplatz vor dem Stade Napoleon): Verbundsteinpflaster	Q1 4111,15999 4075,16030 4054,16035
 # 
@@ -14856,6 +14870,8 @@ Blumeneschenweg: Asphalt	Q0 23363,11600 23403,11721 23375,11731 23382,11760
 # 
 #: note: Betonpflaster aus kleinen zylinderförmigen Steinen
 Sigmaringer Str.: Asphalt und Betonpflaster	Q0- 4699,9202 4685,9418 4657,9481
+# 
+(Beilsteiner Str. - Pyramidenring): Asphalt	Q0 18844,14114 18810,14213 18688,14188
 # 
 ######################### User Contributions #################################
 #: section: User Contributions (anonymous) vvv 
@@ -17968,7 +17984,7 @@ Marienstr. (Französisch Buchholz): Asphalt	Q0 11686,21058 12095,20832
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/buergerbeteiligung/fahrrat-protokoll-29-10-2015.pdf
 #: osm_watch: way id="42689070" version="14"
 #: osm_watch: way id="1033468087" version="5"
-#: last_checked: 2026-10-07
+#: last_checked: 2026-12-26
 #: check_frequency: 90d
 Orankeweg: Sandweg im Grünzug, mäßig bis gut	Q2+ 14936,15857 14906,15859 14769,15867 14695,15911 14609,15921
 #: confirmed_by: srt
@@ -23637,6 +23653,7 @@ Lermooser Weg: mäßiges Kopfsteinpflaster	Q2 5985,630 5965,775 5964,821 5965,900 
 # 
 #: by: Steffen Raddatz: vvv
 Bernburger Str. (Marzahn): mäßiger Beton	Q1 20351,18066 20367,18129 20289,18274
+#: confirmed_by: srt
 Dessauer Str. (Marzahn): mäßiger Beton	Q1 20160,18301 20186,18238 20232,18123 20256,18096 20351,18066 20460,18030 20576,17994
 #: by: ^^^
 # 
@@ -32959,23 +32976,8 @@ Kölpiner Str.: Beton	Q1 22069,18401 22114,18244 22213,18193
 Döllner Str.: fester Sandweg mit Löchern	Q2 22313,18595 22071,18593
 #: corrected_by: osm, srt (Beton, Q0- -> ... (ab Frühjahr 2022))
 (Radweg an der Straßenbahn): Asphalt	Q0+ 21871,18244 21843,18198 21804,18125 21726,17974 21698,17920 21639,17803 21576,17678 21559,17617 21555,17546 21539,17442
-#: by: https://www.infravelo.de/projekt/verbindung-zwischen-mehrower-allee-und-wuhletalstrasse/ (4. Quartal 2025 - 3. Quartal 2026) (4. Quartal 2025 - 4. Quartal 2026) (abgeschlossen)
-#: by: https://www.berlin.de/ba-marzahn-hellersdorf/_assets/tiefbau-und-landschaftsplanungsamt/fahr-rat/protokoll-des-fahrrat_2025-10-09_1.pdf (Erwähnung eines Zweirichtungsradwegs parallel zur Tram (Linien 165, M8, M17) --- allerdings gibt es so eine Kombination gar nicht?! Könnte vielleicht auch die Strecke nach Ahrensfelde entlang der M8 sein. Realisierung 2026)
-#: by: https://marzahn-hellersdorf.com/radverkehr-in-marzahn-hellersdorf-stellen-unbesetzt-fahrradstrassen-kaum-vorhanden/ (aktuell in Bau?)
-#: by: https://www.berlin.de/ba-marzahn-hellersdorf/_assets/tiefbau-und-landschaftsplanungsamt/fahr-rat/protokoll-des-fahrrat_2026-02-25.pdf (Abschluss in den Sommerferien?)
-#: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25978.pdf (in Bau)
-#: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26201.pdf (Fertigstellung im 3. Quartal 2026, Asphaltierung, 4m breit)
-#: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26599.pdf (Erwähnung)
-#: osm_watch: note 5438509 1
-#: osm_watch: way id="600785153" version="10"
-#: osm_watch: way id="600785151" version="6"
-#: osm_watch: way id="673529517" version="7"
-#: XXX: wird asphaltiert und auf 4m verbreitert; während der Bauarbeiten kann man die parallele Wohngebietsstraße benutzen
-#: add_fragezeichen: Wurden die Arbeiten am Radweg abgeschlossen? Ist der Weg nun asphaltiert?
-#: last_checked: 2026-08-05
-#: check_frequency: 120d
-#: next_check: 2026-12-15 (infravelo: abgeschlossen)
-(Radweg an der Straßenbahn): Beton	Q0- 21539,17442 21510,17329 21484,17205 21484,17189 21470,17117 21453,17041 21441,16973 21417,16896
+#: historical_note: früher (bis Herbst 2026): Beton, Q0-
+(Radweg an der Straßenbahn): Asphalt	Q0 21539,17442 21510,17329 21484,17205 21484,17189 21470,17117 21453,17041 21441,16973 21417,16896
 # REMOVED (anscheinend realisiert) --- #: corrected_by: srt (was Q3) --- #: XXX: wird der Radweg hier verbessert? --- #: by: http://www.berlin.de/ba-marzahn-hellersdorf/bvv-online/vo020.asp?VOLFDNR=4797&options=4
 (Radweg an der Straßenbahn): asphaltiert	Q0 21417,16896 21377,16822 21323,16716 21321,16696 21283,16619 21254,16567 21235,16531 21210,16481 21192,16466 21179,16455 21067,16327 21036,16286 21035,16280 21000,16238
 (Radweg an der Straßenbahn): Betonplatten	Q1 21000,16238 20931,16164 20863,16042 20870,16024
@@ -35253,5 +35255,6 @@ Einmündungsbereich asphaltiert	Q0 2457,3547
 Einmündungsbereich mit Kopfsteinpflaster	Q2 3185,3469
 Kreuzungsbereich mit Kleinsteinpflaster	Q2+ 2890,3561
 Kreuzungsbereich mit schlechtem Kopfsteinpflaster	Q3 3037,3513 3037,3513
+Einmündungsbereich asphaltiert	Q1+ 17956,19139
 #: ignore ^^^
 #: section ^^^

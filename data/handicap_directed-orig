@@ -494,15 +494,16 @@ Alte Rhinstr. -> Landsberger Allee: hoher Bordstein	DH:kerb_up 18225,14398 18183
 #: note: man bekommt nach genau 60s grün
 #: osm_watch: way id="1136164744" version="3"
 #: osm_watch: way id="868066954" version="10"
-#: last_checked: 2026-12-16 vvv
+#: last_checked: 2026-12-26 vvv
 #: check_frequency: 120d vvv
-# REMOVED --- #: next_check: 2026-12-31 vvv
+#: next_check: 2029-12-31 (entwicklungsstadt) vvv
 # REMOVED --- #: valid: 20240618- vvv
-Landsberger Allee	DH:t=60 19205,14980 19196,14976 19200,14963
+Landsberger Allee	DH:t=60 19259,15005 19200,14963 19157,14948
+Landsberger Allee	DH:t=60 19157,14948 19200,14963 19259,15005
 #: osm_watch: node id="11992227603" version="2"
 Landsberger Allee	DH:t=60 19015,14901 18831,14823 18553,14678
 # REMOVED --- #: valid: ^^^
-# REMOVED --- #: next_check ^^^
+#: next_check ^^^
 #: check_frequency ^^^
 #: last_checked ^^^
 # 

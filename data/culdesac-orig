@@ -1676,7 +1676,6 @@ Spreeufer	culdesac 18242,6067
 	culdesac 18243,6098
 	culdesac 7758,5887
 	culdesac 16495,6565
-	culdesac 17759,18916
 	culdesac_pseudo -3791,11909
 #: note: Es gibt zwar einen Trampelpfad zur Wagner-Régeny-Allee, aber dieser sieht recht illegal aus und man muss über einen Krötenzaun steigen.
 	culdesac 18441,4600
@@ -1706,10 +1705,12 @@ westliches Sackgassenende	culdesac 18711,2338
 	culdesac 9462,8408
 	culdesac 994,10015
 	culdesac -1822,-1734
+	culdesac 17692,18872
 # 
 ######################################################################
 # culdesac entries which should remain invisible
 #: ignore vvv
+	culdesac_pseudo 17759,18916
 	culdesac_pseudo 9812,8665
 	culdesac_pseudo 9363,8469
 	culdesac_pseudo 9502,8600

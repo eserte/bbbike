@@ -326,7 +326,7 @@ Heerstr.: Erneuerung des Radwegs geplant	?::projected -3069,11487 -2871,11423 -2
 #: osm_watch: way id="182782708" version="15"
 #: osm_watch: way id="168307255" version="15"
 #: osm_watch: way id="4687243" version="33"
-#: last_checked: 2026-11-28
+#: last_checked: 2026-12-26
 #: check_frequency: 180d
 #: next_check: 2027-05-01 (berliner-zeitung)
 Oderbruchstr./Hohenschönhauser Str.: werden hier Radspuren markiert?	?::projected 14989,14539 14919,14503 14754,14406 14721,14379 14667,14336 14658,14328 14465,14210 14361,14145 14298,14015 14261,13932 14243,13890 14218,13834
@@ -337,7 +337,7 @@ Oderbruchstr./Hohenschönhauser Str.: werden hier Radspuren markiert?	?::projecte
 #: source_id: 2147342170 (möglicherweise inaktiv)
 #: source_id: LMS-BR_r_LMS-BR_120486_LMS-BR_72 (möglicherweise inaktiv)
 #: osm_watch: way id="336565341" version="21"
-#: last_checked: 2026-12-16
+#: last_checked: 2026-12-26
 #: check_frequency: 120d
 # REMOVED (Markierung existiert hier) --- Ruschestr.: werden hier Radspuren markiert?	?::projected 15950,12886 15951,12832
 Ruschestr.: werden hier Radspuren markiert?	?::projected 15951,12832 15953,12753 15952,12679 15947,12626 15928,12483 15904,12340
@@ -1435,7 +1435,7 @@ Föhrer Str.: Verbesserung -> evtl. Asphaltierung des Radwegs	?::projected; 6626,
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mgm5ldll222g (Gleisarbeiten)
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mgm3kowu4k2g (Gleisarbeiten)
 #: osm_watch: way id="111283481" version="32"
-#: osm_watch: note 5043311 7
+#: osm_watch: note 5043311 8
 #: source_id: 2147344555 (bis Ende August 2019, Gleisbauarbeiten, inaktiv)
 #: source_id: viz2021:13.48997,52.55798,29.12.2022,09:38 (bis 25.1.2023) (später am Tag wieder entfernt, inaktiv)
 #: source_id: viz2021:13.487447,52.556905,05.10.2022,07:00 (Kabelarbeiten, bis 9.12.2022) (bis 13.1.2023) (bis 15.2.2023) (inaktiv)
@@ -1452,10 +1452,10 @@ Föhrer Str.: Verbesserung -> evtl. Asphaltierung des Radwegs	?::projected; 6626,
 #: source_id: planb2026:13.48934996,52.55763468,09.10.2026, ("Fahrstreifen-Reduzierung", bis 29.10.2026) (inaktiv) (bis 15.12.2026) (inaktiv) (bis 21.01.2027)
 #: source_id: LMS-BR:424777/72 viz2021:13.49483,52.55973,09.10.2026,07:00 (bis 29.10.2026) (bis 23.12.2026) (bis 15.12.2026) (bis 18.01.2027)
 #: XXX Fertigstellung laut osm note sogar erst Anfang 2027
-#: last_checked: 2026-11-08
+#: last_checked: 2026-12-26
 # REMOVED --- #: check_frequency: 30d
 #: next_check: 2027-01-18 (VIZ-Verkehrsmeldung)
-Hansastr.: Radspuren in Arbeit (2,5m breit) + Sanierung der Fahrbahn	?::inwork 15437,16491 15662,16649 15735,16698 15776,16721 15875,16816 15929,16870 15986,16922 16139,17017 16296,17114 16318,17128
+Hansastr.: Radspuren in Arbeit (2,5m breit) + Sanierung der Fahrbahn	?::inwork 15437,16491 15473,16519 15571,16585 15662,16649 15735,16698 15776,16721 15875,16816 15929,16870 15986,16922 16139,17017 16296,17114 16318,17128
 # 
 #: next_check_id: HANSA-2025
 #: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=7678
@@ -1483,7 +1483,7 @@ Hansastr.: Radspuren in Arbeit (2,5m breit) + Sanierung der Fahrbahn	?::inwork 1
 #: osm_watch: way id="40520565" version="56"
 #: osm_watch: way id="51317007" version="38"
 #: osm_watch: way id="624116238" version="22"
-#: last_checked: 2026-11-08
+#: last_checked: 2026-12-26
 #: check_frequency: 45d
 #: next_check: 2027-01-18 (VIZ-Verkehrsmeldung)
 # REMOVED --- #: next_check: 2026-12-31 (SenUVK-Pressemitteilung)
@@ -2322,7 +2322,7 @@ Kohlhasenbrücker Str.: Radverkehrsanlagen sollten erstellt werden	? -7145,-961 -
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25982.pdf ("rechtliche Auseinandersetzung")
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26599.pdf (Erwähnung)
 #: source_id: LMS-BR:400791/72 viz2021:13.32378,52.60785,04.03.2026,07:00 (Fahrbahnverengung, bis 17.03.2026) (bis 20.03.2026) (inaktiv)
-#: osm_watch: way id="36381149" version="33"
+#: osm_watch: way id="36381149" version="34"
 #: osm_watch: way id="45769043" version="23"
 #: osm_watch: way id="36828760" version="38"
 #: last_checked: 2026-06-07
@@ -3384,7 +3384,7 @@ Markelstr.: Verbindung durch die Grünfläche geplant	?::projected 4845,6532 4845,
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2024_17_1003_1070_online.pdf (Straßenlandwidmung: Henriette-Herz-Allee)
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2025_04_0245_0352_online.pdf (Eingruppierungen in die Straßenreinigungsverzeichnisse)
 #: by: https://bvv-lichtenberg.berlin.de/pi-r/vo020_r.asp?VOLFDNR=7146 (späte Vorlage zur Kenntnisnahme)
-#: last_checked: 2026-07-22 vvv
+#: last_checked: 2026-12-26 vvv
 # REMOVED (hier realisiert) --- Karl-Philipp-Moritz-Weg: (früherer Vorschlag Markus-Herz-Weg) Wann wird die Straße fertig gestellt? Qualität (vermutlich Verbundsteinpflaster)? Wird hier eine Spielstraße sein?	?::inwork 20907,18717 21123,18813
 # REMOVED (hier fertig) --- Christian-Dohm-Weg: Wann wird die Straße fertig gestellt? Qualität (vermutlich Verbundsteinpflaster)? Wird hier eine Spielstraße sein?	?::inwork 20760,18812 20894,18861
 # REMOVED (-> gesperrt-orig) --- Christian-Dohm-Weg: Wann wird die Straße fertig gestellt? Qualität (vermutlich Verbundsteinpflaster)? Wird hier eine Spielstraße sein?	?::inwork 20894,18861 21028,18915
@@ -3427,7 +3427,7 @@ Am Gehrensee: wird die Straße hier für Autos verlängert? bleibt der Fahrradweg, 
 #: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/___tmp/tmp/45081036/9746yP6YIftgfYZtRGYpFGY8f6vXCcIyTGKHemqm/dQOYtRaW/95-Anlagen/02/AnlageBEStrassennamen.pdf vvv
 #: by: https://www.berliner-woche.de/falkenberg/c-verkehr/namen-fuer-neue-strassen-vergeben_a326990 (BVV-Beschluss)
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2022_03_0117_0172_online.pdf (Benennungen)
-#: osm_watch: note 2848846 4
+#: osm_watch[closed]: note 2848846 6
 #: osm_watch: way id="506203940" version="5"
 #: XXX fehlen alle bei Berlin.coords.data vvv
 #: osm_watch: way id="1125427962" version="1"
@@ -3444,11 +3444,11 @@ Ackerhummelweg: geplante Straße, genaue Lage, Qualität?	?::projected 20852,18629
 #: check_frequency ^^^
 #: last_checked ^^^
 #: osm_watch: way id="506201934" version="23"
-#: last_checked: 2026-07-22
+#: last_checked: 2026-12-26
 #: check_frequency: 120d
 Karl-Philipp-Moritz-Weg: (früherer Vorschlag Markus-Herz-Weg) Wann wird die restliche Straße fertig gestellt? Qualität (vermutlich Betonstraße)? Wird hier eine Spielstraße sein? (zurzeit Tempo 20)	?::inwork 20701,18634 20736,18647 20781,18666 20829,18686 20874,18704 20907,18717 20907,18717
-#: last_checked: 2026-07-22
-#: check_frequency: 120d
+#: last_checked: 2026-12-26
+#: check_frequency: 150d
 David-Friedländer-Weg: wird es hier eine Verbindung zum Barnimer Dörferweg geben?	? 20998,18980 20995,18988
 # 
 # REMOVED --- #: next_check_id: JOHANNESTOBEI-2021 --- #: by: http://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=5951 --- #: by: http://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2018_23_2963_3166_online.pdf --- #: by: http://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2018_25_3283_3434_online.pdf (Grundstücksnummerierungen) --- #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2018_39_5323_5498_online.pdf (Grundstücksnummerierungen) --- #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2018_48_6523_6662_online.pdf (Grundstücksnummerierungen) --- #: by: https://www.berliner-woche.de/bohnsdorf/c-bauen/neues-wohnquartier-im-bau_a311070 --- #: by: https://www.stadtundland.de/johannes-tobei-strasse (Bezugsfertigkeit: zwischen Dezember 2021 und September 2022)
@@ -3578,7 +3578,7 @@ Poelchaustr./Langhoffstr.: Zebrastreifen geplant	?::projected 19807,14492 19817,
 #: source_id: planb2026:13.5695489,52.56911679,06.08.2026, ("Gegenverkehrsanlage (LZA)", bis 08.09.2026) (vorfristig inaktiv) (bis 12.10.2026) (vorfristig inaktiv)
 #: source_id: LMS-BR:418999/72 viz2021:13.56848,52.56949,10.08.2026,07:00 vizapi2026:808/2026 (bis 08.09.2026) (inaktiv) (bis 12.10.2026) (nur noch bei der alten API) (inaktiv)
 #: note: nicht in der sen/uvk-Liste aufgeführt
-#: last_checked: 2026-06-16 (mapillary)
+#: last_checked: 2026-12-26
 #: check_frequency: 120d
 Havemannstr./Flämingstr.: Zebrastreifen geplant (entsteht hier noch ein weiterer auf der Havemannstr., oder einer auf der Flämingstr.?)	?::projected 21427,18452 21446,18405 21399,18406
 #: osm_watch: node id="8337378494" version="9"
@@ -4023,7 +4023,7 @@ Bebauungsplan 3-69: ehem. Industriebahntrasse wird zum Rad/Gehweg	?::projected 1
 #: by: https://be.beteiligung.diplanung.de/file/xxi-23/b9b7895a-d034-4011-b059-ab62ea2876eb (nur die O-W-Stichstraße von der Alten Rhinstraße wird mit einem Fahrrecht versehen, die Uferwege bleiben den Wasserbehörden vorbehalten)
 #: by: https://be.beteiligung.diplanung.de/file/xxi-23/b84250b4-946c-4f75-8ca4-56403229b82e
 #: priority: #C
-#: last_checked: 2026-12-16
+#: last_checked: 2026-12-26
 #: check_frequency: 360d
 # REMOVED --- #: next_check: 2022-04-01
 Bebauungsplan XXI-23: wird hier ein Weg (oder zwei Wege) entlang des Grabens gebaut?	? 18397,14190 18421,14240 18388,14533 18415,14598
@@ -5041,7 +5041,7 @@ Brunsbütteler Damm: neue Busspur wurde angeordnet	?::projected; -3824,13947 -362
 #: by: https://www.berliner-woche.de/lichtenberg/c-verkehr/bezirk-lichtenberg-bringt-radwege-auf-vordermann_a210997
 #: osm_watch: way id="24206093" version="18"
 #: osm_watch: way id="24217292" version="12"
-#: last_checked: 2026-05-06
+#: last_checked: 2026-12-26
 #: check_frequency: 180d
 Nordostumfahrung von Malchow: wird hier die Qualität verbessert? Ist überhaupt dieser Abschnitt gemeint, oder vielleicht der Hauptweg weiter westlich?	? 15617,19775 16082,19754 16081,19656 16074,19436 16074,19162
 # 
@@ -5544,7 +5544,7 @@ Erich-Weinert-Str.	? 10997,16280 11295,16199 11404,16140 11542,16070 11614,16034
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2023/pressemitteilung.1349062.php (Entsiegelungsmaßnahme ab 24.07.2023)
 #: by: https://www.berliner-woche.de/friedrichshain/c-bauen/bauarbeiten-in-fussgaengerzone_a388510
 #: osm_watch: way id="4685729" version="23"
-#: last_checked: 2026-11-28
+#: last_checked: 2026-12-26
 #: check_frequency: 60d
 # REMOVED --- #: next_check: 2023-07-24
 Waldeyerstr.: wird es hier zu weiteren Einschränkungen für den Radverkehr kommen?	? 15058,12329 15003,12241
@@ -5700,8 +5700,9 @@ Franz-Jacob-Str./Max-Brunnow-Str.: entsteht hier ein neuer Zebrastreifen?	? 1451
 #: last_checked: 2026-11-11
 Buchberger Str./Schulze-Boysen-Str.: entsteht hier ein neuer Zebrastreifen?	? 15487,11398 15497,11381 15507,11357
 #: by: https://www.entwicklungsstadt.de/zebrastreifen-fuer-lichtenberg-zwoelf-standorte-sind-in-arbeit/ (Umsetzung ab 2027)
-#: next_check: 2027-03-15 (entwicklungsstadt)
-Lindenberger Straße/Dorfstraße	? 17996,18928 18007,18938 18021,18948
+#: last_checked: 2026-12-26
+# REMOVED --- #: next_check: 2027-03-15 (entwicklungsstadt)
+Lindenberger Straße/Dorfstraße: entsteht hier ein neuer Zebrastreifen?	? 17996,18928 18007,18938 18021,18948
 #: check_frequency ^^^
 #: priority ^^^
 # 
@@ -6261,7 +6262,7 @@ Upstallweg - Erieseering: Was passiert hier bezüglich einer Radweginfrastruktur?
 # 
 # REMOVED (hier liegt bereits Verbundsteinpflaster --- keine Änderung?) --- Upstallweg - Erieseering: Was passiert hier bezüglich einer Radweginfrastruktur? Welche Stelle genau ist gemeint?	?::projected 18114,10215 18130,10201 18132,10183
 #: by: https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/d19-2232.pdf (Grundsätze der Planung zu der Radschnellverbindung Ost-Route (RSV 9) (Bornitzstraße liegt auf der Route))
-#: last_checked: 2026-11-28
+#: last_checked: 2026-12-26
 #: check_frequency: 120d
 Bornitzstr.: was passiert hier bezüglich einer Radweginfrastruktur? Wird der existierende Radweg erneuert?	?::projected 15950,12886 16073,12883 16146,12881 16197,12880 16242,12878 16312,12876 16376,12874 16384,12874 16439,12872 16484,12871 16860,12861
 # 
@@ -6271,7 +6272,7 @@ Bornitzstr.: was passiert hier bezüglich einer Radweginfrastruktur? Wird der exi
 #: osm_watch: way id="176753804" version="18"
 #: osm_watch: way id="1084089029" version="4"
 #: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=10630 (Antrag: gemeinsame Nutzung des Fußweges) (wurde abgelehnt)
-#: last_checked: 2026-09-06
+#: last_checked: 2026-12-26
 #: check_frequency: 120d
 Wartenberger Weg: was passiert hier bezüglich einer Radweginfrastruktur?	?::projected 17003,19035 16736,19193 16646,19221 16218,19176 16104,19165 16074,19162 16011,19158 15882,19165 15642,19179
 # 
@@ -6288,7 +6289,7 @@ Wartenberger Weg: was passiert hier bezüglich einer Radweginfrastruktur?	?::proj
 #: source_id: viz2021:13.470029,52.540596,16.11.2022,09:00 (bis 14.12.2022) (inaktiv)
 #: source_id: viz2021:13.4663,52.5505,25.11.2022,09:27 (bis 28.03.2023) (inaktiv)
 #: source_id: viz2021:13.466459,52.550159,25.11.2022,09:00 (bis 28.03.2023, Arbeiten an Wasserleitungen zwischen Bizetstr. und Meyerbeerstr.) (bis 5.4.2023) (bis 11.4.2023) (bis 28.4.2023) (bis 21.4.2023) (inaktiv)
-#: last_checked: 2026-10-07
+#: last_checked: 2026-12-26
 #: check_frequency: 120d
 # REMOVED --- #: next_check: 2023-03-28
 Indira-Gandhi-Str.: was passiert hier bezüglich einer Radweginfrastruktur? Wird der existierende Radweg erneuert?	?::projected 14828,15050 14686,15608 14653,15738 14609,15921 14597,15970 14595,15980 14576,16069 14552,16171 14522,16260 14499,16341
@@ -6296,7 +6297,7 @@ Indira-Gandhi-Str.: was passiert hier bezüglich einer Radweginfrastruktur? Wird 
 #: osm_watch: way id="6060511" version="40"
 #: osm_watch: way id="1097289892" version="4"
 #: osm_watch: way id="1092554599" version="7"
-#: last_checked: 2026-07-22
+#: last_checked: 2026-12-26
 #: check_frequency: 120d
 Vincent-van-Gogh-Str.: was passiert hier bezüglich einer Radweginfrastruktur?	?::projected 18223,18153 18279,18079 18412,17920 18480,17836 18553,17749 18635,17649
 # REMOVED (hier vermutlich sowieso nicht) --- Vincent-van-Gogh-Str.: was passiert hier bezüglich einer Radweginfrastruktur?	?::projected 18635,17649 18694,17577 18704,17565
@@ -6345,7 +6346,7 @@ Alt-Friedrichsfelde: Planung eines Radfahrstreifens	?::projected; 17251,11789 17
 #: XXX Abschnitt "Folgende 16 Radverkehrsmaßnahmen befinden sich zurzeit in der Planung" (ggfs. an anderer Stelle erwähnt)
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/pressemitteilungen/2022/pressemitteilung.1210277.php (Erwähnung: hier sowie auf der Lichtenberger Brücke)
 #: source_id: 2147344385 (schon beendet, inaktiv)
-#: last_checked: 2026-12-16
+#: last_checked: 2026-12-26
 #: check_frequency: 90d
 Frankfurter Allee östlich Möllendorffstr.: was passiert hier bezüglich einer Radweginfrastruktur?	?::projected 15361,12071 15670,12022 15717,12015 15863,11992
 # 
@@ -6360,7 +6361,7 @@ Frankfurter Allee östlich Möllendorffstr.: was passiert hier bezüglich einer Rad
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/pressemitteilungen/2022/pressemitteilung.1210277.php (Erwähnung)
 #: by: https://www.bahninfo-forum.de/read.php?9,769715,786561#msg-786561 (Vorplanung)
 #: by[nocache]: https://bvv-lichtenberg.berlin.de/pi-r/vo020_r.asp?VOLFDNR=11203 (Antrag (gegen Radweg))
-#: last_checked: 2026-11-28
+#: last_checked: 2026-12-26
 #: check_frequency: 180d
 #: next_check: 2029-12-31 (infravelo)
 Herzbergstr.: Fahrradstreifen	?::projected 15896,13547 16629,13532 16866,13532
@@ -6369,7 +6370,7 @@ Herzbergstr.: Fahrradstreifen	?::projected 15896,13547 16629,13532 16866,13532
 #: check_frequency: 120d
 Hönower Str.: was passiert hier bezüglich einer Radweginfrastruktur? Vielleicht Asphaltierung?	?::projected 18871,9565 18846,9532 18765,9426 18735,9421
 #: osm_watch: way id="261883742" version="14"
-#: last_checked: 2026-07-28 (mapillary)
+#: last_checked: 2026-12-26
 #: check_frequency: 180d
 Lindenberger Str.: Was passiert hier bezüglich einer Radweginfrastruktur? Vielleicht werden Radspuren gemalt?	?::projected 18106,19353 18118,19394 18202,19663 18294,19935 18328,20043 18515,20587 18593,20823 18591,20898
 #: osm_watch: way id="25760211" version="18"
@@ -6408,7 +6409,7 @@ Seefelder Str.: Radweganbindung	?::projected 17362,16189 17383,16197
 #: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/strassenbau/maerkische-allee/ (noch in Entwurfsplanung; laut Querschnittsentwurf sieht es eher nach Hochbordradwegen aus)
 #: by: https://www.berlin.de/sen/uvk/verkehr/infrastruktur/strassenbau/maerkische-allee/ (alternative URL)
 #: by: https://marzahn-hellersdorf.com/215-millionen-euro-fuer-den-marzahner-knoten-diese-bauprojekte-plant-der-senat-in-marzahn-hellersdorf/ (grundhafte Erneuerung zwischen Mehrower Allee und S-Bhf. Ahrensfelde, Baubeginn soll 2028, Bauzeit 3 Jahre)
-#: last_checked: 2026-06-16 (mapillary)
+#: last_checked: 2026-12-26
 #: check_frequency: 360d
 #: next_check: 2028-03-15 (M-H: möglicher Baubeginn)
 Märkische Allee: Radverkehrsanlagen werden entstehen, evtl. als PBL	?::projected 21434,18875 21400,18817 21335,18679 21309,18626 21251,18508 21163,18347 21011,18061 20912,17872 20889,17838 20853,17762
@@ -8482,7 +8483,7 @@ Lübben (B115): Planung von Radwegen	?::projected 44879,-50774 44951,-51018
 #: by: https://www.o-sp.de/download/lbvbrandenburg/329362
 #: by: https://www.o-sp.de/download/lbvbrandenburg/329366
 #: source_id: LS/221-F/26/038 (Neubau Radweg, bis 31.12.2026)
-#: osm_watch: note 4247018 4
+#: osm_watch: note 4247018 5
 #: last_checked: 2025-06-14 (mapillary)
 # REMOVED --- #: check_frequency: 360d
 # REMOVED --- #: check_frequency: 90d (indoor research)
@@ -9745,7 +9746,7 @@ Friedenstr.: Umbau der RVA (Protektion), Mittelinsel am Knick Platz der Vereinte
 #: by: https://www.entwicklungsstadt.de/fahrradstrasse-rigaer-strasse-einbahnstrassen-sollen-autoverkehr-reduzieren/
 #: by: https://www.entwicklungsstadt.de/neue-regeln-in-der-rigaer-strasse-was-autofahrer-jetzt-wissen-muessen/
 #: priority: #D
-#: last_checked: 2026-12-15 vvv
+#: last_checked: 2026-12-26 vvv
 #: check_frequency: 10d vvv
 # REMOVED --- #: next_check: 2026-10-16 (erste Einbahnstraßenabschnitte bereits realisiert) vvv
 # REMOVED (hier bereits realisiert) --- Rigaer Str.: Einbahnstraßenregelungen für den Autoverkehr	? 13761,12578 13991,12522
@@ -9931,7 +9932,8 @@ Krumme Lanke: Uferweg wird vielleicht teilweise einen "Pflasterbelag" (Verbundst
 #: by: https://www.entwicklungsstadt.de/schoenerlinder-bruecke-in-pankow-neubau-soll-erst-ende-2028-beginnen/
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-27307.pdf
 #: by: https://www.tagesspiegel.de/berlin/bezirke/pankow/jahrelange-baustelle-auf-berliner-autobahn-marode-brucke-wird-abgerissen--jetzt-steht-das-datum-fest-16300367.html (Baubeginn 4. Quartal 2028, Bauzeit 1½ Jahre)
-#: osm_watch: note 4489386 2
+#: osm_watch[closed]: note 4489386 2
+#: osm_watch: way id="4484357" version="23"
 #: last_checked: 2026-08-10 (mapillary)
 #: next_check: 2028-12-31 (entwicklungsstadt)
 Schönerlinder Brücke: Neubau geplant	?::projected 11980,24276 11959,24220
@@ -10264,7 +10266,7 @@ Unter den Linden: Verfüllung des Straßenbahntunnels, Einschränkungen	? 9984,1242
 # 
 #: next_check_id: BORNITZ-2026
 #: by: https://www.radbezirk-lichtenberg.de/wp-content/uploads/2026/02/4.-Leuchtturmprojekte.pdf
-#: last_checked: 2026-11-28
+#: last_checked: 2026-12-26
 #: next_check: 2027-01-08 (planb: Ende der Bauarbeiten)
 # REMOVED --- #: next_check: 2026-12-31
 Bornitzstr.: entsteht hier 2026 eine Fahrradstraße?	? 15563,12870 15643,12875 15747,12880 15950,12886
@@ -10692,41 +10694,14 @@ Planstraße am ehemaligen Funkwerk: Straßenname? wird hier auch asphaltiert sein?
 # 
 # REMOVED (realisiert) --- #: next_check_id: ANDERNEUMARK-2016 --- #: by: http://www.berlin.de/ba-neukoelln/verwaltung/bebauungsplaene/8-9bab.html --- #: by: http://www.berlin.de/imperia/md/content/baneukoelln/b-plan/auslegung/planzeichnungen/8_9bab_pl.pdf?start&ts=1393408069&file=8_9bab_pl.pdf --- #: by: http://www.berlin.de/ba-neukoelln/bvv-online/vo020.asp?VOLFDNR=4570 --- #: by: http://www.berlin.de/ba-neukoelln/bvv-online/___tmp/tmp/45081036990958011/990958011/00040576/76-Anlagen/06/8-9bab_pl.pdf --- #: by: http://www.kulturbuch-verlag.de/Service/amtsblatt-fur-berlin/kostenloser-lese-service/pdfl/12re.pdf/file?y=2016 --- #: by: http://www.kulturbuch-verlag.de/Service/amtsblatt-fur-berlin/kostenloser-lese-service/pdfl/19re.pdf/file?y=2016 (Grundstücksnummerierungen) --- #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2022_49_3361_3472_online.pdf (Grundstücksnummerierungen) --- #: XXX ggfs. culdesac-Einträge machen --- #: XXX vermutlich Verbundsteinpflaster --- #: osm_watch: way id="438655142" version="2" --- #: last_checked: 2018-03-11 --- #: check_frequency: 90d --- An der Neumark: weitere Abschnitte der Straße, Hausnummern hier 5-93	?::inwork 11394,3814 11445,3642
 # 
-#: by: http://www.berlin.de/ba-marzahn-hellersdorf/aktuelles/presse/archiv/20140507.1055.396976.html
-#: by: http://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=6562
-#: by: https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/aemter/stadtentwicklungsamt/stadtplanung/artikel.442576.php
-#: by: https://www.berlin.de/ba-marzahn-hellersdorf/_assets/stadtentwicklungsamt/downloads/xxi-24_b-planentwurf_blatt_2.pdf
-#: by: https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/aemter/stadtentwicklungsamt/stadtplanung/artikel.515731.php
-#: by: https://www.berlin.de/ba-marzahn-hellersdorf/_assets/stadtentwicklungsamt/downloads/xxi-44-b-planentwurf.pdf
-#: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2019_53_8205_8368_online.pdf (Verkehrsfreigabe) (ist das tatsächlich hier?)
-#: by: https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/aemter/stadtentwicklungsamt/bebauungsplaene/artikel.779415.php (aktueller Status (April 2022): im Verfahren, keine Änderung seit 2018)
-#: by: https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=10449 (Anfrage)
-#: by: https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=11802 (Vorlage zur Kenntnisnahme)
-#: by: https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=11842 (Antrag)
-#: by: https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=12119 (Vorlage zur Kenntnisnahme)
-#: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_32_2077_2152_online.pdf (Bebauungsplan XXI-24)
-#: by: https://be.beteiligung.diplanung.de/verfahren/bplanxxi-24/public/detail
-#: by: https://be.beteiligung.diplanung.de/file/bplanxxi-24/b76ba7b9-6396-4ae5-a687-564cd450cbf8 (kein Kreisverkehr mehr am Pyramidenring geplant)
-#: by: https://be.beteiligung.diplanung.de/file/bplanxxi-24/f666bade-57ca-4f40-ab8d-b71c13a3116b (Anschluss an die Beilsteiner Str.)
-#: osm_watch: way id="1362856427" version="2"
-#: osm_watch: way id="1362856428" version="6"
-#: source_id: planb2026:13.52922703,52.53089952,14.05.2026,06:00 (Sperrung am südlichen Ende, bis 30.10.2026) (bis 30.04.2027)
-#: XXX Bebauungsplan XXI-24
-#: XXX Stand Mai 2014: Fertigstellung bis Anfang 2017 (ist mittlerweile nicht realistisch)
-#: XXX mit Bahnübergang
-#: last_checked: 2026-11-11
-#: check_frequency: 180d
-#: next_check: 2027-04-30 (planb)
-Verbindung zwischen Beilsteiner Str. und Pyramidenring: wird gebaut; Qualität, Vorfahrtsregelung, Straßenname?	?::inwork 18859,14061 18848,14102 18810,14213 18685,14184
-# 
 #: by: https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/aemter/stadtentwicklungsamt/stadtplanung/artikel.442576.php
 #: by: https://www.berlin.de/ba-marzahn-hellersdorf/_assets/stadtentwicklungsamt/downloads/xxi-24_b-planentwurf_blatt_1.pdf
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_32_2077_2152_online.pdf (Bebauungsplan XXI-24)
 #: by: https://be.beteiligung.diplanung.de/file/bplanxxi-24/e9fd18f3-fb58-4754-8b28-f79e046fe9c1 (eher keine Änderung)
 #: osm_watch: way id="294559915" version="7"
-#: last_checked: 2026-09-06
+#: last_checked: 2026-12-26
 #: check_frequency: 720d
-Planstraße am Pyramidenring: eine Straße existiert hier bereits, ändert sich durch den Bebauungsplan etwas?	?::projected 18889,14403 18666,14350 18710,14212
+Planstraße am Pyramidenring: eine Straße existiert hier bereits, ändert sich durch den Bebauungsplan etwas?	?::projected 18889,14403 18666,14350 18704,14210
 # 
 #: by: http://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=6562 vvv
 #: by: http://www.berliner-woche.de/mahlsdorf/bauen/bezirk-plant-neues-wohngebiet-zwischen-elsensee-und-hultschiner-damm-d149944.html
@@ -11567,6 +11542,7 @@ Krampnitz: neue Planstraßen	?::inwork -14183,5214 -13771,5077
 #: by: https://www.entwicklungsstadt.de/ocean-berlin-eroeffnung-haie-tickets-und-kritik-im-grossen-faq/ (Geplante Eröffnung: Frühjahr 2027)
 #: by: https://bvv-lichtenberg.berlin.de/pi-r/vo020_r.asp?VOLFDNR=8612 (späte Vorlagen zur Kenntnisnahme)
 #: by: https://www.entwicklungsstadt.de/ocean-berlin-warum-das-neue-aquarium-jetzt-anders-aussieht/
+#: by: https://www.tagesspiegel.de/berlin/dpa-riesenaquarium-ocean-berlin-soll-2027-eroffnen-16451950.html
 #: XXX laut LOR gibt's nun auch eine Hauptstraße in Friedrichshain, PLZ 10317 --- vielleicht ein Zipfel des Baugebiets hier, wäre aber zu verwirrend, das in Berlin.coords.data einzutragen
 #: XXX beim DPAG-Mitteilungsblatt 6/2023 als "Paul-und Paula-Promenade" bezeichnet (ein Bindestrich weniger); PLZ=10317
 #: XXX Paul-und-Paula-Promenade sowie der Stadtplatz Rummelsburger Seeblick sollen laut Plakat bis Ende 2025 fertiggestellt werden.
@@ -12056,7 +12032,7 @@ TVO: vorgeschlagene Streckenführung	?::projected 21002,5755 20931,5969 20754,627
 #: by: https://bvv-lichtenberg.berlin.de/pi-r/___tmp/tmp/45081036/U70QZvlxuLLxuZCujP3VnsuTW4SYCPdpGsQ6jnxq/eBNaKGSj/25-Anlagen/02/attach_5B0D.pdf
 #: XXX mit "Rampenanlage" an der Straße 15
 #: XXX es existiert bereits ein Trampelpfad und 12 Stufen zwischen Straße 15 und Bornitzstr., allerdings vollkommen unattraktiv für Radfahrer; außerdem ein schmales Tor (~80cm), nicht breit genug für Anhänger
-#: last_checked: 2026-05-22 (Ende Beteiligung)
+#: last_checked: 2026-12-26
 #: check_frequency: 360d
 Bebauungsplan 11-131: entstehen hier Parkwege?	?::projected 15955,13025 16429,13021 16422,13007 16437,12992 16439,12979
 # 
@@ -12233,7 +12209,7 @@ Bebauungsplan 10-45: Rad/Gehweg geplant	?::projected 23300,14933 23277,14927 231
 #: by: https://www.entwicklungsstadt.de/ortsumfahrung-ahrensfelde-neue-details-zu-tunnel-kosten-und-zeitplan/
 #: XXX außerdem Umgestaltung diverser Kreuzungsbereiche (Märkische Allee, Eiche - Ahrensfelde ...), Bau einiger Radwege
 #: XXX wird die Straße Ahrensfelde - Mehrow umverlegt?
-#: last_checked: 2026-03-04
+#: last_checked: 2026-12-26
 #: check_frequency: 720d
 Ortsumfahrung Ahrensfelde: geplante Straße, vermutlich Kfz-Straße	?::projected 21400,18817 22122,18906 22557,18915 22750,18972 22874,19081 22975,19235 23020,19410 23013,19556 22906,20089 22986,20408
 # 
@@ -12420,7 +12396,7 @@ Uferweg geplant	?::projected 11827,11720 11676,11839 11375,11994
 #: by: https://www.architektur-urbanistik.berlin/index.php?threads/georg-knorr-park-konnekt-neues-stadtquartier-nach-chipperfield.867/page-2#post-27973
 #: by: https://www.entwicklungsstadt.de/konnekt-hochhaus-in-marzahn-detail-ueberrascht-auf-baustelle/
 #: XXX evtl. entstehen auch weitere Verkehrsflächen
-#: last_checked: 2026-09-19 (architektur-urbanistik)
+#: last_checked: 2026-12-26
 #: check_frequency: 720d
 #: next_check: 2029-12-31 (entwicklungsstadt: 1. BA)
 # REMOVED --- #: next_check: 2033-12-31 (kondorwessels website)
@@ -12625,22 +12601,6 @@ Bebauungsplan 11-188 VE: ein Quartiersplatz soll entstehen, ggfs. mit Durchfahrt
 # REMOVED --- #: next_check: 2026-12-31
 S-Bhf. Zehlendorf: neuer Zugang am Postplatz geplant	?::projected 660,2573 692,2652
 # 
-#: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=8806
-#: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/___tmp/tmp/4508103661961405/61961405/00307872/72-Anlagen/02/AnlageBEKulturimg20210122_09481666.jpg
-#: by: https://www.berliner-woche.de/wartenberg/c-verkehr/strassenname-erinnert-an-anger_a303876
-#: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2021_16_1221_1304_online.pdf (Benennung)
-#: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2022_37_2409_2520_online.pdf (Einziehung von Straßenland)
-#: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2023_05_0453_0508_online.pdf (teileingezogen von Straßenland)
-#: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2024_45_3355_3406_online.pdf (Grundstücksnummerierungen)
-#: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_13_0785_0844_online.pdf (Grundstücksnummerierungen)
-#: XXX fehlt bei Berlin.coords.data (laut LOR und DPAG-Mitteilungsblatt PLZ=13059)
-#: XXX geplante neue Privatstraße
-#: osm_watch: way id="1156511943" version="4"
-#: osm_watch: way id="1041951087" version="5"
-#: last_checked: 2026-07-28 (mapillary)
-#: check_frequency: 180d
-Zum Wartenberger Anger: genaue Lage, Qualität?	?::inwork 17715,18846 17763,18899 17801,18885 17824,18963
-# 
 #: by: https://www.berlin.de/bebauungsplan-lichtenberg/beteiligung/bebauungsplaene/bebauungsplan.1070410.php
 #: by: https://www.berlin.de/bebauungsplan-lichtenberg/beteiligung/b_plan11_169.pdf
 #: by: https://www.berliner-woche.de/bezirk-lichtenberg/c-bauen/bebauungsplaene-sind-einzusehen_a306576
@@ -12818,9 +12778,8 @@ Heinersdorf, Alte Gärtnerei: neue Straßenverbindung, Verlegung des Durchgangverk
 #: alias: Großbaustelle Marzahner Brücken
 #: alias: Verkehrsknoten Marzahn
 #: priority: #A
-#: last_checked: 2026-12-16
-#: check_frequency: 7d (ist die Verkehrsumstellung tatsächlich schon erfolgt, wurde auf die neue Brücke verschwenkt?)
-# REMOVED --- #: check_frequency: 120d
+#: last_checked: 2026-12-26
+#: check_frequency: 120d
 #: next_check: 2029-12-31 (entwicklungsstadt)
 Knoten Marzahn: Neubau	?::inwork 19467,15045 19633,15098
 # 
@@ -13184,7 +13143,7 @@ Urban Tech Republic: neue Bebauung	?::projected 2074,16367 3258,16711 3342,16123
 #: by: https://bvv-lichtenberg.berlin.de/pi-r/vo020_r.asp?VOLFDNR=10977 (Vorlage zur Kenntnisnahme)
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2025_50_3173_3308_online.pdf (neuer Bezeichung für den Bebauungsplan: 11-195)
 #: osm_watch: relation id="9106229" version="5"
-#: last_checked: 2026-07-22
+#: last_checked: 2026-12-26
 #: check_frequency: 360d
 Bebauungsplan 11-195 (ehemals XXII-39-1 VE): neue Straßen könnten hier entstehen	?::projected 20937,18702 21110,18773 21120,18722 20948,18655 20937,18702
 # 
@@ -13748,11 +13707,11 @@ Bebauungsplan XIV-274abba (Waßmannsdorfer Chaussee 163/175): Planung eines Einfa
 #: by: https://bvv-pankow.berlin.de/pi-r/vo020_r.asp?VOLFDNR=7130 (Vorlage zur Beschlussfassung)
 #: by: https://bvv-pankow.berlin.de/pi-r/vo020_r.asp?VOLFDNR=7178 (Vorlage zur Kenntnisnahme: Festsetzung des Bebauungsplans)
 #: osm_watch: way id="515880860" version="6"
-#: osm_watch: note 3955339 8
+#: osm_watch[closed]: note 3955339 8
 #: XXX außerdem wird an der Hansastr. eine kleine Parkanlage mit Spielplatz entstehen
 #: note: Laut Bezirkshaushaltsplan Pankow 2026/2026 ist die Fertigstellung für 2028 vorgesehen.
 #: note: sobald die neue KGA hier fertig ist -> prüfen, ob die KGA Hamburg aufgegeben wurde!
-#: last_checked: 2026-11-08
+#: last_checked: 2026-12-26
 #: check_frequency: 180d
 #: next_check: 2028-12-31 (Bezirkshaushaltsplan)
 Hansastr.: neue KGA entsteht	? 15561,16648 15455,16627 15473,16519 15571,16585 15561,16648
