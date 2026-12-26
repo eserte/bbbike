@@ -28,10 +28,7 @@ SKIP: {
     ok -x $script, 'script exists and is executable';
 }
 
-my @cmd = $script;
-if ($^O eq 'MSWin32') {
-    unshift @cmd, $^X;
-}
+my @cmd = ($^X, $script);
 
 {
     my $tempdir = tempdir("icao_metar_test_XXXXXXXX", TMPDIR => 1, CLEANUP => 1);
