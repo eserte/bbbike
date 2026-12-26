@@ -19,7 +19,7 @@ push @ISA, 'BBBikePlugin';
 
 use strict;
 use vars qw($VERSION);
-$VERSION = 2.65;
+$VERSION = 2.66;
 
 use BBBikeUtil qw(bbbike_aux_dir module_exists deg2rad);
 
@@ -1416,6 +1416,26 @@ sub showmap_openrailwaymap {
     start_browser($url);
 }
 
+sub showmap_url_osm_note_viewer {
+    my(%args) = @_;
+    my ($px0, $px1) = $args{px0} < $args{px1}
+        ? ($args{px0}, $args{px1}) : ($args{px1}, $args{px0});
+    my ($py0, $py1) = $args{py0} < $args{py1}
+        ? ($args{py0}, $args{py1}) : ($args{py1}, $args{py0});
+    my $px = ($px0 + $px1) / 2;
+    my $py = ($py0 + $py1) / 2;
+    my $scale = 17 - log(($args{mapscale_scale})/3000)/log(2);
+    $scale = 19 if $scale > 19;
+    $scale = int($scale + 0.5);
+    sprintf "https://antonkhorev.github.io/osm-note-viewer/#mode=search&bbox=%s%%2C%s%%2C%s%%2C%s&sort=updated_at&order=newest&closed=-1&map=%d/%.5f/%.5f",
+        $px0, $py0, $px1, $py1, $scale, $py, $px;
+}
+
+sub showmap_osm_note_viewer {
+    my(%args) = @_;
+    start_browser(showmap_url_osm_note_viewer(%args));
+}
+
 sub showmap_url_openaerialmap {
     my(%args) = @_;
     my $px = $args{px};
@@ -1514,6 +1534,10 @@ sub show_openstreetmap_menu {
     $link_menu->command
 	(-label => 'iD Editor',
 	 -command => sub { showmap_openstreetmap(editor => 'id', %args) },
+	);
+    $link_menu->command
+	(-label => 'OSM note viewer',
+	 -command => sub { showmap_osm_note_viewer(%args) },
 	);
     $link_menu->command
 	(-label => 'Latest changes',
