@@ -133,3 +133,28 @@ sub tie_session {
 1;
 
 __END__
+
+=head1 NOTES
+
+To make the session files readable, do the following:
+
+=over
+
+=item This module stores the session files in a F</tmp> directory as
+visible by the web server, which might be a private tmp (for example,
+this is the standard case with apache2 running on a systemd system).
+Best is to make this private directory readable by your user's group,
+e.g.
+
+    sudo chgrp $GROUP /tmp/systemd-private-...-apache2.service-...
+    sudo chmod g+rx /tmp/systemd-private-...-apache2.service-...
+
+=item Use a oneliner like this one (maybe replace "33" by the web
+server uid, and split the session id into the front two hex digits and
+the rest):
+
+    perl -Mautodie -MStorable=thaw -MData::Dumper -e '$c = do { open my $fh, shift; local $/; <$fh> }; print Dumper thaw $c' /tmp/systemd-private-...-apache2.service-.../tmp/bbbike-sessions-33/$sessidfront/$sessidrest
+
+=back
+
+=cut
