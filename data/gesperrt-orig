@@ -227,7 +227,7 @@ Archibaldweg	1s:q4 15674,10851 15777,10897 15820,10916 15870,10938
 #: by: https://www.infravelo.de/projekt/lueckstrasse/ (1. Quartal 2026 - 4. Quartal 2026) (1. Quartal 2027 - 4. Quartal 2027)
 #: XXX Umbau der Kreuzung sowie Aufhebung der Einbahnstraßenregelung für Radfahrer vvv
 #: source_id: bvg2024:194#HIM_FREETEXT_341095 (Umleitung, evtl. gibt es hier Bauarbeiten?) (-> nichts gesehen)
-#: last_checked: 2026-10-28 vvv
+#: last_checked: 2026-12-27 vvv
 #: check_frequency: 180d vvv
 #: next_check: 2027-12-31 (infravelo) vvv
 Nöldnerplatz	1s:q4 15870,10938 15903,10906
@@ -309,7 +309,7 @@ Paul-Junius-Str	1 15084,13276 15082,13369 15220,13377
 #: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=9665 (Beschlussempfehlung: Freigabe für Radfahrer)
 #: XXX wird die Einbahnstraße in der Marksburgstr. für Radfahrer freigegeben?
 #: osm_watch: way id="1047414962" version="7"
-#: last_checked: 2026-12-12
+#: last_checked: 2026-12-27
 #: check_frequency: 100d
 Marksburgstr.	1 18319,9218 18430,9199 18511,9185 18586,9172 18697,9153 18809,9133
 Griechische Allee	1 17962,6674 18025,6700 18076,6693 18119,6693 18158,6689 18254,6679 18339,6660 18494,6588
@@ -4689,14 +4689,14 @@ Hedwig-Porschütz-Str.: Einbahnstraßenregelung	1s:q4:inwork 7757,14318 7735,14305
 #: last_checked ^^^
 #: add_fragezeichen ^^^
 # 
-#: by: https://reo.berlin/
+#: by: https://reo.berlin/ (verfügbar ab Q2/2027)
 #: by: https://entwicklungsstadt.de/hotelentwicklung-in-friedrichshain-premier-inn-plant-282-zimmer-am-ostkreuz/
 #: by: https://www.entwicklungsstadt.de/neuer-campus-am-ostkreuz-hier-entsteht-das-neue-zentrum-der-bvg/
 #: by: https://www.tagesspiegel.de/berlin/dpa-die-bvg-zieht-um-und-fuhrt-standorte-zusammen-16026444.html
 #: osm_watch: note 4964987 1
 #: source_id: planb2026:13.47278542,52.50619727,03.03.2025,07:00 (bis 31.03.2027)
-#: note: anfangs (Sep 2025) mit einem Bauzaun gesperrt, jetzt (Jun 2026) eine Schranke
-#: last_checked: 2026-11-11
+#: note: anfangs (Sep 2025) mit einem Bauzaun gesperrt, jetzt (Jun 2026) eine Schranke, mittlerweile (Dez 2026) wieder Bauzäune
+#: last_checked: 2026-12-27
 #: check_frequency: 180d
 # REMOVED --- #: next_check: 2026-08-28 (Halteverbotsschilder in der Straße "Am Bremsenwerk")
 #: next_check: 2027-03-31 (planb)
@@ -4830,9 +4830,9 @@ Matthäikirchplatz: Bauarbeiten, Sperrung	2::inwork 7933,11407 7970,11396 7952,11
 # 
 #: osm_watch[closed]: note 4165928 1
 #: source_id: planb2026:13.50265147,52.50227465,11.05.2026, ("Vollsperrung beider Fahrbahnen", bis 31.12.2026)
-#: last_checked: 2026-10-07
+#: last_checked: 2026-12-27
 #: check_frequency: 75d
-#: next_check: 2026-12-31 (planb)
+# REMOVED --- #: next_check: 2026-12-31 (planb)
 Delbrückstr.: Baustellenfläche, Sperrung	2::inwork 17085,10855 17123,10844 17141,10838
 # 
 #: next_check_id: HIRSCHGARTEN-2024
@@ -4925,17 +4925,28 @@ Am Köllnischen Park: Bauarbeiten, Fahrbahn und Gehwege gesperrt	2::inwork 11185,
 # 
 #: next_check_id: GARTENSTADTKARLSHORST-2025
 #: by: https://www.deutsches-architekturforum.de/thread/10517-wohnpark-gartenstadt-karlshorst-und-umgebung/?postID=758952#post758952
-#: osm_watch: way id="618834389" version="18"
 #: osm_watch: way id="43619494" version="9"
 #: source_id: planb2026:13.53894732,52.48609659,31.12.2024,07:00 (hier nur "Gehwegvollsperrung", bis 31.12.2026) (vermutlich ersetzt, vorfristig inaktiv)
 #: source_id: planb2026:13.53894732,52.48609659,22.03.2022,07:00 ("Gehwegvollsperrung", bis 31.12.2027)
 #: also_indoor: traffic (G,ex-H[ungenau])
 #: note: Siehe auch bauzeitliche Umleitung Regener Str. - Biesenhorster Weg; mittlerweile (2024-12-13) ist die Straße kaum noch erkennbar
 #: priority: #C
-#: last_checked: 2026-08-08 (luftbildsuche)
-#: check_frequency: 180d
-#: next_check: 2027-12-31 (planb)
-Am Alten Flugplatz: Straße gesperrt	2::inwork 19697,8776 19754,8809 19778,8823 19815,8844 19891,8887 19949,8920 19972,8935
+#: last_checked: 2026-12-27 vvv
+#: check_frequency: 90d vvv
+#: next_check: 2027-12-31 (planb) vvv
+#: osm_watch: way id="618834389" version="18"
+Am Alten Flugplatz: Fahrbahn gesperrt, provisorischer Gehweg auf der nördlichen Seite	2s:q4:inwork 19697,8776 19754,8809
+#: osm_watch: way id="554752942" version="20"
+Am Alten Flugplatz: Straße gesperrt	2::inwork 19754,8809 19778,8823 19815,8844 19891,8887 19949,8920 19972,8935
+#: osm_watch: way id="646453312" version="3"
+Arnbrucker Str.: noch nicht fertig gebaut	2::inwork 19691,8921 19667,8965 19704,8984
+#: osm_watch: way id="1301224448" version="1"
+Bischofsmaiser Str.: Fahrbahn nur abschnittsweise ferig, westlicher Gehweg ist fertig	2s:q3:inwork 19691,8921 19754,8809
+#: osm_watch: way id="640313625" version="3"
+Bischofsmaiser Str.: noch nicht fertig gebaut	2::inwork 19754,8809 19840,8649
+#: next_check ^^^
+#: check_frequency ^^^
+#: last_checked ^^^
 # 
 # REMOVED --- #: next_check_id: ALTFRIEDRICHSFELDE-2024 --- #: last_checked: 2024-08-08 (mapillary) --- #: check_frequency: 90d --- #: next_check: 2024-08-31 --- #: valid: -20240831 --- Alt-Friedrichsfelde: Sperrung des Radwegs	1::inwork 19389,11761 19092,11776 19004,11780 18853,11780
 # 
@@ -5013,7 +5024,7 @@ Weg entlang der A100, westliche Seite: gesperrt, Durchfahrt wegen festen Toren n
 #: osm_watch: way id="20420585" version="39"
 #: source_id: planb2026:13.53894732,52.48609659,31.12.2024,07:00 ("Gehwegvollsperrung", gehört zum Komplex Gartenstadt Karlshorst, bis 31.12.2026) (vermutlich ersetzt, vorfristig inaktiv)
 #: source_id: planb2026:13.53894732,52.48609659,22.03.2022,07:00 ("Gehwegvollsperrung", gehört zum Komplex Gartenstadt Karlshorst, bis 31.12.2027)
-#: last_checked: 2026-09-16
+#: last_checked: 2026-12-27
 #: check_frequency: 120d
 #: next_check: 2027-12-31 (planb)
 Zwieseler Str. - Regener Str.: Bauarbeiten, Fahrbahn gesperrt	2::inwork 19705,9039 19638,9070
@@ -5115,7 +5126,7 @@ Jeanne-Baret-Str.: noch gesperrt	2::inwork 22485,2937 22737,2956
 #: next_check_id: RUMMELSBURGERBUCHT-2021
 # REMOVED --- #: note: Weitere Sperrungen sind in temp blockings, dort wo schon Häuser mit evtl. bezogenen Wohnungen stehen
 #: XXX Wann sind die Straßen offen? vvv
-#: last_checked: 2026-12-12 vvv
+#: last_checked: 2026-12-27 vvv
 #: check_frequency: 30d vvv
 # REMOVED (offen) --- An den Eiswerken	2::inwork 15004,10791 14994,10732
 An den Eiswerken: mit Bauzaun abgesperrt, manchmal offen	2::inwork 14994,10732 14984,10677

@@ -1699,7 +1699,7 @@ Adlergestell: Verbesserung -> Verbreiterung Radweg	?::projected 22162,1067 22312
 #: by: https://www.radbezirk-lichtenberg.de/rueckblick-auf-den-neujahrsempfang-2026-am-21-1/ (Abfräsung 2026? Wunsch oder konkretes Projekt?)
 #: osm_watch: way id="51872061" version="51"
 #: osm_watch: way id="31525575" version="34"
-#: last_checked: 2026-12-02
+#: last_checked: 2026-12-27
 #: check_frequency: 120d
 Wallensteinstr.: Asphaltstreifen geplant --- auch in die andere Richtung?	?::projected; 18037,9195 17549,9529 17456,9594 17425,9605 17360,9629
 # REMOVED (zusammengelegt) --- #: next_check_id: WALLENSTEIN-2020 --- #: osm_watch: way id="31525575" version="20" --- #: XXX zurzeit laufen Bauarbeiten; Parkverbot bis 31.10.2020 --- #: by: https://www.berliner-woche.de/friedrichsfelde/c-bauen/unterfuehrung-voll-gesperrt_a285283 (bis 16.11.2020; nur Arbeiten an der Gasleitung?) --- #: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=8603 (Frage) --- #: last_checked: 2020-11-28 --- #: check_frequency: 120d --- #: next_check: 2020-11-16 --- Wallensteinstr.: Asphaltstreifen geplant --- auch in die andere Richtung?	?::projected 17549,9529 17456,9594 17425,9605 17360,9629
@@ -3143,7 +3143,7 @@ Kanalstr./August-Froehlich-Str.: Ampel geplant	?::projected 18091,2144 18111,213
 #: by: http://www.berlin.de/ba-lichtenberg/bvv-online/vo020.asp?VOLFDNR=5871 (Straßenname)
 #: XXX PLZ=10318 laut DPAG-Mitteilungsblatt
 #: osm_watch: way id="640313616" version="15"
-#: last_checked: 2026-09-16
+#: last_checked: 2026-12-27
 #: check_frequency: 90d
 Planstraße 9: Fortsetzung der Regener Str.; Qualität etc?	?::inwork 19705,9039 19806,9040 19863,9073 19870,9079
 # 
@@ -5693,13 +5693,16 @@ Simon-Bolivar-Str./Goeckestr.: entsteht hier ein neuer Zebrastreifen?	? 16104,14
 #: next_check: 2027-03-02 (planb)
 Werneuchener Str./Küstriner Str.: entsteht hier ein neuer Zebrastreifen?	? 16301,15247 16314,15223 16327,15193
 #: XXX Halteverbote bis zum 23.07.2025, evtl. im Zusammenhang mit dem geplanten Zebrastreifen? mittlerweile: verengte Fahrbahn wegen Bauarbeiten an der östlichen Straßenseite
+#: by[nocache]: https://www.berlin.de/ba-lichtenberg/aktuelles/geschaeftsbereich-03-ordumver/nachrichten/artikel.1704462.php (erwähnt, ohne Termin)
 #: also_indoor: traffic (none)
 #: last_checked: 2026-09-06
 # REMOVED --- #: next_check: 2025-10-31 (Halteverbotsschilder)
 Franz-Jacob-Str./Max-Brunnow-Str.: entsteht hier ein neuer Zebrastreifen?	? 14519,13404 14529,13384 14545,13363
-#: last_checked: 2026-11-11
+#: by[nocache]: https://www.berlin.de/ba-lichtenberg/aktuelles/geschaeftsbereich-03-ordumver/nachrichten/artikel.1704462.php (erwähnt, ohne Termin)
+#: last_checked: 2026-12-27
 Buchberger Str./Schulze-Boysen-Str.: entsteht hier ein neuer Zebrastreifen?	? 15487,11398 15497,11381 15507,11357
 #: by: https://www.entwicklungsstadt.de/zebrastreifen-fuer-lichtenberg-zwoelf-standorte-sind-in-arbeit/ (Umsetzung ab 2027)
+#: by[nocache]: https://www.berlin.de/ba-lichtenberg/aktuelles/geschaeftsbereich-03-ordumver/nachrichten/artikel.1704462.php (Baubeginn voraussichtlich 2027)
 #: last_checked: 2026-12-26
 # REMOVED --- #: next_check: 2027-03-15 (entwicklungsstadt)
 Lindenberger Straße/Dorfstraße: entsteht hier ein neuer Zebrastreifen?	? 17996,18928 18007,18938 18021,18948
@@ -5712,11 +5715,13 @@ Lindenberger Straße/Dorfstraße: entsteht hier ein neuer Zebrastreifen?	? 17996,1
 #: by: https://www.berliner-zeitung.de/news/fussgaengerueberweg-vor-grundschule-fehlt-cdu-lichtenberg-hakt-beim-senat-nach-li.2300061
 #: by: https://www.berliner-woche.de/bezirk-lichtenberg/c-verkehr/fussgaengerueberweg-fuer-grundschueler-gefordert_a437446 (hier: Höhe 77C)
 #: by: https://www.entwicklungsstadt.de/zebrastreifen-fuer-lichtenberg-zwoelf-standorte-sind-in-arbeit/ (Baubeginn 2027?)
+#: by[nocache]: https://www.berlin.de/ba-lichtenberg/aktuelles/geschaeftsbereich-03-ordumver/nachrichten/artikel.1704462.php (Baubeginn voraussichtlich 2027)
 #: source_id: planb2026:13.50731173,52.53930475,09.11.2026,07:00 ("Sicherung gemäß Vz.-plan" (für den Zebrastreifen?), bis 04.12.2026) (inaktiv)
 #: source_id: planb2026:13.50689326,52.53932468,19.05.2025,06:00 ("Sicherung gemäß Vz.-plan" (für den Zebrastreifen?), bis 09.05.2027)
 #: note: etwas weiter westlich (vor 73C) existiert bereits ein provisorischer Zebrastreifen
 #: last_checked: 2026-09-13
-#: next_check: 2026-12-04 (planb (alter Eintrag))
+# REMOVED --- #: next_check: 2026-12-04 (planb (alter Eintrag))
+#: next_check: 2027-03-15 (BA: Baubeginn irgendwann 2027)
 Schleizer Str./Arendsweg: Fußgängerüberweg (Zebrastreifen?) geplant	?::projected 17353,15006 17406,14986 17356,14966
 #: by: https://bvv-lichtenberg.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9728 (für 2026 vorgesehen, Bauarbeiten sollen im Juli 2026 beginnen)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25977.pdf (Erwähnung)
@@ -6223,7 +6228,7 @@ Neue Krugallee/Lakegrund: wird hier ein Zebrastreifen entstehen?	? 16401,7400 16
 #: note: siehe temp-blockings-Eintrag für die Erhaltungsmaßnahme im Frühling/Sommer 2026
 #: source_id[inactive]: bvg2024:21#HIM_FREETEXT_243331 (2024-10-23 - 2024-11-11)
 #: source_id[inactive]: bvg2024:21#HIM_FREETEXT_243332 (2024-11-11 - 2024-12-12)
-#: last_checked: 2026-12-12
+#: last_checked: 2026-12-27
 #: check_frequency: 180d
 # REMOVED --- #: next_check: 2026-05-26 (bvg)
 Ehrlichstr.: Gleiserneuerung mit Anlage einer Fahrradspur	?::projected 17736,8850 17748,8844 17879,8773 17929,8742 17997,8695 18009,8687 18086,8634 18151,8589 18228,8537 18322,8470 18391,8425 18461,8377 18528,8331 18615,8269
@@ -6251,7 +6256,7 @@ Ehrlichstr.: Gleiserneuerung mit Anlage einer Fahrradspur	?::projected 17736,885
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25977.pdf (Erwähnung)
 #: osm_watch: way id="1009279082" version="11"
 #: XXX entsteht hier eine Fahrradstraße?
-#: last_checked: 2026-12-02
+#: last_checked: 2026-12-27
 #: check_frequency: 120d
 Wandlitzstr.: Fahrradstraße?	? 18704,8427 18627,8475 18557,8525 18494,8569 18448,8602 18401,8636 18331,8685 18301,8707 18272,8764 18243,8818 18222,8843 18147,8895 18070,8945 18021,8976
 # 
@@ -6366,7 +6371,7 @@ Frankfurter Allee östlich Möllendorffstr.: was passiert hier bezüglich einer Rad
 #: next_check: 2029-12-31 (infravelo)
 Herzbergstr.: Fahrradstreifen	?::projected 15896,13547 16629,13532 16866,13532
 #: osm_watch: way id="4045220" version="57"
-#: last_checked: 2026-12-02
+#: last_checked: 2026-12-27
 #: check_frequency: 120d
 Hönower Str.: was passiert hier bezüglich einer Radweginfrastruktur? Vielleicht Asphaltierung?	?::projected 18871,9565 18846,9532 18765,9426 18735,9421
 #: osm_watch: way id="261883742" version="14"
@@ -6454,7 +6459,7 @@ Charlottenburger Chaussee: wird es hier auch eine Radwegsanierung geben?	? -772,
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/buergerbeteiligung/praesentation-zur-sitzung-vom-09-05-2022.pdf
 #: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=9776 (Beschlussempfehlung)
 #: by: https://www.berliner-woche.de/rummelsburg/c-verkehr/tempo-30-auf-der-lueckstrasse_a375677
-#: last_checked: 2026-10-21
+#: last_checked: 2026-12-27
 #: check_frequency: 180d
 Lückstr.: entsteht hier eine Radverkehrsanlage?	? 16153,10818 16300,10753 16313,10747 16468,10695 16497,10685 16576,10658 16597,10651 16635,10636
 # 
@@ -6466,7 +6471,7 @@ Lückstr.: entsteht hier eine Radverkehrsanlage?	? 16153,10818 16300,10753 16313,
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=11560 (Antrag)
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/buergerbeteiligung/protokoll-der-sitzung-vom-04122023.pdf (Erwähnung: keine Zustimmung von SenUMVK)
 #: source_id: viz2021:13.47241,52.504032,25.09.2023,08:00 (Leitungsarbeiten, bis 3.11.2023) (bis 10.11.2023) (inaktiv)
-#: last_checked: 2026-12-16
+#: last_checked: 2026-12-27
 #: check_frequency: 180d
 Marktstr.: Popup-Radweg war geplant	? 14988,11130 15060,11006 15093,10942 15113,10916 15144,10905 15279,10862
 # 
@@ -6483,7 +6488,7 @@ Marktstr.: Popup-Radweg war geplant	? 14988,11130 15060,11006 15093,10942 15113,
 #: osm_watch: way id="44108324" version="17"
 #: osm_watch: way id="176050265" version="13"
 #: osm_watch: way id="1099807542" version="9"
-#: last_checked: 2026-12-16
+#: last_checked: 2026-12-27
 #  REMOVED --- #: check_frequency: 60d
 #: next_check: 2027-03-15 (BA-Pressemitteilung: möglicher Beginn der Bauarbeiten)
 Hauptstr. [Nebenfahrbahn]: wird hier eine Fahrradstraße eingerichtet (wo genau?)? was passiert mit der Einbahnstraßenregelung?	? 15298,10682 15332,10657 15392,10615
@@ -6496,7 +6501,7 @@ Hauptstr. [Nebenfahrbahn]: wird hier eine Fahrradstraße eingerichtet (wo genau?)
 #: by[nocache]: https://www.berlin.de/ba-lichtenberg/aktuelles/pressemitteilungen/2026/pressemitteilung.1752762.php (März bis Ende November 2027; Nebenfahrbahn der Hauptstraße - Emma-Ihrer-Straße - An der Bucht - Karl-Wilker-Straße)
 #: by: https://www.infravelo.de/projekt/an-der-bucht/ (1. Quartal 2027 - 4. Quartal 2027)
 #: XXX Evtl. mit Anschluss an den vorbereiteten Radweg an der Gustav-Tempel-Str.
-#: last_checked: 2026-12-16
+#: last_checked: 2026-12-27
 # REMOVED --- #: check_frequency: 90d
 #: next_check: 2027-03-15 (BA-Pressemitteilung: möglicher Beginn der Bauarbeiten)
 # ACTIVATE_LATER: #: next_check: 2027-12-31 (infravelo)
@@ -6521,7 +6526,7 @@ An der Bucht: Einrichtung einer Fahrradstraße an der Rummelsburger Bucht geplant
 #: source_id: viz2021:13.476631,52.500907,21.05.2024,07:00 (Leitungsarbeiten bis 07.06.2024) (inaktiv)
 #: source_id: viz2021:13.476477,52.501057,08.07.2024,08:00 (Baustelleneinrichtung, bis 30.08.2024) (bis 31.08.2024) (inaktiv)
 #: source_id: LMS-BR:395261/72 viz2021:13.480566,52.499214,07.11.2025,09:00 (Fahrstreifensperrung, bis 29.05.2026) (am nächsten Tag bereits inaktiv) (wieder bis 29.05.2026) (und wieder gleich inaktiv)
-#: last_checked: 2026-12-16
+#: last_checked: 2026-12-27
 #: check_frequency: 60d
 Hauptstr.: was passiert hier bezüglich einer Radweginfrastruktur?	?::projected 15372,10655 15404,10633 15639,10469 15831,10329 16004,10204
 # 
@@ -8176,10 +8181,11 @@ Petersdorf: gemeinsamer Rad -und Gehweg geplant (Westseite)	?::projected 56609,-
 #: by: https://www.berliner-woche.de/friedrichsfelde/c-bauen/feuerwache-und-verwaltungsgebaeude-entstehen_a339905 (Fertigstellung 2026)
 #: by[nocache]: https://alt-friedrichsfelde60.berlin.de/ (Website existiert nicht mehr)
 #: by: https://www.berliner-woche.de/friedrichsfelde/c-bauen/entwuerfe-werden-online-ausgestellt_a340574
+#: by: https://bidfix.ai/tender/baufeldfreimachung-id26098_kor-5d2ad26a-37ec-43c3-b5bc-2c4f1cb5c096 (Rückbau der Sporthalle für die neue Feuerwache, Zuschlag erteilt im Nov 2026)
 #: priority: #C
-#: last_checked: 2025-01-03
-#: check_frequency: 720d
-#: next_check: 2026-12-31
+#: last_checked: 2026-03-05 (orthofotos)
+#: check_frequency: 540d
+# REMOVED --- #: next_check: 2026-12-31
 Campus AF60: Gebäude werden gebaut, wird sich die Straßenführung hier ändern?	? 19035,11550 19098,11551 19101,11581 19147,11584
 # 
 #: by: https://www.berlin.de/ba-reinickendorf/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=10081 ("Planung hinsichtlich der Radfahrenden", Baumaßnahme wird 2023 fertiggestellt)
@@ -10190,7 +10196,7 @@ Manfred-von-Richthofen-Str.: Fahrradstraße entsteht vermutlich nach den Leitungs
 # 
 #: by: https://bvv-lichtenberg.berlin.de/pi-r/vo020_r.asp?VOLFDNR=7437 (Erwähnung)
 #: by: https://www.infravelo.de/projekt/wiesenweg/ (2. Quartal 2027 - 4. Quartal 2027) (2. Quartal 2028 - 2. Quartal 2029)
-#: last_checked: 2026-12-10
+#: last_checked: 2026-12-27
 #: check_frequency: 360d
 #: next_check: 2029-06-30 (infravelo)
 Wiesenweg (Lichtenberg): mögliche Qualitätsverbesserung, mögliche Fahrradstraße	?::projected 15476,11341 15403,11384 15303,11412 15220,11440 15162,11458 15126,11474 15055,11505
@@ -10450,6 +10456,19 @@ Drewitzer Str.: Bauarbeiten, wird der Radverkehr betroffen sein?	? 3216,23385 31
 #: check_frequency: 7d
 #: next_check: 2027-01-19 (planb)
 Rembrandtstr.: Sperrung geplant, wird der Radverkehr betroffen sein?	? 6389,7196 6355,7184 6234,7020 6150,6895
+# 
+#: source_id: planb2026:13.2944613,52.45564812,21.09.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 23.12.2026) (vorfristig inaktiv) (bis 30.04.2027)
+#: source_id: planb2026:13.29446377,52.45572493,10.01.2027,22:00 ("Vollsperrung beider Fahrbahnen", Takustr.+Lansstr.+Fabeckstr., bis 05.02.2027)
+#: also_indoor: traffic (G[later,nur Arnimallee],T[later,nur Arnimallee],H[later],W[later])
+#: next_check: 2026-09-21
+Arnimallee/Takustr.: Sperrung, auch für den Radverkehr?	? 3179,5267 3079,5411 2913,5294
+# 
+#: by[nocache]: https://www.berlin.de/ba-lichtenberg/aktuelles/geschaeftsbereich-03-ordumver/nachrichten/artikel.1704462.php (Baubeginn voraussichtlich im 3. Quartal 2027)
+#: priority: #C
+#: last_checked: 2026-12-27
+#: check_frequency: 180d
+#: next_check: 2027-07-01 (BA: möglicher Baubeginn)
+Marksburgstr./Lisztstr.: Umbau der Kreuzung geplant, evtl. mit Zebrastreifen	? 18311,9230 18319,9218 18317,9203
 # 
 ######################################################################
 #
@@ -11189,15 +11208,11 @@ II. Städtischer Friedhof Eythstraße: Teilfläche wird wegen eines Schulbaus aufge
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_53_3801_3956_online.pdf (Grundstücksnummerierungen)
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/pressemitteilungen/2026/pressemitteilung.1750038.php (Baugenehmigung, Osserweg)
 #: XXX neue Straßen entstehen, Bebauungsplan XVII-50ab --- Gartenstadt Karlshorst II; fehlen alle in Berlin.coords.data; PLZ laut LOR und DPAG 12/2026: 10318
-#: last_checked: 2026-11-04 (architektur-urbanistik) vvv
-#: check_frequency: 60d vvv
+#: last_checked: 2026-12-27 vvv
+#: check_frequency: 90d vvv
 #: next_check: 2031-12-31 (entwicklungsstadt) vvv
-#: XXX Planstraße 2:
-#: osm_watch: way id="646453312" version="3"
-Arnbrucker Str.	? 19633,8892 19691,8921 19667,8965 19704,8984
-#: XXX Planstraße 3:
-#: osm_watch: way id="640313625" version="3"
-Bischofsmaiser Str.	? 19691,8921 19754,8809 19840,8649
+# REMOVED (-> strassen/gesperrt...) --- #: XXX Planstraße 2: --- Arnbrucker Str.	? 19633,8892 19691,8921 19667,8965 19704,8984
+# REMOVED (-> strassen/gesperrt...) --- #: XXX Planstraße 3: --- Bischofsmaiser Str.	? 19691,8921 19754,8809 19840,8649
 #: XXX Planstraße 4:
 #: XXX im Amtsblatt 08/2025 (fälschlicherweise?) als "Langendorfer Straße" bezeichnet
 #: osm_watch: way id="640313641" version="2"
@@ -11548,12 +11563,12 @@ Krampnitz: neue Planstraßen	?::inwork -14183,5214 -13771,5077
 #: XXX Paul-und-Paula-Promenade sowie der Stadtplatz Rummelsburger Seeblick sollen laut Plakat bis Ende 2025 fertiggestellt werden.
 #: XXX vermutlich beleuchtet; Rampe und Treppe am Paul-und-Paula-Ufer
 #: osm_watch: way id="1077916762" version="20"
-#: last_checked: 2026-12-16 (osm)
+#: last_checked: 2026-12-27
 #: check_frequency: 90d
 # REMOVED (Eröffnung 2025 ist nicht passiert) --- #: next_check: 2025-12-31 (Plakat)
 Paul-und-Paula-Promenade: wird gebaut	?::inwork 14984,10677 15056,10625
 #: osm_watch: way id="1077916763" version="2"
-#: last_checked: 2026-12-12
+#: last_checked: 2026-12-27
 #: check_frequency: 180d
 Heiner-Carow-Str.: existiert noch nicht	?::projected 15081,10775 15071,10716 15056,10625
 # REMOVED (alle eingetragen) --- #: XXX vorgeschlagene Straßennamen (fehlen alle bei Berlin.coords.data):
@@ -12813,7 +12828,7 @@ Bundeskanzleramt: hier wird eine Brücke "für die Allgemeinheit" entstehen --- au
 #: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=10516 (Vorlage zur Kenntnisnahme)
 #: by: https://www.entwicklungsstadt.de/karlshorst-ehemaliger-ddr-strahlenschutzstandort-wird-wohnquartier/ (anderes Vorhaben weiter westlich)
 #: XXX im Zuge des Bebauungsplans 11-173
-#: last_checked: 2026-05-31
+#: last_checked: 2026-12-27
 #: check_frequency: 360d
 Köpenicker Allee 146-162: Wohngebiet geplant, Wege werden entstehen	?::projected 19464,8627 19552,8437 19793,8566 19700,8731 19464,8627
 # 

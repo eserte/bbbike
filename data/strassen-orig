@@ -7289,7 +7289,8 @@ Hauptstr. (Alt-Hohenschönhausen)	N 17418,16014 17474,15988 17495,15949 17516,158
 (Rhinstr./Marzahner Str. - Hauptstr.)	NN 17510,15789 17488,15766
 Köpenicker Chaussee	H 16374,9760 16432,9673 16791,9137 16831,9078 17067,8725 17105,8666
 Blockdammweg	H 17067,8725 17126,8750 17380,8858 17632,8856 17702,8855 17720,8854 17736,8850
-Blockdammweg	N 17748,8844 17762,8855 17904,8924 17972,8968
+#: historical_note: vor den Bauarbeiten für die Straßenbahnendstelle (2026): N
+Blockdammweg	NN 17748,8844 17762,8855 17904,8924 17972,8968
 Blockdammweg	NN 17972,8968 17979,8967 17990,8963 18070,9022
 Hönower Wiesenweg	N 17856,8162 17793,8225 17753,8290 17707,8328 17652,8349 17617,8363 17588,8413 17581,8422 17554,8458 17533,8505 17521,8549 17515,8567 17497,8623 17468,8692 17449,8720 17443,8729 17416,8767 17380,8858 17335,8971 17308,9090 17282,9135
 (Hönower Wiesenweg - Betriebsbahnhof Rummelsburg)	N 17308,9090 17300,9135 17284,9198
@@ -7490,6 +7491,8 @@ Am Alten Flugplatz	N 19697,8776 19754,8809 19778,8823 19815,8844 19891,8887 1994
 Straße am Heizhaus	N 19972,8935 19980,8942 20059,8951 20150,8962
 #: osm.highway: service
 Straße am Heizhaus	N 20150,8962 20220,8976
+Arnbrucker Str.	N 19633,8892 19691,8921 19667,8965 19704,8984
+Bischofsmaiser Str.	N 19691,8921 19754,8809 19840,8649
 #: note: Tempo-10-Zone vvv
 Wiesengrundstr. (Karlshorst)	N 19468,8168 19550,8230 19599,8256 19639,8278 19698,8310 19713,8319 19740,8332 19782,8354 19832,8378 19898,8410 19964,8447 20046,8448 20129,8444 20174,8443 20187,8442 20224,8441 20293,8440
 Agavensteig (Karlshorst)	N 19550,8230 19723,8068 19746,8042 19892,7917 20031,7794
@@ -16341,7 +16344,7 @@ Salzmannstr.	N 16847,10092 16855,10127 16887,10271 16941,10487
 #: XXX Benennung zu "Zum Betriebsbahnhof" geplant, evtl. auch mit entsprechender Ausschilderung (Berlin.coords.data-Eintrag!)
 #: by: http://www.berlin.de/b-intern.de/wb/landesverwaltungsamt/_assets/aufgabenbereiche/amtsblatt-archiv/abl-2017/abl_2017_43_4845_4908_online.pdf (Benennung von Wegen)
 #: osm_watch: way id="38776757" version="18"
-#: last_checked: 2026-12-12
+#: last_checked: 2026-12-27
 (Salzmannstr. - Betriebsbhf. Rummelsburg)	NN 16847,10092 16835,10052 16830,10030 16841,9997 16895,9922 16900,9861
 (Salzmannstr. - Zobtener Str.)	NN 16841,9997 16811,9937
 (Betriebsbhf. Rummelsburg - Am Kraatzgraben)	NN 16895,9922 16886,9982 16894,10003 16899,10020 16912,10054
@@ -16739,7 +16742,7 @@ Baikalstr.	N 17210,10350 17255,10510 17276,10617
 #: by: http://www.berlin.de/b-intern.de/wb/landesverwaltungsamt/_assets/aufgabenbereiche/amtsblatt-archiv/abl-2017/abl_2017_43_4845_4908_online.pdf (Benennung von Wegen)
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/pressemitteilungen/2019/pressemitteilung.861540.php (außerdem: Umgestaltung der Grünanlage, bis Ende 2021)
 #: osm_watch: way id="51230057" version="21"
-#: last_checked: 2026-12-12
+#: last_checked: 2026-12-27
 (entlang des Tränkegrabens)	NN 16900,9861 17005,9953 17041,9985 17078,10038 17138,10109 17156,10164
 # 
 #: by: http://www.berlin.de/ba-lichtenberg/presse/archiv/20110204.1135.329767.html

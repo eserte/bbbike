@@ -2159,7 +2159,7 @@ Grünow - Alexanderhof: nicht Alexanderhof	CP2; 42911,101207 43003,101043
 # 
 #: next_check_id: RUMMELSBURGERBUCHT-2021
 #: XXX Wann wird die Straße ausgeschildert?
-#: last_checked: 2026-12-12
+#: last_checked: 2026-12-27
 #: check_frequency: 30d
 Paul-und-Paula-Promenade: nicht ausgeschildert	CS 14886,10748 14909,10732 14984,10677
 # REMOVED (ausgeschildert) --- #: note: nur ein kleines provisorisches Papierschild an der Kreuzung Ulrich-Plenzdorf-Str. hängt an der Hauswand --- Ingrid-Reschke-Str.: nicht ausgeschildert	CS 15163,10758 15151,10699
@@ -2363,6 +2363,14 @@ ausgeschildert Zur Mörchinger Str.	CP2; 1322,3287 1334,3267
 #: last_checked: 2026-12-16
 #: check_frequency: 720d
 zur Hämmerlingstr.: nicht ausgeschildert, durch die Unterführung fahren	CP2; 21984,6317 21960,6279
+# 
+#: next_check_id: GARTENSTADTKARLSHORST-2025
+#: last_checked: 2026-12-27 vvv
+#: check_frequency: 90d vvv
+Arnbrucker Str.: nicht ausgeschildert	CS 19633,8892 19691,8921 19667,8965 19704,8984
+Bischofsmaiser Str.: nicht ausgeschildert	CS 19691,8921 19754,8809 19840,8649
+#: check_frequency ^^^
+#: last_checked ^^^
 # 
 #: section ^^^
 # DO NOT ADD ANYTHING AFTER THIS POINT!

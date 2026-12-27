@@ -3593,40 +3593,7 @@ Kleistpark	2::night 7310,9622 7307,9528
          'type' => 'gesperrt',
          'until' => undef
        },
-       {
-         'data' => '#: by: https://www.berlin.de/tourismus/brandenburg/veranstaltungen/7769364-3479097-weihanchtsmarkt-blauer-lichterglanz.html
-#: by: https://www.potsdam.de/content/blauer-lichterglanz-der-potsdamer-innenstadt
-#: by: https://www.rbb24.de/panorama/beitrag/2020/10/potsdam-weihnachtsmarkt-brandenburger-strasse-abgesagt-corona.html
-#: by: https://www.weihnachteninberlin.de/weihnachtsmaerkte/brandenburg/3404397-1329503-der-traditionelle-potsdamer-weihnachtsma.html
-#: by: https://berliner-abendblatt.de/berlin-news/umfrage-zu-potsdamer-weihnachtsmarkt-debatte-ueber-standort-id263078
-#: by: https://www.potsdam.de/de/veranstaltung/blauer-lichterglanz-3
-#: by: https://www.deutsche-weihnachtsmaerkte.de/weihnachtsmarkt/in/brandenburg/blauer-lichterglanz-historischer-weihnachtsmarkt-potsdam-2744.html
-#: by: https://potsdamer-weihnachtszauber.com/
-#: by: https://potsdamer-weihnachtszauber.com/wp-content/uploads/2025/11/1-Potsdamer-weihnachtszauber-Lagekarte.jpg
-#: osm_watch: node id="4474692205" version="8"
-#: tempex: before(first_advent,mo) - YYYY1230
-# REMOVED (keine Bestätigung mehr für Einschränkungen hier) --- Zeppelinstr./Luisenplatz	1::xmas -13556,-1182 -13618,-1202 -13626,-1205
-Brandenburger Str.	2::xmas -13556,-1140 -13525,-1131 -13410,-1101 -13289,-1071 -13173,-1039 -12999,-1000 -12883,-976 -12801,-960
-',
-         'from' => 1795302000,
-         'id' => 2526,
-         'periodic' => 1,
-         'recurrence_prewarn_days' => 14,
-         'recurrences' => [
-                            [
-                              'yearly',
-                              'days',
-                              20,
-                              'months',
-                              11,
-                              'start',
-                              '2021-01-01T00:00:00'
-                            ]
-                          ],
-         'text' => 'Weihnachtsmarkt in der Brandenburger Straße, 23.11.2026 - 27.12.2026',
-         'type' => 'gesperrt',
-         'until' => 1798326000
-       },
+       undef,
        undef,
        undef,
        undef,
@@ -3954,36 +3921,7 @@ Gartenufer	2::night 6200,11417 6067,11479 5845,11615 5790,11643
        undef,
        undef,
        undef,
-       {
-         'data' => '#: by: https://www.berlin.de/weihnachtsmarkt/3240090-3496862-weihnachtsmarkt-am-alexanderplatz.html
-#: by: https://www.weihnachteninberlin.de/weihnachtsmaerkte/1304487-955635-weihnachtsmarkt-auf-dem-alexanderplatz.html (seit 2022 keine Termine mehr?)
-#: by: https://www.visitberlin.de/de/weihnachtsmarkt-alexanderplatz-berlin
-#: also_indoor: webcam https://portal1391.webcam-profi.de/
-#: osm_watch: node id="3204993764" version="10"
-#: tempex: before(first_advent, monday)-YYYY1226 vvv
-#: note: wegen der Tunnelarbeiten vermutlich enger als sonst, früher q3; mittlerweile wohl immer eher q4
-	q4::xmas 11139,13008 11064,12910 11005,12855 10970,12822
-	q4::xmas 11064,12910 11141,12806
-#: tempex ^^^
-',
-         'from' => 1795302000,
-         'id' => 2763,
-         'periodic' => 1,
-         'recurrences' => [
-                            [
-                              'yearly',
-                              'days',
-                              20,
-                              'months',
-                              11,
-                              'start',
-                              '2021-01-01T00:00:00'
-                            ]
-                          ],
-         'text' => 'Alexanderplatz: Weihnachtsmarkt, langsameres Durchkommen, vom 23. November 2026 bis 26. Dezember 2026',
-         'type' => 'handicap',
-         'until' => 1798325999
-       },
+       undef,
        undef,
        undef,
        undef,
@@ -6522,7 +6460,7 @@ ab Wismarer Str. gesperrt	2::inwork 3698,1450 3821,1725 3980,2102
 #: source_id: planb2026:13.50599279,52.49211836,01.12.2025,06:00 (westlich+östlich Neuer Feldweg: "Vollsperrung beider Fahrbahnen", bis 26.02.2027) (vorfristig inaktiv)
 #: source_id: planb2026:13.50770874,52.49258813,01.12.2025,06:00 (westlich+östlich+südlich Kreuzung Hönower Weg/Neuer Feldweg: "Vollsperrung beider Fahrbahnen", bis 26.02.2027) (vorfristig inaktiv) (bis 26.02.2027) (ersetzt & inaktiv)
 #: source_id: planb2026:13.50770874,52.49258813,01.12.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 26.02.2027)
-#: last_checked: 2026-12-24 (traffic) vvv
+#: last_checked: 2026-12-27 vvv
 #: check_frequency: 14d vvv
 # REMOVED --- #: check_frequency: 45d vvv
 #: next_check: 2027-02-26 (planb) vvv
@@ -9128,28 +9066,7 @@ Gotenstr.: Fahrbahn nördlich der Kreuzung komplett gesperrt, östlicher Bürgerste
          'until' => undef
        },
        undef,
-       {
-         'data' => '#: note: Fahrbahn kann auch ab Treskowallee komplett gesperrt sein, Durchfahrt-verboten-Schilder sind dort vorbereitet
-#: note: alte Halteverbotsschilder bis 30.04.2026
-#: source_id: planb2026:13.52763396,52.49070532,22.09.2025, ("Vollsperrung beider Fahrbahnen", bis 31.10.2026) (bis 23.12.2026) (inaktiv)
-#: also_indoor: traffic (ex-G,no-T,no-W,no-H)
-#: add_fragezeichen: Wann sie die Bauarbeiten beendet?
-#: last_checked: 2026-12-02 vvv
-# REMOVED --- #: check_frequency: 30d vvv
-#: next_check: 2026-12-23 (planb) vvv
-Hönower Str.: Einbahnstraßenregelung	q4::inwork; 18626,9406 18660,9410 18735,9421
-Hönower Str.: Durchfahrt verboten	q4::inwork 18735,9421 18765,9426 18846,9532
-# REMOVED (hier Anlieger frei) ---	q4::inwork; 18846,9532 18871,9565
-#: next_check ^^^
-# REMOVED --- #: check_frequency ^^^
-#: last_checked ^^^
-',
-         'from' => 1763294725,
-         'id' => 4501,
-         'text' => 'Hönower Str.: Durchfahrt wegen Bauarbeiten verboten, Ende der Bauarbeiten unbekannt',
-         'type' => 'handicap',
-         'until' => undef
-       },
+       undef,
        undef,
        {
          'data' => '#: by: https://www.deutsches-architekturforum.de/thread/15062-bauprojekte-auf-der-mierendorff-insel-und-in-charlottenburg-nord/?postID=788555#post788555 (Baustellenschild: Sanierung der Pumpenstation bis 30.09.2027)
@@ -9471,66 +9388,7 @@ Forstallee: 3. BA	q4::inwork 24946,-6533 24797,-6578 24726,-6632 24672,-6698
        undef,
        undef,
        undef,
-       {
-         'data' => '#: next_check_id: BLOCKDAMMWEG-2026
-#: by: https://www.uvp-verbund.de/trefferanzeige?docuuid=27B18CBA-A54C-4B76-B3FF-2B1F76A96A23&plugid=/ingrid-group:ige-iplug-be&docid=27B18CBA-A54C-4B76-B3FF-2B1F76A96A23
-#: by: https://www.uvp-verbund.de/documents/ingrid-group_ige-iplug-be/76160F48-E306-46B2-B99A-450DC406B96F/2_Uebersichtslageplan.pdf
-#: by: https://www.uvp-verbund.de/documents/ingrid-group_ige-iplug-be/76160F48-E306-46B2-B99A-450DC406B96F/3_Lageplan_250.pdf
-#: by: https://www.uvp-verbund.de/documents/ingrid-group_ige-iplug-be/76160F48-E306-46B2-B99A-450DC406B96F/4_Schnitt_50.pdf
-#: by: https://www.bahninfo-forum.de/read.php?9,726473,726473
-#: by: https://www.bahninfo-forum.de/read.php?9,763838,763884#msg-763884 (Bauzeit September 2023 bis Dezember 2023)
-#: by: https://www.nd-aktuell.de/artikel/1173566.strassenbahnausbau-ostkreuz-tram-in-der-endlosschleife.html (Fertigstellung 2024 oder später?)
-#: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-17324.pdf
-#: by: https://www.berliner-woche.de/karlshorst/c-verkehr/strassenbahnlinie-22-wird-dringend-benoetigt_a404082
-#: by: https://www.architektur-urbanistik.berlin/index.php?threads/ehrlichstra%C3%9Fe-80-82-blockdammweg.1330/#post-22388
-#: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-18187.pdf
-#: by: https://www.tagesspiegel.de/berlin/bessere-anbindung-von-karlshorst-berliner-tram-linie-22-wird-dieses-jahr-nicht-fertig-11304169.html (Bauzeit halbes Jahr nach Erteilen der Baugenehmigung)
-#: by: https://www.bahninfo-forum.de/read.php?9,767323,801038#msg-801038 (Erwähnung der Ampel Ehrlichstr./Blockdammweg zum Schuljahr 2024/2025)
-#: by: https://www.nd-aktuell.de/artikel/1173566.strassenbahn-kein-ende-beim-tram-ausbau-der-bvg-zum-berliner-ostkreuz.html
-#: by: https://www.nd-aktuell.de/artikel/1185212.oeffentlicher-nahverkehr-oepnv-in-berlin-baurecht-fuer-neue-tramlinie-ist-da.html (Inbetriebnahme Mitte 2026?)
-#: by: https://entwicklungsstadt.de/fortschritt-in-der-parkstadt-karlshorst-gruenflaeche-mit-100-neuen-baeumen-eroeffnet-im-april/ (Erwähnung)
-#: by: https://www.nd-aktuell.de/artikel/1190546.oepnv-bvg-keine-tram-von-friedrichshain-bis-karlshorst.html (Inbetriebnahme nicht vor dem 2. Quartal 2026)
-#: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-23105.pdf (geplante Bauarbeiten von März 2026 bis Herbst 2026; während der Bauarbeiten Sperrung, auch für den Fußverkehr)
-#: by: https://www.nd-aktuell.de/artikel/1193002.bvg-berlins-kuerzeste-tram-kann-kommen.html
-#: by: https://www.nd-aktuell.de/artikel/1194725.bvg-tram-ostkreuz-droht-die-naechste-schleife.html (2026)
-#: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24501.pdf (Leitungsarbeiten ab März 2026: Bauarbeiten für die Zwischenendstelle; Ende Mai bis Anfang September 2026 die eigentlichen Bauarbeiten, siehe auch Gleisbauarbeiten zwischen Trautenauer Str. und Heiligenberger Str.)
-#: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24534.pdf
-#: by: https://www.bvg.de/de/unternehmen/herzensprojekte/linie-21/bau-zwischenendstelle-blockdammweg-erhaltungsmassnahme-ehrlichstrasse (bis voraussichtlich 1. November 2026) (bis Ende November 2026)
-#: by[nocache]: https://www.uvp-verbund.de/documents-ige-ng/igc_be/27B18CBA-A54C-4B76-B3FF-2B1F76A96A23/Alle_Unterlagen_gesiegelt%2F3_Lageplan_gesiegelt.pdf (Baustelleneinrichtungsfläche)
-#: by: https://www.entwicklungsstadt.de/strassenbahnlinie-21-neue-bvg-anlage-am-blockdammweg-in-karlshorst/ (bis Nov 2026)
-#: by: https://www.entwicklungsstadt.de/endspurt-am-blockdammweg-neue-bvg-anlage-ist-fuer-berlin-wichtig/
-#: by: https://www.nd-aktuell.de/artikel/1203731.bvg-tram-zehn-minuten-takt-kommt-vielleicht-mitte-dezember.html
-#: by: https://www.nd-aktuell.de/artikel/1204534.bvg-tram-zehn-minuten-takt-in-rummelsburg.html
-#: osm_watch: note 5193492 12
-#: source_id: LMS-BR:409558/72 viz2021:13.5113,52.48421,26.05.2026,07:00 vizapi2026:509/2026 vizapi2026b:traffxobjekte.430397 (Blockdammweg, bis 26.09.2026) (bis 05.10.2026) (bis 12.10.2026) (bis 07.12.2026) (bis 18.12.2026) (bei vizapi2026b vorfristig entfernt) (inaktiv)
-#: source_id: planb2026:13.51311063,52.48348885,02.03.2026, ("Vollsperrung beider Fahrbahnen", bis 06.09.2026) (vorfristig inaktiv) (bis 05.10.2026) (bis 07.12.2026) (inaktiv)
-#: source_id: planb2026:13.51311063,52.48348885,16.12.2026, ("Vollsperrung beider Fahrbahnen", bis 15.01.2027)
-#: source_id: planb2026:13.51113308,52.48425046,04.01.2027, ("Sicherung gemäß Vz.-plan", sehr kurzer Abschnitt, bis 26.02.2027)
-#: XXX Errichtung einer neuen Zwischenendstelle für die Straßenbahn, Rampe des Blockdammwegs wird danach enger
-#: note: Halteverbotsschilder auf der Rampe gelten bis zum 8.6.2026
-#: last_checked: 2026-12-12 vvv
-#: check_frequency: 14d vvv
-# REMOVED (wird sehr wahrscheinlich verlängert) (tatsächlich weiterhin Baustelle) --- #: next_check: 2026-06-08 (Halteverbotsschilder) vvv
-# REMOVED --- #: next_check: 2026-09-01 (pardok) vvv
-# REMOVED --- #: next_check: 2026-11-15 (pardok, geplantes Ende der Bauarbeiten) vvv
-# REMOVED --- #: next_check: 2026-10-05 (planb) vvv
-#: next_check: 2026-12-18 (VIZ-Verkehrsmeldung) vvv
-#: osm_watch: way id="1456917114" version="4"
-#: add_fragezeichen: Ist der Blockdammweg (Rampe zur Brücke) wieder offen?
-Blockdammweg, Rampe	2::inwork 17748,8844 17762,8855 17904,8924
-#: osm_watch: way id="10861731" version="41"
-#: add_fragezeichen: Ist die Durchfahrt zwischen Blockdammweg und Wandlitzstraße wieder frei?
-Blockdammweg - Wandlitzstr.	2::inwork 17736,8850 17754,8863 17915,8945
-#: next_check ^^^
-#: check_frequency ^^^
-#: last_checked ^^^
-',
-         'from' => undef,
-         'id' => 4554,
-         'text' => 'Blockdammweg: Bauarbeiten, Fahrbahn (Rampe zur Brücke und Anbindung zur Wandlitzstr.) komplett gesperrt, geplant bis 18.12.2026, evtl. werden die Bauarbeiten verlängert',
-         'type' => 'gesperrt',
-         'until' => undef
-       },
+       undef,
        undef,
        undef,
        undef,
@@ -11597,7 +11455,7 @@ Düppelstr.	q4::inwork 5141,5744 5114,5705
        {
          'data' => '#: next_check_id: HOENOWERWEG-2025
 #: note: offiziell für Radfahrer verboten mit Umleitung durch die Grünanlage; außerhalb der Arbeitszeiten kann man aber passieren; wenn die Baufahrzeuge arbeiten, kommen auch Fußgänger nicht vorbei
-#: last_checked: 2026-12-12
+#: last_checked: 2026-12-27
 #: check_frequency: 30d
 #: next_check: 2027-02-26 (planb)
 	2::inwork 17111,9813 17383,9719
@@ -11613,7 +11471,7 @@ Düppelstr.	q4::inwork 5141,5744 5114,5705
          'data' => '#: source_id: planb2026:13.46255915,52.51080594,02.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 02.04.2027)
 #: also_indoor: traffic (no-G,T,no-H,no-W)
 #: XXX Kranaufbau, evtl. kann man danach wieder passieren? -> sieht nicht so aus; evtl. zu q3- oder q4+ ändern
-#: last_checked: 2026-12-26
+#: last_checked: 2026-12-27
 #: check_frequency: 30d
 #: next_check: 2027-04-02
 	q4::inwork 14395,11753 14358,11656

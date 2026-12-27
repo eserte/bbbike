@@ -154,20 +154,20 @@ Allee der Kosmonauten/Meeraner Str.	X::inwork 18382,13492
 # REMOVED --- #: valid: 20260727-20260813
 # REMOVED --- Königsheideweg: Regelung mit Baustellenampel zwischen Redwitzgang und Sterndamm/Schöneweide	X::inwork::alternating 17266,4720
 # 
-#: source_id[inactive]: bvg2024:240#HIM_FREETEXT_347631
-#: source_id[inactive]: bvg2024:194#HIM_FREETEXT_347630
-#: source_id: bvg2024:194#HIM_FREETEXT_348289 (zwischenzeitlich 4x entfernt)
-#: source_id: LMS-BR:415149/72 viz2021:13.4754,52.50199, vizapi2026:687/2026 (bis 16.12.2026) (bis 21.12.2026) (bis 15.01.2027) (bis 21.12.2026) (inaktiv)
-#: source_id: planb2026:13.47841638,52.50180555,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 16.12.2026) (vorfristig inaktiv)
-#: source_id: planb2026:13.47959962,52.50191162,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 16.12.2026) (ersetzt & inaktiv)
-#: source_id: planb2026:13.47807993,52.50181097,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 15.01.2027)
-#: by: https://fahrinfo.vbb.de/him-uploads/1783411426440_Kartenausschnitt_N_ldnerplatz.jpg
-#: note: Länge der Gegenverkehrsregelung: 150m
-#: last_checked: 2026-12-16
-#: next_check: 2026-12-21 (VIZ-Verkehrsmeldung)
-# MAYBE ACTIVATE_LATER: #: next_check: 2027-01-15 (planb)
-#: valid: -20270115
-Nöldnerstr.: Gegenverkehrsregelung	X::inwork::alternating 15433,10765
+# REMOVED (Baustelle noch nicht weggeräumt, aber die Gegenverkehrsanlage wurde abgebaut) --- #: source_id[inactive]: bvg2024:240#HIM_FREETEXT_347631
+# REMOVED --- #: source_id[inactive]: bvg2024:194#HIM_FREETEXT_347630
+# REMOVED --- #: source_id: bvg2024:194#HIM_FREETEXT_348289 (zwischenzeitlich 4x entfernt)
+# REMOVED --- #: source_id: LMS-BR:415149/72 viz2021:13.4754,52.50199, vizapi2026:687/2026 (bis 16.12.2026) (bis 21.12.2026) (bis 15.01.2027) (bis 21.12.2026) (inaktiv)
+# REMOVED --- #: source_id: planb2026:13.47841638,52.50180555,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 16.12.2026) (vorfristig inaktiv)
+# REMOVED --- #: source_id: planb2026:13.47959962,52.50191162,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 16.12.2026) (ersetzt & inaktiv)
+# REMOVED --- #: source_id: planb2026:13.47807993,52.50181097,06.07.2026, ("Gegenverkehrsanlage (LZA)", bis 15.01.2027)
+# REMOVED --- #: by: https://fahrinfo.vbb.de/him-uploads/1783411426440_Kartenausschnitt_N_ldnerplatz.jpg
+# REMOVED --- #: note: Länge der Gegenverkehrsregelung: 150m
+# REMOVED --- #: last_checked: 2026-12-27
+# REMOVED --- #: next_check: 2026-12-21 (VIZ-Verkehrsmeldung)
+# REMOVED --- # MAYBE ACTIVATE_LATER: #: next_check: 2027-01-15 (planb)
+# REMOVED --- #: valid: -20270115
+# REMOVED --- Nöldnerstr.: Gegenverkehrsregelung	X::inwork::alternating 15433,10765
 # 
 #  REMOVED --- #: source_id: LMS-BR:402270/72 viz2021:13.19778,52.54712, vizapi2026:225/2026 (bis 19.06.2026) (bis 14.08.2026) (bis 30.10.2026)
 #  REMOVED --- #: source_id: LMS-BR:402269/72 viz2021:13.19778,52.54712, (provisorische Ampel, bis 19.06.2026) (bis 14.08.2026) (inaktiv)
@@ -707,7 +707,7 @@ Schönhauser Allee/Kollwitzstr.: provisorische Ampel	F::inwork 10908,13978
 #: note: mittlerweile nur eine Ampel zwischen Weserstr. und Wiesenstr., etwa 45m nordöstlich der Weserstr.; Anforderungsampel
 #: note: Halteverbotsschilder bis 30.09.2025
 #: note: während der Sperrung Nov/Dez 2025 ausgeschaltet
-#: last_checked: 2026-12-10
+#: last_checked: 2026-12-27
 #: check_frequency: 120d
 #: next_check: 2027-12-31 (planb)
 Gürtelstr./Weserstr.	F::inwork 15016,11431

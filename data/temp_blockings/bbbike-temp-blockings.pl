@@ -41524,7 +41524,7 @@ EOF
 #: source_id: planb2026:13.50599279,52.49211836,01.12.2025,06:00 (westlich+östlich Neuer Feldweg: "Vollsperrung beider Fahrbahnen", bis 26.02.2027) (vorfristig inaktiv)
 #: source_id: planb2026:13.50770874,52.49258813,01.12.2025,06:00 (westlich+östlich+südlich Kreuzung Hönower Weg/Neuer Feldweg: "Vollsperrung beider Fahrbahnen", bis 26.02.2027) (vorfristig inaktiv) (bis 26.02.2027) (ersetzt & inaktiv)
 #: source_id: planb2026:13.50770874,52.49258813,01.12.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 26.02.2027)
-#: last_checked: 2026-12-24 (traffic) vvv
+#: last_checked: 2026-12-27 vvv
 #: check_frequency: 14d vvv
 # REMOVED --- #: check_frequency: 45d vvv
 #: next_check: 2027-02-26 (planb) vvv
@@ -52751,7 +52751,7 @@ Bebelplatz, diagonal über den Platz	2::temp 9680,12232 9702,12307 9713,12392
 EOF
      },
      { from  => 1763294725, # 2025-11-16 13:05
-       until => undef, # 1769900399, # 2026-01-31 23:59
+       until => 1798378840, # undef, # 1769900399, # 2026-01-31 23:59
 #      text  => 'Hönower Str.: Einbahnstraßenregelung, offen Richtung Südwesten, voraussichtlich bis Ende Januar 2026, evtl. wird die Baustelle verlängert',
        text  => 'Hönower Str.: Durchfahrt wegen Bauarbeiten verboten, Ende der Bauarbeiten unbekannt',
        type  => 'handicap',
@@ -52760,16 +52760,11 @@ EOF
 #: note: alte Halteverbotsschilder bis 30.04.2026
 #: source_id: planb2026:13.52763396,52.49070532,22.09.2025, ("Vollsperrung beider Fahrbahnen", bis 31.10.2026) (bis 23.12.2026) (inaktiv)
 #: also_indoor: traffic (ex-G,no-T,no-W,no-H)
-#: add_fragezeichen: Wann sie die Bauarbeiten beendet?
-#: last_checked: 2026-12-02 vvv
-# REMOVED --- #: check_frequency: 30d vvv
-#: next_check: 2026-12-23 (planb) vvv
+# REMOVED --- #: add_fragezeichen: Wann sie die Bauarbeiten beendet? --- #: last_checked: 2026-12-02 vvv --- #: check_frequency: 30d vvv --- #: next_check: 2026-12-23 (planb) vvv
 Hönower Str.: Einbahnstraßenregelung	q4::inwork; 18626,9406 18660,9410 18735,9421
 Hönower Str.: Durchfahrt verboten	q4::inwork 18735,9421 18765,9426 18846,9532
 # REMOVED (hier Anlieger frei) ---	q4::inwork; 18846,9532 18871,9565
-#: next_check ^^^
-# REMOVED --- #: check_frequency ^^^
-#: last_checked ^^^
+# REMOVED --- #: next_check ^^^ --- #: check_frequency ^^^ --- #: last_checked ^^^
 EOF
      },
      { from  => $isodate2epoch->("2026-06-01 00:00:00"), # 1763272800, # 2025-11-16 07:00
@@ -53573,7 +53568,7 @@ EOF
 EOF
      },
      { from  => undef, # 
-       until => undef, # XXX
+       until => 1798378562, # undef, # XXX
 #      text  => 'Blockdammweg: Bauarbeiten, Fahrbahn (Rampe zur Brücke und Anbindung zur Wandlitzstr.) komplett gesperrt, voraussichtlich bis Anfang Dezember 2026',
        text  => 'Blockdammweg: Bauarbeiten, Fahrbahn (Rampe zur Brücke und Anbindung zur Wandlitzstr.) komplett gesperrt, geplant bis 18.12.2026, evtl. werden die Bauarbeiten verlängert',
        type  => 'gesperrt',
@@ -53607,29 +53602,26 @@ EOF
 #: by: https://www.entwicklungsstadt.de/endspurt-am-blockdammweg-neue-bvg-anlage-ist-fuer-berlin-wichtig/
 #: by: https://www.nd-aktuell.de/artikel/1203731.bvg-tram-zehn-minuten-takt-kommt-vielleicht-mitte-dezember.html
 #: by: https://www.nd-aktuell.de/artikel/1204534.bvg-tram-zehn-minuten-takt-in-rummelsburg.html
-#: osm_watch: note 5193492 12
+#: osm_watch: note 5193492 13
 #: source_id: LMS-BR:409558/72 viz2021:13.5113,52.48421,26.05.2026,07:00 vizapi2026:509/2026 vizapi2026b:traffxobjekte.430397 (Blockdammweg, bis 26.09.2026) (bis 05.10.2026) (bis 12.10.2026) (bis 07.12.2026) (bis 18.12.2026) (bei vizapi2026b vorfristig entfernt) (inaktiv)
 #: source_id: planb2026:13.51311063,52.48348885,02.03.2026, ("Vollsperrung beider Fahrbahnen", bis 06.09.2026) (vorfristig inaktiv) (bis 05.10.2026) (bis 07.12.2026) (inaktiv)
 #: source_id: planb2026:13.51311063,52.48348885,16.12.2026, ("Vollsperrung beider Fahrbahnen", bis 15.01.2027)
 #: source_id: planb2026:13.51113308,52.48425046,04.01.2027, ("Sicherung gemäß Vz.-plan", sehr kurzer Abschnitt, bis 26.02.2027)
-#: XXX Errichtung einer neuen Zwischenendstelle für die Straßenbahn, Rampe des Blockdammwegs wird danach enger
+# REMOVED --- #: XXX Errichtung einer neuen Zwischenendstelle für die Straßenbahn, Rampe des Blockdammwegs wird danach enger
 #: note: Halteverbotsschilder auf der Rampe gelten bis zum 8.6.2026
-#: last_checked: 2026-12-12 vvv
-#: check_frequency: 14d vvv
+# REMOVED --- #: last_checked: 2026-12-12 vvv --- #: check_frequency: 14d vvv
 # REMOVED (wird sehr wahrscheinlich verlängert) (tatsächlich weiterhin Baustelle) --- #: next_check: 2026-06-08 (Halteverbotsschilder) vvv
 # REMOVED --- #: next_check: 2026-09-01 (pardok) vvv
 # REMOVED --- #: next_check: 2026-11-15 (pardok, geplantes Ende der Bauarbeiten) vvv
 # REMOVED --- #: next_check: 2026-10-05 (planb) vvv
-#: next_check: 2026-12-18 (VIZ-Verkehrsmeldung) vvv
-#: osm_watch: way id="1456917114" version="4"
-#: add_fragezeichen: Ist der Blockdammweg (Rampe zur Brücke) wieder offen?
+# REMOVED --- #: next_check: 2026-12-18 (VIZ-Verkehrsmeldung) vvv
+##: osm_watch: way id="1456917114" version="4"
+# REMOVED --- #: add_fragezeichen: Ist der Blockdammweg (Rampe zur Brücke) wieder offen?
 Blockdammweg, Rampe	2::inwork 17748,8844 17762,8855 17904,8924
 #: osm_watch: way id="10861731" version="41"
-#: add_fragezeichen: Ist die Durchfahrt zwischen Blockdammweg und Wandlitzstraße wieder frei?
+# REMOVED --- #: add_fragezeichen: Ist die Durchfahrt zwischen Blockdammweg und Wandlitzstraße wieder frei?
 Blockdammweg - Wandlitzstr.	2::inwork 17736,8850 17754,8863 17915,8945
-#: next_check ^^^
-#: check_frequency ^^^
-#: last_checked ^^^
+# REMOVED --- #: next_check ^^^ ---  #: check_frequency ^^^ --- #: last_checked ^^^
 EOF
      },
      { from  => 1772838000, # 2026-03-07 00:00
@@ -58132,7 +58124,7 @@ EOF
        data  => <<'EOF',
 #: next_check_id: HOENOWERWEG-2025
 #: note: offiziell für Radfahrer verboten mit Umleitung durch die Grünanlage; außerhalb der Arbeitszeiten kann man aber passieren; wenn die Baufahrzeuge arbeiten, kommen auch Fußgänger nicht vorbei
-#: last_checked: 2026-12-12
+#: last_checked: 2026-12-27
 #: check_frequency: 30d
 #: next_check: 2027-02-26 (planb)
 	2::inwork 17111,9813 17383,9719
@@ -58156,7 +58148,7 @@ EOF
 #: source_id: planb2026:13.46255915,52.51080594,02.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 02.04.2027)
 #: also_indoor: traffic (no-G,T,no-H,no-W)
 #: XXX Kranaufbau, evtl. kann man danach wieder passieren? -> sieht nicht so aus; evtl. zu q3- oder q4+ ändern
-#: last_checked: 2026-12-26
+#: last_checked: 2026-12-27
 #: check_frequency: 30d
 #: next_check: 2027-04-02
 	q4::inwork 14395,11753 14358,11656
