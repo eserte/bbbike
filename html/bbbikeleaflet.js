@@ -223,6 +223,35 @@ function parseCat(cat) {
 }
 
 var currentLayer; // XXX hacky!!!
+function geojsonMostlyContainsPoints(geojson) {
+    var features = geojson && geojson.type == 'FeatureCollection' ? geojson.features :
+	(geojson && geojson.type == 'Feature' ? [geojson] : []);
+    if (!features || !features.length) {
+	return false;
+    }
+    var pointCount = 0;
+    for (var i = 0; i < features.length; i++) {
+	var geometry = features[i].geometry;
+	if (geometry && (geometry.type == 'Point' || geometry.type == 'MultiPoint')) {
+	    pointCount++;
+	}
+    }
+    return pointCount * 2 > features.length;
+}
+
+function geojsonLayerOptions(geojson) {
+    var options = {};
+    for (var key in stdGeojsonLayerOptions) {
+	options[key] = stdGeojsonLayerOptions[key];
+    }
+    if (!geojsonMostlyContainsPoints(geojson)) {
+	options.pointToLayer = function (feature, latlng) {
+	    return L.circleMarker(latlng, { radius: 6 });
+	};
+    }
+    return options;
+}
+
 var stdGeojsonLayerOptions = {
             style: function (feature) {
 		var parsedCat = parseCat(feature.properties.cat);
@@ -549,6 +578,7 @@ function doLeaflet() {
 			}
 			return true;
 		    });
+		    overlayDef.layer.options.pointToLayer = geojsonLayerOptions(geojson).pointToLayer;
 		    overlayDef.layer.addData(geojson);
 		}
 	    };
@@ -680,7 +710,7 @@ function doLeaflet() {
 	    }
 	}
 	currentLayer = map; // XXX hacky! must be set before creating geoJson layer (which would call onEachFeature callback)
-	var l = L.geoJson(initialGeojson, stdGeojsonLayerOptions);
+	var l = L.geoJson(initialGeojson, geojsonLayerOptions(initialGeojson));
 	l.addTo(map);
 	setViewLayer = l;
     } else {
