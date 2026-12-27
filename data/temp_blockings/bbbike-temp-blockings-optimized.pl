@@ -5046,21 +5046,22 @@ Rigaer Str.	2::temp 14133,12482 14091,12494 13991,12522
 #: by: https://www.entwicklungsstadt.de/lueckenschluss-am-kadewe-projekt-quantum-p1-zeigt-seine-dimensionen/
 #: by: https://www.entwicklungsstadt.de/neue-mieter-fuer-hochhausprojekt-am-kadewe-bueroflaechen-im-quantum-p1-fast-vergeben/
 #: by: https://www.entwicklungsstadt.de/am-kadewe-faellt-das-geruest-quantum-p1-zeigt-neue-fassade/
+#: by: https://www.entwicklungsstadt.de/neubau-am-kadewe-passauer-strasse-erhaelt-ein-neues-gesicht/
 #: source_id: viz2021:13.34068,52.50249,22.04.2024,19:20 (Straße wieder frei (stimmt das? -> nein)) (inaktiv)
 #: source_id: planb2026:13.34062458,52.50232614,01.04.2025,07:00 ("Vollsperrung beider Fahrbahnen", bis 31.05.2027)
 #: source_id: planb2026:13.34071993,52.50238073,14.09.2026,06:00 ("Vollsperrung beider Fahrbahnen", nur kleiner Bereich an der Tauenzienstraße, bis 31.10.2026) (inaktiv)
-#: also_indoor: traffic (ex-H,G)
+#: also_indoor: traffic (ex-H,ex-G,W,T[basemap?])
 #: osm_watch: way id="362719487" version="24"
 #: osm_watch: way id="687428752" version="2"
 #: add_fragezeichen: Sind die Bauarbeiten in der Passauer Straße beendet?
 #: last_checked: 2026-12-18
-#: check_frequency: 120d
-#: next_check: 2027-01-15 (presseportal website, entwicklungsstadt: Anfang 2027)
+#: check_frequency: 30d
+# REMOVED --- #: next_check: 2027-01-15 (presseportal website, entwicklungsstadt: Anfang 2027)
 Passauer Str.: Fahrbahn gesperrt	q4::inwork 6021,10405 6116,10688
 ',
          'from' => undef,
          'id' => 3321,
-         'text' => 'Passauer Str.: Fahrbahn gesperrt (Stand Juli 2026), Ende der Bauarbeiten unbekannt',
+         'text' => 'Passauer Str.: Fahrbahn gesperrt (Stand Dezember 2026), Ende der Bauarbeiten unbekannt',
          'type' => 'handicap',
          'until' => undef
        },
@@ -8281,7 +8282,7 @@ Wernigeroder Str.	q4::inwork; 4096,13095 4092,13021 4092,12947
 #: also_indoor: traffic (ex-G,T,no-H,no-W)
 #: source_id: planb2026:13.3422831,52.44531015,19.05.2025,07:00 ("Vollsperrung beider Fahrbahnen", bis 30.09.2026) (vorfristig inaktiv) (bis 02.07.2027)
 #: add_fragezeichen: Sind die Bauarbeiten mittlerweile beendet? vvv
-#: last_checked: 2026-12-07 (traffic) vvv
+#: last_checked: 2026-12-27 (traffic) vvv
 #: check_frequency: 21d (traffic) vvv
 #: next_check: 2027-08-02 (planb) vvv
 # REMOVED --- #: note: hier Halteverbotsschilder bis 4.11.2025
@@ -8596,7 +8597,9 @@ Schubertstr.	2::inwork 21984,6317 21856,6390
 #: source_id: planb2026:13.34904032,52.49239061,03.08.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 30.04.2027) (ersetzt und inaktiv)
 #: source_id: planb2026:13.34898207,52.4913966,03.08.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 30.04.2027)
 #: osm_watch: note 4895287 7
-#: osm_watch: way id="4597427" version="26"
+#: osm_watch: way id="4597427" version="27"
+#: osm_watch: way id="1597931665" version="1"
+#: osm_watch: way id="1597931666" version="1"
 #: last_checked: 2026-12-18 vvv
 #: check_frequency: 60d vvv
 #: next_check: 2027-04-30 (planb) vvv
@@ -10043,6 +10046,7 @@ Almstadtstr.: Anbindung an die Rosa-Luxemburg-Str. gesperrt, Umwege	q4::inwork 1
 #: source_id: bvg2024:125#HIM_FREETEXT_348375
 #: source_id: vizapi2026:1107/2026 (bis 30.06.2027)
 #: osm_watch: way id="18091945" version="40"
+#: osm_watch: note 5688938 2
 #: also_indoor: traffic (re-G,T,H,re-W)
 #: add_fragezeichen: Besteht die Sperrung des Geh- und Radwegs im Kapweg weiterhin?
 #: last_checked: 2026-12-07 (traffic)
@@ -10483,7 +10487,7 @@ Klausdorf - Zossen (Thomas-Müntzer-Straße): Sperrung des Bahnübergangs	2::inwork
 #: source_id: LMS-BR:420855/72 viz2021:13.300269,52.503098,01.09.2026,07:00 (Gervinusstr., bis 30.11.2026) (inaktiv)
 #: source_id: LMS-BR:420856/72 viz2021:13.300698,52.503318,01.09.2026,07:00 (Windscheidstr.+Droysenstr., bis 30.11.2026) (inaktiv)
 #: also_indoor: traffic (re-G,re-T,ex-H,re-W)
-#: last_checked: 2026-12-24 (traffic) vvv
+#: last_checked: 2026-12-27 (traffic) vvv
 #: check_frequency: 4d (traffic) vvv
 	q4::inwork 3093,10594 3395,10704
 Windscheidstr.: unter der Brücke nicht gesperrt, Sperrung erst im Kreuzungsbereich	q3::inwork 3395,10704 3340,10888
@@ -10965,7 +10969,7 @@ Paradestr.: Sperrung der Fahrbahn	q4::inwork 8834,8023 8783,8020
 #: osm_watch: note 5595191 1
 #: osm_watch: note 5593593 1
 #: traffic_note: Staus auf den umliegenden Straßen zu erwarten (Lepsiusstr., Düppelstr.)
-#: last_checked: 2026-12-14 (traffic) vvv
+#: last_checked: 2026-12-27 (traffic) vvv
 #: check_frequency: 14d (traffic) vvv
 Schildhornstr.: Bürgersteig offen	q4::inwork 5047,6116 5137,6066
 Schloßstr.: Fahrbahn und Bürgersteig Richtung SW gesperrt	q4::inwork; 5165,6119 5137,6066 5099,5994
@@ -11391,25 +11395,7 @@ Trautenaustr.: Bauarbeiten, Sperrung, auch für den Radverkehr?	q4::inwork 5176,9
          'type' => 'handicap',
          'until' => 1799449199
        },
-       {
-         'data' => '#: also_indoor: traffic (ex-G,no-T,H,W)
-#: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mzu6s7nffu2y
-#: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreia4ahfsntw6vpvyi4bfvbigd32jynrgjcte4l7gokjgvvmozyzrnu
-#: by: https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreidf6e33pii4quagcqow27uhkxcvnj23li26rtngplpcqqb7jx4ksa (keine Ausnahme für den Radverkehr zu sehen)
-#: source_id[inactive]: bvg2024:170#HIM_FREETEXT_372505 (09.11.2026 bis 08.12.2026)
-#: source_id: planb2026:13.32602539,52.45791691,09.11.2026, ("Sicherung gemäß Vz.-plan", bis 28.12.2026) (vorfristig inaktiv)
-#: source_id: LMS-BR:427852/72 viz2021:13.32488,52.45825,09.11.2026,07:00 vizapi2026:1200/2026 ("Vollsperrung für den Kfz-Verkehr", 09.11.2026 bis 07.12.2026) (bei vizapi2026 bis 08.12.2026) (bis 28.12.2026) (vorfristig inaktiv)
-#: source_id: vizapi2026b:traffxobjekte.657354 (09.11.2026 bis 28.12.2026) (vorfristig inaktiv)
-#: last_checked: 2026-12-08 (traffic)
-#: next_check: 2026-12-28 (ex-VIZ-Verkehrsmeldung + ex-planb)
-Düppelstr.	q4::inwork 5141,5744 5114,5705
-',
-         'from' => 1794092400,
-         'id' => 4842,
-         'text' => 'Düppelstr.: Bauarbeiten, Sperrung an der Kreuzung Kieler Str., vom 9.11.2026 bis 28.12.2026',
-         'type' => 'handicap',
-         'until' => 1798498799
-       },
+       undef,
        undef,
        undef,
        {
@@ -11454,6 +11440,7 @@ Düppelstr.	q4::inwork 5141,5744 5114,5705
        },
        {
          'data' => '#: next_check_id: HOENOWERWEG-2025
+#: by[nocache]: https://closures.osm.ch/closures?closureId=3235
 #: note: offiziell für Radfahrer verboten mit Umleitung durch die Grünanlage; außerhalb der Arbeitszeiten kann man aber passieren; wenn die Baufahrzeuge arbeiten, kommen auch Fußgänger nicht vorbei
 #: last_checked: 2026-12-27
 #: check_frequency: 30d
