@@ -26,7 +26,7 @@
 #: osm_watch: way id="1470248762" version="2"
 #: XXX laut rbb Arbeiten bis 25.10.2021, mittlerweile bis 30.8.2022
 # REMOVED --- #: also_indoor: traffic (H,G)
-#: last_checked: 2026-09-11
+#: last_checked: 2026-11-13 (mapillary)
 #: check_frequency: 120d
 # REMOVED --- #: next_check: 2021-11-04
 Berliner Str. (Wilmersdorf): wird es hier Radspuren geben?	? 3951,8992 3989,8982 4181,8933 4324,8899 4451,8874 4777,8870
@@ -511,8 +511,8 @@ Hauptstr. (Wilhelmsruh): werden hier Radstreifen realisiert?	?::projected 7672,1
 #: osm_watch: way id="36993524" version="21"
 #: osm_watch: way id="1335038735" version="3"
 #: osm_watch: way id="1432567951" version="2"
-#: last_checked: 2026-10-04 (mapillary)
-#: check_frequency: 90d
+#: last_checked: 2026-11-22 (mapillary)
+#: check_frequency: 120d
 # REMOVED --- #: next_check: 2026-06-30 (entwicklungsstadt, Bauarbeiten 2. Quartal 2026)
 Kastanienallee: Radverkehrsanlagen sind vorgesehen (Radspuren)	?::projected 8904,20596 9027,20603 9073,20606 9162,20613 9175,20613 9227,20617 9296,20622 9461,20635 9551,20662 9622,20677 9676,20700 9740,20719 9839,20749 9895,20766 9982,20793 10138,20840
 # 
@@ -1373,7 +1373,7 @@ Schmöckwitzwerder Nord - Brücke: Verbesserung der Befahrbarkeit	?::projected 303
 #: by: https://bvv-treptow-koepenick.berlin.de/pi-r/vo020_r.asp?VOLFDNR=8304
 #: by: https://bvv-treptow-koepenick.berlin.de/pi-r/___tmp/tmp/45081036/SlR2x2URSlwammB8WbrzYuv3iV1HlU0tZXnuXfSz/tHFAerYq/76-Anlagen/04/B1310SB.pdf (im September/Oktober 2026 ... Kopfsteinpflaster ... geglättet)
 #: by: https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738582.php (Einweihung am 20.11.2026)
-#: osm_watch: way id="260757211" version="18"
+#: osm_watch: way id="260757211" version="19"
 #: osm_watch[closed]: note 5475630 7
 #: note: weiterhin ist die westliche (breitere) Hälfte unbefestigt und die östliche abgeschliffen -> erstmal nur von Q2- auf Q2+ verbessert, laut osm note "wirklich schön glatt", also Q1-, muss ich mir aber persönlich anschauen
 # REMOVED (wird korrigiert) --- #: XXX laut osm mittlerweile surface=concrete, allerdings ist das Tagging widersprüchlich, siehe https://www.openstreetmap.org/changeset/97202846
@@ -1888,7 +1888,7 @@ Residenzstr.: Radverkehrsanlagen zur Erhöhung der Radverkehrsqualität	?::project
 #: by: https://www.berlin.de/ba-mitte/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/planung-entwurf-neubau/pdf/211123_-sachstandsbericht.pdf
 #: by: https://www.berlin.de/ba-mitte/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/planung-entwurf-neubau/pdf/220111-sachstandsbericht.pdf
 #: osm_watch: way id="352683182" version="27"
-#: osm_watch: way id="501402607" version="18"
+#: osm_watch: way id="501402607" version="19"
 #: last_checked: 2026-11-22 (mapillary)
 #: check_frequency: 360d
 # REMOVED --- #: next_check: 2026-12-31 (ehemaliges infravelo-Datum)
@@ -3048,7 +3048,7 @@ Finsterwalder Str.: wird hier ein Zebrastreifen angelegt?	?::projected 6281,2178
 #: by: http://www.berlin.de/ba-neukoelln/politik-und-verwaltung/bezirksverordnetenversammlung/online/___tmp/tmp/45081036855186812/855186812/00055405/05-Anlagen/03/1367_XIX_Fahrradstrasse_Buerknerstrasse.pdf
 #: by: http://www.berlin.de/ba-neukoelln/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=5018
 #: osm_watch: way id="4068029" version="30"
-#: last_checked: 2026-11-14 (mapillary)
+#: last_checked: 2026-12-16 (mapillary)
 #: check_frequency: 60d
 Bürknerstr.: wird hier eine Fahrradstraße eingerichtet?	?::projected 11673,9720 11754,9735 11897,9754 12049,9781 12053,9793
 # 
@@ -5694,8 +5694,9 @@ Simon-Bolivar-Str./Goeckestr.: entsteht hier ein neuer Zebrastreifen?	? 16104,14
 #: next_check: 2027-03-02 (planb)
 Werneuchener Str./Küstriner Str.: entsteht hier ein neuer Zebrastreifen?	? 16301,15247 16314,15223 16327,15193
 #: XXX Halteverbote bis zum 23.07.2025, evtl. im Zusammenhang mit dem geplanten Zebrastreifen? mittlerweile: verengte Fahrbahn wegen Bauarbeiten an der östlichen Straßenseite
-#: by[nocache]: https://www.berlin.de/ba-lichtenberg/aktuelles/geschaeftsbereich-03-ordumver/nachrichten/artikel.1704462.php (erwähnt, ohne Termin)
+#: by[nocache]: https://www.berlin.de/ba-lichtenberg/aktuelles/geschaeftsbereich-03-ordumver/nachrichten/artikel.1704462.php (erwähnt, ohne Termin, allerdings hier: Höhe Turnhalle)
 #: also_indoor: traffic (none)
+#: XXX Höhe Turnhalle wäre ca. 250m weiter nördlicher.
 #: last_checked: 2026-09-06
 # REMOVED --- #: next_check: 2025-10-31 (Halteverbotsschilder)
 Franz-Jacob-Str./Max-Brunnow-Str.: entsteht hier ein neuer Zebrastreifen?	? 14519,13404 14529,13384 14545,13363
@@ -6004,20 +6005,6 @@ Gleimstr.: entsteht hier eine Fahrradstraße?	? 10953,15787 10701,15750 10554,157
 Kollwitzstr.: entsteht hier eine Fahrradstraße?	? 10937,14006 11006,14087 11109,14235 11229,14422 11285,14515 11317,14564 11436,14741 11535,14900
 # REMOVED --- #: next_check ^^^
 #: XXX ^^^
-#: XXX weitere Straßen bis Ende 2023, noch in der groben Erstplanung:
-#: XXX Mahlerstraße (Weißensee)
-#: XXX Lehderstraße (Weißensee)
-#: XXX Hufelandstraße (Bötzowviertel)
-#: XXX Marienburger Straße (Winsviertel)
-#: XXX Verlauf Wörtherstraße - Knaackstraße - Sredzistraße  (Kollwitzkiez)
-#: XXX Saarbrücker Straße (Kollwitzkiez)
-# REMOVED (gesonderter Eintrag existiert) --- #: XXX Oderberger Straße (Teutoburger Kiez)
-#: XXX Schwedter Straße - südlicher Abschnitt (Teutoburger Kiez)
-#: XXX Choriner Straße - Umgestaltung (Teutoburger Kiez)
-#: XXX Erich-Weinert-Straße (Humannplatz)
-#: XXX Esplanade (Pankow)
-#: XXX Stille Straße - Güllweg (Niederschönhausen)
-#: XXX Waldstraße - Nordendstraße - Birkenallee (Niederschönhausen)
 #: XXX ^^^
 # 
 # REMOVED --- #: by: http://www.infravelo.de/projekt/oderberger-strasse/ (4. Quartal 2021 - 2. Quartal 2022) (mittlerweile "in Bau") (mittlerweile 1. Quartal 2022 - 2. Quartal 2022) (mittlerweile 2. Quartal 2022 - 3. Quartal 2022) --- #: by: https://www.berlin.de/ba-pankow/aktuelles/pressemitteilungen/2022/pressemitteilung.1233924.php --- #: osm_watch: way id="41828679" version="25" --- #: osm_watch: way id="42156202" version="22" --- #: XXX laut osm im südöstlichen Teil realisiert --- allerdings ist nur die Straßenmarkierung (Linienstraßen-Style) fertig, aber ausgeschildert wurde noch nicht; jenseits der Kastanienallee wurde auch schon zur Hälfte markiert --- #: last_checked: 2022-07-14 --- #: check_frequency: 14d --- #: next_check: 2022-09-30 --- Oderberger Str.: Fahrradstraße wird realisiert	?::inwork 10372,14994 10379,14963 10401,14963 10723,14772 10864,14692 10893,14705
@@ -6074,7 +6061,7 @@ Kollwitzstr.: entsteht hier eine Fahrradstraße?	? 10937,14006 11006,14087 11109,
 #: source_id: planb2026:13.41355691,52.54833122,21.12.2026, ("Sicherung gemäß Vz.-plan", bis 01.02.2027)
 #: source_id: LMS-BR:429304/72 viz2021:13.41379,52.55074,23.11.2026,00:00 vizapi2026:1274/2026 (Verengung, bis 21.12.2026) (bis 28.02.2027)
 #: note: zurzeit (Anfang Nov 2026): Verschwenkung des Radwegs in Höhe Dänenstr. als Radspur auf der Fahrbahn
-#: last_checked: 2026-11-03 (mapillary)
+#: last_checked: 2026-11-14 (mapillary)
 #: check_frequency: 60d
 #: next_check: 2028-03-15 (SenUVK-Seite, Tsp: Hauptbaumaßnahme)
 # REMOVED --- #: next_check: 2026-11-02 (planb + SenUVK-Pressemitteilung)
@@ -8535,7 +8522,7 @@ Ortsumgehung Frankfurt (Oder) (B112): wird neu gebaut, vermutlich als Kfz-Straße
 #: osm_watch: way id="1089815858" version="11"
 #: osm_watch: way id="825415843" version="14"
 #: source_id: LS/223-P/25/129 (Umleitung nur für Lkw-Verkehr (?), bis 30.04.2027)
-#: last_checked: 2026-11-29 (indoor research)
+#: last_checked: 2026-12-28 (indoor research)
 #: check_frequency: 30d (indoor research)
 # REMOVED --- #: check_frequency: 270d
 # REMOVED --- #: next_check: 2027-06-30 (Pressemitteilung)
@@ -9033,13 +9020,6 @@ Königsberger Str.: Verbreiterung und Erneuerung der Radwege	? 5256,2379 5229,239
 # REMOVED --- #: XXX bis wann ist gilt hier die Einbahnstraßenregelung? --- #: XXX_prog: eigentlich 1s:q4:inwork, kollidiert aber mit dem normalen handicap_s-orig-Eintrag --- #: last_checked: 2021-05-29 --- #: next_check: 2021-05-31 --- #: valid: -20210531 --- 1::inwork ---
 # REMOVED --- #: by: https://www.bahninfo-forum.de/read.php?9,726524,803137#msg-803137 --- #: by: https://www.bvg.de/dam/jcr:c5acc41d-c7a8-49fb-82cd-b827cf3191b5/240706_Karte_Schoeneweide_Karlshorst_240625.png (SEV-Wendeschleife) --- #: next_check: 2024-07-06 --- Wildensteiner Str.: mögliche Einbahnstraßenregelung (wegen SEV), prüfen!	? 18627,8475 18528,8331
 # 
-#: by: https://www.berlin.de/ba-pankow/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=6897
-#: by: https://www.berlin.de/ba-pankow/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=6938 (Vorlage zur Kenntnisnahme)
-#: by: https://www.tagesspiegel.de/berlin/bezirke/nach-ossietzkyplatz-und-ossietzkystrasse-nanu-warum-wird-auch-noch-diese-berliner-strasse-nach-ossietzky-benannt-12007403.html
-#: last_checked: 2026-10-19 (mapillary)
-#: check_frequency: 90d
-Mittelstr. (Rosenthal): Umbenennungsabsicht, neuer Name Maud-von-Ossietzky-Straße	? 9911,20664 10114,20732
-# 
 #: by: https://www.berlin.de/ba-tempelhof-schoeneberg/politik-und-verwaltung/gremien-und-ansprechpersonen/fahrrat/2018-09-20-prot-fahrratsitzung4.pdf
 #: by: https://www.berlin.de/ba-tempelhof-schoeneberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=7379
 #: by: https://www.berliner-woche.de/schoeneberg/c-verkehr/verkehrspolitisch-wichtige-themen-in-der-ersten-bvv-sitzung-im-neuen-jahr_a247462
@@ -9241,8 +9221,8 @@ Arthur-Weisbrodt-Str./Max-Brunnow-Str.: direkte Anbindung zur Thaerstraßenbrücke
 #: by: https://www.berlin.de/ba-pankow/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=6551 (FGÜ Karower Damm/Treseburger Straße im Rahmen des Baus der Brücke)
 #: source_id: planb2026:13.47080468,52.6015366,14.10.2026,07:00 ("Vollsperrung beider Fahrbahnen", parallele Nebenfahrbahn, bis 27.11.2026) (inaktiv)
 #: XXX vor den eigentlichen Bauarbeiten wird auf der westlichen Seite eine Behelfsbrücke für den Rad- und Fußverkehr erstellt (Benutzungspflicht?)
-#: last_checked: 2026-10-14 (mapillary)
-#: check_frequency: 90d
+#: last_checked: 2026-10-16 (mapillary)
+#: check_frequency: 120d
 # REMOVED --- #: next_check: 2026-09-30 (SenMVKU-Seite, Beginn der Bauarbeiten: Mitte 2026)
 #: next_check: 2031-12-31 (SenMVKU-Seite, Ende der Bauarbeiten: 2031)
 Sellheimbrücke: Neubau geplant, danach mit Radwegen	?::projected 14509,21337 14580,21474 14617,21581 14623,21607 14658,21715 14690,21764 14742,21843
@@ -9754,7 +9734,7 @@ Friedenstr.: Umbau der RVA (Protektion), Mittelinsel am Knick Platz der Vereinte
 #: by: https://www.entwicklungsstadt.de/neue-regeln-in-der-rigaer-strasse-was-autofahrer-jetzt-wissen-muessen/
 #: priority: #D
 #: last_checked: 2026-12-26 vvv
-#: check_frequency: 10d vvv
+#: check_frequency: 14d vvv
 # REMOVED --- #: next_check: 2026-10-16 (erste Einbahnstraßenabschnitte bereits realisiert) vvv
 # REMOVED (hier bereits realisiert) --- Rigaer Str.: Einbahnstraßenregelungen für den Autoverkehr	? 13761,12578 13991,12522
 # REMOVED (hier nicht) --- Rigaer Str.: Einbahnstraßenregelungen für den Autoverkehr	? 13991,12522 14091,12494 14133,12482
@@ -10140,6 +10120,10 @@ Wilhelm-Kuhr-Str.: kommt hier noch eine Fahrradstraße?	? 9776,18125 9803,18131 9
 # 
 #: by: https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_31_2001_2076_online.pdf (Teileinziehung von öffentlichem Straßenland)
 #: note: zurzeit keine Anzeichen für eine Teileinziehung
+#: osm_watch: way id="1442164131" version="2"
+#: osm_watch: way id="22721682" version="15"
+#: XXX Außerdem: vielleicht eine neue Einbahnstraßenregelung im Kleiberweg?
+#: osm_watch: way id="26464301" version="8"
 #: priority: #C
 #: last_checked: 2026-11-04
 #: check_frequency: 60d
@@ -10352,7 +10336,7 @@ Paplitzer Str.: Kopfsteinpflaster wird abgeschliffen, genaue Qualität (Q1- oder 
 #: source_id: planb2026:13.32730295,52.43948232,07.12.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 26.02.2027)
 #: source_id: planb2026:13.32855934,52.43686873,29.07.2026,07:00 ("Vollsperrung beider Fahrbahnen", weitere kleine Sperrung nördl. der Einmündung Marienstr., bis 15.03.2027)
 #: also_indoor: traffic (none)
-#: last_checked: 2026-12-22 (traffic)
+#: last_checked: 2026-12-28 (traffic)
 #: check_frequency: 7d (traffic)
 #: next_check: 2027-02-26 (planb: Ende)
 Gärtnerstr. (Licherfelde): geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 5332,3696 5364,3605
@@ -10431,7 +10415,7 @@ Lankwitzer Str./Altes Gaswerk Mariendorf/Dederingstr.: Ampel in Vorbereitung	?::
 #: source_id: bvg2024:m1#HIM_FREETEXT_379892 (Verlegung der Haltestelle)
 #: source_id: bvg2024:m1#HIM_FREETEXT_380625 (Verlegung der Haltestelle)
 #: osm_watch: note 5646808 3
-#: also_indoor: traffic (T,G[later],H,W)
+# REMOVED --- #: also_indoor: traffic (T,G[later],H,W)
 #: note: Für den Radverkehr war eine Umleitung über Fehrbelliner Str. - Choriner Str. (und vermutlich weiter über Schwedter Str.) ausgeschildert, beide Richtungen
 #: last_checked: 2026-12-23
 #: check_frequency: 14d
@@ -10470,6 +10454,10 @@ Arnimallee/Takustr.: Sperrung, auch für den Radverkehr?	? 3179,5267 3079,5411 29
 #: check_frequency: 180d
 #: next_check: 2027-07-01 (BA: möglicher Baubeginn)
 Marksburgstr./Lisztstr.: Umbau der Kreuzung geplant, evtl. mit Zebrastreifen	? 18311,9230 18319,9218 18317,9203
+# 
+#: source_id: planb2026:13.45072469,52.45184377,11.01.2027,07:00 ("Sperrung einer Fahrtrichtung", bis 02.04.2027)
+#: next_check: 2027-01-11 (planb)
+Stavenhagener Str.: Sperrung einer Fahrtrichtung (welcher?), wird der Radverkehr betroffen sein?	? 13359,5086 13444,5097 13534,5111 13632,5126 13626,5153 13717,5175
 # 
 ######################################################################
 #

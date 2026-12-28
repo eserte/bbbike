@@ -2746,6 +2746,7 @@ Hermann-Stöhr-Platz: Markt	q4::temp::clock 12453,11790 12476,11864
 #: by: https://www.tagesspiegel.de/berlin/silvester-party-vor-dem-brandenburger-tor-so-lauft-die-sause-yeah-26-am-31-dezember-in-berlin-15075309.html
 #: by[nocache]: https://www.berlin.de/events/3303144-2229501-silvester-am-brandenburger-tor-2026.html?pk_campaign=shariff
 #: by: https://www.visitberlin.de/de/event/we-are-berlin-das-signal
+#: by: https://viz.berlin.de/aktuelle-meldungen/sperrungen-zur-silvesterfeier-am-brandenburger-tor/?date=20261228
 #: note: 2025-12-29 nachmittags: Ebertstr. komplett gesperrt, vom Tiergarten würde man zum Brandenburger Tor nur über lange Umwege (bis Behrenstr.) kommen
 Str. des 17 Juni ab Yitzhak-Rabin-Str. und Teil des Pariser Platzes	2::temp 8637,12258 8592,12252 8538,12245 8344,12221 8303,12216 8214,12205 8089,12190 8055,12186
 Bremer Weg am Brandenburger Tor	2::temp 8502,12226 8466,12197
@@ -4361,7 +4362,20 @@ Großer Stern	2::temp 6828,12031 6812,12057 6787,12099 6754,12108 6725,12113 6690
        undef,
        undef,
        undef,
-       undef,
+       {
+         'data' => '#: next_check_id: KNOTENMARZAHN-2022
+#: last_checked: 2026-12-26
+Landsberger Allee - Frank-Schweitzer-Str	2::inwork 19315,14991 19319,14970 19240,14919 19240,14908
+# REMOVED --- #: source_id: 2147342779 (alte Sperrung)
+# REMOVED --- #: add_fragezeichen: Ist die Frank-Schweitzer-Str. mittlerweile wieder offen? --- #: last_checked: 2026-12-16 --- #: check_frequency: 14d --- #: next_check: 2026-12-18 (osm)
+# REMOVED ---	2::inwork 19414,15132 19424,15068 19409,15042 19339,14930
+',
+         'from' => undef,
+         'id' => 2973,
+         'text' => 'Landsberger Allee - Frank-Schweitzer-Str.: evtl. ist die Anbindung nicht befahrbar (Stand 26.12.2026: Anbindung war offen)',
+         'type' => 'gesperrt',
+         'until' => undef
+       },
        undef,
        undef,
        undef,
@@ -6697,10 +6711,10 @@ Rosenthaler Str.	q4::inwork; 10313,13227 10270,13101
 #: by: https://www.berliner-woche.de/neukoelln/c-bauen/naturschutzverband-bund-verlegt-seine-zentrale-an-die-rollbergstrasse_a420895 (Fertigstellung 2026)
 #: by: https://www.entwicklungsstadt.de/bund-baut-neue-bundesgeschaeftsstelle-auf-dem-vollgut-areal-in-neukoelln/ (Bezug im zweiten Quartal 2026)
 #: by: https://www.entwicklungsstadt.de/bund-neubau-in-neukoelln-so-entsteht-die-neue-bundesgeschaeftsstelle/ (kein Termin)
-#: note: Halteverbotsschilder bis Ende März 2026
+#: note: (veraltet?) Halteverbotsschilder bis Ende März 2026
 #: note: Länge der Einbahnstraßenregelung: 100m; mittlerweile anscheinend wieder Komplettsperrung; nun wieder Einbahnstraßenregelung
 #: add_fragezeichen: Besteht die Sperrung noch immer?
-#: last_checked: 2026-11-07
+#: last_checked: 2026-12-17 (mapillary)
 #: check_frequency: 60d
 #: next_check: 2027-03-30 (planb)
 	q4::inwork; 12407,8177 12545,8209
@@ -6801,7 +6815,7 @@ Metzer Str.: Fahrbahn gesperrt	q3::inwork; 10933,14122 11006,14087
 #: also_indoor: traffic (G,no-T,no-H,no-W)
 #: note: Gehweg, Radfahrer frei
 #: add_fragezeichen: Besteht die Sperrung noch immer?
-#: last_checked: 2026-12-10 (traffic)
+#: last_checked: 2026-12-27 (traffic)
 #: check_frequency: 30d (traffic)
 #: next_check: 2027-12-31 (planb)
 	q3::inwork 4335,17642 4392,17777
@@ -8437,18 +8451,18 @@ Schottstr.	q4::inwork; 16276,12273 16397,12397
        undef,
        {
          'data' => '#: source_id: viz2021:13.436693,52.578566,17.06.2025,07:00 (hier explizit auch Radverkehr, bis 31.10.2025) (inaktiv)
-#: source_id: LMS-BR:373761/72 viz2021:13.43909,52.5791,25.06.2025,09:02 viz2021:13.43909,52.5791, (bis 31.10.2025) (inaktiv) (wieder aktiv, kein Endedatum) (bis 02.03.2026) (inaktiv) (bis 01.06.2026) (bis 22.06.2026) (bis 15.10.2026) (bis 28.12.2026)
+#: source_id: LMS-BR:373761/72 viz2021:13.43909,52.5791,25.06.2025,09:02 viz2021:13.43909,52.5791, (bis 31.10.2025) (inaktiv) (wieder aktiv, kein Endedatum) (bis 02.03.2026) (inaktiv) (bis 01.06.2026) (bis 22.06.2026) (bis 15.10.2026) (bis 28.12.2026) (bis 01.02.2027)
 #: source_id: adac:1492119592 (bis voraussichtlich 31.10.2025) (neue ID -> inaktiv)
 #: note: Länge der Sperrung etwa 100m, deshalb q4 -> q3
 #: last_checked: 2026-11-14 (mapillary)
-#: next_check: 2026-12-28 (VIZ-Verkehrsmeldung)
+#: next_check: 2027-02-01 (VIZ-Verkehrsmeldung)
 	q3::inwork 12627,19317 12457,19248
 ',
          'from' => 1750748520,
          'id' => 4371,
-         'text' => 'Frithjofstr.: Bauarbeiten, zwischen Sigurdstr. und Romain-Rolland-Str. ist die Fahrbahn gesperrt, voraussichtlich bis 28. Dezember 2026',
+         'text' => 'Frithjofstr.: Bauarbeiten, zwischen Sigurdstr. und Romain-Rolland-Str. ist die Fahrbahn gesperrt, geplant bis 01. Februar 2027',
          'type' => 'handicap',
-         'until' => 1798498799
+         'until' => 1801522799
        },
        undef,
        undef,
@@ -9702,7 +9716,7 @@ Hechelstr./Zobeltitzstr.	q4::inwork 4786,18168 4739,17960 4683,17669
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261119
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n2pvyptuup2o
 #: also_indoor: traffic (T)
-#: last_checked: 2026-12-25 (traffic) vvv
+#: last_checked: 2026-12-28 (traffic) vvv
 #: check_frequency: 4d (traffic) vvv
 # REMOVED --- #: next_check: 2026-12-18 (VIZ-Verkehrsmeldung) vvv
 Zobeltitzstr./General-Woyna-Str.	q4::inwork; 4139,18091 4248,18066 4370,18039
@@ -10763,7 +10777,7 @@ Am Weidendamm	q4::inwork; 9286,12886 9323,12895
 #: by: https://fahrinfo.vbb.de/him-uploads/1790945337602_282_1_3.jpg
 #: by: https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/gremien/mobilitaetsrat/20260916-protokoll-19-sitzung-mobirat.pdf
 #: traffic_note: Mehr Verkehr in der Crailsheimer Str.; Stauung vor der Ampel Attilastr. möglich
-#: XXX Ist der Radverkehr tatsächlich betroffen? vvv
+#: XXX Ist der Radverkehr weiterhin von der Sperrung betroffen? vvv
 #: last_checked: 2026-10-14 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2027-06-25 (VIZ-Verkehrsmeldung) vvv
@@ -11458,7 +11472,7 @@ Trautenaustr.: Bauarbeiten, Sperrung, auch für den Radverkehr?	q4::inwork 5176,9
          'data' => '#: source_id: planb2026:13.46255915,52.51080594,02.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 02.04.2027)
 #: also_indoor: traffic (no-G,T,no-H,no-W)
 #: XXX Kranaufbau, evtl. kann man danach wieder passieren? -> sieht nicht so aus; evtl. zu q3- oder q4+ ändern
-#: last_checked: 2026-12-27
+#: last_checked: 2026-12-28
 #: check_frequency: 30d
 #: next_check: 2027-04-02
 	q4::inwork 14395,11753 14358,11656
@@ -11484,14 +11498,15 @@ Trautenaustr.: Bauarbeiten, Sperrung, auch für den Radverkehr?	q4::inwork 5176,9
          'until' => 1806530400
        },
        {
-         'data' => '#: source_id: LMS-BR:428201/72 viz2021:13.442709,52.516065, vizapi2026:1225/2026 (bis 04.12.2026) (mittlerweile bei vizapi2026 fälschlicherweise entfernt) (bis 30.12.2026)
+         'data' => '#: also_indoor: traffic (G,T[zu lang],H[zu kurz],W)
+#: source_id: LMS-BR:428201/72 viz2021:13.442709,52.516065, vizapi2026:1225/2026 (bis 04.12.2026) (mittlerweile bei vizapi2026 fälschlicherweise entfernt) (bis 30.12.2026)
 #: source_id: bvg2024:240#HIM_FREETEXT_373052 (war 1x entfernt gewesen)
 #: source_id: bvg2024:347#HIM_FREETEXT_373054 (war 1x entfernt gewesen)
 #: source_id: planb2026:13.4436514,52.51506231,12.11.2026,08:30 ("Vollsperrung beider Fahrbahnen", verspätet, bis 30.12.2026)
 #: by: https://fahrinfo.vbb.de/him-uploads/1794573933925_1.jpg
 #: note: der östliche Bürgersteig grenzt an eine Grünfläche und ist nicht besonders frequentiert
 #: traffic_note: Mittlerweile Ausweichverkehr über Kadiner Str. und Hildegard-Jadamowitz-Str.
-#: last_checked: 2026-12-23
+#: last_checked: 2026-12-27 (traffic)
 #: check_frequency: 14d
 #: next_check: 2026-12-30 (VIZ-Verkehrsmeldung + planb)
 	q4::inwork 13086,12186 13019,12316
@@ -11534,7 +11549,7 @@ Trautenaustr.: Bauarbeiten, Sperrung, auch für den Radverkehr?	q4::inwork 5176,9
 #: source_id: planb2026:13.32494478,52.56577485,14.12.2026,07:00 ("Vollsperrung beider Fahrbahnen", westl. Belowstr., bis 09.01.2027) (bis 22.01.2027)
 # REMOVED (alte Sperrung) --- #: also_indoor: traffic (no-G,ex-T,no-H,no-W) --- #: add_fragezeichen: Gibt es hier tatsächlich eine Einbahnstraßenregelung? ---q4::inwork; 4946,17701 5144,17659
 #: also_indoor: traffic (none)
-#: last_checked: 2026-12-22 (traffic)
+#: last_checked: 2026-12-28 (traffic)
 #: check_frequency: 7d (traffic)
 #: next_check: 2027-01-22 (planb)
 	q4::inwork 4830,17710 4872,17703 4946,17701

@@ -577,7 +577,7 @@ Gartenstr.: Asphalt	Q0 8663,14960 8645,14998
 # REMOVED --- #: next_check: 2026-09-14 (planb: Sperrung) vvv
 #: osm_watch: way id="169459736" version="24"
 Gartenstr.: Kopfsteinpflaster	Q2 8645,14998 8570,15107
-#: osm_watch: way id="25278674" version="32"
+#: osm_watch: way id="25278674" version="33"
 Gerichtstr.: Kopfsteinpflaster	Q2 8456,15235 8570,15107
 # REMOVED --- #: next_check ^^^
 #: check_frequency ^^^
@@ -1049,7 +1049,7 @@ Rollbergstr.: Asphalt	Q0 11963,8074 12147,8117
 #: by: http://www.abendblatt-berlin.de/2019/05/04/neukoelln-neues-von-der-mammut-baustelle/ (Fugenverguss fertiggestellt) (stimmt aber nicht!)
 #: by: https://www.kms-sonne.de/projekte/strassen-plaetze-und-gruenflaechen/boddin-rollbergstrasse/ (Bauarbeiten voraussichtlich 2030 bis 2032)
 #: by: https://newsletter.kms-sonne.de/mailing/101/9670297/0/5706e7fbc1/index.html
-#: last_checked: 2026-11-07 vvv
+#: last_checked: 2026-12-17 (mapillary) vvv
 #: check_frequency: 360d vvv
 #: next_check: 2032-12-31 (kms-sonne) vvv
 Rollbergstr.: Kopfsteinpflaster	Q2- 12295,8154 12327,8161 12407,8177
@@ -2558,15 +2558,6 @@ Caroline-Tübbecke-Ufer: Parkweg	Q1 15000,9820 15043,9790 15367,9691
 # REMOVED --- Tunnelstr. - Bartholomäusufer: Parkweg	Q1 15502,9693
 Am Rummelsburger See: glatt gepflastert	Q0- 15200,10600 15249,10564 15322,10513 15453,10419
 (Rummelsburger Ufer - Emma-Ihrer-Str.): glatt gepflastert	Q0 15453,10419 15538,10368 15556,10357
-#: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=8907 (wird neu gepflastert, weiterhin kein Radweg; Entwurfsplanung ist abgeschlossen (Januar 2022))
-#: by: https://www.berliner-woche.de/rummelsburg/c-verkehr/wegesanierung-angeschoben_a330248
-#: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=9520 (Anfrage)
-#: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/___tmp/tmp/45081036/ekgf3qoJIrr9337BpG4iMbZ0LD6NRaRRMlLcP8ms/jaFrvTVW/25-Anlagen/02/schriftlBeantwortungmdlAnfrageDS0398-IXErneue.pdf
-#: XXX möglicherweise Änderung des Wegbelags
-#: osm_watch: way id="176112031" version="17"
-#: osm_watch: way id="640883366" version="6"
-#: last_checked: 2026-09-17
-#: check_frequency: 120d
 Am Rummelsburger See: Parkweg	Q1- 15453,10419 15448,10397 15457,10342 15496,10277 15518,10234 15599,10206 15606,10179 15645,10147 15713,10035 15786,9957 15781,9933 15828,9875 15910,9860 15931,9846
 Am Rummelsburger See: Betonweg	Q0- 15931,9846 16002,9787 16049,9749
 Am Rummelsburger See: asphaltiert	Q0 16049,9749 16119,9689
