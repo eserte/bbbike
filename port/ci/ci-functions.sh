@@ -158,6 +158,7 @@ init_apt() {
 		case "$CODENAME" in
 		    trixie)   obs_distname=Debian_13 ;;
 		    forky)    obs_distname=Debian_Testing ;;
+		    focal)    obs_distname=xUbuntu_20.04 ;;
 		    jammy)    obs_distname=xUbuntu_22.04 ;;
 		    noble)    obs_distname=xUbuntu_24.04 ;;
 		    resolute) obs_distname=xUbuntu_26.04 ;;
