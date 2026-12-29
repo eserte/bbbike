@@ -355,7 +355,7 @@ install_non_perl_dependencies() {
 install_perl_testonly_dependencies() {
     if [ "$USE_SYSTEM_PERL" = "1" ]
     then
-	test_packages="libemail-mime-perl libhtml-treebuilder-xpath-perl libbarcode-zbar-perl libwww-mechanize-formfiller-perl"
+	test_packages="libemail-mime-perl libhtml-treebuilder-xpath-perl libbarcode-zbar-perl libwww-mechanize-formfiller-perl libdevel-hide-perl"
 	if [ "$USE_BBBIKE_PPA" = "1" ]
 	then
 	    # Currently only available in bbbike ppa (XXX create also in mydebs)
@@ -371,7 +371,7 @@ install_perl_testonly_dependencies() {
 	    # And unfortunately something like Barcode::ZBar~<0.10 may fail, too.
 	    barcode_zbar_module="SPADIX/Barcode-ZBar-0.04.tar.gz"
 	fi
-	cpanm --quiet --notest --skip-satisfied Email::MIME HTML::TreeBuilder::XPath Imager::Image::Base $barcode_zbar_module
+	cpanm --quiet --notest --skip-satisfied Email::MIME HTML::TreeBuilder::XPath Imager::Image::Base Devel::Hide $barcode_zbar_module
     fi
 }
 
