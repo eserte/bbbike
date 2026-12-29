@@ -604,7 +604,7 @@ prepare-bbbike-dist-prog-bbbike-html:
 	    ${MAKE} newstreetform.html newstreetform.utf8.html \
 		fragezeichenform.html fragezeichenform.utf8.html \
 		shortfragezeichenform.html shortfragezeichenform.utf8.html \
-		CGIDIR=http://${BBBIKE_HOSTEUROPE_HOST}/cgi-bin
+		CGIDIR=/cgi-bin
 
 prepare-bbbike-dist-data:	prepare-bbbike-dist-data-datadir \
 				prepare-bbbike-dist-data-datadir-additional \
