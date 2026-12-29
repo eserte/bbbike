@@ -39,7 +39,7 @@ for my $codename (qw(squeeze lenny etch wheezy jessie stretch lucid precise trus
 for my $codename (qw(bionic focal jammy noble resolute)) {
     $codename_to_packagerepos{$codename}->{'bbbike-ppa'} = 1;
 }
-for my $codename (qw(trixie forky jammy noble resolute)) {
+for my $codename (qw(trixie forky focal jammy noble resolute)) {
     $codename_to_packagerepos{$codename}->{'eserte-obs'} = 1;
 }
 my %codename_to_obs_repository = (
