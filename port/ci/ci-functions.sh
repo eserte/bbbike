@@ -535,15 +535,15 @@ install_perl_dependencies() {
 	else
 	    additional_non_live_packages=libgd-svg-perl
 	fi
-	if [ "$USE_ESERTE_OBS" = "1" ]
+	if [ "$USE_ESERTE_OBS" = "1" ] || { debian_ubuntu_version eq debian/bookworm && [ "$USE_BBBIKE_PPA" != "1" ]; }
 	then
 	    libgeo_distance_perl_package=libgis-distance-fast-perl
 	else
 	     if debian_ubuntu_version ge debian/bookworm
 	     then
-	         libgeo_distance_perl_package=libgeo-distance-perl
+	         libgeo_distance_perl_package=libgis-distance-perl
 	     else
-	         # before bookworm an XS variant was available
+	         # before bookworm the older Geo::Distance was available
 	         libgeo_distance_perl_package=libgeo-distance-xs-perl
 	     fi
 	fi
