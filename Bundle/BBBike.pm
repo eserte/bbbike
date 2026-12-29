@@ -167,8 +167,6 @@ DBD::XBase	- Für das Parsen des ESRI-Shapefile-Formats
 
 XBase	- Ebenfalls für das Parsen des ESRI-Shapefile-Formats
 
-Geo::LibProj::FFI	- Für das Konvertieren von ESRI-Shapefiles
-
 Tie::IxHash 1.23	- Damit Direktiven in Straßen-Daten geordnet bleiben
 
 CDB_File	- Für die alternative A*-Optimierung in XS/C und Cache-Dateien (grid/lazy)
@@ -179,9 +177,9 @@ GPS::Garmin	- für GPS-Upload
 
 Geo::SpaceManager 0.91	- Intelligentere Labelplatzierung, bei der PDF-Ausgabe verwendet
 
-Geo::Distance::XS	- Berechnung von Entfernungen für polare Koordinaten, möglicherweise schneller als Math::Trig
+GIS::Distance::Fast	- Berechnung von Entfernungen für polare Koordinaten, möglicherweise schneller als Math::Trig
 
-Geo::Distance 0.16	- Prereq für Geo::Distance::XS
+GIS::Distance	- Prereq für GIS::Distance::Fast
 
 Geo::METAR	- Wetterdaten im METAR-Format
 

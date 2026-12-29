@@ -18,7 +18,7 @@ use BBBikeTest qw(eq_or_diff gpxlint_string);
 sub count_trksegs ($);
 sub count_trkpts ($);
 sub require_datetime_iso8601 (&);
-sub require_geo_distance (&);
+sub require_gis_distance (&);
 
 BEGIN {
     if (!eval q{ use IPC::Run qw(run); 1 }) {
@@ -116,7 +116,7 @@ require_datetime_iso8601 {
     eq_or_diff $dest_gpx, $unchanged_dest_gpx, 'no change because time delta is too large';
 };
 
-require_geo_distance {
+require_gis_distance {
     ok run [@script, '--trkseg-split-by-dist-gap=1000000'], '<', \$src_gpx, '>', \my $dest_gpx;
     eq_or_diff $dest_gpx, $unchanged_dest_gpx, 'no change because distance is too large';
 };
@@ -130,7 +130,7 @@ require_datetime_iso8601 {
     eq_or_diff $dest2_gpx, $dest_gpx, 'no change, already split';
 };
 
-require_geo_distance {
+require_gis_distance {
     ok run [@script, '--trkseg-split-by-dist-gap=1000'], '<', \$src_gpx, '>', \my $dest_gpx;
     ok gpxlint_string($dest_gpx);
     is count_trksegs($dest_gpx), 2, 'now there are two trksegs';
@@ -265,12 +265,12 @@ sub require_datetime_iso8601 (&) {
     }
 }
 
-sub require_geo_distance (&) {
+sub require_gis_distance (&) {
     my $code = shift;
     local $Test::Builder::Level = $Test::Builder::Level+1;
  SKIP: {
-	skip "Requires Geo::Distance", 1
-	    if !eval { require Geo::Distance; 1 };
+	skip "Requires GIS::Distance", 1
+	    if !eval { require GIS::Distance; 1 };
 	$code->();
     }
 }

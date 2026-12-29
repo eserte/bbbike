@@ -22,7 +22,7 @@ use constant XMLPREFIX_SRT => 'srt';
 my $v;
 my @opdefs;
 
-my $geo_distance;
+my $gis_distance;
 my $op_needs_argv;
 my $need_xpath_context_functions;
 
@@ -45,9 +45,8 @@ GetOptions
      },
      'trkseg-split-by-dist-gap|trkseg-split-by-dist=f' => sub {
 	 my $meters = $_[1];
-	 require Geo::Distance;
-	 $geo_distance = Geo::Distance->new;
-	 $geo_distance->formula('hsin');
+	 require GIS::Distance;
+	 $gis_distance = GIS::Distance->new;
 	 push @opdefs, { op => 'trkseg_split', args => ['dist-gap', $meters] };
      },
      'trkcat' => sub {
@@ -145,7 +144,7 @@ sub trkpt_dist {
     my($prev_trkpt, $next_trkpt) = @_;
     my($prev_lat, $prev_lon) = ($prev_trkpt->getAttribute('lat'), $prev_trkpt->getAttribute('lon'));
     my($next_lat, $next_lon) = ($next_trkpt->getAttribute('lat'), $next_trkpt->getAttribute('lon'));
-    $geo_distance->distance('meter', $prev_lon, $prev_lat, $next_lon, $next_lat);
+    $gis_distance->distance($prev_lat, $prev_lon, $next_lat, $next_lon)->meters;
 }
 
 sub trkpt_label {

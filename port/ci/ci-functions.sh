@@ -535,12 +535,17 @@ install_perl_dependencies() {
 	else
 	    additional_non_live_packages=libgd-svg-perl
 	fi
-	if debian_ubuntu_version ge debian/bookworm
+	if [ "$USE_ESERTE_OBS" = "1" ]
 	then
-	    libgeo_distance_perl_package=libgeo-distance-perl
+	    libgeo_distance_perl_package=libgis-distance-fast-perl
 	else
-	    # before bookworm an XS variant was available
-	    libgeo_distance_perl_package=libgeo-distance-xs-perl
+	     if debian_ubuntu_version ge debian/bookworm
+	     then
+	         libgeo_distance_perl_package=libgeo-distance-perl
+	     else
+	         # before bookworm an XS variant was available
+	         libgeo_distance_perl_package=libgeo-distance-xs-perl
+	     fi
 	fi
 	if debian_ubuntu_version ge ubuntu/xenial
 	then
@@ -572,15 +577,6 @@ install_perl_dependencies() {
 		cpanm --quiet --notest CGI
 		;;
 	esac
-
-	# Geo::Distance 0.21 and 0.22 calculates wrong
-	# distances (this is causing strassen-util.t to fail).
-	# https://github.com/bluefeet/Geo-Distance/issues/15
-	cpanm --quiet --notest 'Geo::Distance~!=0.21,!=0.22'
-
-	# Geo::Distance::XS is not available anymore on CPAN
-	# and must now be installed from BackPAN
-	cpanm --quiet --notest GRAY/Geo-Distance-XS-0.13.tar.gz
 
 	if [ "$CPAN_INSTALLER" = "cpanm" ]
 	then

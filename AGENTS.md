@@ -34,7 +34,7 @@ BBBike is a route-finder for cyclists, primarily focused on Berlin and Brandenbu
 - **Running Tests**: Use `prove` to run tests. Representative test suites include `t/basic.t` (core functionality) and `t/miscsrc.t` (syntax/warning checks for scripts).
 - **Environment Awareness**: Some environments may lack standard Perl modules like `LWP::UserAgent`, `CGI.pm`, or `HTML::Form`. Be cautious when running tests or syntax checks (`perl -c`) that rely on these.
 - **PDF Tests**: Depend on `libimage-exiftool-perl`, `libpdf-create-perl`, and `libtext-unidecode-perl`.
-- **GPX Utilities**: Require `XML::LibXML`, `IPC::Run`, `DateTime::Format::ISO8601`, and `Geo::Distance`.
+- **GPX Utilities**: Require `XML::LibXML`, `IPC::Run`, `DateTime::Format::ISO8601`, and `GIS::Distance`.
 
 ## Continuous Integration and Infrastructure
 

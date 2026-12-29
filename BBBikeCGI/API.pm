@@ -3,12 +3,11 @@
 #
 # Author: Slaven Rezic
 #
-# Copyright (C) 2009,2013,2014,2015,2016,2024 Slaven Rezic. All rights reserved.
+# Copyright (C) 2009,2013,2014,2015,2016,2024,2026 Slaven Rezic. All rights reserved.
 # This package is free software; you can redistribute it and/or
 # modify it under the same terms as Perl itself.
 #
-# Mail: slaven@rezic.de
-# WWW:  http://www.rezic.de/eserte/
+# WWW:  https://github.com/eserte/bbbike
 #
 
 # Hmmm... XXXX
@@ -17,7 +16,7 @@ package BBBikeCGI::API;
 
 use strict;
 use vars qw($VERSION);
-$VERSION = '0.07';
+$VERSION = '0.08';
 
 use JSON::XS qw();
 use List::Util qw(first);
@@ -94,7 +93,7 @@ sub action_config {
 
     my %modules_info;
     for my $module_name (
-			 'Geo::Distance::XS',
+			 'GIS::Distance::Fast',
 			 'Geo::SpaceManager',
 			 'YAML::XS', # for BBBikeYAML
 			 @optional_modules,

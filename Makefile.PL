@@ -242,10 +242,10 @@ my @req_table =
    'für GPS-Upload'],
   [qw/Geo::SpaceManager 0.91	all	2	base/,
    'Intelligentere Labelplatzierung, bei der PDF-Ausgabe verwendet'],
-  [qw/Geo::Distance::XS	0	all	0	base/,
+  [qw/GIS::Distance::Fast	0	all	0	base/,
    'Berechnung von Entfernungen für polare Koordinaten, möglicherweise schneller als Math::Trig'],
-  [qw/Geo::Distance	0.16	all	0	base/,
-   'Prereq für Geo::Distance::XS'], # diese Version ohne Warnungen
+  [qw/GIS::Distance	0	all	0	base/,
+   'Prereq für GIS::Distance::Fast'],
   [qw/Geo::METAR        0       all     4       base/,
    'Wetterdaten im METAR-Format'],
   [qw/Tk::ExecuteCommand	0	all	0	base/,
