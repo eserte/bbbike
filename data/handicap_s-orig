@@ -952,7 +952,7 @@ Solmsstr.: Sperrung vor der Gneisenaustr., Radfahrer frei	q2::inwork 9705,9732 9
 #: last_checked ^^^
 # 
 #: source_id: planb2026:13.40010762,52.49438384,10.12.2025,07:00 ("Sicherung gemäß Vz.-plan", Blücherstr./Urbanstr., bis 18.12.2026) (bis 31.03.2027)
-#: source_id: planb2026:13.40137423,52.49550722,08.04.2026, ("Vollsperrung beider Fahrbahnen", Tempelherrenstr., bis 28.12.2026)
+#: source_id: planb2026:13.40137423,52.49550722,08.04.2026, ("Vollsperrung beider Fahrbahnen", Tempelherrenstr., bis 28.12.2026) (inaktiv)
 #: note: Beide planb-Einträge sind wohl relevant.
 #: last_checked: 2026-12-18 vvv
 #: check_frequency: 60d vvv
@@ -1217,7 +1217,7 @@ Rankestr.: Einmündungsbereich Breitscheidplatz gesperrt, Ausweichen auf Gehweg, 
 #: osm_watch[closed]: note 5546534 6
 #: osm_watch: way id="517489959" version="17"
 #: osm_watch: way id="9476557" version="17"
-#: last_checked: 2026-10-06
+#: last_checked: 2026-12-23 (mapillary)
 #: check_frequency: 60d
 #: next_check: 2027-07-31 (planb + vizapi2026)
 Detmolder Str.: Baustelleneinrichtungsfläche, Radweg gesperrt	q4::inwork; 4786,8007 4711,8013

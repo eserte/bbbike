@@ -2733,6 +2733,9 @@ Hermann-Stöhr-Platz: Markt	q4::temp::clock 12453,11790 12476,11864
 #: source_id: LMS-BR:394521/72 viz2021:13.376655,52.516287,29.12.2025,06:00 (bis 02.01.2026) (inaktiv)
 #: source_id: LMS-BR:394520/72 viz2021:13.37737,52.51457,29.12.2025,06:00 (bis 02.01.2026) (inaktiv)
 #: source_id: planb2026:13.3774376,52.51460117,25.12.2026, ("Vollsperrung beider Fahrbahnen", bis 06.01.2027)
+#: source_id: LMS-BR:432398/72 viz2021:13.37679,52.5163,29.12.2026,06:00 (bis 02.01.2027)
+#: source_id: LMS-BR:432399/72 viz2021:13.37737,52.51457,29.12.2026,06:00 (bis 02.01.2027)
+#: source_id: LMS-BR:432400/72 viz2021:13.37953,52.51629,29.12.2026,06:00 (bis 02.01.2027)
 #: by[nocache]: http://www.stadtentwicklung.berlin.de/aktuell/pressebox/archiv_volltext.shtml?arch_1512/nachricht5886.html
 #: by[nocache]: http://www.stadtentwicklung.berlin.de/aktuell/pressebox/archiv_volltext.shtml?arch_1612/nachricht6280.html
 #: by: https://viz.berlin.de/2020/12/welcome21/
@@ -4733,7 +4736,7 @@ Landjägerbrücke, Alter Markt, Lüdersstr.: Einbahnstraßenregelung	q4::inwork; 224
 #: osm_watch[closed]: note 3210197 6
 #: osm_watch: way id="4792216" version="20"
 #: osm_watch: way id="1148659680" version="8"
-#: last_checked: 2026-12-16 (traffic)
+#: last_checked: 2026-12-29 (traffic)
 #: check_frequency: 14d (traffic)
 # REMOVED --- #: check_frequency: 30d (non-traffic)
 # REMOVED --- #: next_check: 2025-03-26 (VIZ-Verkehrsmeldung)
@@ -4942,6 +4945,7 @@ Havelstr.: Fußgängerzone	q4::temp:clock -3150,14631 -3122,14557 -3107,14535 -305
 #: by: https://www.tagesspiegel.de/berlin/dpa-eingeschlagene-fensterscheiben-und-schmierereien-an-drei-berliner-spd-buros-16403740.html
 #: by: https://www.berliner-zeitung.de/article/rigaer-94-raeumung-polizeikontrollen-autobraende-berlin-10724954
 #: by: https://www.tagesspiegel.de/berlin/rigaer-strasse-94-in-friedrichshain-sicherheitsdienst-kontrolliert-bis-zu-18-wohnungen-im-haus-16443819.html (bis zum 5.1.2027)
+#: by: https://www.tagesspiegel.de/berlin/anwohner-wehren-sich-vor-berliner-gericht-eilantrage-gegen-absperrungen-der-polizei-vor-rigaer-strasse-94-gestellt-16458992.html
 #: also_indoor: traffic (G,no-T,no-H,no-W)
 #: source_id: 2147346954 (inaktiv)
 #: source_id: 2147346955 (inaktiv)
@@ -5531,7 +5535,7 @@ Jahnstr.	q3::inwork; 13027,6168 13227,6209
 #: osm_watch: way id="1047544510" version="3"
 #: osm_watch: note 3065138 17
 #: note: Ende Mitte 2026 oder Mitte 2027?
-#: last_checked: 2026-12-19 vvv
+#: last_checked: 2026-12-29 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2027-07-30 (VIZ-Verkehrsmeldung, planb) vvv
 #: historical_note: bis 2024-05-13 nur q4
@@ -5603,7 +5607,7 @@ Saalestr.: Fahrbahn abschnittsweise gesperrt, Bordsteine, Umwege	q4::inwork 1364
 # REMOVED --- #: next_check: 2023-07-31
 # REMOVED --- #: note: zwischenzeitlich sollten die Radfahrer absteigen, die Zusatzschilder wurden aber wieder abmontiert (?) (gesehen 2023-08-18 an der Innstraße), aber trotzdem recht eng --- #: note: eigentlich q3-::inwork --- zwischen Wildenbruchstr. und Innstr.	q3::inwork 13033,8628 13124,8562 13217,8493
 #: by: https://www.morgenpost.de/bezirke/neukoelln/article409644865/wegen-baustelle-wie-verrueckt-nach-parkmoeglichkeiten-suchen.html
-#: also_indoor: traffic (G,no-T,no-H,W[zu lang?])
+#: also_indoor: traffic (G,no-T,no-H,W)
 #: source_id: LMS-BR:408948/72 viz2021:13.44444,52.48166,21.05.2026,09:00 vizapi2026:499/2026 (bis 28.08.2026) (zwischenzeitlich nur noch bei vizapi2026, bis 31.10.2026) (bis 31.12.2026) (vorfristig inaktiv)
 #: source_id: planb2026:13.45012105,52.47955018,09.05.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 28.08.2026) (vorfristig inaktiv)
 #: source_id: planb2026:13.45012105,52.47955018,09.05.2025,07:00 ("Vollsperrung beider Fahrbahnen", bis 31.10.2026) (vorfristig inaktiv)
@@ -7510,7 +7514,7 @@ Zur Alten Börse - Merler Weg	2::temp 18736,13080 18749,13158
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mnr4slx62k2b
 #: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreihl62k3nqtl35itj6bdgwcobwdwms23ftrpxlughecy4tywowdopu (auch der nördliche Bürgersteig scheint gesperrt zu sein)
 #: also_indoor: traffic (G,T,H,W)
-#: last_checked: 2026-12-18
+#: last_checked: 2026-12-23 (mapillary)
 #: next_check: 2027-04-26 (VIZ-Verkehrsmeldung + planb)
 	q4::inwork; 4246,9406 4193,9404 4011,9474
 ',
@@ -8453,6 +8457,7 @@ Schottstr.	q4::inwork; 16276,12273 16397,12397
          'data' => '#: source_id: viz2021:13.436693,52.578566,17.06.2025,07:00 (hier explizit auch Radverkehr, bis 31.10.2025) (inaktiv)
 #: source_id: LMS-BR:373761/72 viz2021:13.43909,52.5791,25.06.2025,09:02 viz2021:13.43909,52.5791, (bis 31.10.2025) (inaktiv) (wieder aktiv, kein Endedatum) (bis 02.03.2026) (inaktiv) (bis 01.06.2026) (bis 22.06.2026) (bis 15.10.2026) (bis 28.12.2026) (bis 01.02.2027)
 #: source_id: adac:1492119592 (bis voraussichtlich 31.10.2025) (neue ID -> inaktiv)
+#: source_id: planb2026:13.43756787,52.57871422,03.02.2025,06:00 ("Vollsperrung beider Fahrbahnen", bis 31.01.2027)
 #: note: Länge der Sperrung etwa 100m, deshalb q4 -> q3
 #: last_checked: 2026-11-14 (mapillary)
 #: next_check: 2027-02-01 (VIZ-Verkehrsmeldung)
@@ -9243,11 +9248,11 @@ Fehrbelliner Str.	2::temp -3761,15604 -3727,15695
          'until' => 1808776799
        },
        {
-         'data' => '#: also_indoor: traffic (G[nur Hausburgstr],T[nur Hausburgstr],no-H,no-W)
+         'data' => '#: also_indoor: traffic (ex-G[nur Hausburgstr],ex-T[nur Hausburgstr],no-H,no-W)
 #: osm_watch[closed]: note 4953642 2
 #: osm_watch: note 5246727 5
 #: source_id: LMS-BR:407366/72 viz2021:13.45315,52.52627,06.05.2026,20:00 (Kraneinsatz, bis 08.05.2026) (inaktiv)
-#: last_checked: 2026-11-28 vvv
+#: last_checked: 2026-12-29 (traffic) vvv
 #: check_frequency: 120d vvv
 #: next_check: 2026-12-31 (planb) vvv
 #: osm_watch: way id="1528007580" version="1"
@@ -10261,7 +10266,7 @@ Borussiastr.	q3::inwork 8846,6781 9046,6784 9245,6791
 #: osm_watch: way id="1546136696" version="1"
 #: also_indoor: traffic (G[zu kurz],T[zu lang],H[zu kurz],W[zu kurz])
 #: note: bei rbb: "bis Mitte nächsten Jahres (2027) gesperrt"
-#: last_checked: 2026-12-25 vvv
+#: last_checked: 2026-12-29 vvv
 #: check_frequency: 90d vvv
 #: next_check: 2028-03-15 (entwicklungsstadt) vvv
 Manfred-von-Richthofen-Str.	q4::inwork; 9229,8718 9158,8706 9093,8665 9011,8605
@@ -10340,10 +10345,11 @@ Schulenburgring: Sperrung im Kreuzungsbereich	q3::inwork 9011,8605 8972,8643
          'data' => '#: also_indoor: traffic (G[nur Börne,länger],T[Börne+Streu,andere Seiten],H[nur Börne,andere Seite],W[nur Börne,länger])
 #: source_id: LMS-BR:416623/72 viz2021:13.44817,52.54937, (bis 18.12.2026) (inaktiv)
 #: source_id: planb2026:13.44761636,52.5484792,12.01.2026, ("Vollsperrung beider Fahrbahnen", bis 29.01.2027) (vorfristig inaktiv)
-#: source_id: planb2026:13.4496066,52.54781304,21.07.2026, ("Vollsperrung beider Fahrbahnen", bis 29.01.2027)
+#: source_id: planb2026:13.4496066,52.54781304,21.07.2026, ("Vollsperrung beider Fahrbahnen", bis 29.01.2027) (ersetzt und inaktiv)
+#: source_id: planb2026:13.4496066,52.54781304,08.06.2026, ("Vollsperrung beider Fahrbahnen", bis 26.03.2027)
 #: last_checked: 2026-11-08 vvv
 # REMOVED --- #: next_check: 2026-12-18 (VIZ-Verkehrsmeldung) vvv
-#: next_check: 2027-01-29 (planb) vvv
+#: next_check: 2027-03-26 (planb) vvv
 Börnestr.	q4::inwork 13312,16027 13263,15930
 Streustr.: Einbahnstraßenregelung	q4::inwork; 13263,15930 13425,15846
 # REMOVED (hier nicht mehr) --- Börnestr.	q4::inwork 13263,15930 13214,15830
@@ -10353,16 +10359,16 @@ Streustr.: Einbahnstraßenregelung	q4::inwork; 13263,15930 13425,15846
 ',
          'from' => 1786485600,
          'id' => 4710,
-         'text' => 'Börnestr.: Bauarbeiten, Sperrung zwischen Streustr. und Langhansstr.; außerdem Einbahnstraßenregelung in der Streustr., voraussichtlich bis Ende Januar 2027',
+         'text' => 'Börnestr.: Bauarbeiten, Sperrung zwischen Streustr. und Langhansstr.; außerdem Einbahnstraßenregelung in der Streustr., voraussichtlich bis Ende März 2027',
          'type' => 'handicap',
-         'until' => 1801263599
+         'until' => 1806101999
        },
        {
          'data' => '#: also_indoor: traffic (re-G[shorter],T,ex-H[later,shorter],ex-W[later,shorter])
 #: source_id: planb2026:-
 #: osm_watch: note 4999840 2
 #: add_fragezeichen: Sind die Bauarbeiten beendet?
-#: last_checked: 2026-12-16 (traffic)
+#: last_checked: 2026-12-29 (traffic)
 #: check_frequency: 14d (traffic)
 	q4::inwork 8179,18756 8257,18684 8425,18542
 ',
@@ -10482,19 +10488,19 @@ Klausdorf - Zossen (Thomas-Müntzer-Straße): Sperrung des Bahnübergangs	2::inwork
        undef,
        undef,
        {
-         'data' => '#: source_id: LMS-BR:420754/72 viz2021:13.37628,52.54915,31.08.2026,07:00 (bis 31.10.2026) (bis 31.12.2026) (bis 31.03.2027)
-#: source_id: planb2026:13.37630466,52.54908701,31.08.2026, ("Vollsperrung beider Fahrbahnen", bis 31.10.2026) (bis 31.12.2026)
+         'data' => '#: source_id: LMS-BR:420754/72 viz2021:13.37628,52.54915,31.08.2026,07:00 (bis 31.10.2026) (bis 31.12.2026) (bis 31.03.2027) (bis 30.04.2027)
+#: source_id: planb2026:13.37630466,52.54908701,31.08.2026, ("Vollsperrung beider Fahrbahnen", bis 31.10.2026) (bis 31.12.2026) (bis 30.04.2027)
 #: also_indoor: traffic (G[later],T,H,W)
-#: last_checked: 2026-12-23 (traffic)
+#: last_checked: 2026-12-29 (traffic)
 #: check_frequency: 14d (traffic)
-#: next_check: 2027-03-31 (VIZ-Verkehrsmeldung)
+#: next_check: 2027-04-30 (planb + VIZ-Verkehrsmeldung)
 	q4::inwork 8338,15987 8430,15901
 ',
          'from' => 1788066000,
          'id' => 4737,
-         'text' => 'Schönstedtstr.: Bauarbeiten zwischen Pankstr. und Brunnenplatz, Sperrung, geplant bis Ende März 2027',
+         'text' => 'Schönstedtstr.: Bauarbeiten zwischen Pankstr. und Brunnenplatz, Sperrung, geplant bis Ende April 2027',
          'type' => 'handicap',
-         'until' => 1806530399
+         'until' => 1809122399
        },
        {
          'data' => '#: source_id: planb2026:13.30002143,52.50472806,01.09.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 30.11.2026) (vorfristig inaktiv)
@@ -11284,7 +11290,7 @@ Uferweg am Südufer des Urbanhafens/Landwehrkanals: Erneuerung	2::inwork 10929,98
 #: by: https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/?date=20261119
 #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3n2nthlgssc2h
 #: by: https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:n3hodnajzex6mjxkrvd2pqpt/bafkreiepgxw37itsl33d7wqj3ft5dj24ji7z2b37dypo6bn3v36a5wfebu
-#: also_indoor: traffic (none)
+#: also_indoor: traffic (G[bis Oberspreestr],T[bis Oberspreestr],W[bis Oberspreestr],H)
 #: source_id[inactive]: bvg2024:n64#HIM_FREETEXT_372814 (inaktiv) (wieder aktiv) (nun ab 19.11.2026) (inaktiv)
 #: source_id: LMS-BR:428924/72 viz2021:13.55511,52.44043, vizapi2026:1262/2026 (Vollsperrung für Kfz-Verkehr, westlicher Abschnitt, 19.11.2026 bis 31.12.2026)
 #: XXX nach den Bauarbeiten: möglicherweise wird der vorhandene Hochbordradweg asphaltiert sein?
@@ -11427,20 +11433,7 @@ Trautenaustr.: Bauarbeiten, Sperrung, auch für den Radverkehr?	q4::inwork 5176,9
          'type' => 'handicap',
          'until' => 1800658799
        },
-       {
-         'data' => '#: source_id: planb2026:13.31717111,52.60798147,02.11.2026,06:00 ("Sperrung einer Fahrtrichtung", bis 23.12.2026) (inaktiv)
-#: also_indoor: traffic (no-G,T,ex-H[later],no-W)
-#: last_checked: 2026-12-24 (traffic)
-#: check_frequency: 7d (traffic)
-# REMOVED --- #: next_check: 2026-12-23 (planb)
-	q4::inwork; 4119,22634 4232,22458 4280,22383
-',
-         'from' => 1794265200,
-         'id' => 4846,
-         'text' => 'Artemisstr.: Bauarbeiten, mögliche Einbahnstraßenregelung, evtl. ist der Radverkehr betroffen, geplant bis 23.12.2026, evtl. werden die Bauarbeiten verlängert',
-         'type' => 'handicap',
-         'until' => undef
-       },
+       undef,
        {
          'data' => '#: also_indoor: traffic (G,T,no-H,W)
 #: source_id: planb2026:13.31618541,52.45651114,09.11.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 30.04.2027)
@@ -11803,7 +11796,7 @@ Märkische Allee	2::inwork 19664,15366 19644,15320 19619,15262 19604,15227 19577,
        undef,
        {
          'data' => '#: source_id: planb2026:13.31546378,52.49034314,08.12.2025,07:00 ("keine Fahrbahn-Einschränkung", bis 31.12.2027)
-#: last_checked: 2026-12-18
+#: last_checked: 2026-12-23 (mapillary)
 #: check_frequency: 120d
 #: next_check: 2027-12-31 (planb)
 	q4::inwork 4396,9237 4414,9255 4428,9283 4427,9305
