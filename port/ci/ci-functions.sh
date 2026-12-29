@@ -207,6 +207,10 @@ init_apt() {
 		}
 		if [ "$USE_ESERTE_OBS" = "1" ]
 		then
+		    if [ ! -d /etc/apt/keyrings ]
+		    then
+			sudo mkdir -p /etc/apt/keyrings
+		    fi
 		    sudo cp /tmp/$deb_repo_key_basename /etc/apt/keyrings/$deb_repo_key_basename
 		    printf "Types:deb\nURIs: $deb_repo_url\nSuites: ./\nSigned-By: /etc/apt/keyrings/$deb_repo_key_basename\n" | sudo tee $sources_list_file~ > /dev/null
 		else
