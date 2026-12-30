@@ -220,7 +220,7 @@ sub info {
     $info .= "members:\n";
     for my $i (0 .. $#{$self->{SubObj}}) {
 	$info .= "- # $i\n";
-	$info .= "  File: $self->{File}[$i]\n";
+	$info .= "  File: " . (defined $self->{File}[$i] ? $self->{File}[$i] : "<undef>") . "\n";
 	$info .= "  SubObj: $self->{SubObj}[$i]\n";
     }
     $info;
