@@ -5093,7 +5093,7 @@ Oberseestr.: Asphalt	Q0 16615,15737 16537,15827
 #: by: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=8058 (letzter Stand 16.09.2021: Zwischenbericht)
 #: XXX wird hier saniert?
 #: osm_watch: way id="22047751" version="26"
-#: last_checked: 2026-11-08
+#: last_checked: 2026-12-30
 #: check_frequency: 360d
 Oberseestr.: unebenes Kleinkopfsteinpflaster	Q2 16537,15827 16491,15874 16442,15926 16369,16003 16322,16049 16208,16087 16119,16113 16046,16134 15968,16133 15937,16118
 Oberseestr.: Asphalt	Q0 15937,16118 15894,16096 15891,16041 15856,15924 15761,15840 15659,15759
@@ -11983,7 +11983,7 @@ Alfred-Kowalke-Str. [Mittelstreifen]: Gehwegplatten	Q0- 18200,11269 18202,11253
 #: next_check_id: STADTPARKLICHTENBERG-2022
 #: by: https://www.berliner-woche.de/lichtenberg/c-bauen/gruenanlage-zwischen-moellendorff-und-scheffelstrasse-wird-umgestaltet_a229540 (Anfang 2020 - Ende 2021)
 #: XXX Sind die Bauarbeiten von 2020/2021 komplett fertig oder wird sich hier auch noch etwas ‰ndern? vvv
-#: last_checked: 2026-09-06 vvv
+#: last_checked: 2026-12-30 vvv
 #: check_frequency: 120d vvv
 # REMOVED --- #: next_check: 2021-12-31
 Stadtpark Lichtenberg: leicht schadhafter Asphalt	Q0- 15454,12519 15433,12686
@@ -12337,7 +12337,7 @@ Helen-Keller-Weg: Asphalt	Q0 -3243,17763 -3270,17728 -3276,17669 -3325,17629 -33
 (Quenzseeweg - Strausseeweg): Verbundsteinpflaster	Q1 -1671,16653 -1666,16652 -1627,16643
 (Rˆddelinseeweg - Kindelseeweg): Verbundsteinpflaster	Q1 -1705,16515 -1699,16513 -1661,16506
 Regener Str.: Asphalt	Q0 19646,9490 19722,9483 19790,9478 19859,9473 19894,9470 19889,9400 19874,9151
-#: osm_watch: way id="1271700192" version="3"
+#: osm_watch: way id="1271700192" version="4"
 Regener Str.: provisorischer Asphalt, uneben	Q1- 19870,9079 19874,9151
 #: osm_watch: way id="1271700191" version="1"
 (Regener Str. - Biesenhorster Weg): Schotterweg	Q2 19870,9079 19962,9074
@@ -12638,7 +12638,7 @@ Am Cleantech Business Park: Asphalt	Q0 19428,16692 19459,16767 19449,16797 19408
 #: source_id[inactive]: bvg2024:240#HIM_FREETEXT_370275 (Umleitung ab 30.10.2026)
 #: source_id: vizapi2026:1158/2026 (Kraneinsatz 30.10.2026 bis 31.10.2026, hier: Sperrung f¸r Kfz-Verkehr)
 #: XXX im Schatten der kleinen Baustelle an der Simon-Dach-Str. gab es Ausbesserungsarbeiten, so dass zwischen Warschauer Str. und Simon-Dach-Str. abschnittsweise neuer Asphalt aufgetragen wurden, im restlichen Abschnitt bis zur G‰rtnerstr. sind die Schadstellen nur markiert
-#: last_checked: 2026-12-26
+#: last_checked: 2026-12-30
 #: check_frequency: 45d
 # REMOVED --- #: next_check: 2026-10-30 (planb + BVG: wird es auch f¸r den Radverkehr eine Sperrung geben?)
 Gr¸nberger Str.: etwas loser Asphalt	Q0-; 13352,12003 13515,11969 13696,11920 14006,11843 14127,11811 14272,11775
@@ -17970,7 +17970,7 @@ Marienstr. (Franzˆsisch Buchholz): Asphalt	Q0 11686,21058 12095,20832
 #: by: https://www.berlin.de/ba-lichtenberg/aktuelles/buergerbeteiligung/fahrrat-protokoll-29-10-2015.pdf
 #: osm_watch: way id="42689070" version="14"
 #: osm_watch: way id="1033468087" version="5"
-#: last_checked: 2026-12-26
+#: last_checked: 2026-12-30
 #: check_frequency: 90d
 Orankeweg: Sandweg im Gr¸nzug, m‰ﬂig bis gut	Q2+ 14936,15857 14906,15859 14769,15867 14695,15911 14609,15921
 #: confirmed_by: srt
@@ -23241,7 +23241,8 @@ Auguste-Viktoria-Str. (Hermsdorf): guter Asphalt	Q0 4052,23735 4098,23761 4163,2
 # 
 #: by: micha hoffmann:
 #: confirmed_by: srt
-Manetstr.: m‰ﬂiger Asphalt	Q1 16412,15559 16251,15629 16036,15722 15840,15806 15761,15840
+#: XXX Ist der Asphalt mittlerweile besser geworden? (bereits ge‰ndert: Q1 -> Q1+)
+Manetstr.: m‰ﬂiger Asphalt	Q1+ 16412,15559 16251,15629 16036,15722 15840,15806 15761,15840
 # 
 #: by: Holger Niermann: vvv
 #: confirmed_by: srt

@@ -1217,10 +1217,11 @@ Rankestr.: Einm¸ndungsbereich Breitscheidplatz gesperrt, Ausweichen auf Gehweg, 
 #: osm_watch[closed]: note 5546534 6
 #: osm_watch: way id="517489959" version="17"
 #: osm_watch: way id="9476557" version="17"
+#: historical_note: anfangs ohne Radfreigabe
 #: last_checked: 2026-12-23 (mapillary)
 #: check_frequency: 60d
 #: next_check: 2027-07-31 (planb + vizapi2026)
-Detmolder Str.: Baustelleneinrichtungsfl‰che, Radweg gesperrt	q4::inwork; 4786,8007 4711,8013
+Detmolder Str.: Baustelleneinrichtungsfl‰che, Radweg gesperrt, Gehweg (teilweise eng!) f¸r Radfahrer frei	q3::inwork; 4786,8007 4711,8013
 # 
 # REMOVED (traffic) --- #: source_id: viz2021:13.31563,52.48654,21.03.2022,07:00 (bis 30.11.2022) (inaktiv) vvv --- #: also_indoor: traffic (B,G,ex-H) vvv --- #: last_checked: 2022-12-06 (research) vvv --- #: check_frequency: 7d vvv --- # REMOVED --- #: next_check: 2022-11-30 vvv --- # REMOVED --- #: valid: -20221130 vvv --- Berliner Str./Mannheimer Str.: Bauarbeiten, Kreuzungsbereich gesperrt, Umwege	q3::inwork 4324,8899 4451,8874 --- Berliner Str./Mannheimer Str.: Bauarbeiten, Kreuzungsbereich gesperrt, Umwege	q2::inwork 4451,8874 4777,8870 --- Berliner Str./Mannheimer Str.: Bauarbeiten, Kreuzungsbereich gesperrt, Umwege	q3::inwork 4449,8999 4451,8874 4456,8703 --- # REMOVED --- #: valid ^^^ --- # REMOVED --- #: next_check ^^^ --- #: check_frequency ^^^ --- #: last_checked ^^^ --- #: also_indoor ^^^ --- #: source_id ^^^
 # REMOVED (laut kartaview grˆﬂtenteils fertiggestellt) --- #: next_check_id: MAXIMILIANSQUARTIER-2020 --- #: last_checked: 2022-02-27 --- #: check_frequency: 90d --- Werner-Richard-Heymann-Platz: groﬂe Teile der Fahrbahn gesperrt, Bordsteine	q3 3320,7982 3219,7987
@@ -7251,9 +7252,24 @@ Romanshorner Weg: enge Straﬂe	q1 6709,17466 6679,17568 6631,17721 6578,17898 655
 #: corrected_by: srt/policy (q1 -> q0-)
 Wegerichstr.: enge Straﬂe	q0- 16678,2330 16666,2437 16663,2450 16538,2543
 # 
-#: by: steffen (stache-bln):
-#: note: Radweg markiert
-(Hanns-Eisler-Str. - Thomas-Mann-Str.): breit, wenig Fuﬂg‰nger	q0 13548,14980 13369,15083 13324,15109 13328,15127 13289,15149 13266,15162 13123,15244
+#: by: steffen (stache-bln): vvv
+#: note: Radweg markiert vvv
+#: by: https://www.berliner-woche.de/prenzlauer-berg/c-bauen/wettbewerb-zur-muehlenpromenade_a412322 (Erw‰hnung einer M¸hlenpromenade an der Thomas-Mann-Str.)
+#: by: https://www.berlin.de/ba-pankow/aktuelles/pressemitteilungen/2025/pressemitteilung.1573233.php (Planungswettbewerb)
+#: by: https://entwicklungsstadt.de/wettbewerb-entschieden-so-soll-die-pankower-muehlenpromenade-umgestaltet-werden/
+#: by: https://entwicklungsstadt.de/wp-content/uploads/2025/06/Muehlenpromenade-Lageplan-Greenbox-1.Preis_.jpg
+#: by: https://www.berlin.de/ba-pankow/aktuelles/pressemitteilungen/2025/pressemitteilung.1576486.php
+#: source_id: planb2026:13.44892865,52.54103472,10.08.2026,06:00 ("keine Fahrbahn-Einschr‰nkung", Hanns-Eisler-Straﬂe, bis 31.12.2026)
+#: source_id: planb2026:13.45024582,52.54009654,20.07.2026, ("Sicherung gem‰ﬂ Vz.-plan", Hanns-Eisler-Straﬂe, bis 31.01.2027)
+#: source_id: planb2026:13.45015464,52.54016856,09.12.2024,06:00 ("Haltverbote", Hanns-Eisler-Straﬂe, bis 24.04.2027)
+#: note: Derzeit Bauarbeiten auf den ˆstlichsten 250m, Radwegseite gesperrt, gemeinsamer Rad- und Gehweg auf der Gehwegseite, teilweise schlechtere Qualit‰t des Asphalts
+#: last_checked: 2026-12-30
+#: check_frequency: 60d
+(Hanns-Eisler-Str. - Thomas-Mann-Str.): Bauarbeiten, Engstellen, Bordstein	q2 13548,14980 13369,15083 13324,15109
+# ACTIVATE_LATER: (Hanns-Eisler-Str. - Thomas-Mann-Str.): breit, wenig Fuﬂg‰nger	q0 13548,14980 13369,15083 13324,15109
+(Hanns-Eisler-Str. - Thomas-Mann-Str.): breit, wenig Fuﬂg‰nger	q0 13324,15109 13328,15127 13289,15149 13266,15162 13123,15244
+#: note ^^^
+#: by ^^^
 # 
 #: by: Beate Voigt:
 Siegfried-Baruch-Weg: einige Fuﬂg‰nger, recht eng	q2 7857,19693 7871,19698 7974,19739 8030,19762

@@ -33520,7 +33520,7 @@ EOF
 #: source_id[inactive]: bvg2024:21#HIM_FREETEXT_379202 (Unterbrechung wegen eines Polizei-Einsatzes)
 #: source_id: planb2026:13.45903168,52.51744575,14.12.2026,10:00 ("Sicherung gemäß Vz.-plan", bis 05.01.2027)
 #: add_fragezeichen: Bestehen die polizeilichen Absperrungen weiterhin?
-#: last_checked: 2026-12-23
+#: last_checked: 2026-12-30
 #: check_frequency: 10d
 #: next_check: 2027-01-05
 Rigaer Str.	2::temp 14133,12482 14091,12494 13991,12522
@@ -36246,7 +36246,7 @@ EOF
 #: source_id: viz2021:13.30605,52.50146,15.07.2025,07:00 (bis 11.10.2025) (inaktiv)
 #: source_id: adac:1917057020 (bis 11.10.2025) (neue ID -> inaktiv)
 #: source_id: LMS-BR:394765/72 viz2021:13.305676,52.501251,01.01.2026,07:00 (bis 30.06.2026) (bis 30.12.2026) (bis 01.06.2027)
-#: source_id: LMS-BR:394766/72 viz2021:13.30605,52.50146,01.01.2026,07:00 (benachbarte Lewishamstr., bis 30.06.2026) (bis 30.12.2026)
+#: source_id: LMS-BR:394766/72 viz2021:13.30605,52.50146,01.01.2026,07:00 (benachbarte Lewishamstr., bis 30.06.2026) (bis 30.12.2026) (inaktiv)
 #: source_id: planb2026:13.3055892,52.50045055,01.01.2026,07:00 (hier: "keine Fahrbahn-Einschränkung", bis 30.12.2026) (vorfristig inaktiv) (bis 30.06.2027)
 #: by: https://www.deutsches-architekturforum.de/thread/8117-wilmersdorfer-stra%C3%9Fe-neubauprojekte/?postID=760723#post760723 (Abriss Hotel Panorama)
 #: by: https://www.architektur-urbanistik.berlin/index.php?threads/waitzstra%C3%9Fe-ecke-sybelstra%C3%9Fe-14-abriss-und-hotelneubau.1157/page-4#post-24084 (altes Bauvorhaben von ~2021)
@@ -52561,12 +52561,12 @@ EOF
        text  => 'Anna-Louisa-Karsch-Str.: Einbahnstraßenregelung, offen Richtung Nordosten, Ende der Bauarbeiten unbekannt',
        type  => 'handicap',
        data  => <<'EOF',
-#: osm_watch: note 4953648 11
+#: osm_watch: note 4953648 12
 #: source_id: planb2026:13.40286546,52.52137057,08.09.2025,06:00 ("Sperrung einer Fahrtrichtung", bis 28.08.2026) (inaktiv) (bis 30.11.2026) (ersetzt und inaktiv)
 #: source_id: planb2026:13.40286546,52.52137057,28.08.2026,06:00 ("Sperrung einer Fahrtrichtung", bis 29.01.2027)
 #: also_indoor: traffic (none)
 #: note: zurzeit noch Absperrung mit nur etwa 50m Länge, evtl. Baustelleneinrichtungsfläche für die angrenzende Spandauer Str.; noch immer Einbahnstraße
-#: last_checked: 2026-12-21
+#: last_checked: 2026-12-30 (osm note)
 #: check_frequency: 30d
 #: next_check: 2027-01-29 (planb)
 	q4::inwork; 10308,12859 10260,12831 10166,12777
@@ -53113,7 +53113,7 @@ EOF
 EOF
      },
      { from  => undef, # 
-       until => undef, # 1798757999, # 2026-12-31 23:59
+       until => 1798628000, # undef, # 1798757999, # 2026-12-31 23:59
        text  => 'Hausburgstr.: Hochbauarbeiten, Sperrung der Fahrbahn zwischen Hermann-Blankenstein-Str. und Kochhannstr., außerdem Einbahnstraßenregelung in der Hermann-Blankenstein-Str., geplant bis Ende 2026, evtl. werden die Bauarbeiten verlängert',
        type  => 'handicap',
        data  => <<'EOF',
@@ -53121,9 +53121,7 @@ EOF
 #: osm_watch[closed]: note 4953642 2
 #: osm_watch: note 5246727 5
 #: source_id: LMS-BR:407366/72 viz2021:13.45315,52.52627,06.05.2026,20:00 (Kraneinsatz, bis 08.05.2026) (inaktiv)
-#: last_checked: 2026-12-29 (traffic) vvv
-#: check_frequency: 120d vvv
-#: next_check: 2026-12-31 (planb) vvv
+# REMOVED --- #: last_checked: 2026-12-29 (traffic) vvv --- #: check_frequency: 120d vvv --- #: next_check: 2026-12-31 (planb) vvv
 #: osm_watch: way id="1528007580" version="1"
 #: source_id: planb2026:13.45326165,52.52585939,28.07.2025,07:00 (hier nur eine "Fahrbahneinengung", bis 31.12.2026)
 #: source_id: planb2026:13.45324384,52.52586632,01.01.2027,07:00 ("keine Fahrbahn-Einschränkung", bis 30.04.2027)
@@ -53131,9 +53129,7 @@ Hausburgstr.: gesperrter Abschnitt etwa 50m lang	q4::inwork 13742,13376 13706,13
 #: osm_watch: way id="8428399" version="37"
 #: source_id: planb2026:13.45567523,52.52688561,29.08.2025,07:00 (hier: "keine Fahrbahn-Einschränkung", bis 31.12.2026)
 Hermann-Blankenstein-Str.: Einbahnstraßenregelung	q3::inwork; 13875,13532 13769,13487 13706,13460
-#: next_check ^^^
-#: check_frequency ^^^
-#: last_checked ^^^
+# REMOVED --- #: next_check ^^^ --- #: check_frequency ^^^ --- #: last_checked ^^^
 EOF
      },
      { from  => undef,
@@ -53949,7 +53945,7 @@ EOF
 #: source_id: planb2026:13.49148089,52.54944583,09.02.2026,07:00 ("Sicherung gemäß Vz.-plan", bis 17.12.2026) (vorfristig inaktiv) (bis 30.06.2027)
 #: source_id: planb2026:13.49675113,52.54640183,01.10.2026, ("Sicherung gemäß Vz.-plan", Oberseestr. jenseits Degnerstr., bis 17.12.2026) (bis 05.01.2027)
 #: add_fragezeichen: Sind die Bauarbeiten beendet? vvv
-#: last_checked: 2026-11-08 vvv
+#: last_checked: 2026-12-30 vvv
 #: check_frequency: 30d vvv
 #: next_check: 2027-06-30 (planb) vvv
 # REMOVED (seit etwa Ende Sep/Anfang Okt 2026 offen) --- Sabinensteig: Einbahnstraßenregelung	q4::inwork; 16395,16099 16442,15926
@@ -53960,7 +53956,7 @@ Oberseestr. (mittlerer Abschnitt): Abschnitt der Straße gesperrt	q4::inwork 1644
 Oberseestr. (westlicher Abschnitt)	q4::inwork 16369,16003 16322,16049 16208,16087
 Käthestr.: Abschnitt der Straße gesperrt	q4::inwork 16369,16003 16349,15935 16351,15914
 #: also_indoor: traffic (G[later],T,ex-H[later],no-W)
-#: last_checked: 2026-12-17 (traffic)
+#: last_checked: 2026-12-30
 #: next_check: 2027-01-05 (planb)
 Oberseestr. (östlicher Abschnitt jenseits Degnerstr.): Fahrbahn gesperrt	q4::inwork 16537,15827 16615,15737
 #: next_check ^^^
@@ -55481,7 +55477,7 @@ EOF
 #: source_id: bvg2024:125#HIM_FREETEXT_348375
 #: source_id: vizapi2026:1107/2026 (bis 30.06.2027)
 #: osm_watch: way id="18091945" version="40"
-#: osm_watch: note 5688938 2
+#: osm_watch: note 5688938 3
 #: also_indoor: traffic (re-G,T,H,re-W)
 #: add_fragezeichen: Besteht die Sperrung des Geh- und Radwegs im Kapweg weiterhin?
 #: last_checked: 2026-12-07 (traffic)
@@ -55653,15 +55649,17 @@ EOF
      { from  => 1784584800, # 2026-07-21 00:00
        until => undef, # 1788213599, # 2026-08-31 23:59
 #      text  => 'Steffenstr.: Bauarbeiten, Durchfahrt u.U. nicht möglich',
-       text  => 'Steffenstr.: Bauarbeiten, Fahrbahn gesperrt, Gehweg noch offen',
+#      text  => 'Steffenstr.: Bauarbeiten, Fahrbahn gesperrt, Gehweg noch offen',
+       text  => 'Steffenstr.: Bauzaun auf der Fahrbahn, Gehweg noch offen',
        type  => 'gesperrt',
        data  => <<'EOF',
 #: source_id: planb2026:13.48092968,52.5389072,13.05.2024,06:00 (bis 31.08.2026) (bis 13.11.2026) (inaktiv)
 #: add_fragezeichen: Wurden die Bauarbeiten beendet?
-#: last_checked: 2026-11-15
+#: last_checked: 2026-12-30
 # REMOVED --- #: next_check: 2026-11-13 (planb)
 #	2::inwork 15536,14956 15568,14901
-	q3::inwork 15536,14956 15568,14901 15580,14880
+#	q3::inwork 15536,14956 15568,14901 15580,14880
+	q3::inwork 15536,14956 15568,14901
 EOF
      },
      { from  => 1784412000, # 2026-07-19 00:00
@@ -56038,7 +56036,7 @@ EOF
 #: source_id: planb2026:13.44761636,52.5484792,12.01.2026, ("Vollsperrung beider Fahrbahnen", bis 29.01.2027) (vorfristig inaktiv)
 #: source_id: planb2026:13.4496066,52.54781304,21.07.2026, ("Vollsperrung beider Fahrbahnen", bis 29.01.2027) (ersetzt und inaktiv)
 #: source_id: planb2026:13.4496066,52.54781304,08.06.2026, ("Vollsperrung beider Fahrbahnen", bis 26.03.2027)
-#: last_checked: 2026-11-08 vvv
+#: last_checked: 2026-12-30 vvv
 # REMOVED --- #: next_check: 2026-12-18 (VIZ-Verkehrsmeldung) vvv
 #: next_check: 2027-03-26 (planb) vvv
 Börnestr.	q4::inwork 13312,16027 13263,15930
@@ -56519,7 +56517,7 @@ EOF
 #: source_id: LMS-BR:420855/72 viz2021:13.300269,52.503098,01.09.2026,07:00 (Gervinusstr., bis 30.11.2026) (inaktiv)
 #: source_id: LMS-BR:420856/72 viz2021:13.300698,52.503318,01.09.2026,07:00 (Windscheidstr.+Droysenstr., bis 30.11.2026) (inaktiv)
 #: also_indoor: traffic (re-G,re-T,ex-H,re-W)
-#: last_checked: 2026-12-27 (traffic) vvv
+#: last_checked: 2026-12-30 (traffic) vvv
 #: check_frequency: 4d (traffic) vvv
 	q4::inwork 3093,10594 3395,10704
 Windscheidstr.: unter der Brücke nicht gesperrt, Sperrung erst im Kreuzungsbereich	q3::inwork 3395,10704 3340,10888
@@ -58165,7 +58163,7 @@ EOF
 #: source_id: planb2026:13.46255915,52.51080594,02.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 02.04.2027)
 #: also_indoor: traffic (no-G,T,no-H,no-W)
 #: XXX Kranaufbau, evtl. kann man danach wieder passieren? -> sieht nicht so aus; evtl. zu q3- oder q4+ ändern
-#: last_checked: 2026-12-28
+#: last_checked: 2026-12-30
 #: check_frequency: 30d
 #: next_check: 2027-04-02
 	q4::inwork 14395,11753 14358,11656
@@ -58195,13 +58193,13 @@ EOF
 EOF
      },
      { from  => $isodate2epoch->("2026-11-13 00:00:00"),
-       until => $isodate2epoch->("2026-12-30 23:59:59"), # $isodate2epoch->("2026-12-04 23:59:59"),
+       until => $isodate2epoch->("2027-01-15 23:59:59"), # $isodate2epoch->("2026-12-30 23:59:59"), # $isodate2epoch->("2026-12-04 23:59:59"),
 #      text  => 'Marchlewskistr.: Tiefbauarbeiten, Sperrung der Fahrbahn, voraussichtlich bis 04.12.2026',
-       text  => 'Marchlewskistr.: Tiefbauarbeiten, Sperrung der Fahrbahn, voraussichtlich bis 30.12.2026',
+       text  => 'Marchlewskistr.: Tiefbauarbeiten, Sperrung der Fahrbahn, geplant bis 15.01.2027',
        type  => 'handicap',
        data  => <<'EOF',
 #: also_indoor: traffic (G,T[zu lang],H[zu kurz],W)
-#: source_id: LMS-BR:428201/72 viz2021:13.442709,52.516065, vizapi2026:1225/2026 (bis 04.12.2026) (mittlerweile bei vizapi2026 fälschlicherweise entfernt) (bis 30.12.2026)
+#: source_id: LMS-BR:428201/72 viz2021:13.442709,52.516065, vizapi2026:1225/2026 (bis 04.12.2026) (mittlerweile bei vizapi2026 fälschlicherweise entfernt) (bis 30.12.2026) (bis 15.01.2027)
 #: source_id: bvg2024:240#HIM_FREETEXT_373052 (war 1x entfernt gewesen)
 #: source_id: bvg2024:347#HIM_FREETEXT_373054 (war 1x entfernt gewesen)
 #: source_id: planb2026:13.4436514,52.51506231,12.11.2026,08:30 ("Vollsperrung beider Fahrbahnen", verspätet, bis 30.12.2026)
@@ -58210,7 +58208,7 @@ EOF
 #: traffic_note: Mittlerweile Ausweichverkehr über Kadiner Str. und Hildegard-Jadamowitz-Str.
 #: last_checked: 2026-12-27 (traffic)
 #: check_frequency: 14d
-#: next_check: 2026-12-30 (VIZ-Verkehrsmeldung + planb)
+#: next_check: 2027-01-15 (VIZ-Verkehrsmeldung)
 	q4::inwork 13086,12186 13019,12316
 EOF
      },
@@ -58433,7 +58431,7 @@ EOF
        type  => 'gesperrt',
        data  => <<'EOF',
 #: note: evtl. nur bei Veranstaltungen in der Max-Schmelling-Halle? oder immer?
-#: osm_watch: note 5664996 2
+#: osm_watch: note 5664996 3
 	q4::temp; 10733,15638 10547,15586
 EOF
      },

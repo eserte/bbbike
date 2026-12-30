@@ -1053,7 +1053,7 @@ teilweise mit Leitboys geschützt	RW4; 14523,12183 14582,12174 14621,12168 14709,
 #: source_id: viz2021:13.468303,52.514356,27.02.2023,10:00 (bis 21.04.2023) (bis 5.5.2023) (bis 8.5.2023) (bis 9.6.2023) (inaktiv)
 #: source_id: viz2021:13.472849,52.513853,13.06.2023,06:00 (Leitungsbaustelle, bis 28.07.2023) (bis 31.08.2023) (bis 15.09.2023) (inaktiv)
 #: XXX wird hier auch eine Radspur entstehen?
-#: last_checked: 2026-12-26
+#: last_checked: 2026-12-30
 #: check_frequency: 90d
 # REMOVED --- #: next_check: 2023-02-24
 	RW2; 14994,12121 15110,12107 15361,12071
@@ -1864,7 +1864,7 @@ Verbundsteinpflaster, Bord	RW2; 5255,14757 5043,14671
 #: historical_note: war als Popup-Radweg abschnittsweise mit Baken abgesichert
 #: osm_watch: way id="1133993735" version="9"
 #: osm_watch: way id="203884042" version="28"
-#: last_checked: 2026-12-23 vvv
+#: last_checked: 2026-12-30 vvv
 #: check_frequency: 30d vvv
 # REMOVED --- #: check_frequency: 120d
 #: next_check: 2027-03-31 (VIZ-Verkehrsmeldung) vvv
@@ -1885,7 +1885,7 @@ alter Asphalt, schmal	RW1; 13434,13234 13481,13128 13530,13014 13579,12904 13622
 #: osm_watch: way id="4615746" version="61"
 #: osm_watch: way id="1082929723" version="18"
 #: source_id: 2147346157 (bis 19.10.2020) (inaktiv)
-#: last_checked: 2026-12-23 vvv
+#: last_checked: 2026-12-30 vvv
 #: check_frequency: 30d vvv
 # REMOVED --- #: check_frequency: 120d
 #: next_check: 2027-03-31 (VIZ-Verkehrsmeldung) vvv
@@ -2965,7 +2965,9 @@ Grünbeschichtung	RW4; 11941,15586 11736,15727
 Grünbeschichtung	RW3; 11736,15727 11567,15842 11445,15920 11307,15995 11214,16043 10982,16121
 # 
 #: note: Grellstr., Richtung Westen
-stellenweise Grünbeschichtung	RW4; 12704,15105 12417,15272 12325,15328 12245,15380 12054,15509 11941,15586
+stellenweise Grünbeschichtung	RW4; 12704,15105 12417,15272 12325,15328 12245,15380 12054,15509
+#: historical_note: vor den Umbauarbeiten bis Ende 2026 Radspur
+Asphalt	RW1; 12054,15509 11941,15586
 #: note: Grellstr., Richtung Osten
 #: note: der grün eingefärbte Asphalt ist kaum zu erkennen
 Grünbeschichtung bzw. grüner Asphalt, Radspur teilweise hinter den parkenden Autos	RW4; 11941,15586 12054,15509 12245,15380 12325,15328 12417,15272 12704,15105
@@ -3776,7 +3778,7 @@ Bushaltestelle	RW0; 11785,13625 11823,13635 11868,13646 11907,13655
 #: osm_watch: way id="420112505" version="14"
 #: osm_watch: way id="420112509" version="17"
 #: osm_watch: way id="966685279" version="10"
-#: last_checked: 2026-11-28 vvv
+#: last_checked: 2026-12-30 vvv
 #: check_frequency: 180d vvv
 #: next_check: 2028-12-31 (infravelo) vvv
 #: note: Storkower Str., Richtung Südosten
@@ -5484,7 +5486,7 @@ asphaltiert	RW2; 15735,16698 15662,16649
 #: note: zwischen Indira-Gandhi-Str. und Orankeweg ist die südliche Fahrbahn komplett gesperrt, Radfahrer Richtung Hohenschönhausen müssen zusammen mit Fußgängern den Hochbord benutzen, Richtung Westen auch, aber das ist zumindest am Orankeweg nicht ausgeschildert -> handicap ja/nein? q1? q2? -> erstmal nicht
 #: XXX später wiederherstellen:	RW3; 15130,16098 14967,15885 14936,15857 14808,15788
 #: XXX später wiederherstellen: die letzten Meter werden als benutzungspflichtiger Radweg auf dem Hochbord geführt	RW3; 14808,15788 14653,15738
-#: last_checked: 2026-12-26
+#: last_checked: 2026-12-30
 #: check_frequency: 60d
 #: next_check: 2027-01-15 (VIZ-Verkehrsmeldung + planb)
 gemeinsamer Geh- und Radweg	RW2; 15130,16098 14967,15885 14936,15857 14808,15788 14653,15738
@@ -5492,7 +5494,7 @@ gemeinsamer Geh- und Radweg	RW2; 15130,16098 14967,15885 14936,15857 14808,15788
 #: note: Hansastr. Richtung NO
 #: XXX später wiederherstellen: die ersten Meter werden auf dem Hochbord geführt	RW3; 14653,15738 14808,15788
 #: XXX später wiederherstellen:	RW3; 14808,15788 14936,15857 14967,15885
-#: last_checked: 2026-12-26
+#: last_checked: 2026-12-30
 # REMOVED --- #: check_frequency: 60d
 #: next_check: 2027-01-15 (VIZ-Verkehrsmeldung + planb)
 gemeinsamer Geh- und Radweg	RW2; 14653,15738 14808,15788 14936,15857 14967,15885
@@ -5609,7 +5611,7 @@ Verbundsteinpflaster	RW1; 20323,16706 20390,16663
 provisorische Radspur	RW4; 20390,16663 20392,16621 20379,16585
 kein Radweg, Radfahrüberholverbot	RW0; 20379,16585 20354,16563 20325,16551
 #: XXX früher: Asphalt	RW1;
-#: osm_watch: way id="870445664" version="19"
+#: osm_watch: way id="870445664" version="20"
 #: osm_watch: way id="1389241596" version="3"
 	RW0; 20325,16551 20230,16560 20150,16572
 #: XXX vor der Teilsperrung der Brücke keine Benutzungspflicht
@@ -9676,7 +9678,7 @@ Poller	RW4; 9247,4915 9239,4980 9206,5193
 #: source_id: LMS-BR:426671/72 viz2021:13.37412,52.46869, vizapi2026:1153/2026 (Schöneberger Str./Ringbahnstr., Fahrbahnverengung, bis 30.11.2026) (bei vizapi2026 entfernt) (bis 23.12.2026) (bis 29.01.2027)
 #: source_id: planb2026:13.37313754,52.46918969,07.04.2026, ("Sicherung gemäß Vz.-plan", an der Alboinstr./A100, bis 27.10.2026) (vorfristig inaktiv) (bis 15.01.2027) (bis 28.02.2027)
 #: source_id: planb2026:13.37804884,52.46634064,13.07.2026, ("Sicherung gemäß Vz.-plan", Schöneberger/Borussiastr., bis 27.11.2026) (inaktiv)
-#: source_id: planb2026:13.37429521,52.46852017,27.10.2026,06:00 ("Fahrstreifen-Reduzierung", Schöneberger Str./Ringbahnstr., bis 30.11.2026) (vorfristig inaktiv) (bis 23.12.2026) (vorfristig inaktiv)
+#: source_id: planb2026:13.37429521,52.46852017,27.10.2026,06:00 ("Fahrstreifen-Reduzierung", Schöneberger Str./Ringbahnstr., bis 30.11.2026) (vorfristig inaktiv) (bis 23.12.2026) (vorfristig inaktiv) (bis 29.01.2027)
 #: osm_watch: way id="4357826" version="25"
 #: osm_watch: way id="354645907" version="21"
 #: osm_watch: way id="354645904" version="15"
