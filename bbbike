@@ -11136,7 +11136,13 @@ sub plot_sperre {
 	if (($edit_mode || $edit_normal_mode || $args{FastUpdate}) and !$diffed_str) {
 	    warn "Try to copy original data" if $verbose;
 	    my $r = $complete_str->copy_orig;
-	    warn "Returned $r" if $verbose;
+	    if ($verbose) {
+		if ($r) {
+		    warn "Returned $r";
+		} else {
+		    warn "copy_orig did not return anything. Source info:\n" . $complete_str->info;
+		}
+	    }
 	}
 
     };
