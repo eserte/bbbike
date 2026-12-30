@@ -1140,7 +1140,11 @@
 
 (defun bbbike--get-osm-elem-version-elisp (elemtype elemid)
   (let* ((url (format "https://api.openstreetmap.org/api/0.6/%s/%s" elemtype elemid))
-         (buffer (url-retrieve-synchronously url))
+         (buffer (if (and (not (version< emacs-version "26.1"))
+                        (version< emacs-version "26.3"))
+                     (let ((gnutls-algorithm-priority "NORMAL:-VERS-TLS1.3"))
+                       (url-retrieve-synchronously url))
+                   (url-retrieve-synchronously url)))
          (content (with-current-buffer buffer
                     (goto-char (point-min))
                     (re-search-forward "\n\n" nil 'move)
