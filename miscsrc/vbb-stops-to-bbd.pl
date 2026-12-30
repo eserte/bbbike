@@ -4,7 +4,7 @@
 #
 # Author: Slaven Rezic
 #
-# Copyright (C) 2013,2016,2025 Slaven Rezic. All rights reserved.
+# Copyright (C) 2013,2016,2025,2026 Slaven Rezic. All rights reserved.
 # This program is free software; you can redistribute it and/or
 # modify it under the same terms as Perl itself.
 #
@@ -44,9 +44,11 @@ while (my $row = $csv->getline($fh)) {
 	next;
     }
     if ($add_dep_board_url) {
-	if ($row{'stop_id'} =~ m{^de:\d+:(\d+)}) {
-	    my $url = sprintf "http://fahrinfo.vbb.de/bin/stboard.exe/dn?L=vs_newcms&input=%s&boardType=dep&maxJourneys=50&selectDate=today&productsFilter=111111101&start=yes&dirInput=&", $1;
-	    print "#: url: $url\n";
+	if (my($reg_id, $stop_id) = $row{'stop_id'} =~ m{^de:(\d+):(\d+)}) {
+	    #my $url = sprintf "http://fahrinfo.vbb.de/bin/stboard.exe/dn?L=vs_newcms&input=%s&boardType=dep&maxJourneys=50&selectDate=today&productsFilter=111111101&start=yes&dirInput=&", $stop_id;
+	    #print "#: url: $url\n";
+	    my $dkb_url = "https://digitales-kursbuch.de/tafel?halte=de%3A" . $reg_id . "%3A" . $stop_id;
+	    print "#: url: $dkb_url\n";
 	}
     }
     print $stop_name, "\t", "X", " ", $row{'stop_lon'}.','.$row{'stop_lat'}, "\n";
