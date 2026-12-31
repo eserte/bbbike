@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "name": "Page Watch",
+  "version": "0.1.0",
+  "description": "Save and compare page text snapshots in your Firefox session.",
+  "permissions": ["activeTab", "downloads", "storage", "tabs", "<all_urls>"],
+  "browser_action": {
+    "default_title": "Page Watch",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "applications": {
+    "gecko": {
+      "id": "pagewatch@bbbike.org",
+      "strict_min_version": "91.0"
+    }
+  }
+}

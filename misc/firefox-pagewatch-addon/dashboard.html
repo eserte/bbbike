@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Watch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div><h1>Page Watch</h1><p>Saved page text and snapshot history</p></div>
+    <button id="recheck-selected">Recheck selected</button>
+  </header>
+  <p id="status" role="status"></p>
+  <section class="table-wrap" aria-label="Watched pages">
+    <table>
+      <thead><tr>
+        <th><input id="select-all" type="checkbox" aria-label="Select all watches"></th>
+        <th><button data-sort="url">URL</button></th>
+        <th><button data-sort="title">Title</button></th>
+        <th><button data-sort="lastCheckedAt">Last checked</button></th>
+        <th><button data-sort="lastChangedAt">Last changed</button></th>
+        <th>History</th><th>Actions</th>
+      </tr></thead>
+      <tbody id="watches"></tbody>
+    </table>
+  </section>
+  <section id="comparison" hidden>
+    <h2>Compare snapshots <span id="compare-title"></span></h2>
+    <div class="compare-controls">
+      <label>Older <select id="older"></select></label>
+      <label>Newer <select id="newer"></select></label>
+    </div>
+    <pre id="diff" aria-live="polite"></pre>
+  </section>
+  <script src="dashboard.js"></script>
+</body>
+</html>

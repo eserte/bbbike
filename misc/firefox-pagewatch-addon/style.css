@@ -1,0 +1,23 @@
+:root { color-scheme: light dark; font: 14px system-ui, sans-serif; }
+body { margin: 0; padding: 1.25rem; color: CanvasText; background: Canvas; }
+body.popup { width: 250px; padding: 1rem; }
+h1 { margin: 0 0 .4rem; font-size: 1.35rem; }
+h2 { font-size: 1.1rem; margin-top: 1.8rem; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+header p { color: GrayText; margin: 0; }
+button, select { font: inherit; margin: .15rem; padding: .35rem .6rem; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: .5; }
+.secondary { width: 100%; margin-top: .5rem; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+th, td { padding: .5rem; border-bottom: 1px solid color-mix(in srgb, CanvasText 20%, transparent); text-align: left; vertical-align: top; }
+th button { font-weight: 700; margin: 0; border: 0; background: transparent; }
+td:first-child { max-width: 24rem; overflow-wrap: anywhere; }
+td:nth-child(2) { min-width: 9rem; }
+td a { color: LinkText; }
+.danger { color: #b42318; }
+#status { min-height: 1.2em; color: GrayText; }
+.compare-controls { display: flex; flex-wrap: wrap; gap: 1rem; }
+pre { padding: 1rem; overflow: auto; max-height: 65vh; border: 1px solid color-mix(in srgb, CanvasText 20%, transparent); white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 700px) { header { align-items: flex-start; flex-direction: column; } }
