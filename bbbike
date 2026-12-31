@@ -667,17 +667,13 @@ $oldpath = $bbbike_routedir;
 $save2_path = $home;
 
 {
-    # Hopefully robust determination of temporary directory
     die "\$bbbike_configdir is not set" if !defined $bbbike_configdir;
     my $cachedir = catfile($bbbike_configdir, "cache");
-    if (!-d $cachedir) {
-	mkdir $cachedir, 0700;
+    if (!set_cache_dirs($cachedir)) {
+	if (!set_cache_dirs($tmpdir)) {
+	    warn "WARNING: no cache directory can be used, expect problems!\n";
+	}
     }
-    set_cache_dirs(
-	(-d $cachedir && -w $cachedir
-	? $cachedir
-	: $tmpdir)
-    );
 }
 
 {
@@ -21527,9 +21523,19 @@ sub now_time_hires { Tk::timeofday() }
 
 sub set_cache_dirs {
     my($dir) = @_;
+    if (!-d $dir) {
+	mkdir $dir, 0700;
+    }
+    if (!-d $dir || !-w $dir) {
+	warn "WARNING: set_cached_dirs: directory '$dir' could be created or is not writable.\n";
+	return 0;
+    }
+
     $cache_root = $dir;
     $Karte::cache_root = $dir;
     $Strassen::Util::cachedir = $dir;
+
+    return 1;
 }
 
 # evtl. utimes benutzen
