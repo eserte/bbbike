@@ -39,6 +39,15 @@ for my $add_org_file ("$ENV{HOME}/src/bbbike-aux/tmp/bplan.org") {
 for my $add_plain_file (bsd_glob("$ENV{HOME}/backup/changedetection.io/*/watch.json")) {
     push @add_bbbike_grep, '--add-file-with-encoding', $add_plain_file.':utf-8';
 }
+{
+    my %last_url_file;
+    for my $add_plain_file (bsd_glob("$ENV{HOME}/Downloads/page-watch/*.json")) {
+	if ($add_plain_file =~ m{/Downloads/page-watch/([^_]+)_(\S+)\.json}) {
+	    $last_url_file{$1} = $add_plain_file;
+	}
+    }
+    push @add_bbbike_grep, map { ('--add-file-with-encoding', $_.":utf-8") } sort values %last_url_file;
+}
 
 # XXX actually it would be good if we could determine which emacs is available,
 # and switch on/off the bug handling
