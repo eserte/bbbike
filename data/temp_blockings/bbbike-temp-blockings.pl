@@ -55816,6 +55816,7 @@ EOF
 #: check_frequency: 90d vvv
 #: next_check: 2028-03-15 (entwicklungsstadt) vvv
 Manfred-von-Richthofen-Str.	q4::inwork; 9229,8718 9158,8706 9093,8665 9011,8605
+#: osm_watch: way id="1350768254" version="4"
 Schulenburgring: Sperrung im Kreuzungsbereich	q3::inwork 9011,8605 8972,8643
 #: next_check ^^^
 #: check_frequency ^^^
@@ -58202,7 +58203,7 @@ EOF
 #: source_id: LMS-BR:428201/72 viz2021:13.442709,52.516065, vizapi2026:1225/2026 (bis 04.12.2026) (mittlerweile bei vizapi2026 fälschlicherweise entfernt) (bis 30.12.2026) (bis 15.01.2027)
 #: source_id: bvg2024:240#HIM_FREETEXT_373052 (war 1x entfernt gewesen)
 #: source_id: bvg2024:347#HIM_FREETEXT_373054 (war 1x entfernt gewesen)
-#: source_id: planb2026:13.4436514,52.51506231,12.11.2026,08:30 ("Vollsperrung beider Fahrbahnen", verspätet, bis 30.12.2026)
+#: source_id: planb2026:13.4436514,52.51506231,12.11.2026,08:30 ("Vollsperrung beider Fahrbahnen", verspätet, bis 30.12.2026) (inaktiv)
 #: by: https://fahrinfo.vbb.de/him-uploads/1794573933925_1.jpg
 #: note: der östliche Bürgersteig grenzt an eine Grünfläche und ist nicht besonders frequentiert
 #: traffic_note: Mittlerweile Ausweichverkehr über Kadiner Str. und Hildegard-Jadamowitz-Str.

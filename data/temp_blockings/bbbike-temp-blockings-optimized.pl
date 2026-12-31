@@ -2913,7 +2913,7 @@ Ein/Ausgang Oderstraße/Crashgate mit Drehtor	1::night 11608,7267 11598,7264
          'from' => undef,
          'id' => 2068,
          'recurring' => 1,
-         'text' => 'Ehemaliger Flughafen Tempelhof: das Befahren ist nur tagsüber möglich (im Dezember von 7.30 bis 17.00 Uhr). Achtung: das Verlassen des Geländes nach Sonnenuntergang ist für Tandems und Anhänger schwierig oder gar nicht möglich.',
+         'text' => 'Ehemaliger Flughafen Tempelhof: das Befahren ist nur tagsüber möglich (im Januar von 7.30 bis 17.00 Uhr). Achtung: das Verlassen des Geländes nach Sonnenuntergang ist für Tandems und Anhänger schwierig oder gar nicht möglich.',
          'until' => undef
        },
        undef,
@@ -3391,7 +3391,7 @@ Uhlandstr.: Einbahnstraßenregelung zwischen Steinplatz und Kantstr.	q4::inwork; 
          'from' => undef,
          'id' => 2413,
          'recurring' => 1,
-         'text' => 'Friedhofswege nachts gesperrt (Öffnungszeiten: Dezember 8.00 - 16.00 Uhr)',
+         'text' => 'Friedhofswege nachts gesperrt (Öffnungszeiten: Januar 8.00 - 16.00 Uhr)',
          'until' => undef
        },
        undef,
@@ -4694,7 +4694,21 @@ Landjägerbrücke, Alter Markt, Lüdersstr.: Einbahnstraßenregelung	q4::inwork; 224
        undef,
        undef,
        undef,
-       undef,
+       {
+         'data' => '#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2019/pressemitteilung.813076.php (ab August 2019)
+#: by: https://www.berliner-woche.de/kreuzberg/c-verkehr/berlins-erste-spielstrasse_a216586 (ab 7. August 2019)
+#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2022/pressemitteilung.1198000.php
+#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2024/pressemitteilung.1430940.php (Saisonstart am 3. April 2024)
+#: by: https://www.berliner-woche.de/friedrichshain-kreuzberg/c-umwelt/saison-beginnt-in-boeckhstrasse_a411440
+	q4::temp::play 11175,9882 11197,9894 11411,9810
+',
+         'from' => 1806444000,
+         'id' => 3146,
+         'recurring' => 1,
+         'text' => 'Böckhstr.: zwischen Grimmstr. und Graefestr. mittwochs zwischen 14 und 18 Uhr temporäre Spielstraße, unter Umständen nur Schrittgeschwindigkeit möglich, vom 1.4. bis 30.9.',
+         'type' => 'handicap',
+         'until' => 1822320000
+       },
        undef,
        {
          'data' => '#: tempex: sunset-T08 vvv
@@ -4878,7 +4892,21 @@ Landjägerbrücke, Alter Markt, Lüdersstr.: Einbahnstraßenregelung	q4::inwork; 224
        undef,
        undef,
        undef,
-       undef,
+       {
+         'data' => '#: by: https://www.berliner-woche.de/prenzlauer-berg/c-verkehr/an-einem-nachmittag-im-monat-wird-die-gudvanger-strasse-nun-offiziell-gesperrt_a274891 (hier: ab Juli 2020)
+#: by: http://www.spielstrassen.de/initiativen.php?init=Templiner_Str (hier: ab 30.6.2020, Hausnummern 15 bis 19)
+#: by: https://www.berliner-woche.de/prenzlauer-berg/c-verkehr/fuer-die-spielstrasse-unterschreiben_a277858
+#: by: https://www.berliner-woche.de/prenzlauer-berg/c-verkehr/templiner-strasse-wird-spielstrasse_a276796 (Hausnummern hier vermutlich falsch)
+#: by: https://www.berliner-woche.de/prenzlauer-berg/c-verkehr/templiner-strasse-ist-temporaere-spielstrasse_a392084 (mittlerweile von Mai bis September)
+	q4::temp::play 10670,14116 10716,14195 10739,14228
+',
+         'from' => 1809122400,
+         'id' => 3254,
+         'recurring' => 1,
+         'text' => 'Templiner Str.: zwischen Zionskirchstr. und Schwedter Str. dienstags zwischen 15 Uhr und 18 Uhr temporäre Spielstraße, unter Umständen nur Schrittgeschwindigkeit möglich, vom 1.5. bis 30.9. (außer Schulferien)',
+         'type' => 'handicap',
+         'until' => 1822320000
+       },
        undef,
        undef,
        undef,
@@ -5209,17 +5237,98 @@ Passauer Str.: Fahrbahn gesperrt	q4::inwork 6021,10405 6116,10688
        undef,
        undef,
        undef,
+       {
+         'data' => '#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2021/pressemitteilung.1084386.php
+#: by: https://www.berliner-woche.de/friedrichshain-kreuzberg/c-verkehr/saison-startet_a311283 (und die anderen neuen Spielstraßen in FH-KB)
+#: by: https://fixmyberlin.de/friedrichshain-kreuzberg/spielstrassen
+#: by: https://fixmyberlin.de/friedrichshain-kreuzberg/spielstrassen/kieze
+#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2022/pressemitteilung.1198000.php
+#: by: https://www.berliner-woche.de/friedrichshain-kreuzberg/c-verkehr/neun-spielstrassen-im-sommer_a343397
+#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=10412 (allgemein zu temporären Spiel- und Nachbarschaftsstraßen)
+# REMOVED --- #: XXX Spielstraße wurde verstetigt; genaue Geltungszeiten? --- #: next_check: 2022-05-24
+	q4::temp::play 14798,12502 15005,12443
+',
+         'from' => 1811714400,
+         'id' => 3368,
+         'recurring' => 1,
+         'text' => 'Bänschstr.: zwischen Voigtstr. und Pettenkoferstr. sonntags zwischen 15 und 18 Uhr temporäre Spielstraße, unter Umständen nur Schrittgeschwindigkeit möglich, vom 01.06. bis 31.08., außer in den Sommerferien',
+         'type' => 'handicap',
+         'until' => 1819728000
+       },
+       {
+         'data' => '#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2021/pressemitteilung.1084386.php
+#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2022/pressemitteilung.1198000.php
+# REMOVED --- #: XXX wird diese Spielstraße verstetigt? --- #: last_checked: 2021-05-13 --- #: next_check: 2022-05-17
+	q4::temp::play 13273,12902 13369,12698
+',
+         'from' => 1809036000,
+         'id' => 3369,
+         'recurring' => 1,
+         'text' => 'Richard-Sorge-Str.: zwischen Mühsamstr. und Straßmannstr. sonntags zwischen 14 und 18 Uhr temporäre Spielstraße, unter Umständen nur Schrittgeschwindigkeit möglich, vom 01.05. bis 30.09., außer in den Sommerferien',
+         'type' => 'handicap',
+         'until' => 1822320000
+       },
+       {
+         'data' => '#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2021/pressemitteilung.1084386.php
+#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2022/pressemitteilung.1198000.php
+# REMOVED --- #: XXX Spielstraße wurde möglicherweise verstetigt; genaue Geltungszeiten? --- #: last_checked: 2021-05-12 --- #: next_check: 2022-05-12
+	q4::temp::play 14468,11203 14531,11142
+',
+         'from' => 1809036000,
+         'id' => 3370,
+         'recurring' => 1,
+         'text' => 'Simplonstr.: zwischen Helmerdingstr. und Matkowskystr. mittwochs zwischen 15.30 und 18.30 Uhr temporäre Spielstraße, unter Umständen nur Schrittgeschwindigkeit möglich, vom 01.05. bis 30.09., außer in den Sommerferien',
+         'type' => 'handicap',
+         'until' => 1822321800
+       },
+       undef,
+       {
+         'data' => '#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2021/pressemitteilung.1084386.php
+#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2022/pressemitteilung.1198000.php
+# REMOVED (ja, Schilder hängen) --- #: XXX wird diese Spielstraße verstetigt? --- #: next_check: 2022-05-31
+	q4::temp::play 12286,9739 12398,9938
+',
+         'from' => 1811714400,
+         'id' => 3372,
+         'recurring' => 1,
+         'text' => 'Forster Str.: zwischen Reichenberger Str. und Paul-Lincke-Ufer jeden Mittwoch zwischen 15 und 18 Uhr temporäre Spielstraße, unter Umständen nur Schrittgeschwindigkeit möglich, vom 01.06. bis 30.09., außer in den Sommerferien',
+         'type' => 'handicap',
+         'until' => 1822320000
+       },
        undef,
        undef,
        undef,
        undef,
-       undef,
-       undef,
-       undef,
-       undef,
-       undef,
-       undef,
-       undef,
+       {
+         'data' => '#: by: https://www.berliner-woche.de/neukoelln/c-verkehr/zwei-spielstrassen-freigegeben_a309426
+#: by: https://www.berlin.de/ba-neukoelln/aktuelles/pressemitteilungen/2022/pressemitteilung.1214512.php
+#: by: https://berliner-abendblatt.de/2022/06/08/zwei-spielstrassen-fuer-neukoelln/
+#: by: https://www.berliner-woche.de/neukoelln/c-verkehr/anzengruber-und-sanderstrasse-werden-sonntags-teilweise-zum-spielplatz_a348422
+# REMOVED (done) --- #: XXX Spielstraße ab 2023 vom 15.05. -> from+text anpassen --- #: next_check: 2022-09-15
+	q4::temp::play 11917,9663 12074,9689
+',
+         'from' => 1810332000,
+         'id' => 3377,
+         'recurring' => 1,
+         'text' => 'Sanderstr.: zwischen Hobrechtstr. und Friedelstr. sonntags zwischen 14 und 18 Uhr temporäre Spielstraße, unter Umständen nur Schrittgeschwindigkeit möglich, vom 15.05. bis 15.09.',
+         'type' => 'handicap',
+         'until' => 1821024000
+       },
+       {
+         'data' => '#: by: https://www.berlin.de/ba-neukoelln/aktuelles/pressemitteilungen/2022/pressemitteilung.1214512.php
+#: by: https://berliner-abendblatt.de/2022/06/08/zwei-spielstrassen-fuer-neukoelln/
+#: by: https://www.berliner-woche.de/neukoelln/c-verkehr/anzengruber-und-sanderstrasse-werden-sonntags-teilweise-zum-spielplatz_a348422
+# REMOVED (done) --- #: XXX Spielstraße ab 2023 vom 15.05. -> from+text anpassen --- #: next_check: 2022-09-15
+	q4::temp::play 13038,8394 12856,8344
+',
+         'from' => 1810332000,
+         'id' => 3378,
+         'recurring' => 1,
+         'source_id' => 'https://www.berliner-woche.de/neukoelln/c-verkehr/zwei-spielstrassen-freigegeben_a309426',
+         'text' => 'Anzengruberstr.: zwischen Donaustr. und Sonnenallee sonntags zwischen 14 und 18 Uhr temporäre Spielstraße, unter Umständen nur Schrittgeschwindigkeit möglich, vom 15.05. bis 15.09.',
+         'type' => 'handicap',
+         'until' => 1821024000
+       },
        undef,
        undef,
        undef,
@@ -5729,7 +5838,20 @@ Wiltbergstr.: Komplettsperrung	2::inwork 16166,25767 16121,25818
        undef,
        undef,
        undef,
-       undef,
+       {
+         'data' => '#: url: https://www.wuhlheide.de/programm
+#: note: zwischen den Konzertterminen offen, z.B. gesehen am 2022-07-03, 2024-06-09
+#: note: 2023 gibt es Konzerttermine zwischen dem 10. Juni 2023 und 09. September 2023; Nachtrag: am 17. September 2023 gab es wohl auch eins
+#: note: 2024 gibt es Konzerttermine zwischen dem 22. Juni 2024 und 14. September 2024
+#: note: 2026 gibt es Konzerttermine zwischen dem 10. Juli 2026 und 13. September 2026 (vielleicht auch früher?); Sperrung während der AnnenMayKantereit-Konzerte (Mitte August 2026) gesehen
+	2::temp 20199,6318 20106,6357 20081,6368 19995,6406
+',
+         'from' => 1815084000,
+         'id' => 3570,
+         'text' => 'Eichgestell: der Weg kann entlang der Parkbühne Wuhlheide komplett gesperrt sein, Konzertsaison von Juni/Juli bis Mitte September',
+         'type' => 'gesperrt',
+         'until' => 1820937600
+       },
        {
          'data' => '#: by: Gonsolo & osm
 	2::temp -8489,-2220 -8574,-2204 -8653,-2195
@@ -7028,7 +7150,17 @@ Magnus-Hirschfeld-Ufer: Fußgängerschutztunnel	q3::inwork 7625,12628 7559,12601
        undef,
        undef,
        undef,
-       undef,
+       {
+         'data' => '#: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2025/pressemitteilung.1546998.php
+	q4::temp::play 9570,10566 9556,10666
+',
+         'from' => 1808776800,
+         'id' => 4046,
+         'recurring' => 1,
+         'text' => 'Friedrichstr.: zwischen Rahel-Varnhagen-Promenande und Franz-Klühs-Str. jeden Dienstag von 13:30 bis 18:30 Uhr temporäre Spielstraße, unter Umständen nur Schrittgeschwindigkeit möglich, vom 28. April bis zum 13. Oktober (außer Sommerferien) ',
+         'type' => 'gesperrt',
+         'until' => 1823445000
+       },
        undef,
        undef,
        undef,
@@ -9266,17 +9398,7 @@ Fehrbelliner Str.	2::temp -3761,15604 -3727,15695
        },
        undef,
        undef,
-       {
-         'data' => '#: source_id: LMS-BR:396580/72 viz2021:13.29513,52.47536,20.01.2026,07:00 (bis 31.03.2026) (bis 30.06.2026) (bis 31.12.2026) (bis 30.10.2026) (bis 21.12.2026) (inaktiv)
-#: source_id: planb2026:13.2948097,52.47538477,20.01.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 30.10.2026) (bis 31.12.2026)
-	q4::inwork; 3084,7599 2911,7686 2786,7721
-',
-         'from' => 1768802400,
-         'id' => 4527,
-         'text' => 'Friedrichshaller Str.: Bauarbeiten zwischen Cunostr. und Kolberger Platz, Sperrung, evtl. sind auch Radfahrer betroffen, voraussichtlich bis Ende Dezember 2026',
-         'type' => 'handicap',
-         'until' => 1798757999
-       },
+       undef,
        undef,
        undef,
        undef,
@@ -9985,7 +10107,19 @@ Bäumerplan: Sperrung der Fahrbahn	q4::inwork 8527,8293 8482,8227 8461,8097
        undef,
        undef,
        undef,
-       undef,
+       {
+         'data' => '#: note: möglicherweise nur im Frühling/Sommer? Gesehen auch im Sommer 2022 + August 2024; laut osm im März 2025 offen gewesen
+#: by: https://theater-schwedt.de/odertalfestspiele (von Juni bis September 2026)
+#: osm_watch[closed]: note 1414569 5
+Freilichtbühne Schwedt (Odertalbühne)	2::temp 69562,73280 69634,73330
+',
+         'from' => 1811800800,
+         'id' => 4664,
+         'recurring' => 1,
+         'text' => 'Freilichtbühne Schwedt (Odertalbühne): Veranstaltungen von Juni bis September, Uferweg gesperrt',
+         'type' => 'gesperrt',
+         'until' => 1822327200
+       },
        undef,
        undef,
        undef,
@@ -10188,19 +10322,7 @@ Uferweg am Britzer Verbindungskanal: Sperrung während der Erneuerung	2::inwork 1
        },
        undef,
        undef,
-       {
-         'data' => '#: source_id: planb2026:13.38210622,52.46704655,19.01.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 30.09.2026) (bis 30.11.2026) (bis 30.12.2026)
-#: note: hier möglicherweise längerer Abschnitt gesperrt
-Neue Straße	q4::inwork 9052,6664 9046,6784 9048,6877
-#: note: q4 -> q3, weil wohl nur der Kreuzungsbereich betroffen ist
-Borussiastr.	q3::inwork 8846,6781 9046,6784 9245,6791
-',
-         'from' => 1784784734,
-         'id' => 4691,
-         'text' => 'Neue Straße/Borussiastr.: Bauarbeiten, Sperrung, vermutlich ist auch der Radverkehr betroffen, voraussichtlich bis Ende Dezember 2026',
-         'type' => 'handicap',
-         'until' => 1798671599
-       },
+       undef,
        undef,
        undef,
        undef,
@@ -10247,6 +10369,7 @@ Borussiastr.	q3::inwork 8846,6781 9046,6784 9245,6791
 #: check_frequency: 90d vvv
 #: next_check: 2028-03-15 (entwicklungsstadt) vvv
 Manfred-von-Richthofen-Str.	q4::inwork; 9229,8718 9158,8706 9093,8665 9011,8605
+#: osm_watch: way id="1350768254" version="4"
 Schulenburgring: Sperrung im Kreuzungsbereich	q3::inwork 9011,8605 8972,8643
 #: next_check ^^^
 #: check_frequency ^^^
@@ -10500,39 +10623,7 @@ Windscheidstr.: unter der Brücke nicht gesperrt, Sperrung erst im Kreuzungsberei
        },
        undef,
        undef,
-       {
-         'data' => '#: by: https://www.berlin.de/sen/uvk/presse/pressemitteilungen/2026/pressemitteilung.1697213.php (Arbeiten ab 27.7.2026)
-#: by: https://www.entwicklungsstadt.de/bruecke-an-der-wuhlheide-abriss-der-rampen-beginnt-fahrspuren-gesperrt/ (Bauzeit: etwa vier Monate, also bis Ende November 2026?)
-#: by: https://bsky.app/profile/vizberlin.bsky.social/post/3mrm4ah7c7c26
-#: by: https://www.entwicklungsstadt.de/wuhlheide-bruecke-absperrungen-stehen-vom-abriss-ist-noch-wenig-zu-sehen/
-#: by: https://www.entwicklungsstadt.de/wuhlheide-bruecke-in-oberschoeneweide-abriss-der-ersten-rampe-hat-begonnen/
-#: by: https://www.entwicklungsstadt.de/strassenbahn-nach-ostkreuz-wuhlheide-bruecken-abriss-schafft-platz-fuer-tram-idee/
-#: by: https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/brueckenbau/bruecke-an-der-wuhlheide/?date=20261010 (Juli bis Dezember 2026)
-#: source_id: LMS-BR:417247/72 viz2021:13.513758,52.469278,27.07.2026,07:00 vizapi2026:755/2026 (bis 11.11.2026) (bei vizapi2026 bis 30.11.2026) (bis 18.12.2026) (bis 08.01.2027)
-#: source_id: planb2026:13.51817625,52.46741302,31.07.2026, ("Fahrstreifen-Reduzierung", bis 30.11.2026) (vorfristig inaktiv) (bis 18.12.2026) (vorfristig inaktiv) (bis 18.12.2026) (inaktiv)
-#: osm_watch: note 5494303 1
-#: osm_watch: note 5679922 1
-# REMOVED (ja, eingetragen) --- #: XXX der Asphalt an der Einmündung Fontanestr. wurden durch einen breiten Mittelstreifen ersetzt --- nach den Bauarbeiten schauen, ob es eine Fußgängerfurt gibt, und wie weit versetzt sie ist
-#: XXX die Einmündung Mentelinstr. wird dauerhaft geschlossen, etwa 40m südöstlich wird wohl eine Überquerungsmöglichkeit für Fußgänger entstehen
-#: last_checked: 2026-12-16 vvv
-#: check_frequency: 21d vvv
-#: next_check: 2027-01-08 (VIZ-Verkehrsmeldung) vvv
-# REMOVED --- #: next_check: 2026-12-18 (VIZ-Verkehrsmeldung + planb) vvv
-# REMOVED --- #: next_check: 2026-12-31 (SenUVK-Seite) vvv
-# REMOVED --- # generiert mit: --- #   ./miscsrc/convert2hafas -specsperre=strassen =(printf "\\t3nocross 18404,6946 18225,7004 18055,7109 18010,7137\\n") | perl -pe \'s/: \\t/\\t/; s/igndisp/inwork/; $_="# $_" if /3nocross/\' ---  An der Wuhlheide -> Fontanestr.	3::inwork 18404,6946 18225,7004 18240,6845 --- Fontanestr. -> An der Wuhlheide	3::inwork 18240,6845 18225,7004 18010,7137
-#: historical_note: später dazugekommen
-Rummelsburger Str. -> Mentelinstr.	3::inwork 18010,7137 17847,7356 17833,7351
-Mentelinstr. -> Rummelsburger Str.	3::inwork 17833,7351 17847,7356 17769,7465
-#: next_check ^^^
-#: check_frequency ^^^
-#: last_checked  ^^^
-',
-         'from' => undef,
-         'id' => 4741,
-         'text' => 'Rummelsburger Str./Mentelinstr.: Überqueren wegen der Abbrucharbeiten nicht möglich; Gesamtmaßnahme bis voraussichtlich Dezember 2026',
-         'type' => 'gesperrt',
-         'until' => 1798757999
-       },
+       undef,
        undef,
        undef,
        undef,
@@ -11152,18 +11243,7 @@ Kronenstr.: Sperrung einer Fahrtrichtung	q4::inwork; 9896,11760 9692,11732
        },
        undef,
        undef,
-       {
-         'data' => '#: source_id: planb2026:13.28863802,52.4793914,26.10.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 04.12.2026) (vorfristig inaktiv) (bis 04.12.2026) (inaktiv)
-#: source_id: planb2026:13.28818953,52.47942333,01.01.2025,07:00 ("Sperrung einer Fahrtrichtung", bis 31.12.2026)
-#: source_id: LMS-BR:426514/72 viz2021:13.287606,52.479421,26.10.2026,06:00 (bis 04.12.2026) (bis 21.12.2026) (inaktiv)
-	q4::inwork 2642,8040 2474,8046 2433,8018
-',
-         'from' => 1792882800,
-         'id' => 4812,
-         'text' => 'Kissinger Str.: Bauarbeiten, Sperrung der Fahrbahn oder Einbahnstraßenregelung, evtl. ist auch der Radverkehr betroffen, geplant bis Ende 2026',
-         'type' => 'handicap',
-         'until' => 1798757999
-       },
+       undef,
        undef,
        {
          'data' => '#: source_id: planb2026:13.34493764,52.55606099,28.11.2025,07:00 ("Sperrung einer Fahrtrichtung", bis 01.11.2028)
@@ -11180,16 +11260,7 @@ Kronenstr.: Sperrung einer Fahrtrichtung	q4::inwork; 9896,11760 9692,11732
          'until' => 1856732400
        },
        undef,
-       {
-         'data' => '#: source_id: 267308726 (bis 28.10.2026) (inaktiv) (bis 27.11.2026) (inaktiv) (bis 31.12.2026)
-	2::inwork 51148,105629 50877,104692
-',
-         'from' => 1792468800,
-         'id' => 4816,
-         'text' => 'Cremzow - Grenz: Bauarbeiten, Sperrung, 21.10.2026 06:00 Uhr bis 31.12.2026 20:00 Uhr',
-         'type' => 'gesperrt',
-         'until' => 1798743600
-       },
+       undef,
        undef,
        undef,
        undef,
@@ -11472,7 +11543,7 @@ Trautenaustr.: Bauarbeiten, Sperrung, auch für den Radverkehr?	q4::inwork 5176,9
 #: source_id: LMS-BR:428201/72 viz2021:13.442709,52.516065, vizapi2026:1225/2026 (bis 04.12.2026) (mittlerweile bei vizapi2026 fälschlicherweise entfernt) (bis 30.12.2026) (bis 15.01.2027)
 #: source_id: bvg2024:240#HIM_FREETEXT_373052 (war 1x entfernt gewesen)
 #: source_id: bvg2024:347#HIM_FREETEXT_373054 (war 1x entfernt gewesen)
-#: source_id: planb2026:13.4436514,52.51506231,12.11.2026,08:30 ("Vollsperrung beider Fahrbahnen", verspätet, bis 30.12.2026)
+#: source_id: planb2026:13.4436514,52.51506231,12.11.2026,08:30 ("Vollsperrung beider Fahrbahnen", verspätet, bis 30.12.2026) (inaktiv)
 #: by: https://fahrinfo.vbb.de/him-uploads/1794573933925_1.jpg
 #: note: der östliche Bürgersteig grenzt an eine Grünfläche und ist nicht besonders frequentiert
 #: traffic_note: Mittlerweile Ausweichverkehr über Kadiner Str. und Hildegard-Jadamowitz-Str.
