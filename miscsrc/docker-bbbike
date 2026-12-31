@@ -53,11 +53,20 @@ my %codename_to_obs_repository = (
 my $latest_archived_debian = 'buster';
 
 my @interleaved_debian_ubuntu_codenames =
-    qw(
-	  squeeze precise wheezy trusty jessie
-	  xenial stretch bionic buster
-	  focal bullseye jammy
-	  bookworm noble trixie resolute forky
+    (
+	qw(
+	      squeeze precise wheezy trusty jessie
+	      xenial stretch bionic buster
+	      focal bullseye jammy
+	      bookworm noble trixie
+        ),
+	# the "latest" marker for debian
+	qw(
+	      latest
+        ),
+	qw(
+	      resolute forky
+        ),
     );
 
 sub usage (;$) {
