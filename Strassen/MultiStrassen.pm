@@ -1,16 +1,16 @@
 # -*- perl -*-
 
 #
-# Copyright (c) 1995-2001,2019,2023 Slaven Rezic. All rights reserved.
+# Copyright (c) 1995-2001,2019,2023,2026 Slaven Rezic. All rights reserved.
 # This is free software; you can redistribute it and/or modify it under the
 # terms of the GNU General Public License, see the file COPYING.
 #
-# Author: Slaven Rezic (srezic@cpan.org)
+# Author: Slaven Rezic
 #
 
 package Strassen::MultiStrassen;
 
-$VERSION = '1.20';
+$VERSION = '1.21';
 
 package MultiStrassen;
 use strict;
@@ -217,11 +217,22 @@ sub info {
     my($self) = @_;
     my $info = "object: $self\n";
     $info .= "is_current: " . ($self->is_current ? 'true' : 'false') . "\n";
+
     $info .= "members:\n";
-    for my $i (0 .. $#{$self->{SubObj}}) {
-	$info .= "- # $i\n";
-	$info .= "  File: " . (defined $self->{File}[$i] ? $self->{File}[$i] : "<undef>") . "\n";
-	$info .= "  SubObj: $self->{SubObj}[$i]\n";
+    my @ranges; # contains indexes and possibly "# ..." entries
+    if (@{$self->{SubObj}} < 13) {
+	@ranges = (0 .. $#{$self->{SubObj}});
+    } else {
+	@ranges = (0 .. 5, '# ... reduced ...', $#{$self->{SubObj}}-5..$#{$self->{SubObj}});
+    }
+    for my $i (@ranges) {
+	if ($i =~ /^#/) {
+	    $info .= "$i\n";
+	} else {
+	    $info .= "- # $i\n";
+	    $info .= "  File: " . (defined $self->{File}[$i] ? $self->{File}[$i] : "<undef>") . "\n";
+	    $info .= "  SubObj: $self->{SubObj}[$i]\n";
+	}
     }
     $info;
 }
