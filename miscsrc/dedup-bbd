@@ -19,7 +19,9 @@ my %seen_coords;
 while(<>) {
     s/^.*\t/\t/;
     /\t\S+\s+(.*)/;
-    if (not $seen_coords{$1}) {
+    if (!defined $1) {
+	print;
+    } elsif (not $seen_coords{$1}) {
 	$seen_coords{$1}++;
 	my $revcoords = join ' ', reverse split / /, $1;
 	$seen_coords{$revcoords}++;
