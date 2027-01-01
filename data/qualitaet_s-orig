@@ -1730,6 +1730,7 @@ Müggelbergallee: Asphaltstreifen in der Mitte	Q0 23185,1649 23278,1668
 Müggelbergplatz: Kopfsteinpflaster	Q2 23293,1697 23278,1668 23303,1650 23321,1678 23293,1697
 #: historical_note: früher (bis Sommer 2023) Kopfsteinpflaster	Q2
 Müggelbergallee: Asphaltstreifen in der Mitte	Q0 23321,1678 23409,1699 23618,1746
+#: next_check_id: MUEGGELBERGALLEE-2026
 #: historical_note: früher (bis 2026) als "Waldweg, meist OK, Q1-" getaggt, mittlerweile vermutlich wegen Baustellenverkehr wesentlich schlechter
 (Müggelbergallee - Straße zum Müggelturm): sandiger Waldweg	Q3 23618,1746 24265,1891 24879,1728
 (Müggelbergallee - Müggelheimer Damm): Waldweg, meist OK	Q1- 24265,1891 24528,1949 24630,2034
@@ -2088,6 +2089,7 @@ Schönholzer Weg: asphaltiert	Q0 8001,20530 8003,20507
 #: by: https://www.berlin.de/ba-pankow/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/planung/artikel.1571503.php
 #: by: https://www.berlin.de/ba-pankow/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/planung/250513-lageplan-schoenholzer-weg-komprimiert.pdf (keine Radspuren; direkte Radwegverbindung zur Kreuzung Hauptstr./Kastanienallee; Unterbindung des Durchgangsverkehrs zur Kastanienallee)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26599.pdf (Erwähnung der Asphaltierung)
+#: by: https://www.tagesspiegel.de/berlin/139-kilometer-strecke-sind-bislang-geplant-diese-neuen-radwege-sollen-2027-in-berlin-gebaut-werden-16439350.html ("Mischverkehr", 463m)
 #: osm_watch: way id="34428911" version="18" vvv
 #: osm_watch: note 4459967 2 vvv
 #: XXX wird hier asphaltiert? vvv
@@ -14261,7 +14263,7 @@ Ulrich-Plenzdorf-Str.: Asphalt	Q0 14994,10732 15071,10716 15151,10699
 An den Eiswerken: Asphalt	Q0 15004,10791 14994,10732 14984,10677
 #: next_check_id: RUMMELSBURGERBUCHT-2021
 #: XXX Wie wird der endgültige Belag aussehen?
-#: last_checked: 2026-12-27
+#: last_checked: 2026-12-31 (daf)
 #: check_frequency: 30d
 Paul-und-Paula-Promenade: unbefestigte Baustraße	Q2 14886,10748 14909,10732 14984,10677
 # 

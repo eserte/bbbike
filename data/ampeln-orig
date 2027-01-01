@@ -310,10 +310,10 @@ Michaelbrücke	F::inwork 11676,11839
 # REMOVED --- #: valid: -20251222
 # REMOVED --- Grünberger Str./Gabriel-Max-Str.: Kreuzungsampel und Gegenverkehrsregelung	X::inwork::alternating 14127,11811
 # 
-#: source_id: 257304125 (bis 31.12.2026)
-#: next_check: 2026-12-31
-#: valid: -20261231
-B198 bei Kerkow: Gegenverkehrsregelung	X::inwork::alternating 47908,73136
+# REMOVED --- #: source_id: 257304125 (bis 31.12.2026) (inaktiv)
+# REMOVED --- #: next_check: 2026-12-31
+# REMOVED --- #: valid: -20261231
+# REMOVED --- B198 bei Kerkow: Gegenverkehrsregelung	X::inwork::alternating 47908,73136
 # 
 # REMOVED --- #: by: https://bsky.app/profile/vizberlin.bsky.social/post/3m272aka72s2t (bis Mitte November 2025)
 # REMOVED --- #: source_id: viz2021:13.14647,52.4557, (bis 12.11.2025) (inaktiv)
@@ -397,7 +397,7 @@ Müggelheimer Str./Straßenbahnhaltestelle	F::inwork 22216,4496
 #: also_indoor: traffic (ex-T,G)
 #: add_fragezeichen: Existiert die Gegenverkehrsregelung weiterhin?
 #: note: Zurzeit (April 2026) kann man als Radfahrer Richtung Südwesten weiterhin den Hochbordradweg oder optional die Fahrbahn mit Ampel benutzen
-#: last_checked: 2026-12-03 (traffic)
+#: last_checked: 2027-01-01 (traffic)
 #: check_frequency: 30d (traffic)
 #: next_check: 2027-01-15 (planb + VIZ-Verkehrsmeldung)
 #: valid: -20270115
@@ -1145,6 +1145,7 @@ Bahnhofstr./Briesingstr.: provisorische Ampel	?::inwork 10310,-2136
 	X 13332,10832
 	X 13541,11355
 	F 13454,11119
+#: note: Anforderung für geradeaus fahrende Radfahrer aus der Stralauer Allee zur Straße Alt-Stralau
 	X 14558,10264
 	X 13033,8628
 	X 13333,9017

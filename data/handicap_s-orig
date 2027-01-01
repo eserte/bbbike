@@ -351,9 +351,9 @@ Heidelberger Str.: Einbahnstraßenregelung	q3::inwork; 14011,8787 13837,8932 1366
 # 
 #: next_check_id: MARGGRAFFBRUECKE-2023
 #: osm_watch: way id="1219203456" version="28"
-#: osm_watch: way id="884139300" version="31"
-#: osm_watch: way id="1127801487" version="18"
-#: last_checked: 2026-12-16 (mapillary) vvv
+#: osm_watch: way id="884139300" version="32"
+#: osm_watch: way id="1127801487" version="19"
+#: last_checked: 2026-12-30 (osm) vvv
 #: check_frequency: 90d vvv
 #: next_check: 2027-06-30 (VIZ-Verkehrsmeldung) vvv
 # REMOVED (andere Verkehrsführung) --- Marggraffbrücke: Behelfsbrücke, Engstellen	q2::inwork 16747,6813 16720,6845 16677,6892 16627,6945
@@ -368,7 +368,7 @@ Güldenhofer Ufer: Bauarbeiten, Fahrbahn gesperrt	q4::inwork 16630,6800 16677,689
 #: XXX der Original-Eintrag muss nach Ablauf wieder aktiviert werden
 #: XXX laut osm "Baustellenzufahrt Elsenbrücke"; könnte aber auch mit dem Bauvorhaben "Molecules" zu tun haben (wahrscheinlicher?)
 #: osm_watch: way id="1008972168" version="10"
-#: last_checked: 2026-12-09
+#: last_checked: 2027-01-01
 #: check_frequency: 120d
 #: next_check: 2029-06-30 (agromex website)
 (Hoffmannstr. - Uferweg an den Treptowers): Baustraße, enger Gehweg ist noch offen	q4::inwork 14077,10016 14116,10149
@@ -1367,8 +1367,8 @@ Hüttenroder Weg: Hochbauarbeiten, Engstelle	q2::inwork; 13279,8947 13455,8800
 #: by[nocache]: https://bvv-neukoelln.berlin.de/pi-r/___tmp/tmp/45081036/4TdO9jW0jy8P2moQ8I79JwwgqBs8wmiws9IKXye5/kNJOiul/01-Anlagen/02/1012MA_2063_Stubenrauchstrasse_halbeSperrung_v.pdf (Arbeiten in Höhe Kanalstr. bis Ende Oktober 2025?)
 #: source_id: LMS-BR:372744/72 viz2021:13.495371,52.43164, (Kanalstr., bis 30.06.2026) (bis 30.11.2025) (bis 23.12.2025) (bis 02.01.2026) (inaktiv) (bis 22.01.2026) (inaktiv)
 #: source_id: LMS-BR:376771/72 viz2021:13.48561,52.42415, (bis 30.06.2026) (bis 28.08.2026) (ab Kanalstr., bis 30.09.2026) (mittlerweile ab Neuköllner Str., bis 30.09.2026) (bis 31.12.2026) (bis 01.03.2027)
-#: source_id: planb2026:13.49473836,52.43124572,25.02.2025, ("Sperrung einer Fahrtrichtung", bis 30.09.2026) (inaktiv) (bis 31.12.2026)
-#: source_id: planb2026:13.48550459,52.42414361,06.03.2025, ("Fahrstreifen-Reduzierung", bis 31.12.2026)
+#: source_id: planb2026:13.49473836,52.43124572,25.02.2025, ("Sperrung einer Fahrtrichtung", bis 30.09.2026) (inaktiv) (bis 31.12.2026) (inaktiv)
+#: source_id: planb2026:13.48550459,52.42414361,06.03.2025, ("Fahrstreifen-Reduzierung", bis 31.12.2026) (inaktiv)
 #: last_checked: 2026-11-12 (mapillary) vvv
 #: next_check: 2027-11-01 (VIZ-Verkehrsmeldung) vvv
 # REMOVED --- #: next_check: 2026-10-31 (BVV, bei VIZ allerdings länger) vvv
@@ -6765,7 +6765,7 @@ Apeldorner Weg: Fußgänger, Bordstein	q2+ 3822,8718 3858,8786 3951,8992
 Münstersche Str.: Fußgänger	q2 3840,9683 3698,9624
 #: note: gemeinsamer Geh- und Radweg
 (Hoffmannstr. - Puschkinallee): Fußgänger	q1 14077,10016 14011,9868 13999,9842
-# temporär entfernt: (Hoffmannstr. - Uferweg an den Treptowers): Fußgänger	q1 14077,10016 14116,10149 14126,10176
+# ACTIVATE_LATER: (Hoffmannstr. - Uferweg an den Treptowers): Fußgänger	q1 14077,10016 14116,10149 14126,10176
 August-Lindemann-Str.: Fußgänger	q3 14355,12752 14360,12792
 (Jagdschloß Grunewald - Umgehungschaussee): Fußgänger, Hundeauslaufgebiet	q2 878,6651 884,6701 1024,6898 1066,7093 1125,7184
 (Uferweg am Grunewaldsee): Fußgänger, Hundeauslaufgebiet	q2 1251,7429 1197,7457 1168,7473 1089,7496 1007,7334 928,7252 794,6958 762,6906 682,6865 574,6842 524,6795 478,6738 340,6598
@@ -7259,7 +7259,7 @@ Wegerichstr.: enge Straße	q0- 16678,2330 16666,2437 16663,2450 16538,2543
 #: by: https://entwicklungsstadt.de/wettbewerb-entschieden-so-soll-die-pankower-muehlenpromenade-umgestaltet-werden/
 #: by: https://entwicklungsstadt.de/wp-content/uploads/2025/06/Muehlenpromenade-Lageplan-Greenbox-1.Preis_.jpg
 #: by: https://www.berlin.de/ba-pankow/aktuelles/pressemitteilungen/2025/pressemitteilung.1576486.php
-#: source_id: planb2026:13.44892865,52.54103472,10.08.2026,06:00 ("keine Fahrbahn-Einschränkung", Hanns-Eisler-Straße, bis 31.12.2026)
+#: source_id: planb2026:13.44892865,52.54103472,10.08.2026,06:00 ("keine Fahrbahn-Einschränkung", Hanns-Eisler-Straße, bis 31.12.2026) (inaktiv)
 #: source_id: planb2026:13.45024582,52.54009654,20.07.2026, ("Sicherung gemäß Vz.-plan", Hanns-Eisler-Straße, bis 31.01.2027)
 #: source_id: planb2026:13.45015464,52.54016856,09.12.2024,06:00 ("Haltverbote", Hanns-Eisler-Straße, bis 24.04.2027)
 #: note: Derzeit Bauarbeiten auf den östlichsten 250m, Radwegseite gesperrt, gemeinsamer Rad- und Gehweg auf der Gehwegseite, teilweise schlechtere Qualität des Asphalts

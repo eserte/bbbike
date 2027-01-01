@@ -4786,7 +4786,7 @@ Bitterfelder Brücke: Zugang gesperrt	2::inwork 20354,16563 20336,16581 20297,165
 #: note: siehe auch Kattegatstr. --- hier muss die Einbahnstraßenregelung umgedreht werden
 #: source_id: bvg2024:250#HIM_FREETEXT_308566 (zwischenzeitlich entfernt)
 #: source_id: bvg2024:250#HIM_FREETEXT_307841 (zwischenzeitlich entfernt, 2x)
-#: source_id: planb2026:13.39284854,52.5646458,02.11.2026, ("Fahrbahneinengung", Nordbahnstr., bis 31.12.2026)
+#: source_id: planb2026:13.39284854,52.5646458,02.11.2026, ("Fahrbahneinengung", Nordbahnstr., bis 31.12.2026) (inaktiv)
 #: source_id: LMS-BR:347688/72 viz2021:13.39427,52.56503, (bis 04.01.2027)
 #: last_checked: 2026-12-20 (mapillary) vvv
 #: next_check: 2027-01-04 (VIZ-Verkehrsmeldung) vvv
@@ -4830,7 +4830,7 @@ Matthäikirchplatz: Bauarbeiten, Sperrung	2::inwork 7933,11407 7970,11396 7952,11
 # 
 #: osm_watch[closed]: note 4165928 1
 #: by[nocache]: https://closures.osm.ch/closures?closureId=3237
-#: source_id: planb2026:13.50265147,52.50227465,11.05.2026, ("Vollsperrung beider Fahrbahnen", bis 31.12.2026)
+#: source_id: planb2026:13.50265147,52.50227465,11.05.2026, ("Vollsperrung beider Fahrbahnen", bis 31.12.2026) (inaktiv)
 #: last_checked: 2026-12-27
 #: check_frequency: 75d
 # REMOVED --- #: next_check: 2026-12-31 (planb)
@@ -4983,9 +4983,9 @@ Virchow-Klinikum: Zufahrt gesperrt	2::inwork 6213,14777 6210,14808
 # 
 #: next_check_id: BAB100-2022
 #: osm_watch: note 5229170 5
-#: osm_watch: way id="1579458896" version="2"
+#: osm_watch: way id="1579458896" version="3"
 #: by: https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/aemter/stadtentwicklungsamt/stadtplanung/2026-06-08-protokoll-ag-mobilitaet.pdf (Erwähnung)
-#: last_checked: 2026-12-12
+#: last_checked: 2026-12-30 (osm)
 #: check_frequency: 45d
 Betriebsweg Kiefholzstr. - Görlitzer Bahndamm/Park: noch gesperrt	2::inwork 14073,9273 13970,9349
 # 
@@ -5127,7 +5127,7 @@ Jeanne-Baret-Str.: noch gesperrt	2::inwork 22485,2937 22737,2956
 #: next_check_id: RUMMELSBURGERBUCHT-2021
 # REMOVED --- #: note: Weitere Sperrungen sind in temp blockings, dort wo schon Häuser mit evtl. bezogenen Wohnungen stehen
 #: XXX Wann sind die Straßen offen? vvv
-#: last_checked: 2026-12-27 vvv
+#: last_checked: 2026-12-31 (daf) vvv
 #: check_frequency: 30d vvv
 # REMOVED (offen) --- An den Eiswerken	2::inwork 15004,10791 14994,10732
 An den Eiswerken: mit Bauzaun abgesperrt, manchmal offen	2::inwork 14994,10732 14984,10677
@@ -5468,7 +5468,7 @@ Eierkühlhaus/Stralauer One (Uferseite): wegen Hochbauarbeiten gesperrt	2::inwork
 #: by: https://www.architektur-urbanistik.berlin/index.php?threads/agromex-fanny-zobel-stra%C3%9Fe.5/page-8#post-27408
 #: confirmed_by: srt
 # REMOVED (mehr als zwei Jahre kaputt) --- #: also_indoor: webcam https://portal1548.webcam-profi.de/ (Februar+Juli 2023 + Juli 2024 + Mai 2025: 401) vvv
-#: last_checked: 2026-12-09 vvv
+#: last_checked: 2027-01-01 vvv
 #: check_frequency: 120d vvv
 #: next_check: 2030-12-31 (entwicklungsstadt) vvv
 Uferweg: wegen Bauarbeiten gesperrt	2::inwork 13980,10221 14126,10176 14202,10152
@@ -5947,7 +5947,7 @@ Zuwegung Kieler Brücke: gesperrt, wird neu erstellt	2::inwork 7566,14404 7617,14
 #: osm_watch: node id="10239151904" version="1"
 #: osm_watch: way id="276821479" version="8"
 #: osm_watch: note 3748854 2
-#: source_id: planb2026:13.440102,52.50770775,20.01.2025,07:00 ("Fahrstreifen-Reduzierung" (angrenzende Mariane-von-Rantzau-Str.), bis 31.12.2026)
+#: source_id: planb2026:13.440102,52.50770775,20.01.2025,07:00 ("Fahrstreifen-Reduzierung" (angrenzende Mariane-von-Rantzau-Str.), bis 31.12.2026) (inaktiv)
 #: last_checked: 2026-11-18 (osm)
 #: check_frequency: 60d
 #: next_check: 2027-09-30 (entwicklungsstadt)

@@ -1159,11 +1159,13 @@ Köllnischer Platz/Grünauer Str.: Einrichtung einer Radverkehrsanlage geplant	?::
 #: check_frequency: 360d
 Glienicker Str. - Grünauer Str.: Verbindung wird offiziell + Wegführung durch KGA	?::projected 21617,3287 21826,3129 21865,3095 21967,3102
 # 
+#: next_check_id: MUEGGELBERGALLEE-2026
 #: XXX Kö.24
 #: osm_watch: way id="23369888" version="17"
 #: osm_watch: way id="875854531" version="2"
-#: last_checked: 2026-06-17
+#: last_checked: 2026-12-29 (mapillary)
 #: check_frequency: 120d
+#: next_check: 2027-12-31 (Baustellenschild der Wasserbetriebe)
 Müggelbergallee - Straße zum Müggelturm: Bestandssicherung (und Verbesserung?) der Befahrbarkeit	?::projected 23618,1746 24265,1891 24879,1728
 # 
 #: XXX Kö.28
@@ -1730,7 +1732,7 @@ Wallensteinstr.: Asphaltstreifen geplant --- auch in die andere Richtung?	?::pro
 #: source_id: viz2021:13.515237,52.567077,08.09.2023,07:00 (Leitungsarbeiten bis 22.12.2023) (inaktiv)
 #: source_id: viz2021:13.514671,52.566742,08.09.2023,07:00 (bis 23.02.2024) (inaktiv)
 #: source_id: viz2021:13.515237,52.567077,06.10.2023,10:00 (Leitungsarbeiten bis 17.11.2023) (bis 22.12.2023) (bis 23.02.2024) (bis 07.03.2024) (inaktiv)
-#: source_id: planb2026:13.51299483,52.56620071,03.03.2026, ("Sicherung gemäß Vz.-plan", bis 31.12.2026)
+#: source_id: planb2026:13.51299483,52.56620071,03.03.2026, ("Sicherung gemäß Vz.-plan", bis 31.12.2026) (inaktiv)
 #: last_checked: 2026-10-20 (mapillary)
 #: check_frequency: 90d
 # REMOVED --- #: check_frequency: 120d
@@ -1767,7 +1769,7 @@ Dovestr.: Radstreifen geplant	?::projected 4749,12689 4648,12559
 #: by: https://www.morgenpost.de/berlin/article239804707/Berlin-streicht-sechs-geplante-Radwege.html (Plus-Artikel, vermutlich die Originalmeldung)
 #: by: https://www.berlin.de/ba-charlottenburg-wilmersdorf/politik/bezirksverordnetenversammlung/online/vo020.asp?VOLFDNR=8830 (Antrag (für diese und andere Straßen im Bezirk))
 #: by: https://www.tagesspiegel.de/berlin/kaum-noch-neue-radwege-in-berlin-ausbau-stockt-fordermittel-verfallen-15506512.html (Stornierung von geplanten Radfahrstreifen)
-#: osm_watch: way id="26071046" version="25"
+#: osm_watch: way id="26071046" version="26"
 #: osm_watch: way id="26071048" version="23"
 #: osm_watch: way id="26071050" version="25"
 #: osm_watch: way id="26474540" version="24"
@@ -1873,7 +1875,7 @@ Marzahner Chaussee: Hochbordradweg entsteht	?::inwork; 19192,13350 19198,13272 1
 #: by: https://zukunft-residenzstrasse.de/files/projekte/UL_2_LP_Residenzstr_1BA_P02-01-min.jpg (teilweise Radspuren zwischen Markstr. und Am Schäfersee; Richtung Norden im Bereich des Franz-Neumann-Platzes zusammen mit Busspur; Richtung Süden vor Holländerstr. auf Hochbord geführt; doppelte Ampel für Radfahrer in der Relation Residenzstr. (aus So) -> Holländerstr.)
 #: source_id: LMS-BR:411172/72 viz2021:13.36354,52.56514,08.06.2026,07:00 vizapi2026:565/2026 (Höhe Simmelstr., bis 26.06.2026) (bis 07.07.2026) (bis 05.08.2026) (bis 24.08.2026) (bis 07.09.2026) (bis 27.11.2027) (nur noch in vizapi2026 aktiv) (bis 31.12.2026) (bis 27.11.2027)
 #: source_id: planb2026:13.36569006,52.56311737,25.03.2026,06:00 ("Gehwegvollsperrung", Franz-Neumann-Platz, bis 12.02.2028)
-#: source_id: planb2026:13.3645123,52.56234889,08.06.2026, ("Fahrstreifen-Reduzierung", bis 31.12.2026)
+#: source_id: planb2026:13.3645123,52.56234889,08.06.2026, ("Fahrstreifen-Reduzierung", bis 31.12.2026) (inaktiv)
 #: osm_watch: way id="147432180" version="17"
 #: osm_watch: way id="25630356" version="33"
 #: osm_watch: way id="82456679" version="19"
@@ -5071,12 +5073,13 @@ Teltower Damm: wird die Benutzungspflicht wieder eingeführt?	? 1345,184 1322,352
 #: by: https://bvv-steglitz-zehlendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9963 (Anfrage)
 #: by: https://bvv-steglitz-zehlendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9967 (Anfrage)
 #: by: https://bvv-steglitz-zehlendorf.berlin.de/pi-r/vo020_r.asp?VOLFDNR=9968 (Anfrage)
+#: by: https://www.entwicklungsstadt.de/teltower-damm-warum-die-grossbaustelle-in-zehlendorf-noch-immer-nicht-starten-kann/
 #: source_id: planb2026:13.26505743,52.41942845,15.06.2026,06:00 ("keine Fahrbahn-Einschränkung", östlicher Gehwegbereich, bis 31.01.2027)
 #: XXX Richtung Norden kann der Verkehr (Kfz-Verkehr?) weiter fließen, Richtung Süden wird (nur der Kfz-Verkehr, da ein Radweg existiert?) umgeleitet; Einbahnstraßenregelungen im Kiez wegen der Busumleitungen (wo?)
 #: XXX erster Bauabschnitt (September 2026 bis August 2027) (widersprüchlich: könnte schon am 27. Juli 2026 starten?!)
 #: XXX Gesamtbaumaßnahme bis April 2031
 #: note: Richtung Norden bis Leo-Baeck-Str. ist der Radweg gesperrt und der Gehweg für Radfahrer freigegeben
-#: last_checked: 2026-10-14
+#: last_checked: 2026-12-30 (entwicklungsstadt)
 #: check_frequency: 90d
 # REMOVED --- #: next_check: 2026-08-31 (Tsp)
 #: next_check: 2031-04-30 (Gesamtbaumaßnahme)
@@ -7020,7 +7023,7 @@ B96: parallel geführte Kfz-Straße geplant, ehemalige B96 könnte man dann "degrad
 #: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~16-09-2026-brueckeneinschub-im-zuge-der-b-158-in-oderberg (Fertigstellung der Gesamtmaßnahme zweite Hälfte 2027)
 #: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~30-09-2026-b158_brueckeneinschub-in-oderberg (Freigabe zweite Jahreshälfte 2027)
 #: source_id: LS/221-E/22/018 (vorbereitende Arbeiten bis 28.2.2022) (inaktiv)
-#: source_id: LS/221-E/23/033 (vorbereitende Arbeiten bis 31.08.2025) (Behelfsbrücke) (bis 31.08.2026) (inaktiv) (bis 31.12.2026)
+#: source_id: LS/221-E/23/033 (vorbereitende Arbeiten bis 31.08.2025) (Behelfsbrücke) (bis 31.08.2026) (inaktiv) (bis 31.12.2026) (inaktiv)
 #: osm_watch: way id="30609511" version="15"
 #: last_checked: 2023-08-12
 # REMOVED --- #: check_frequency: 360d
@@ -7648,7 +7651,7 @@ Karl-Marx-Allee: Radweg vor Andreasstr. wird verbreitert	?::projected; 12134,125
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2023/pressemitteilung.1340688.php ("zukünftig")
 #: by: https://www.berliner-woche.de/friedrichshain/c-verkehr/radwege-am-stralauer-platz_a386408 (Erwähnung)
 #: source_id: viz2021:13.43651,52.51765,19.04.2024,06:00 (bis 07.05.2024) (inaktiv)
-#: source_id: planb2026:13.43661789,52.51745467,13.01.2025,06:00 ("Vollsperrung beider Fahrbahnen", bis 31.12.2026)
+#: source_id: planb2026:13.43661789,52.51745467,13.01.2025,06:00 ("Vollsperrung beider Fahrbahnen", bis 31.12.2026) (inaktiv)
 #: osm_watch: way id="1273991435" version="7"
 #: osm_watch: note 4669630 2
 #: XXX nach Fertigstellung Eintrag in handicap_directed anpassen/entfernen
@@ -8335,7 +8338,7 @@ Hennickendorf - B1/Rüdersdorf: existiert hier ein Zweirichtungsradweg auf der ös
 #: by: https://www.nordkurier.de/regional/uckermark/templin-hofft-auf-grossen-radweg-nach-prenzlau-2060632
 #: by: https://www.nordkurier.de/regional/uckermark/faehrkrugbruecke-wird-erst-ab-2025-gebaut-1575714 (zwischen 2025 und 2027)
 #: by: https://www.ls.brandenburg.de/ls/de/service/presse/ansicht/~20-10-2026-b109-start-brueckenneubau-kanal-am-faehrkrug (Gesamtbaumaßnahme bis 2031, Verkehr bleibt weitestgehend aufrechterhalten)
-#: source_id: LS/721-E/20/088 (bis 31.12.2024) (bis 31.12.2025) (inaktiv) (bis 30.12.2026) (bis 31.12.2026)
+#: source_id: LS/721-E/20/088 (bis 31.12.2024) (bis 31.12.2025) (inaktiv) (bis 30.12.2026) (bis 31.12.2026) (inaktiv)
 #: source_id: LS/221-E/26/149 (Gegenverkehrsregelung bis 05.02.2027)
 #: osm_watch: way id="245862156" version="10"
 #: XXX der Radweg soll auf der Nordseite weitergeführt werden, und gleich hinter der Einmündung enden
@@ -8484,8 +8487,9 @@ Lübben (B115): Planung von Radwegen	?::projected 44879,-50774 44951,-51018
 #: by: https://www.o-sp.de/download/lbvbrandenburg/329209
 #: by: https://www.o-sp.de/download/lbvbrandenburg/329362
 #: by: https://www.o-sp.de/download/lbvbrandenburg/329366
-#: source_id: LS/221-F/26/038 (Neubau Radweg, bis 31.12.2026)
+#: source_id: LS/221-F/26/038 (Neubau Radweg, bis 31.12.2026) (inaktiv)
 #: osm_watch: note 4247018 5
+#: osm_watch: way id="1131600835" version="2"
 #: last_checked: 2025-06-14 (mapillary)
 # REMOVED --- #: check_frequency: 360d
 # REMOVED --- #: check_frequency: 90d (indoor research)
@@ -9822,6 +9826,7 @@ Techowbrücke (Gersdorfstr.): Neubau geplant	?::projected 8234,4660 8212,4686 819
 #: by: https://www.infravelo.de/projekt/berliner-strasse-wilmersdorf/ (2. Quartal 2026 - 4. Quartal 2026) (3. Quartal 2026 - 2. Quartal 2027) (2. Quartal 2027 - 4. Quartal 2027)
 #: by: https://www.tagesspiegel.de/berlin/bezirke/charlottenburg-wilmersdorf/streit-um-radwegplanung-im-berliner-westen-stellt-sich-die-cdu-gegen-ihre-eigene-verkehrssenatorin-15262858.html
 #: by: https://www.entwicklungsstadt.de/radweg-umbau-berliner-strasse-in-wilmersdorf-bezirk-verweigert-umsetzung-der-senatsplaene/
+#: by: https://www.tagesspiegel.de/berlin/139-kilometer-strecke-sind-bislang-geplant-diese-neuen-radwege-sollen-2027-in-berlin-gebaut-werden-16439350.html (hier: bis Nassauische Str.)
 #: source_id: viz2021:13.336934,52.488251,12.09.2025,07:00 (unklare Bauarbeiten, bis 06.10.2025) (inaktiv)
 #: osm_watch: note 5110471 6
 #: osm_watch: way id="4446331" version="33"
@@ -9900,6 +9905,7 @@ Rathenow: nach den Bauarbeiten mit Radschutzstreifen	? -62108,21448 -62111,21747
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25979.pdf (Umsetzung 2026/2027)
 #: by: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26599.pdf (Erwähnung, hier ab Rudi-Dutschke-Straße)
 #: by: https://www.berlin.de/ba-mitte/politik-und-verwaltung/aemter/strassen-und-gruenflaechenamt/planung-entwurf-neubau/pdf/20260630-mobilitaetsrat-mitte---protokoll---barrierefrei-entwurf.pdf (Erwähnung)
+#: by: https://www.tagesspiegel.de/berlin/139-kilometer-strecke-sind-bislang-geplant-diese-neuen-radwege-sollen-2027-in-berlin-gebaut-werden-16439350.html (hier bis Rudi-Dutschke-Straße)
 #: osm_watch: way id="22972469" version="29"
 #: osm_watch: way id="1151333062" version="4"
 #: osm_watch: way id="23755731" version="17"
@@ -10042,7 +10048,7 @@ S-Bhf. Zehlendorf, Neubau der Eisenbahnüberführung: mögliche bauzeitliche Einsch
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/aktuelles/pressemitteilungen/2026/pressemitteilung.1702726.php
 #: by: https://www.berlin.de/ba-friedrichshain-kreuzberg/politik-und-verwaltung/service-und-organisationseinheiten/klima-und-internationales/planungsstand-gartenstr-rudolfplatz-august-2026.pdf
 #: by: https://www.entwicklungsstadt.de/schwammstadt-am-rudolfplatz-wie-die-danneckerstrasse-gruener-werden-soll/
-#: last_checked: 2026-12-25
+#: last_checked: 2027-01-01
 #: check_frequency: 90d
 #: next_check: 2027-12-31 (BA-Seite)
 Rudolfstr.: beabsichtigte Teileinziehung	?::projected 13886,10939 14026,10869
@@ -10273,7 +10279,7 @@ Bornitzstr.: entsteht hier 2026 eine Fahrradstraße?	? 15563,12870 15643,12875 15
 #: source_id: planb2026:13.44451686,52.48920867,19.11.2026,07:00 ("Vollsperrung beider Fahrbahnen", bis 11.12.2026) (vorfristig inaktiv) (bis 26.02.2027)
 #: also_indoor: traffic (none)
 #: note: Hier ist nichts.
-#: last_checked: 2026-12-27 (traffic)
+#: last_checked: 2027-01-01 (traffic)
 #: check_frequency: 7d (traffic)
 #: next_check: 2027-02-26 (planb: Ende)
 Schmollerplatz: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 13206,9335 13178,9363
@@ -10305,7 +10311,7 @@ Monumentenstr./Kreuzbergstr.: geplante Bauarbeiten, wird der Radverkehr betroffe
 # 
 #: source_id: planb2026:13.58021032,52.43890134,30.11.2026,07:00 ("Sperrung einer Fahrtrichtung", bis 26.02.2027)
 #: also_indoor: traffic (none)
-#: last_checked: 2026-12-29 (traffic)
+#: last_checked: 2027-01-01 (traffic)
 #: check_frequency: 7d (traffic)
 # REMOVED --- #: next_check: 2026-11-30 (planb)
 Charlottenstr. (Köpenick): geplante Einbahnstraßenregelung, wird der Radverkehr betroffen sein?	? 22456,3889 22538,3889
@@ -10320,7 +10326,7 @@ Gritznerstr. (mittlerer Abschnitt): geplante Bauarbeiten, wird der Radverkehr be
 #: source_id: planb2026:13.31936712,52.4593802,15.11.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 13.01.2027) (vor Beginn vorfristig inaktiv)
 #: source_id: planb2026:13.31936712,52.4593802,03.12.2026,06:00 ("Vollsperrung beider Fahrbahnen", bis 10.02.2027)
 #: also_indoor: traffic (none)
-#: last_checked: 2026-12-25 (traffic)
+#: last_checked: 2027-01-01 (traffic)
 #: check_frequency: 7d (traffic)
 #: next_check: 2027-02-10 (planb: Ende)
 Muthesiusstr.: geplante Bauarbeiten, wird der Radverkehr betroffen sein?	? 4772,5857 4936,5766
@@ -10429,11 +10435,6 @@ Lankwitzer Str./Altes Gaswerk Mariendorf/Dederingstr.: Ampel in Vorbereitung	?::
 #: check_frequency: 14d
 #: next_check: 2027-01-29 (VIZ-Verkehrsmeldung)
 Kastanienallee: Straßenbahnkaps entstehen	?::inwork 10426,14262 10497,14391
-# 
-#: source_id: planb2026:13.53868472,52.42162044,04.01.2027, ("Vollsperrung beider Fahrbahnen", Wegedornstr. bis Köpenicker Str., bis 30.04.2027)
-#: source_id: planb2026:13.53851844,52.42172943,04.01.2027, ("Vollsperrung beider Fahrbahnen", Lehmfeldsteig bis Köpenicker Str., bis 30.04.2027)
-#: next_check: 2027-01-04 (planb)
-Semmelweisstr.: Bauarbeiten, wird der Radverkehr betroffen sein?	? 19803,1911 19602,1989 19244,2141 19198,2163 19019,2217 18965,2237 18922,2238
 # 
 #: source_id: planb2026:13.40382804,52.51540767,04.01.2027,06:00 ("Vollsperrung beider Fahrbahnen", bis 12.03.2027)
 #: next_check: 2027-01-04 (planb)
@@ -11238,7 +11239,7 @@ Langdorfer Str.	? 20037,8508 20041,8480
 Osserweg	? 19806,9040 19891,8887 19980,8727
 # REMOVED (hier nicht mehr) --- Osserweg	? 19980,8727 20012,8670
 #: XXX Planstraße 6:
-#: osm_watch: way id="640313631" version="3"
+#: osm_watch: way id="640313631" version="4"
 Rachelweg	? 19863,9073 19949,8920 19983,8861
 #: XXX Verlängerung des Rachelwegs im Bereich des bestehenden Biesendorfer Wegs (siehe Amtsblatt 08/2025)
 Rachelweg	? 19983,8861 20002,8730 20006,8706 20012,8670 20037,8508
@@ -12443,6 +12444,7 @@ Bebauungsplan XXI-22-2 (Georg-Knorr-Park Teilgebiet Ost): Planung eines Geh- und
 #: by: https://www.deutsches-architekturforum.de/thread/12710-am-spreebord-ehem-werkbundstadt-areal-und-bv-aera-charlottenburg/?postID=732673#post732673
 #: by: https://www.berliner-woche.de/charlottenburg/c-bauen/bauwens-feiert-fertigstellung-von-aera-buerohaus_a424980
 #: by: https://www.bauwens.de/de/projekte/am-spreebord
+#: by: https://www.entwicklungsstadt.de/1-100-wohnungen-33-architekten-warum-dieses-berliner-quartier-nie-entstand/
 #: osm_watch: way id="1029334947" version="7"
 #: last_checked: 2026-11-07
 #: check_frequency: 180d
